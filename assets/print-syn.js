@@ -89,6 +89,7 @@
     '#cocos-print .cp-vt th{background:var(--p-soft);color:var(--p-acc-ink);font-weight:700;padding:4px 6px;border:1px solid var(--p-line);text-align:left}',
     '#cocos-print .cp-vt td{padding:3px 6px;border:1px solid var(--p-line);vertical-align:top}',
     '#cocos-print .cp-vt tr{break-inside:avoid}',
+    '#cocos-print .cp-keep{break-inside:avoid;page-break-inside:avoid}',
     '#cocos-print .cp-vt tr.cp-both td{background:#FFF6EE}',
     '#cocos-print .cp-vt td.cp-no{white-space:nowrap;color:var(--p-muted)}',
     '#cocos-print .cp-vt td.cp-h{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:10.2pt}',
@@ -143,23 +144,24 @@
     }
 
     /* 어휘 정리 */
-    h.push('<h2>어휘 정리<small>≒ 동의어 · ↔ 반의어</small></h2>');
+    /* 어휘 정리는 제목과 표를 한 덩어리로: 한 쪽에 안 들어가면 통째로 다음 쪽으로 (2026-11-30 원장님 요청: 표가 두 쪽에 걸쳐 둘째 쪽 위가 붙어 나옴) */
+    h.push('<div class="cp-keep"><h2>어휘 정리<small>≒ 동의어 · ↔ 반의어</small></h2>');
     h.push('<table class="cp-vt"><thead><tr><th>No</th><th>본문 어휘</th><th>문맥상 뜻</th><th>≒ 동의어</th><th>↔ 반의어</th></tr></thead><tbody>' +
       W.map(function (w, i) {
         return '<tr' + (w.star && w.topic ? ' class="cp-both"' : '') + '><td class="cp-no">' + (i + 1) + ' ' + mk(w) + '</td><td class="cp-h">' + esc(w.h) + '</td><td>' + esc(w.ko) + '</td><td class="cp-l">' + esc((w.syn || []).join(', ')) + '</td><td class="cp-l">' + esc((w.ant || []).join(', ') || '—') + '</td></tr>';
-      }).join('') + '</tbody></table>');
+      }).join('') + '</tbody></table></div>');
 
     /* 2단계 문맥 속 고르기 (동의어 하나와 반의어 하나 중 고르기) */
     var pick = W.map(function (w) {
       var a = (w.st && w.st[0]) || (w.syn && w.syn[0]) || w.h, b = w.x || (w.ant && w.ant[0]) || '';
       return { ok: a, flip: r() < 0.5, b: b };
     });
-    h.push('<h2>2단계 · 문맥 속 고르기<small>문맥에 맞는 쪽에 ○</small></h2>');
+    h.push('<div class="cp-keep"><h2>2단계 · 문맥 속 고르기<small>문맥에 맞는 쪽에 ○</small></h2>');
     h.push('<div class="cp-text">' + lines(p, function (i) {
       var q = pick[i]; if (!q || !q.b) return esc((W[i] || {}).t || '');
       var x = q.flip ? [q.b, q.ok] : [q.ok, q.b];
       return '<span class="cp-pk"><i>' + esc(x[0]) + '</i><em>/</em><i>' + esc(x[1]) + '</i></span><sup>' + (i + 1) + '</sup>';
-    }) + '</div>');
+    }) + '</div></div>');
 
     /* 3단계 어휘 추론 · 변형 */
     var S = p.sets || [];
