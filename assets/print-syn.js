@@ -48,10 +48,6 @@
     '  @page{size:A4;margin:12mm 0 13mm}',
     '  html,body{width:auto!important;min-width:0!important;max-width:none!important;overflow:visible!important}',
     '  #cocos-print{padding:0 14mm!important;box-sizing:border-box;width:auto!important;max-width:100%!important}',
-    /* 위아래 여백도 내용 안쪽 여백으로 (2026-11-30 원장님: 인쇄 창 여백이 '없음'·'최소'면 @page 여백이 무시돼 쪽마다 위아래가 붙어 나옴).
-       box-decoration-break: clone이면 쪽이 나뉠 때마다 위아래 안쪽 여백이 되풀이된다. 지원하는 브라우저(크롬 130~, 파이어폭스)만 @page 여백을 0으로 바꾸고,
-       지원하지 않으면 위의 @page 여백을 그대로 쓴다. */
-    '  @supports (box-decoration-break: clone){@page{size:A4;margin:0}#cocos-print{padding:12mm 14mm 13mm!important;box-decoration-break:clone;-webkit-box-decoration-break:clone}}',
     '  html,body{background:#fff!important;color:#1B2033!important;margin:0!important;padding:0!important}',
     '  body>*:not(#cocos-print){display:none!important}',
     '  #cocos-print{display:block!important}',
