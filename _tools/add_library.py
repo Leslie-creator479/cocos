@@ -23,7 +23,7 @@ def opt(name):
     if name in args:
         i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
     return ''
-grp = opt('--group'); buy = opt('--buy'); buy_label = opt('--buy-label')
+grp = opt('--group'); buy = opt('--buy'); buy_label = opt('--buy-label'); grade = opt('--grade')  # 새 교재처럼 학년을 따올 카드가 없을 때
 tab, title, path, n = args[0], args[1], args[2].strip('/'), int(args[3])
 assert tab in ('study', 'textbook', 'school', 'syn', 'game'), '탭 이름 확인'
 
@@ -35,6 +35,8 @@ sn = re.search(r'(\d{4})년 11월 시행', title)  # 수능 카드: "2026학년�
 y = m.group(1) if m else sn.group(1) if sn else '2026'
 g = m.group(3) if m else '3' if sn else ('1' if '1학년' in title else '2' if '2학년' in title else '')
 D.setdefault(tab, [])
+if not g and grade:
+    g = grade
 if not g and grp:  # 교과서처럼 제목에 학년이 없으면 같은 교재(--group) 카드의 학년을 따른다
     g = next((c['g'] for cs in D.values() for c in cs if c.get('grp') == grp and c.get('g')), '')
 card = {'t': title, 'y': y, 'g': g, 'n': n, 'href': '../' + path + '/', 'grp': grp}
