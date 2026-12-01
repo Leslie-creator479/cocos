@@ -27,7 +27,7 @@ def year(m):
     if plural: w = w[:-1] + 'ies' if w.endswith('y') else w + 's'
     return w
 TEXTFIX = [(r'\bWorld War II\b', 'World War Two'), (r'\bWorld War I\b', 'World War One'),
-           (r'\bK-A-T-Y\b', 'K, A, T, Y'), (r'\bEI\b', 'E I'), (r'\bUMD\b', 'U M D'),
+           (r'\bWilliam I\b', 'William the First'), (r'\bK-A-T-Y\b', 'K, A, T, Y'), (r'\bEI\b', 'E I'), (r'\bUMD\b', 'U M D'),
            (r'\bi\.e\.', 'that is'), (r'\be\.g\.', 'for example'), (r'\bIQ\b', 'I Q'),
            (r'(?<=\d),(?=\d{3}\b)', ''), (r'\b(1[1-9]\d\d)(s?)\b', year)]
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
