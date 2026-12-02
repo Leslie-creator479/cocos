@@ -29,3 +29,9 @@
 - 범위: 20강 Gateway·1·2·3번(4번 제외), 21강 Gateway·1·2·4번(3번 제외), 22강 2·4번(Gateway·1·3번 제외). 원장님이 올린 파일: 21강은 COCOS 구문분석 PDF(텍스트, Topic·주제·문장별 해석 있음), 22강은 같은 양식의 스캔 PDF(OCR), 20강은 50문항 변형문제집 스캔 PDF(원문만, 해석·주제 없음 → 해석·큰 제목·요지는 새로 씀). 20강 지문 번호는 문제집의 [20-G]·[20-1]~[20-3] 표시로 확인.
 - 성남고 1 부교재·풍생고 1 단기특강과 같은 방식: 이미 공개로 올린 성남고 2 기말(2026 10월 고2 모의고사) 목차와 섞지 않고 따로 묶었다. 목차 `school/2026-2-final/seongnam-light-g2/`(잠그지 않음), 동의어 `syn/2026-2-final-seongnam-light-g2`(잠김), 지문 `study/sutlight/<강>-<번호>/`(Gateway는 `20-g`). 라벨 `20강 Gateway`·`20강 1번`, 동의어 바로가기 `#l20-g`·`#l20-1`.
 - 21·22강은 원지문 Topic(영어)을 enTitle, 주제(한국어 문장)를 요지(gist)로 썼다(원지문에 괄호 한국어 제목이 없어 큰 제목은 새로 씀). build_saudio.py PRON에 Wohlleben을 더했다.
+
+## 2026-12-02 성일고 2학년 기말 부교재(『구문을 알아야 독해가 된다』 Chapter 7·8·12, 12지문)
+- 원장님이 올린 PDF(학원 구문분석 양식, 장마다 Unit 독해 B·Make it Yours·Pattern 문장): 7장 Unit 2 B·Make it Yours 3·5, 8장 Unit 1 B·Unit 3 B·Make it Yours 2·4, 12장 Unit 3 B·Unit 4 B(앞 9문장)·Unit 5 B·Make it Yours 1·4. 한두 문장짜리 Pattern 예문은 학습지로 만들지 않았다.
+- 문제로 바뀐 곳은 PDF 분석 쪽의 정답 문장으로 되돌렸다(어법·낱말 정답 반영, 빈칸 채움). 7장 Make it Yours 3은 무관한 문장(②)을 뺐다. 해석은 PDF의 완역, enTitle은 Topic, 요지는 주제 문장. 큰 제목은 새로 씀. 칩의 원래 유형은 PDF 문제 유형.
+- 성남고 2 수특 Light와 같은 방식: 목차 `school/2026-2-final/seongil-gualdok-g2/`(잠그지 않음), 동의어 `syn/2026-2-final-seongil-gualdok-g2`(잠김), 지문 `study/gualdok/<장>-u<번호>b/`·`<장>-m<번호>/`. 라벨 `Ch.7 Unit 2 B`·`Ch.7 Make it Yours 3`, 동의어 바로가기 `#l7-u2b`·`#l7-m3`(finish_page.py 사본에 라벨 규칙을 더해 만듦).
+- build_saudio.py PRON에 Joshua를 더했다(dʒˈɑːʃjuːə로 읽힘). 단어 발음 failure·turn A against B는 발음 기호로 다시 녹음했다.

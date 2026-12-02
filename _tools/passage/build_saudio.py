@@ -12,7 +12,8 @@ SPEED = 1.0
 PRON = {'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡwˈɛɹnɪkə', 'Juvisy': 'ʒˌuːviːzˈiː',
         'Montigny-le-Roi': 'mˌɔntiːnjˈiː ləɹwˈɑː', 'Verrier': 'vˌɛɹiˈeɪ', 'Urbain': 'ʊɹbˈæn',
         'Flammarion': 'flˌæməɹiˈɔːn', 'Concord': 'kˈɑːŋkɚd', 'Caltech': 'kˈælˌtɛk', 'Jacques': 'ʒˈɑːk',
-        'Göttingen': 'ɡˈɜːtɪŋən', 'satisficing': 'sˈæɾɪsfˌaɪsɪŋ', 'MacCarthy': 'məkˈɑːɹθi', 'Wohlleben': 'vˈoʊleɪbən'}
+        'Göttingen': 'ɡˈɜːtɪŋən', 'satisficing': 'sˈæɾɪsfˌaɪsɪŋ', 'MacCarthy': 'məkˈɑːɹθi', 'Wohlleben': 'vˈoʊleɪbən',
+        'Joshua': 'dʒˈɑːʃuə'}
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
