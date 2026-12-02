@@ -56,7 +56,7 @@ body += sec('hook', '먼저 풀어 보기', ('', ' id="hook-intro"'), '<div clas
 body += sec('rule', '한눈에 정리', ('개념을 먼저 짧게 정리했어요. 표의 함께 쓰는 말을 꼭 기억하세요.', ''), '<div class="r-grid" id="rule-cards"></div>\n    <div id="rule-table" style="margin-top:16px"></div>\n    <ul class="r-tips" id="rule-tips" style="margin-top:14px"></ul>')
 body += sec('examples', '지문 속 문장', (ex_intro, ''), '<div class="g-list" id="ex-list"></div>')
 body += sec('quiz', '단계별 문제', ('기본 → 표준 → 심화 순서예요. 한 번 고르면 바로 채점돼요.', ''), '<div class="qs" id="qs"></div>', '<div class="score" id="score"></div>')
-body += sec('fix', '틀린 곳 고쳐 쓰기', ('어법상 틀린 곳이 하나씩 있어요. 고친 문장 전체를 써서 확인해 보세요.', ''), '<div class="g-list" id="fix-list"></div>')
+body += sec('fix', '틀린 곳 고쳐 쓰기', (_opt('fixIntro', '어법상 틀린 곳이 하나씩 있어요. 고친 문장 전체를 써서 확인해 보세요.'), ''), '<div class="g-list" id="fix-list"></div>')
 body += sec('write', '조건 영작', ('학교 서술형처럼 조건에 맞춰 써 보세요. 단어 수는 쓰는 동안 아래에 세어 줘요.', ''), '<div class="g-list" id="write-list"></div>\n    <div class="g-card" style="margin-top:14px"><span class="b-lab">서술형 감점 체크</span><ul class="g-check" id="write-check"></ul></div>')
 body += sec('order', '문장 배열', (order_intro, ''), '<div class="ord" id="ord"></div>')
 if has_review:
