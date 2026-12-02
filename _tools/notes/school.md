@@ -24,3 +24,8 @@
 - 범위: 교과서(영어Ⅱ NE능률(오선영)) 3과 p.67~73·4과 p.93~99, 올림포스 기출(고2) 3~7강 10~12번·11강 10~12번·12~13강 10~11번·17강 10번, 2026년 10월 고2 21·24·29·30·32·34·39·40번. 시험 구성 객관식 21·주관식 5. 1학년은 원장님이 확인 중.
 - 모의고사 8지문: 목차 `school/2026-2-final/sungsin-g2/`, 동의어 `syn/2026-2-final-sungsin-g2`(10월 고2 동의어 세트 재사용, 공개). 1단계 오답에서 막은 것: spend ↔ maintain, high(장애물) ↔ enormous·massive·vast, close to ↔ comparable, typical ↔ different, similar ↔ near, fail to ↔ fall short·flop·work, confirm ↔ agree with·fit·contradict, match ↔ disprove·refute, inclined ↔ glad, happy ↔ willing, weaken ↔ lessen·reduce·decline·drop·fall·increase, diminish ↔ decline·drop·fall·strengthen, traditional ↔ customary, habitual ↔ conventional, buffer ↔ reduce·conceal·hide, decrease ↔ lessen, complex ↔ challenging·hard, difficult ↔ complicated·intricate, specialized ↔ common, distinct ↔ specific·general. 인쇄 DOCX·PDF는 원장님께 보냄.
 - 교과서 범위 목차 `school/2026-2-final/sungsin-textbook-g2/`(neo2 3·4과 전체 12지문, 쪽수 범위는 카드 문구에만). 올림포스 기출 고2 10~12번대는 홈페이지 학습지가 없어 범위만 적음.
+
+## 2026-12-02 성남고 2학년 기말 부교재(EBS 수능특강 Light 영어 20~22강, 10지문)
+- 범위: 20강 Gateway·1·2·3번(4번 제외), 21강 Gateway·1·2·4번(3번 제외), 22강 2·4번(Gateway·1·3번 제외). 원장님이 올린 파일: 21강은 COCOS 구문분석 PDF(텍스트, Topic·주제·문장별 해석 있음), 22강은 같은 양식의 스캔 PDF(OCR), 20강은 50문항 변형문제집 스캔 PDF(원문만, 해석·주제 없음 → 해석·큰 제목·요지는 새로 씀). 20강 지문 번호는 문제집의 [20-G]·[20-1]~[20-3] 표시로 확인.
+- 성남고 1 부교재·풍생고 1 단기특강과 같은 방식: 이미 공개로 올린 성남고 2 기말(2026 10월 고2 모의고사) 목차와 섞지 않고 따로 묶었다. 목차 `school/2026-2-final/seongnam-light-g2/`(잠그지 않음), 동의어 `syn/2026-2-final-seongnam-light-g2`(잠김), 지문 `study/sutlight/<강>-<번호>/`(Gateway는 `20-g`). 라벨 `20강 Gateway`·`20강 1번`, 동의어 바로가기 `#l20-g`·`#l20-1`.
+- 21·22강은 원지문 Topic(영어)을 enTitle, 주제(한국어 문장)를 요지(gist)로 썼다(원지문에 괄호 한국어 제목이 없어 큰 제목은 새로 씀). build_saudio.py PRON에 Wohlleben을 더했다.
