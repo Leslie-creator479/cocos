@@ -13,7 +13,8 @@ PRON = {'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡ
         'Montigny-le-Roi': 'mˌɔntiːnjˈiː ləɹwˈɑː', 'Verrier': 'vˌɛɹiˈeɪ', 'Urbain': 'ʊɹbˈæn',
         'Flammarion': 'flˌæməɹiˈɔːn', 'Concord': 'kˈɑːŋkɚd', 'Caltech': 'kˈælˌtɛk', 'Jacques': 'ʒˈɑːk',
         'Göttingen': 'ɡˈɜːtɪŋən', 'satisficing': 'sˈæɾɪsfˌaɪsɪŋ', 'MacCarthy': 'məkˈɑːɹθi', 'Wohlleben': 'vˈoʊleɪbən',
-        'Joshua': 'dʒˈɑːʃuə'}
+        'Joshua': 'dʒˈɑːʃuə',
+        'Klara': 'klˈɑːɹə', "Klara's": 'klˈɑːɹəz', 'Kazuo': 'kˈɑːzuːoʊ', 'Ishiguro': 'ˌɪʃɪɡˈʊɹoʊ'}
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -65,7 +66,8 @@ def main(paths):
                 ph = k.tokenizer.phonemize(text, 'en-us')
                 for w in sorted(fix, key=len, reverse=True):
                     old = k.tokenizer.phonemize(w, 'en-us')
-                    pat = r'(?<![^\s,.;:!?"()—])' + re.escape(old) + r'ɹ?(?![^\s,.;:!?"()—])'
+                    core = re.escape(old[:-1]) + '[əɚ]' if old.endswith('ə') else re.escape(old)
+                    pat = r'(?<![^\s,.;:!?"()—])' + core + r'ɹ?(?![^\s,.;:!?"()—])'
                     assert re.search(pat, ph), (w, old, ph)
                     ph = re.sub(pat, PRON[w], ph)
                 a, sr = k.create(ph, voice=VOICE, speed=SPEED, lang='en-us', is_phonemes=True)
