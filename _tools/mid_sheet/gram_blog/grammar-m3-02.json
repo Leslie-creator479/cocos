@@ -1,0 +1,34 @@
+{
+  "slug": "grammar-m3-02",
+  "grammar": "가정법 과거",
+  "title": "중3 영어 문법 무료 학습지 2회 | 가정법 과거 | ‘내가 너라면’은 왜 If I am you가 아닐까 | 코코스학원",
+  "tags": "중3영어문법 가정법과거 IfIwereyou 가정법과거문제 중학영어문법 영어서술형 중3영어 영어문법학습지 무료학습지 코코스학원",
+  "hook": [
+    "‘내가 너라면 선생님께 말씀드릴 텐데’를 If I am you, I would talk to the teacher.라고 쓰면 서술형에서 감점이에요. 지금 이야기인데 왜 am이 아니라 were를 쓸까요?",
+    "이번 편은 겨울을 맞아 나간 코코스 중등 독해 중3 2회(추위를 이기는 동물들) 5번, ‘곰은 몇 달을 자고도 왜 근육이 약해지지 않을까?’ 지문 속 문장으로 가정법 과거를 정리했어요. 기말고사 서술형에 자주 나오는 were, would + 동사원형, 실제 조건(If + 현재형, will)과의 구별까지 한 번에 잡아 두세요."
+  ],
+  "cover_q": "‘내가 너라면’은<br><i>If I am you</i>일까?",
+  "cover_wrong": "If I am you, I would wait.",
+  "cover_right": "If I were you, I would wait.",
+  "cover_sub": "곰의 겨울잠 지문 속 문장으로 배우는 가정법 과거 · 서술형 대비",
+  "uses_title": "가정법 과거, 이것만은 꼭",
+  "compare_title": "실제 조건일까, 지금에 대한 상상일까?",
+  "reading": {
+    "t": "독해 2회 5번 · 곰은 몇 달을 자고도 왜 근육이 약해지지 않을까?",
+    "u": "study/reading-m3-02/5/"
+  },
+  "reading_line": "이번 편 예문은 코코스 중등 독해 중3 2회 5번 곰의 겨울잠 지문에서 가져왔어요. 다섯 달 동안 누워 있는 상상(If you stayed in bed for five months ~, what would happen ~?)과 곰이 실제로 하는 일(They can walk out of their dens.)이 한 지문 안에서 어떻게 다른 꼴로 쓰였는지 직접 찾아보세요.",
+  "uses_pick": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "uses_lab": [
+    "① 어려운 상상",
+    "③ be동사는 were",
+    "④ 이어지는 상상",
+    "⑤ 비교: 실제 조건"
+  ],
+  "uses_form": "If + 주어 + 과거형, 주어 + would + 동사원형"
+}

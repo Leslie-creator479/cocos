@@ -40,6 +40,16 @@
       "title": "make me to smile은 왜 틀릴까?",
       "published": "2026-11-25",
       "status": "done"
+    },
+    {
+      "slug": "grammar-m3-02",
+      "grade": "중3",
+      "round": 2,
+      "grammar": "가정법 과거",
+      "passage": "study/reading-m3-02/5/",
+      "title": "‘내가 너라면’은 왜 If I am you가 아닐까?",
+      "published": "2026-12-02",
+      "status": "done"
     }
   ]
 }
