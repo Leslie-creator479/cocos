@@ -45,7 +45,8 @@ def body_of(cfg, D, U, img):
         b += [["p", f"[이미지: {img(3, 'uses')}]"]]
         for c in uses:
             w = ', '.join(strip(x) for x in c.get('w', []))
-            b += [["p", f"{strip(c['lab'])} ({strip(c.get('sub', ''))}){' — 함께 쓰는 말: ' + w if w else ''}"],
+            # 쓰임 제목(①~⑤)은 작은 소제목(hot)으로: p로 두면 '보기 ①~⑤는 앞줄에 붙인다' 규칙에 걸려 윗줄 예문에 붙음(2026-12-03 원장님 지적)
+            b += [["hot", f"{strip(c['lab'])} ({strip(c.get('sub', ''))}){' — 함께 쓰는 말: ' + w if w else ''}"],
                   ["p", f"예) {strip(c.get('ex', ''))} {('(' + strip(c['ko']) + ')') if c.get('ko') else ''}".strip()]]
     if R.get('table'):
         T = R['table']
