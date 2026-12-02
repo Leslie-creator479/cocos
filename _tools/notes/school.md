@@ -19,3 +19,8 @@
 - 원장님이 올린 원지문 PDF(한 문장 해석 양식) 기준: 13강 1~10번, 14강 예제·1~10번, 16강 예제·1~5번, 17강 예제·1~5번. 교무실 취합 범위(1~10·1~5번)에 없던 14·16·17강 예제(ANALYSIS)는 파일에 들어 있어 넣었다.
 - 모두 2023~2025 고2 학력평가 기출이라 동광고 2 기말처럼 목차가 모의고사 학습지로 바로 이어지고 공개: 목차 `school/2026-2-final/pungsaeng-g2/`, 동의어 `syn/2026-2-final-pungsaeng-g2`(회차 동의어 세트 reuse, 라벨 `14강 예제`·`13강 1번`, 바로가기 `#l14-ex`·`#l13-1`).
 - 원지문 머리글 오기 두 곳: 16강 4번은 2025년 3월 '36번'이 아니라 37번, 17강 4번은 2024년 10월 '38번'이 아니라 39번(본문 대조로 확인).
+
+## 2026-12-02 숭신고 2학년 기말(원장님이 학교 공지 그림으로 주심)
+- 범위: 교과서(영어Ⅱ NE능률(오선영)) 3과 p.67~73·4과 p.93~99, 올림포스 기출(고2) 3~7강 10~12번·11강 10~12번·12~13강 10~11번·17강 10번, 2026년 10월 고2 21·24·29·30·32·34·39·40번. 시험 구성 객관식 21·주관식 5. 1학년은 원장님이 확인 중.
+- 모의고사 8지문: 목차 `school/2026-2-final/sungsin-g2/`, 동의어 `syn/2026-2-final-sungsin-g2`(10월 고2 동의어 세트 재사용, 공개). 1단계 오답에서 막은 것: spend ↔ maintain, high(장애물) ↔ enormous·massive·vast, close to ↔ comparable, typical ↔ different, similar ↔ near, fail to ↔ fall short·flop·work, confirm ↔ agree with·fit·contradict, match ↔ disprove·refute, inclined ↔ glad, happy ↔ willing, weaken ↔ lessen·reduce·decline·drop·fall·increase, diminish ↔ decline·drop·fall·strengthen, traditional ↔ customary, habitual ↔ conventional, buffer ↔ reduce·conceal·hide, decrease ↔ lessen, complex ↔ challenging·hard, difficult ↔ complicated·intricate, specialized ↔ common, distinct ↔ specific·general. 인쇄 DOCX·PDF는 원장님께 보냄.
+- 교과서 범위 목차 `school/2026-2-final/sungsin-textbook-g2/`(neo2 3·4과 전체 12지문, 쪽수 범위는 카드 문구에만). 올림포스 기출 고2 10~12번대는 홈페이지 학습지가 없어 범위만 적음.
