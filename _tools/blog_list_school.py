@@ -47,7 +47,8 @@ old={e['id']:e for e in E if e not in keep}
 pairs=set()
 for term in ('mid','final'):
     for d in os.listdir(f'school/2026-2-{term}'):
-        m=re.match(r'(.+)-g(\d)$',d); pairs.add((m[1],int(m[2])))
+        m=re.match(r'(.+)-g(\d)$',d)
+        if m[1] in NAME: pairs.add((m[1],int(m[2])))  # 교과서·부교재 묶음(-textbook·-olympos·-dangi)은 블로그에 올리지 않으니 뺀다
 new=[]
 for sch,g in sorted(pairs,key=lambda x:(x[1],NAME[x[0]])):
     b=ID[sch]+'g'+str(g)
