@@ -392,8 +392,8 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'An excellent alternative to calming traffic is removing it.', ko: '교통을 진정시키는 훌륭한 대안은 그것을 제거하는 것이다.' },
-    { en: 'Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle.', ko: '몇몇 도시는 자전거, 보행자, 그리고 수시 서비스 차량을 위한 광범위한 망의 도로와 거리를 마련해 둔다.' },
+    { en: 'An excellent alternative to calming traffic is removing it.', ko: '교통을 진정시키는 것에 대한 훌륭한 대안은 교통을 없애는 것이다.' },
+    { en: 'Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle.', ko: '몇몇 도시는 자전거, 보행자, 그리고 이따금 다니는 서비스 차량을 위한 광범위한 망의 도로와 거리를 마련해 둔다.' },
     { en: 'This motivates people to travel by bike rather than by car, making streets safer for everyone.', ko: '이것은 사람들이 자동차보다 자전거로 이동을 하도록 동기를 부여하여 거리를 모두에게 더 안전하게 만든다.' },
     { en: 'As bicycles become more popular in a city, planners can convert more automobile lanes and entire streets to accommodate more of them.', ko: '자전거가 도시에서 더 대중적이 되면, 계획자들은 더 많은 자동차 도로와 전체 거리를 더 많은 자전거를 수용할 수 있도록 전환할 수 있다.' },
     { en: 'Nevertheless, even the most bikeable cities still require motor vehicle lanes for taxis, emergency vehicles, and delivery trucks.', ko: '그럼에도 불구하고, 가장 자전거를 타기 좋은 도시들조차도 여전히 택시, 긴급 차량, 그리고 배달 트럭을 위한 자동차 도로를 필요로 한다.' },
@@ -512,7 +512,90 @@ var DATA = {
     { s: 6, c: ['Delivery vehicles', 'are frequently', 'a target of animus,', 'but they are actually', 'an essential component', 'to making cities greener.'] },
     { s: 7, c: ['A tightly packed delivery truck', 'is a far more efficient', 'transporter of goods', 'than several hybrids', 'carrying a few shopping bags each.'] },
     { s: 8, c: ['Distributing food and other goods', 'to neighborhood vendors', 'allows them', 'to operate smaller stores', 'close to homes', 'so that residents can walk,', 'rather than drive,', 'to get their groceries.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['The Unloved Truck: An Unlikely Partner in Building Greener Cities',
+        'Hybrids vs. Trucks: Which Vehicle Burns Less Fuel?',
+        'Why Small Neighborhood Stores Attract More Delivery Trucks',
+        'How Bike Lanes Make City Streets Safer for Everyone',
+        'Removing Traffic: Why Bikeable Cities Must Ban Delivery Vehicles'],
+    a: 0,
+    e: '글의 중심은 <i>Delivery vehicles are frequently a target of animus, but they are actually an essential component to making cities greener.</i>예요. ‘미움받는 트럭이 뜻밖에 친환경 도시를 만드는 동반자’라고 바꿔 쓴 ①이 정답이에요. ④ 자전거 도로와 안전은 글 앞부분의 도입 소재예요. ② 트럭과 하이브리드 비교는 근거로 든 한 가지 예이고, 글은 연료가 아니라 상품을 나르는 효율(<i>a far more efficient transporter of goods</i>)을 말해요. ③ 글은 배달이 있어야 동네의 작은 가게가 운영될 수 있다는 흐름인데, ‘작은 가게가 트럭을 끌어들인다’로 원인과 결과를 뒤집었어요. ⑤ Removing traffic·bikeable은 원문 낱말이지만, 배달 차량을 금지해야 한다는 것은 글의 논지와 반대예요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle. This motivates people to travel by bike rather than by car, making streets safer for everyone. As bicycles become more popular in a city, planners can ______________ to accommodate more of them. Nevertheless, even the most bikeable cities still require motor vehicle lanes for taxis, emergency vehicles, and delivery trucks.',
+    o: ['add more automobile lanes and entire streets',
+        'raise the cost of parking in the city center',
+        'remove the bike lanes that slow down traffic',
+        'turn more road space that cars once used into room for bikes',
+        'ban delivery trucks from every street'],
+    a: 3,
+    e: '원문은 <i>planners can convert more automobile lanes and entire streets to accommodate more of them</i>(더 많은 자동차 도로와 거리 전체를 더 많은 자전거를 수용하도록 전환할 수 있다)예요. 빈칸 뒤 <i>to accommodate more of them</i>의 them은 자전거이므로, ‘자동차가 쓰던 도로 공간을 자전거를 위한 자리로 바꾼다’는 ④가 정답이에요. ① automobile lanes and entire streets는 원문 낱말이지만 자동차 도로를 ‘더한다’는 것은 자전거를 수용하는 것과 반대예요. ② 주차 요금 이야기는 없어요. ③ 자전거가 늘어나는데 자전거 도로를 없앤다는 것은 앞뒤와 맞지 않아요. ⑤ 바로 뒤 문장이 배달 트럭을 위한 도로가 여전히 필요하다고 해요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Although delivery trucks are often <u>  (A)  </u>, they are vital to greener cities, since moving goods in <u>  (B)  </u> is more efficient than many cars each carrying only a little.',
+    o: ['admired — bulk',
+        'resented — bulk',
+        'resented — hybrids',
+        'required — bulk',
+        'admired — shopping bags'],
+    a: 1,
+    h: '(B)는 짐을 빽빽하게 실은 트럭 한 대와 쇼핑백 몇 개씩 실은 여러 차를 비교한 문장을 떠올려 보세요.',
+    e: '(A) 배달 차량은 <i>frequently a target of animus</i>(자주 반감의 대상)이므로 ‘미움받는(resented)’, (B) <i>A tightly packed delivery truck</i>처럼 상품을 ‘대량으로(in bulk)’ 한꺼번에 나르는 것이 <i>several hybrids carrying a few shopping bags each</i>보다 효율적이에요. 둘 다 원문에 없는 낱말이에요. ① admired(존경받는)는 Although 뒤 양보의 흐름과도 원문과도 맞지 않아요. ③ hybrids는 원문 낱말이지만 하이브리드로 나르는 쪽이 오히려 덜 효율적이에요. ④ required는 원문 require에서 온 말이지만, ‘흔히 필요하지만 꼭 필요하다’는 양보가 성립하지 않아요. ⑤ shopping bags도 원문 낱말을 끌어온 함정이에요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'An excellent alternative to ①<u>slowing</u> traffic is removing it. Some cities reserve an extensive network of lanes and streets for bikes, ②<u>walkers</u>, and the ③<u>constant</u> service vehicle. This motivates people to travel by bike rather than by car, making streets safer for everyone. As bicycles become more popular in a city, planners can convert more automobile lanes and entire streets to ④<u>make room for</u> more of them. Nevertheless, even the most bikeable cities still require motor vehicle lanes for taxis, emergency vehicles, and delivery trucks. Delivery vehicles are frequently a target of animus, but they are actually an essential component to making cities greener. A tightly packed delivery truck is a far more efficient ⑤<u>carrier</u> of goods than several hybrids carrying a few shopping bags each. Distributing food and other goods to neighborhood vendors allows them to operate smaller stores close to homes so that residents can walk, rather than drive, to get their groceries.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ <b>constant</b>(끊임없는)는 틀려요. 원문은 <i>the occasional service vehicle</i>(이따금 다니는 서비스 차량)이에요. 이 도로망은 <i>An excellent alternative to calming traffic is removing it.</i>의 예, 곧 교통을 ‘없애는’ 방법이고, 그 덕분에 사람들이 자전거를 타고 <i>making streets safer for everyone</i>이 되므로, 서비스 차량이 끊임없이 다닌다면 앞뒤와 맞지 않아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① slowing = <i>calming</i>(차의 속도·통행을 줄이다), ② walkers = <i>pedestrians</i>, ④ make room for = <i>accommodate</i>, ⑤ carrier = <i>transporter</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'An excellent alternative to ⓐ<u>calming</u> traffic is ⓑ<u>removing</u> it. Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle. This motivates people to travel by bike rather than by car, ⓒ<u>made</u> streets ⓓ<u>safer</u> for everyone. As bicycles become more popular in a city, planners can convert more automobile lanes and entire streets to accommodate more of ⓔ<u>them</u>.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓒ 1개예요. ⓒ 앞 절 <i>This motivates people to travel by bike rather than by car</i>에 이미 동사 motivates가 있고 접속사가 없으므로, 쉼표 뒤는 분사구문이어야 해요. 앞 내용(이것)이 거리를 더 안전하게 ‘만드는’ 능동 관계이므로 현재분사 <b>making</b>이 맞아요. 원문 <i>making streets safer for everyone</i>. 맞는 것: ⓐ alternative to의 to는 전치사라 뒤에 동명사 calming이 와요. ⓑ be동사 is의 보어 자리에 오는 동명사 removing이에요. ⓓ make + 목적어(streets) + 형용사 보어이므로 safer가 맞아요(부사 more safely는 안 돼요). ⓔ 앞의 복수 명사 bicycles를 받으므로 them이 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'An excellent alternative to calming traffic is removing it. ① Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle. ② This motivates people to travel by bike rather than by car, making streets safer for everyone. ③ Riding a bike to work can be a good way for busy people to get regular exercise. ④ As bicycles become more popular in a city, planners can convert more automobile lanes and entire streets to accommodate more of them. ⑤ Nevertheless, even the most bikeable cities still require motor vehicle lanes for taxis, emergency vehicles, and delivery trucks.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장이에요. 자전거라는 같은 소재를 쓰지만 ‘개인의 운동’ 이야기라, 도시가 교통을 없애고 도로를 어떻게 나누어 쓰는가라는 흐름에서 벗어나요. ②에서 사람들이 자전거를 타게 되었다고 한 뒤, ④ <i>As bicycles become more popular in a city</i>로 도시 계획 이야기가 바로 이어져야 해요. ⑤ <i>Nevertheless</i>는 자전거 도시라도 자동차 도로가 필요하다는 전환이라 글의 중심으로 넘어가는 꼭 필요한 문장이에요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Such efficient deliveries to neighborhood vendors also allow them to operate smaller stores close to homes, so that residents can walk, rather than drive, to get their groceries.</span>Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle. This motivates people to travel by bike rather than by car, making streets safer for everyone. ( ① ) As bicycles become more popular in a city, planners can convert more automobile lanes and entire streets to accommodate more of them. ( ② ) Nevertheless, even the most bikeable cities still require motor vehicle lanes for taxis, emergency vehicles, and delivery trucks. ( ③ ) Delivery vehicles are frequently a target of animus, but they are actually an essential component to making cities greener. ( ④ ) A tightly packed delivery truck is a far more efficient transporter of goods than several hybrids carrying a few shopping bags each. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    h: '주어진 문장의 Such와 also가, 앞에 어떤 내용이 먼저 나와 있어야 한다고 알려 주는지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>Distributing food and other goods to neighborhood vendors allows them to operate smaller stores close to homes so that residents can walk, rather than drive, to get their groceries.</i>를 바꿔 쓴 것이에요. 주어진 문장의 Such efficient deliveries는 배달이 ‘효율적’이라는 말이 앞에 있어야 받을 수 있는데, 그것은 <i>A tightly packed delivery truck is a far more efficient transporter of goods</i> 문장뿐이에요. 또 also(또한)는 효율이라는 첫 번째 장점 뒤에 ‘걸어서 장을 볼 수 있다’는 두 번째 장점을 더한다는 표시라 ⑤가 정답이에요. ④에 넣으면 주어진 문장이 효율 이야기보다 먼저 나와 Such efficient가 가리킬 말이 없어요. ①~③은 아직 배달 이야기가 나오기 전이거나 배달이 필요하다는 말만 나온 자리예요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'When it comes to city traffic, <u>showing the beast the door</u> can be an excellent alternative to taming it. Some cities reserve an extensive network of lanes and streets for bikes, pedestrians, and the occasional service vehicle. This motivates people to travel by bike rather than by car, making streets safer for everyone.',
+    o: ['building wider roads so that cars can move through the city faster',
+        'training drivers to behave more calmly on busy roads',
+        'moving wild animals away from roads to prevent accidents',
+        'banning every kind of motor vehicle, including delivery trucks, from the city',
+        'keeping cars off certain streets entirely instead of just slowing them down'],
+    a: 4,
+    h: '먼저 the beast가 글에서 무엇을 가리키는지 정하세요.',
+    e: '원문은 <i>An excellent alternative to calming traffic is removing it.</i>예요. ‘야수(교통)를 길들이는(taming) 대신 문밖으로 내보낸다’는 것은 차를 느리게 하는 데 그치지 않고 일부 거리에서 아예 차를 빼낸다는 뜻이라 ⑤가 정답이고, 뒤 문장의 자전거·보행자 전용 도로망이 그 예예요. ② 길들이는 쪽, 곧 교통을 ‘진정시키는’ 쪽이라 대안이 아니에요. ① 차를 더 빨리 다니게 하는 것은 반대예요. ④ 글은 <i>even the most bikeable cities still require motor vehicle lanes</i>라고 하므로 모든 차를 없앤다는 것은 지나친 확대예요. ③ beast를 글자 그대로 읽은 것이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 자전거와 보행자를 위해 마련한 도로망에도 서비스 차량은 이따금 다닐 수 있다.<br>(b) 자전거가 인기를 얻을수록 계획자들은 자전거 도로를 줄이고 자동차 도로를 늘린다.<br>(c) 배달 차량은 자주 반감을 사며, 실제로도 도시 환경에 부담이 된다.<br>(d) 사람들이 자동차 대신 자전거로 다니게 되면서 거리는 모두에게 더 안전해진다.<br>(e) 자전거를 타기 가장 좋은 도시라도 택시와 응급 차량을 위한 자동차 도로는 필요하지만, 배달 트럭을 위한 도로는 필요 없다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '일치하는 것은 (a)(d) 2개예요. (a) <i>for bikes, pedestrians, and the occasional service vehicle</i>, (d) <i>This motivates people to travel by bike rather than by car, making streets safer for everyone.</i> (b) 원문은 <i>convert more automobile lanes and entire streets to accommodate more of them</i>으로 자동차 도로를 자전거용으로 바꾼다는 것이라 반대예요. (c) 반감을 사는 것은 맞지만 <i>they are actually an essential component to making cities greener</i>이므로 ‘부담이 된다’는 틀려요. (e) 원문은 <i>for taxis, emergency vehicles, and delivery trucks</i>로 배달 트럭을 위한 도로도 필요하다고 해요.' },
+
+  { type: '추론 · 고난도', p: '다음 질문에 대한 답으로 윗글에서 추론할 수 있는 가장 적절한 것은?', en: true,
+    q: 'Q: According to the passage, why would banning delivery trucks from a city most likely make it less green?',
+    o: ['Because bikes would then have to share their lanes with taxis and emergency vehicles.',
+        'Because hybrid cars give off more pollution than any kind of truck does.',
+        'Because neighborhood vendors would then have to open even smaller stores closer to homes.',
+        'Because goods would be moved in many lightly loaded cars, and residents might have to drive to stores farther away.',
+        'Because fewer people would choose to ride bikes on streets without delivery trucks.'],
+    a: 3,
+    e: '글은 짐을 빽빽하게 실은 트럭이 <i>several hybrids carrying a few shopping bags each</i>보다 효율적이고, 동네 상인에게 물건을 대 주는 배달 덕분에 <i>smaller stores close to homes</i>가 운영되어 주민들이 걸어서 장을 본다고 해요. 그렇다면 배달 트럭이 사라지면 물건이 짐을 조금씩 실은 여러 차로 옮겨지고, 가까운 작은 가게가 버티기 어려워 주민들이 차를 몰고 먼 가게로 가야 할 수 있다고 추론할 수 있어 ④가 정답이에요. ① 자전거 도로를 택시와 함께 쓴다는 말은 없어요. ② 글은 상품을 나르는 효율을 비교했을 뿐, 하이브리드가 ‘어떤 트럭보다도’ 오염을 더 많이 낸다고 하지 않았어요. ③ 배달이 있어야 작은 가게가 가능하다는 내용을 뒤틀었어요. ⑤ 트럭이 없으면 자전거를 덜 탄다는 근거는 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

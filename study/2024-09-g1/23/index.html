@@ -395,7 +395,7 @@ var DATA = {
     { en: 'By improving accessibility of the workplace for workers that are typically at a disadvantage in the labour market, AI can improve inclusiveness in the workplace.', ko: '노동 시장에서 일반적으로 불리한 위치에 있는 노동자를 위한 일터로의 접근성을 향상시킴으로써, AI는 일터에서 포괄성을 향상시킬 수 있다.' },
     { en: 'AI-powered assistive devices to aid workers with visual, speech or hearing difficulties are becoming more widespread, improving the access to, and the quality of work for people with disabilities.', ko: '시각, 발화 또는 청각 장애가 있는 노동자들을 돕기 위한 AI 동력의 보조 장치들이 더 널리 보급되어, 장애를 지닌 사람들의 업무 접근성과 업무의 질을 향상시키고 있다.' },
     { en: 'For example, speech recognition solutions for people with dysarthric voices, or live captioning systems for deaf and hard of hearing people can facilitate communication with colleagues and access to jobs where inter-personal communication is necessary.', ko: '예를 들어, 구음 장애가 있는 사람들을 위한 발화 인식 솔루션이나 청각 장애인과 난청인을 위한 실시간 자막 시스템은 동료와의 의사소통과 대인 의사소통이 필요한 일에 대한 접근을 용이하게 할 수 있다.' },
-    { en: 'AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects.', ko: 'AI는 또한 그들의 임금과 경력 전망에 잠재적으로 긍정적인 영향과 함께 저숙련 노동자들의 능력을 향상시킬 수 있다.' },
+    { en: 'AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects.', ko: 'AI는 또한 저숙련 노동자들의 능력을 향상시킬 수 있으며, 이는 그들의 임금과 경력 전망에 긍정적인 영향을 줄 가능성이 있다.' },
     { en: 'For example, AI’s capacity to translate written and spoken word in real-time can improve the performance of non-native speakers in the workplace.', ko: '예를 들어, 문자 언어와 음성 언어를 실시간으로 번역하는 AI의 능력은 일터에서 비원어민의 수행을 향상시킬 수 있다.' },
     { en: 'Moreover, recent developments in AI-powered text generators can instantly improve the performance of lower-skilled individuals in domains such as writing, coding or customer service.', ko: '게다가, 최근의 AI 동력의 텍스트 생성기의 발전은 글쓰기, 코딩, 고객 서비스와 같은 영역에서 저숙련된 개인의 수행을 즉시 향상시킬 수 있다.' }
   ],
@@ -510,7 +510,89 @@ var DATA = {
     { s: 4, c: ['AI can also enhance', 'the capabilities', 'of low-skilled workers,', 'with potentially positive effects', 'on their wages', 'and career prospects.'] },
     { s: 5, c: ['For example,', 'AI’s capacity to translate', 'written and spoken word', 'in real-time', 'can improve the performance', 'of non-native speakers', 'in the workplace.'] },
     { s: 6, c: ['Moreover,', 'recent developments', 'in AI-powered text generators', 'can instantly improve', 'the performance', 'of lower-skilled individuals', 'in domains such as', 'writing, coding or customer service.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Opening Doors at Work: Smart Technology for Those Often Left Behind',
+        'Live Captions: A New Way for Deaf People to Enjoy Videos',
+        'Breaking Language Barriers: Real-Time Translation in Offices',
+        'Why Inclusive Workplaces Lead to Better AI',
+        'Low-Skilled Workers at a Disadvantage: AI Takes Over Their Jobs'],
+    a: 0,
+    e: '글은 <i>By improving accessibility of the workplace for workers that are typically at a disadvantage in the labour market, AI can improve inclusiveness in the workplace.</i>를 장애가 있는 노동자와 저숙련 노동자의 예로 보여 줘요. ‘일터의 문 열기: 흔히 뒤처지는 사람들을 위한 똑똑한 기술’인 ①이 정답이에요. ② 실시간 자막은 예시 소재일 뿐이고, 글은 영상 감상이 아니라 일터 이야기예요. ③ 실시간 번역 하나만 다뤄 범위가 너무 좁아요. ④ 글은 ‘AI → 포용적인 일터’인데 ‘포용적인 일터 → 더 나은 AI’로 원인과 결과를 뒤집었어요. ⑤ low-skilled·disadvantage는 원문 낱말이지만, 글은 AI가 이들의 능력을 <i>enhance</i>(향상시킨다)한다고 했지 일자리를 빼앗는다고 하지 않았어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects. For example, AI’s capacity to translate written and spoken word in real-time can improve the performance of non-native speakers in the workplace. Moreover, recent developments in AI-powered text generators can ______________ in domains such as writing, coding or customer service.',
+    o: ['instantly improve the performance of highly skilled experts',
+        'immediately help workers with fewer skills do their jobs better',
+        'translate written and spoken word for non-native speakers',
+        'gradually take over the jobs of lower-skilled individuals',
+        'lower the wages and career prospects of new workers'],
+    a: 1,
+    e: '원문은 <i>can instantly improve the performance of lower-skilled individuals</i>(숙련도가 낮은 개인의 수행을 즉시 향상시킬 수 있다)예요. ②는 이것을 ‘기술이 부족한 노동자가 일을 더 잘하도록 곧바로 돕다’로 바꿔 쓴 표현이고, 앞의 <i>AI can also enhance the capabilities of low-skilled workers</i>와 <i>Moreover</i>로 이어지는 두 번째 예시가 돼요. ① instantly improve the performance는 원문 그대로지만 대상을 ‘숙련된 전문가’로 바꾼 함정이에요. ③ 앞 문장의 번역 예시를 되풀이한 것이라 텍스트 생성기 이야기가 아니에요. ④ lower-skilled individuals를 그대로 썼지만 일자리를 ‘빼앗는다’는 반대 내용이에요. ⑤ wages·career prospects도 원문 낱말이지만 원문은 <i>potentially positive effects</i>(긍정적인 영향)예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'By <u>  (A)  </u> the barriers that workers with disabilities face and <u>  (B)  </u> what less experienced workers are able to do, AI can open the workplace to more people.',
+    o: ['improving — expanding',
+        'lowering — expanding',
+        'lowering — replacing',
+        'raising — translating',
+        'improving — limiting'],
+    a: 1,
+    h: '빈칸마다 바로 뒤에 오는 목적어와 짝지어 읽었을 때 글의 내용과 맞는지 따져 보세요.',
+    e: '(A) AI 보조 장치가 장애가 있는 노동자의 <i>access to, and the quality of work</i>를 향상시키므로 그들이 겪는 장벽을 ‘낮추는’ <b>lowering</b>, (B) <i>AI can also enhance the capabilities of low-skilled workers</i>이므로 할 수 있는 일을 ‘넓히는’ <b>expanding</b>이에요. 둘 다 원문에 없는 낱말이에요. ①⑤ improving은 원문에 여러 번 나온 낱말이지만 ‘장벽을 개선한다(더 좋게 만든다)’는 말이 되어 뜻이 틀려요. ③ replacing(대체하다)은 능력을 키운다는 내용과 맞지 않아요. ④ raising은 장벽을 높이는 반대 뜻이고, translating은 원문 낱말을 가져온 함정이에요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'By improving accessibility of the workplace for workers that are typically at a disadvantage in the labour market, AI can improve inclusiveness in the workplace. AI-powered ①<u>supportive</u> devices to aid workers with visual, speech or hearing difficulties are becoming more widespread, improving the access to, and the quality of work for people with disabilities. For example, speech recognition ②<u>tools</u> for people with dysarthric voices, or live captioning systems for deaf and hard of hearing people can facilitate communication with colleagues and access to jobs where inter-personal communication is necessary. AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their ③<u>pay</u> and career prospects. For example, AI’s capacity to translate written and spoken word ④<u>on the spot</u> can improve the performance of non-native speakers in the workplace. Moreover, recent ⑤<u>setbacks</u> in AI-powered text generators can instantly improve the performance of lower-skilled individuals in domains such as writing, coding or customer service.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    e: '⑤ <b>setbacks</b>(차질, 후퇴)는 틀려요. 원문은 <i>recent developments in AI-powered text generators</i>(AI 동력의 텍스트 생성기의 최근 발전)이고, 그것이 저숙련 개인의 수행을 <i>instantly improve</i>(즉시 향상)한다고 했으니 ‘발전’이어야 흐름이 맞아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① supportive = <i>assistive</i>(보조하는), ② tools = <i>solutions</i>, ③ pay = <i>wages</i>, ④ on the spot = <i>in real-time</i>(그 자리에서 바로).' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'AI-powered assistive devices ⓐ<u>to aid</u> workers with visual, speech or hearing difficulties are becoming more widespread, ⓑ<u>improving</u> the access to, and the quality of work for people with disabilities. For example, speech recognition solutions for people with dysarthric voices, or live captioning systems for deaf and hard of hearing people can ⓒ<u>facilitating</u> communication with colleagues and access to jobs where inter-personal communication is necessary. AI can also ⓓ<u>enhance</u> the capabilities of low-skilled workers, with potentially positive effects on ⓔ<u>their</u> wages and career prospects.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓒ 1개예요. ⓒ 조동사 can 뒤에는 동사원형이 와야 하므로 <b>facilitate</b>(원문 <i>can facilitate communication with colleagues</i>). 맞는 것: ⓐ ‘노동자를 돕기 위한’ 장치로 devices를 꾸미는 to부정사라 맞아요. ⓑ 보조 장치가 접근성을 ‘향상시키는’ 능동 관계의 분사구문이라 현재분사가 맞아요. ⓓ can also 뒤의 동사원형이라 맞아요. ⓔ 가리키는 말이 복수 <i>low-skilled workers</i>이므로 their가 맞아요(바로 앞의 단수 AI를 가리키는 its로 바꾸면 틀려요).' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'By improving accessibility of the workplace for workers that are typically at a disadvantage in the labour market, AI can improve inclusiveness in the workplace. ① AI-powered assistive devices to aid workers with visual, speech or hearing difficulties are becoming more widespread, improving the access to, and the quality of work for people with disabilities. ② For example, speech recognition solutions for people with dysarthric voices, or live captioning systems for deaf and hard of hearing people can facilitate communication with colleagues and access to jobs where inter-personal communication is necessary. ③ Live captioning systems are also popular among people who simply want to watch videos in noisy places such as subways. ④ AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects. ⑤ For example, AI’s capacity to translate written and spoken word in real-time can improve the performance of non-native speakers in the workplace. Moreover, recent developments in AI-powered text generators can instantly improve the performance of lower-skilled individuals in domains such as writing, coding or customer service.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장으로, 실시간 자막이라는 같은 소재를 쓰지만 ‘시끄러운 곳에서 영상을 보는 일반 사람들’ 이야기라 AI가 불리한 노동자들의 일터 접근성과 능력을 높여 포용성을 키운다는 논지에서 벗어나요. ②의 자막 시스템은 <i>deaf and hard of hearing people</i>이 동료와 소통하고 일자리를 얻게 돕는 예였고, ④ <i>AI can also</i>가 두 번째 도움(저숙련 노동자)으로 이어져요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">One example of such a boost in ability is AI’s capacity to translate written and spoken word in real-time, which can improve the performance of non-native speakers in the workplace.</span>By improving accessibility of the workplace for workers that are typically at a disadvantage in the labour market, AI can improve inclusiveness in the workplace. ( ① ) AI-powered assistive devices to aid workers with visual, speech or hearing difficulties are becoming more widespread, improving the access to, and the quality of work for people with disabilities. ( ② ) For example, speech recognition solutions for people with dysarthric voices, or live captioning systems for deaf and hard of hearing people can facilitate communication with colleagues and access to jobs where inter-personal communication is necessary. ( ③ ) AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects. ( ④ ) Moreover, recent developments in AI-powered text generators can instantly improve the performance of lower-skilled individuals in domains such as writing, coding or customer service. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '주어진 문장의 such a boost in ability가 글의 어떤 말을 받는지 먼저 찾아보세요.',
+    e: '주어진 문장은 원문 <i>For example, AI’s capacity to translate written and spoken word in real-time can improve the performance of non-native speakers in the workplace.</i>를 바꿔 쓴 것이에요. such a boost in ability(그러한 능력 향상)는 바로 앞에서 ‘능력을 높인다’는 말이 나와야 가리킬 것이 생기므로, <i>AI can also enhance the capabilities of low-skilled workers</i> 뒤, ④에 와야 해요. 또 ⑤ 앞 <i>Moreover, recent developments in AI-powered text generators</i>는 ‘게다가’로 같은 종류의 예를 하나 더 보태는 문장이라, 그 앞에 첫 번째 예(번역)가 있어야 자연스러워요. ②·③ 자리는 장애가 있는 노동자 이야기라 비원어민의 번역 예가 들어갈 곳이 아니에요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'AI can also enhance the capabilities of low-skilled workers, with potentially positive effects on their wages and career prospects. For example, AI’s capacity to translate written and spoken word in real-time can <u>turn the language barrier into a mere speed bump</u> for non-native speakers in the workplace.',
+    o: ['make non-native speakers drive more slowly and carefully on their way to work',
+        'remove the need for anyone to learn a second language ever again',
+        'help workers with hearing difficulties talk more easily with their colleagues',
+        'slow non-native speakers down by making them depend on machines',
+        'reduce language differences to a small obstacle that no longer keeps them from working well'],
+    a: 4,
+    e: '원문은 <i>can improve the performance of non-native speakers in the workplace</i>(일터에서 비원어민의 수행을 향상시킬 수 있다)예요. ‘언어 장벽을 그저 과속 방지턱 정도로 바꾼다’는 비유는 언어 차이가 더는 일을 가로막지 못하는 작은 걸림돌이 된다는 뜻이라 ⑤가 정답이에요. ① 비유를 글자 그대로 읽은 것이에요. ② ‘누구도 다시는 외국어를 배울 필요가 없다’는 지나친 확대 해석이에요. ③ 청각 장애 노동자는 글의 다른 부분 내용이에요. ④ speed bump(속도를 늦추는 턱)만 보고 ‘느려지게 한다’로 읽은 것인데, 글은 수행이 향상된다고 했어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 시각·발화·청각에 어려움이 있는 노동자를 돕는 AI 보조 장치가 점점 더 널리 쓰이고 있다.<br>(b) 발화 인식 솔루션은 청각 장애가 있는 사람들을 위한 것으로 소개되었다.<br>(c) AI는 저숙련 노동자의 임금과 경력 전망을 반드시 높여 준다.<br>(d) 실시간 번역 능력은 일터에서 모국어가 아닌 언어로 일하는 사람들의 업무 수행을 나아지게 할 수 있다.<br>(e) AI 텍스트 생성기는 글쓰기·코딩·고객 서비스 같은 분야에서 숙련도가 낮은 사람의 수행을 곧바로 높일 수 있다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '진술마다 대상(누구에게)과 정도(얼마나 확실하게)를 원문과 하나씩 맞대어 보세요.',
+    e: '일치하는 것은 (a)(d)(e) 3개예요. (a) <i>AI-powered assistive devices to aid workers with visual, speech or hearing difficulties are becoming more widespread</i>, (d) <i>AI’s capacity to translate written and spoken word in real-time can improve the performance of non-native speakers in the workplace</i>, (e) <i>can instantly improve the performance of lower-skilled individuals in domains such as writing, coding or customer service</i>. (b) 발화 인식 솔루션은 <i>for people with dysarthric voices</i>(구음 장애가 있는 사람들)를 위한 것이고, 청각 장애인을 위한 것은 <i>live captioning systems</i>예요. (c) 원문은 <i>with potentially positive effects</i>(잠재적으로 긍정적인 영향)라 ‘반드시’는 정도를 지나치게 키운 것이에요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['하은: AI 덕분에 장애가 있는 노동자들은 이제 동료와 소통할 필요 없이 혼자서 일할 수 있게 되었어.',
+        '지호: 글쓴이는 AI가 숙련된 노동자의 일자리를 빼앗아 저숙련 노동자에게 넘겨줄 거라고 봐.',
+        '수아: AI가 일터를 포용적으로 만든다는 건, 원래 능력이 뛰어난 사람에게 더 큰 기회를 준다는 뜻이야.',
+        '은호: 글에서 말하는 포용은 일터에 들어오기 어렵던 사람이 들어오게 하는 데서 그치지 않고, 들어온 뒤 일을 더 잘 해내게 돕는 것까지 아울러.',
+        '채윤: AI 번역이 있으니 이제 일터에서 외국어를 배우는 일은 아무 의미가 없어졌어.'],
+    a: 3,
+    e: '보조 장치는 <i>improving the access to, and the quality of work for people with disabilities</i>(일에 대한 접근과 일의 질을 함께 향상)하고, AI는 저숙련 노동자의 <i>capabilities</i>와 <i>performance</i>를 높인다고 했으니, 포용이 ‘일터에 들어오는 것’과 ‘들어와서 잘 해내는 것’을 모두 아우른다고 추론할 수 있어요. 그래서 은호가 맞아요. 하은: 원문은 <i>can facilitate communication with colleagues</i>, 동료와의 소통을 쉽게 해 준다고 했어요. 지호: 숙련 노동자의 일자리를 빼앗는다는 말은 없어요. 수아: 글은 <i>typically at a disadvantage</i>인 노동자를 돕는다고 했으니 반대예요. 채윤: 번역은 비원어민의 수행을 높일 수 있다고 했을 뿐, 외국어 학습이 의미 없다는 근거는 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
