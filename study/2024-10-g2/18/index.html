@@ -423,7 +423,7 @@ var DATA = {
   ],
   map: {
     sub: '글의 구조: 상황 → 문제(예산 조정) → 이유(인턴 추가 고용) → 요청',
-    core: { t: '추가 예산 요청', k: 'additional budget allocation', s: [5], note: '<b>추가 예산 요청</b> — Matt Perry가 Schulz 부장에게 쓴 편지의 목적이에요. <i>I kindly request an additional budget allocation</i>이 목적을 직접 밝힌 문장이에요.' },
+    core: { t: '추가 예산 요청', k: 'additional budget allocation', s: [5], note: '<b>추가 예산 요청</b> — 인턴 프로그램 담당자가 쓴 편지의 목적이에요. <i>I kindly request an additional budget allocation</i>이 목적을 직접 밝힌 문장이에요.' },
     left: [
       { t: '상황', sub: '인턴십 시작 일주일 전', k: 'a week before the program', s: [1, 2], note: '<b>상황</b> — 인턴십 프로그램 시작 일주일 전, 부서의 사안과 관련해 <i>immediate consideration</i>(즉각적인 고려)이 필요한 문제를 알리려고 편지를 써요.' },
       { t: '문제', sub: '승인된 예산 조정 필요', k: 'the budget needs adjustments', s: [3], note: '<b>문제</b> — 이전에 승인받은 예산이 최근 생겨난 수정 사항(<i>the emerging modifications</i>)을 충족시키려면 약간의 조정이 필요해졌어요.' }
@@ -431,7 +431,7 @@ var DATA = {
     right: [
       { t: '근거 1 · 인턴 추가 고용', sub: '계획보다 세 명 더', s: [4], note: '<b>근거 1 · 인턴 추가 고용</b> — 부서가 처음 계획보다 인턴을 세 명 더 고용했어요(<i>three more interns than planned initially</i>). 이것이 예산 조정이 필요한 까닭이에요.' },
       { t: '근거 2 · 필요한 비용', sub: '임금·훈련비·물품', s: [4, 5], note: '<b>근거 2 · 필요한 비용</b> — 추가 인턴의 임금, 훈련 비용, 물품(<i>wages, training costs, and materials</i>)을 충당할 추가 자금이 가장 많이 필요해요.' },
-      { t: '근거 3 · 첨부 자료', sub: '자세한 사항은 첨부물', s: [6, 7], note: '<b>근거 3 · 첨부 자료</b> — 자세한 내용은 첨부물을 참고해 달라고(<i>refer to the attachment</i>) 하며 정중하게 편지를 마무리해요(Best regards, Matt Perry).' }
+      { t: '근거 3 · 첨부 자료', sub: '자세한 사항은 첨부물', s: [6, 7], note: '<b>근거 3 · 첨부 자료</b> — 자세한 내용은 첨부물을 참고해 달라고(<i>refer to the attachment</i>) 하며 감사 인사(<i>Thank you for your attention.</i>)로 정중하게 편지를 마무리해요.' }
     ],
     end: { t: '결론 (요지)', sub: '추가 예산 배당 요청', k: 'I kindly request an additional budget', s: [5], note: '<b>결론(요지)</b> — 인턴을 처음 계획보다 세 명 더 고용한 부서의 업무 담당자가, 그들의 임금·훈련 비용·물품을 충당할 추가 예산 배당을 정중하게 요청하는 편지예요.' }
   },
@@ -439,7 +439,7 @@ var DATA = {
     { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true, o: ['the importance of training new interns effectively', 'a request for extra funds to support additional interns', 'reasons for delaying the start of an internship program', 'complaints about the budget approval process', 'ways to reduce the costs of hiring interns'], a: 1, h: '편지에서 글쓴이가 상대에게 무엇을 부탁하는지 찾으세요.', e: '<i>I kindly request an additional budget allocation for these expenses</i> — 추가로 고용한 인턴들의 비용을 위한 추가 예산을 요청하는 편지예요. 머리글의 영어 제목 <i>A Request for Additional Budget to Cover Extra Interns</i>와 같은 내용이에요. ④ 예산 승인 과정에 대한 불만은 글에 없어요.' },
     { type: '요지', p: '윗글의 요지로 가장 적절한 것은?', o: ['인턴십 프로그램의 시작 일정을 미뤄 달라고 요청한다.', '인턴 채용 인원을 줄이기 위해 협조를 구한다.', '인턴 교육 자료를 함께 준비해 달라고 부탁한다.', '처음 계획보다 더 고용한 인턴들의 비용을 위해 추가 예산 배당을 요청한다.', '이미 승인된 예산이 잘못 계산되었다고 항의한다.'], a: 3, e: '세 명을 더 고용해 추가 자금이 필요하다며 <i>an additional budget allocation</i>을 요청하는 편지예요. 머리글의 요지 문장과 같은 뜻이에요. ⑤ 예산이 잘못 계산된 것이 아니라 상황이 바뀌어 조정이 필요해진 거예요.' },
     { type: '내용 이해', p: '윗글에서 the emerging modifications가 가리키는 것으로 가장 적절한 것은?', o: ['인턴십 프로그램의 시작 날짜가 앞당겨진 것', '예산 승인 부서의 담당자가 바뀐 것', '인턴의 임금 기준이 새로 정해진 것', '훈련 프로그램의 내용이 전면 수정된 것', '부서에서 처음 계획보다 인턴을 세 명 더 고용한 것'], a: 4, h: '바로 다음 문장이 Since로 시작하며 이유를 밝혀요.', e: '다음 문장 <i>Since my department has hired three more interns than planned initially</i>가 새로 생긴 변화, 즉 인턴을 세 명 더 고용한 것을 설명해요. 이 때문에 예산 조정이 필요해졌어요.' },
-    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['글쓴이의 부서는 처음 계획보다 인턴을 세 명 적게 고용했다.', '인턴십 프로그램은 일주일 뒤에 시작된다.', '글쓴이는 업무 담당자로서 편지를 쓰고 있다.', '기존 예산은 Schulz 부장의 부서에서 이전에 승인했다.', '자세한 내용은 첨부물에 담겨 있다.'], a: 0, e: '<i>my department has hired three more interns than planned initially</i> — 세 명을 “더” 고용했으므로 ①이 글과 달라요. 그래서 추가 자금이 필요한 거예요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['글쓴이의 부서는 처음 계획보다 인턴을 세 명 적게 고용했다.', '인턴십 프로그램은 일주일 뒤에 시작된다.', '글쓴이는 업무 담당자로서 편지를 쓰고 있다.', '기존 예산은 편지를 받는 사람의 부서에서 이전에 승인했다.', '자세한 내용은 첨부물에 담겨 있다.'], a: 0, e: '<i>my department has hired three more interns than planned initially</i> — 세 명을 “더” 고용했으므로 ①이 글과 달라요. 그래서 추가 자금이 필요한 거예요.' },
     { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'Because the department has hired more interns than it originally <u>  (A)  </u>, the coordinator is asking for an <u>  (B)  </u> in the budget to pay for their wages, training, and materials.', en: true, o: ['intended — reduction', 'dismissed — increase', 'dismissed — reduction', 'intended — increase', 'opposed — delay'], a: 3, h: '(A)는 4번 문장의 <i>than planned initially</i>, (B)는 5번 문장의 요청 내용을 보세요.', e: '(A) <i>three more interns than planned initially</i> — 처음 계획했던 것보다 더 고용했으므로 <b>intended</b>(의도했다, 계획했다). (B) <i>I kindly request an additional budget allocation</i> — 예산의 <b>increase</b>(증액)를 요청해요. ①③ reduction(삭감)은 요청과 반대이고, dismissed·opposed는 글에 없는 내용이에요. 요약문: 부서가 원래 (A)계획했던 것보다 더 많은 인턴을 고용했기 때문에, 업무 담당자는 그들의 임금, 훈련, 물품 비용을 지불하기 위해 예산의 (B)증액을 요청하고 있다.' },
     { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Since my department has hired three more interns than planned initially, the most expensive need is for additional funding to cover their wages, training costs, and materials. I kindly request ______________ for these expenses. Please refer to the attachment for details.', en: true, o: ['an additional budget allocation', 'a delay in the program schedule', 'a reduction in the number of interns', 'a detailed report on training', 'an approval for new materials only'], a: 0, h: '앞 문장에서 가장 필요한 것이 무엇이라고 했는지 보세요.', e: '앞 문장에서 가장 필요한 것은 <i>additional funding</i>(추가 자금)이라고 했으므로, 그 비용을 위한 <b>an additional budget allocation</b>(추가 예산 배당)을 요청하는 것이 자연스러워요. 이 문장이 편지의 목적이에요.' },
     { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, ______________ in order to meet the emerging modifications. Since my department has hired three more interns than planned initially, the most expensive need is for additional funding to cover their wages, training costs, and materials.', en: true, o: ['should be returned immediately', 'has already been spent', 'can be shared with other departments', 'remains completely sufficient', 'needs some adjustments'], a: 4, e: '인턴을 더 고용해 추가 자금이 필요해졌으므로, 이전에 승인받은 예산은 <b>needs some adjustments</b>(약간의 조정이 필요하다)가 알맞아요. ④는 추가 자금이 필요하다는 내용과 반대예요.' },
@@ -460,7 +460,89 @@ var DATA = {
     { s: 5, c: ['I kindly request', 'an additional', 'budget allocation', 'for these expenses.'] },
     { s: 6, c: ['Please', 'refer to', 'the attachment', 'for details.'] },
     { s: 7, c: ['Thank you', 'for your attention.'] }
-  ]
+  ],
+  challenge: [
+  { type: '목적 · 고난도', p: '윗글의 목적으로 가장 적절한 것은?', en: true,
+    o: ['to inform the department that the internship program will start a week later than scheduled',
+        'to ask for permission to hire three more interns for the upcoming program',
+        'to point out that the budget the department approved earlier was miscalculated',
+        'to explain in detail how the interns’ wages and training costs are calculated',
+        'to ask that the funds granted earlier be increased to support newly added trainees'],
+    a: 4,
+    e: '편지의 핵심은 <i>Since my department has hired three more interns than planned initially</i>와 <i>I kindly request an additional budget allocation for these expenses.</i>예요. ⑤는 이것을 ‘앞서 받은 자금을 늘려 새로 더한 인턴들을 지원해 달라’로 바꿔 쓴 것이에요. ② 인턴은 이미 <i>has hired</i>(고용했다)했고, 그 결과 생긴 비용을 요청하는 것이라 원인과 결과를 뒤집었어요. ③ budget·approved 같은 원문 낱말을 썼지만, 글은 계산이 틀렸다는 것이 아니라 <i>needs some adjustments in order to meet the emerging modifications</i>(새 변경 사항에 맞게 조정이 필요하다)라고 해요. ① <i>It is a week before the internship program starts.</i>는 시점일 뿐, 일정이 미뤄진다는 말은 없어요. ④ 세부 내역은 첨부물로 돌린 부분이라 범위가 너무 좁아요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'It is a week before the internship program starts. I am writing to bring your attention to a matter that requires immediate consideration regarding the issue my department has. As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments ______________. Since my department has hired three more interns than planned initially, the most expensive need is for additional funding to cover their wages, training costs, and materials.',
+    o: ['so that it can keep pace with recent changes',
+        'in order to meet the original plans for the program',
+        'because part of it was spent on the wrong items',
+        'so that it covers only the interns planned at first',
+        'so that it reflects a cut in training costs'],
+    a: 0,
+    h: '빈칸 뒤 Since 문장이 처음 계획과 무엇이 달라졌다고 하는지 보세요.',
+    e: '원문은 <i>in order to meet the emerging modifications</i>(최근 생겨난 수정 사항을 충족시키기 위해서)예요. ①은 이것을 ‘최근의 변화에 발맞출 수 있도록’으로 바꿔 쓴 표현이고, 뒤 문장 <i>Since my department has hired three more interns than planned initially</i>가 그 변화를 설명해요. ② in order to meet라는 원문 어구를 그대로 썼지만, 처음 계획에서 달라졌기 때문에 조정이 필요한 것이라 ‘원래 계획’에 맞춘다는 것은 반대예요. ③ 예산을 잘못 썼다는 말은 없어요. ④ 처음 계획한 인턴만 감당하게 한다는 것은 늘어난 인턴의 비용을 요청하는 글과 반대예요. ⑤ <i>training costs</i>는 오히려 더 필요한 비용으로 나오고, 줄었다는 말은 없어요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Because of an unplanned <u>  (A)  </u> in the number of interns, the coordinator asks the department that approved the budget to <u>  (B)  </u> it accordingly.',
+    o: ['growth — revise',
+        'growth — confirm',
+        'shortage — revise',
+        'modification — reduce',
+        'decline — adjust'],
+    a: 0,
+    e: '(A) <i>hired three more interns than planned initially</i>(처음 계획보다 세 명 더 고용했다)이므로 계획에 없던 인원의 ‘증가’ <b>growth</b>, (B) <i>needs some adjustments</i>와 <i>an additional budget allocation</i>이므로 예산을 ‘수정하다’ <b>revise</b>가 알맞아요. 둘 다 원문에 없는 낱말이에요. ④ modification은 원문 modifications와 같은 말이라 (A)에는 들어갈 수 있어 보이지만, (B) reduce(줄이다)는 추가 예산을 요청하는 글과 반대예요. ⑤ adjust는 원문 adjustments에서 온 말이라 (B)에는 맞지만, (A) decline(감소)은 인원이 늘어난 것과 반대예요. ③ 인턴이 늘어난 것이지 모자란 것이 아니에요. ② confirm(확정하다)은 이미 승인된 예산을 그대로 두는 것이라 <i>needs some adjustments</i>와 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'It is a week before the internship program ①<u>commences</u>. I am writing to ②<u>draw</u> your attention to a matter that requires immediate consideration regarding the issue my department has. As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments in order to ③<u>accommodate</u> the emerging modifications. Since my department has hired three more interns than planned initially, the most ④<u>modest</u> need is for additional funding to cover their wages, training costs, and materials. I kindly request an additional budget allocation for these expenses. Please ⑤<u>consult</u> the attachment for details. Thank you for your attention.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>modest</b>(가장 적은, 대수롭지 않은)는 틀려요. 원문은 <i>the most expensive need is for additional funding</i>(가장 비용이 많이 드는 부족한 부분은 추가 자금이다)이고, 바로 뒤에서 <i>I kindly request an additional budget allocation for these expenses.</i>라고 그 자금을 요청하므로 ‘가장 적은’ 부담이라고 할 수 없어요. 정중한 편지라 겸손한 말처럼 보여도 <i>most expensive</i>와 정반대 뜻이에요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① commences = <i>starts</i>, ② draw (one’s attention) = <i>bring</i>, ③ accommodate = <i>meet</i>, ⑤ consult = <i>refer to</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'I am writing to bring your attention to a matter that requires ⓐ<u>immediately</u> consideration ⓑ<u>regarding</u> the issue my department has. As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments in order to meet the emerging modifications. Since my department has hired three more interns than ⓒ<u>planned</u> initially, the most expensive need is for additional funding ⓓ<u>to cover</u> their wages, training costs, and materials. I kindly request an additional budget allocation for ⓔ<u>this</u> expenses.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓐ·ⓔ 2개예요. ⓐ 명사 consideration을 꾸미는 자리이므로 부사가 아니라 형용사 <b>immediate</b>(원문 <i>requires immediate consideration</i>). ⓔ 뒤의 명사 expenses가 복수이므로 <b>these</b>(원문 <i>for these expenses</i>). 맞는 것: ⓑ ‘~에 관하여’라는 뜻의 전치사 regarding이 명사구 the issue를 이끌어요. ⓒ than (was) planned initially에서 인턴 수가 ‘계획된’ 것이라 과거분사가 맞아요. ⓓ funding을 꾸며 ‘~을 충당할’이라는 뜻을 나타내는 to부정사예요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'It is a week before the internship program starts. ① I am writing to bring your attention to a matter that requires immediate consideration regarding the issue my department has. ② As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments in order to meet the emerging modifications. ③ The interns have already expressed great enthusiasm about the tasks awaiting them in my department. ④ Since my department has hired three more interns than planned initially, the most expensive need is for additional funding to cover their wages, training costs, and materials. ⑤ I kindly request an additional budget allocation for these expenses. Please refer to the attachment for details.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 원문에 없는 문장이에요. interns·department 같은 같은 낱말을 쓰지만, 인턴들의 의욕 이야기라 ‘늘어난 인턴 때문에 예산을 더 배정해 달라’는 편지의 흐름에서 벗어나요. 또 ③이 끼면 ② <i>needs some adjustments in order to meet the emerging modifications</i>(조정이 필요하다)와 그 이유를 밝히는 ④ <i>Since my department has hired three more interns than planned initially</i> 사이가 끊겨요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">I kindly ask you to allocate further funds to cover such costs.</span>It is a week before the internship program starts. ( ① ) I am writing to bring your attention to a matter that requires immediate consideration regarding the issue my department has. ( ② ) As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments in order to meet the emerging modifications. ( ③ ) Since my department has hired three more interns than planned initially, the most expensive need is for additional funding to cover their wages, training costs, and materials. ( ④ ) Please refer to the attachment for details. ( ⑤ ) Thank you for your attention.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '요청 문장은 그 요청의 이유를 밝힌 뒤, 세부 안내보다 앞에 오는 것이 자연스러워요.',
+    e: '주어진 문장은 원문 <i>I kindly request an additional budget allocation for these expenses.</i>를 바꿔 쓴 것이에요. such costs가 가리키는 것은 <i>their wages, training costs, and materials</i>이므로 이 문장 바로 뒤 ④에 들어가야 하고, 이어서 <i>Please refer to the attachment for details.</i>로 세부 사항을 안내하는 흐름이 돼요. ③ 앞에는 예산 조정 이야기만 있고 ‘비용’이 아직 나오지 않아 such costs가 가리킬 말이 없어요. ⑤ 첨부물 안내 뒤에 요청이 다시 나오면 요청 → 세부 내역 안내의 순서가 뒤집혀요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: '<u>The clock is ticking</u>: the internship program starts in a week. I am writing to bring your attention to a matter that requires immediate consideration regarding the issue my department has. As the coordinator, it is becoming apparent to me that the budget, previously approved by your department, needs some adjustments in order to meet the emerging modifications.',
+    o: ['the interns’ wages will grow larger with every day the program runs',
+        'the writer has been waiting too long for a reply from the budget office',
+        'the program must be put off until the new budget is approved',
+        'the deadline for hiring more interns is about to pass',
+        'there is little time left to settle the funding before the program begins'],
+    a: 4,
+    e: '원문은 <i>It is a week before the internship program starts.</i>이고, 이어서 <i>a matter that requires immediate consideration</i>(즉각적인 고려가 필요한 문제)라고 해요. ‘시계가 똑딱거린다’는 프로그램 시작까지 시간이 얼마 남지 않아 예산 문제를 서둘러 해결해야 한다는 뜻이라 ⑤가 정답이에요. ① 시간이 갈수록 임금이 불어난다는 말은 없어요. 비용이 늘어난 까닭은 <i>three more interns</i>예요. ② 글쓴이가 답을 오래 기다렸다는 말은 없고, 이 편지가 문제를 처음 알리는 글이에요(<i>I am writing to bring your attention to a matter</i>). ③ 일정을 미루자는 말은 없어요. ④ 인턴은 이미 <i>has hired</i>(고용했다)했으니 채용 마감과는 관계없어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 글쓴이는 인턴십 프로그램이 시작되기 일주일 전에 이 글을 쓰고 있다.<br>(b) 글쓴이는 예산을 승인한 부서의 담당자로서 다른 부서의 예산 조정을 검토하고 있다.<br>(c) 추가로 필요한 자금은 새로 더 고용한 인턴들의 임금, 훈련 비용, 물품을 위한 것이다.<br>(d) 글쓴이의 부서는 처음 계획보다 인턴을 두 명 더 고용했다.<br>(e) 글쓴이는 비용의 세부 사항을 첨부물에서 확인해 달라고 한다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '진술마다 원문의 해당 문장을 찾아 하나씩 대조해 보세요.',
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>It is a week before the internship program starts.</i> (c) <i>additional funding to cover their wages, training costs, and materials</i> (e) <i>Please refer to the attachment for details.</i> (b) 글쓴이는 자기 부서의 <i>coordinator</i>(업무 담당자)이고, 예산은 <i>previously approved by your department</i>(받는 사람의 부서가 승인)했어요. 승인하는 쪽과 요청하는 쪽을 바꿨어요. (d) 원문은 <i>three more interns</i>(세 명 더)예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['서준: 인턴을 더 뽑은 건 예산을 승인한 부서의 지시였으니까 비용도 그쪽이 책임지라는 말이야.',
+        '하윤: 글쓴이는 예산을 처음부터 다시 짜자는 게 아니라, 늘어난 인원만큼 돈을 더 배정해 달라는 거야.',
+        '도윤: 예산이 모자라게 된 건 인턴 한 사람당 임금이 처음 계획보다 올랐기 때문이야.',
+        '지아: 추가 예산을 받지 못하면 새로 뽑은 인턴 세 명을 내보내겠다는 뜻이 담겨 있어.',
+        '시우: 프로그램 시작까지 일주일이나 남았으니 글쓴이는 천천히 검토해 줘도 된다고 여겨.'],
+    a: 1,
+    e: '글쓴이는 이미 승인된 예산이 <i>needs some adjustments</i>(약간의 조정이 필요하다)라고 하고, 요청하는 것은 <i>an additional budget allocation</i>(추가 예산 배당)이에요. 그러니 기존 예산을 버리고 새로 짜자는 것이 아니라 늘어난 인턴 몫을 더해 달라는 것임을 추론할 수 있어 하윤이 맞아요. 서준: 인턴을 더 뽑은 것은 <i>my department has hired</i>로 글쓴이 부서의 일이고, 누구의 지시였는지는 나오지 않아요. 도윤: 원인은 임금 인상이 아니라 인원이 <i>three more interns than planned initially</i>만큼 늘어난 것이에요. 지아: 그런 암시는 글에 없어요. 시우: <i>a matter that requires immediate consideration</i>이라고 했으니 반대예요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

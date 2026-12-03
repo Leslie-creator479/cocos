@@ -394,7 +394,7 @@ var DATA = {
   sentences: [
     { en: 'Some people argue that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books.', ko: '몇몇 사람들은 사람들이 책을 가지고 하는 모든 다른 행동들로부터 깔끔하게 분리될 수 있는, 읽기로 알려진 유일하고 논리적으로 일관성 있는 개념이 있다고 주장한다.' },
     { en: 'Is reading really that simple?', ko: '읽기는 정말로 그렇게 단순할까?' },
-    { en: 'The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait.', ko: '읽기에 대해 생각하는 가장 생산적인 방식은 하나의 명백한 특성을 공통적으로 가지지 않은 채 Ludwig Wittgenstein이 그 어구를 사용한 것처럼 가족 유사성 때문에 함께 속하게 되는 헐겁게 연결된 행동의 묶음으로서이다.' },
+    { en: 'The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait.', ko: '읽기에 대해 생각하는 가장 생산적인 방식은 그것을 규정하는 특성 하나를 공통적으로 가지지 않은 채 Ludwig Wittgenstein이 그 어구를 사용한 것처럼 가족 유사성 때문에 함께 속하게 되는 헐겁게 연결된 행동의 묶음으로서이다.' },
     { en: 'Consequently, efforts to distinguish reading from nonreading are destined to fail because there is no agreement on what qualifies as reading in the first place.', ko: '결론적으로, 읽기와 읽기가 아닌 것을 구분하려는 노력은 실패로 돌아가는데, 왜냐하면 애초에 무엇이 읽기로서의 자격을 주는가에 대한 동의가 없기 때문이다.' },
     { en: 'The more one tries to figure out where the border lies between reading and not-reading, the more edge cases will be found to stretch the term’s flexible boundaries.', ko: '읽기와 읽기가 아닌 것 사이의 경계가 어디에 있는가를 알려고 하면 할수록, 더욱 많은 특이 사례들이 그 용어의 유연한 경계를 확장하고 있다는 것이 밝혀질 것이다.' },
     { en: 'Thus, it is worth attempting to collect together these exceptional forms of reading into a single forum, one highlighting the challenges faced by anyone wishing to establish the boundaries where reading begins and ends.', ko: '그러므로, 이러한 예외적인 읽기의 형태들을 모두 함께 하나의 토론의 장으로 모으려는 시도는 해 볼 가치가 있으며, 그 토론의 장은 어디서 읽기가 시작되고 끝나는가에 대한 경계를 정하기를 원하는 누구나에 의해 마주하게 될 어려움들을 돋보이게 한다.' },
@@ -512,7 +512,85 @@ var DATA = {
     { s: 5, c: ['The more one tries', 'to figure out', 'where the border lies', 'between reading and not-reading,', 'the more edge cases', 'will be found', 'to stretch', 'the term’s flexible boundaries.'] },
     { s: 6, c: ['Thus,', 'it is worth attempting', 'to collect together', 'these exceptional forms of reading', 'into a single forum,', 'one highlighting the challenges', 'faced by anyone', 'wishing to establish the boundaries', 'where reading begins and ends.'] },
     { s: 7, c: ['The attempt moves', 'toward an understanding of reading', 'as a spectrum', 'that is expansive enough', 'to accommodate', 'the distinct reading activities.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Wittgenstein’s Family Resemblances: The Story of an Idea',
+        'Reading Without Fences: A Concept Too Wide for One Definition',
+        'Why Failed Definitions Create Disagreement About Reading',
+        'Drawing the Line: Reading as a Single, Consistent Concept',
+        'How People Use Books in Everyday Life'],
+    a: 1,
+    e: '글은 읽기를 하나로 깔끔하게 정의하려는 생각을 의심하고(<i>Is reading really that simple?</i>), 결국 <i>an understanding of reading as a spectrum that is expansive enough to accommodate the distinct reading activities</i>로 나아가요. 이를 ‘울타리 없는 읽기: 하나의 정의에 담기에는 너무 넓은 개념’으로 바꾼 ②가 정답이에요. ① 가족 유사성은 읽기를 설명하려고 빌려 온 표현일 뿐이에요. ③ 원문은 <i>destined to fail because there is no agreement</i>로 ‘합의가 없어서 → 실패’인데, ‘실패가 불일치를 낳는다’로 원인과 결과를 뒤집었어요. ④ single·consistent 같은 원문 낱말을 썼지만 필자가 반박하는 쪽의 주장이에요. ⑤ 책으로 하는 일상 활동 전반은 범위가 너무 넓어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The more one tries to figure out where the border lies between reading and not-reading, the more edge cases will be found to stretch the term’s flexible boundaries. Thus, it is worth ______________, one highlighting the challenges faced by anyone wishing to establish the boundaries where reading begins and ends. The attempt moves toward an understanding of reading as a spectrum that is expansive enough to accommodate the distinct reading activities.',
+    o: ['setting these exceptional forms of reading neatly apart in a separate category',
+        'agreeing on a single defining trait through a formal debate',
+        'removing such edge cases so that a clear boundary can be drawn',
+        'teaching readers to approach every book in the same way',
+        'bringing such borderline cases of reading together in one shared discussion'],
+    a: 4,
+    h: '빈칸 뒤 ‘The attempt’가 어디로 나아간다고 하는지 보세요.',
+    e: '원문은 <i>attempting to collect together these exceptional forms of reading into a single forum</i>(이러한 예외적인 읽기의 형태들을 모두 함께 하나의 토론의 장으로 모으려는 시도)예요. ⑤는 이를 ‘경계에 걸친 읽기 사례들을 하나의 공동 논의로 모으는 것’으로 바꿔 쓴 표현이고, 그 시도가 <i>a spectrum that is expansive enough to accommodate the distinct reading activities</i>로 이어져요. ① exceptional forms of reading·neatly·set apart라는 원문 낱말을 썼지만 따로 떼어 놓는 것은 ‘모두 수용한다’는 결론과 반대예요. ② single defining trait도 원문 어구지만 필자는 그런 공통 특성이 없다고 봐요. ③ 특이 사례를 없애는 것도 결론과 반대예요. ④ 읽는 방식을 하나로 가르친다는 말은 없어요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Because every effort to draw a firm line around reading turns up more <u>  (A)  </u> cases, the author favors an understanding of reading that is <u>  (B)  </u> rather than fixed.',
+    o: ['ambiguous — uniform', 'consistent — open-ended', 'typical — consistent', 'typical — open-ended', 'ambiguous — open-ended'],
+    a: 4,
+    e: '(A) 경계를 찾으려 할수록 <i>the more edge cases will be found to stretch the term’s flexible boundaries</i>이므로, 읽기인지 아닌지 ‘애매한’ <b>ambiguous</b> 사례가 늘어나요. (B) 필자는 <i>a spectrum that is expansive enough to accommodate the distinct reading activities</i>로 이해하자고 하므로 ‘열려 있는’ <b>open-ended</b>. 둘 다 원문에 없는 낱말이에요. ②③ consistent는 원문 낱말이지만 필자가 반박하는 <i>a single, logically consistent concept</i>의 말이에요. ③④ typical(전형적인) 사례는 경계를 흐리지 않아요. ① uniform(획일적인)은 fixed와 다를 바 없어 rather than과 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Some people ①<u>contend</u> that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books. Is reading really that simple? The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait. Consequently, efforts to ②<u>differentiate</u> reading from nonreading are ③<u>bound</u> to fail because there is no agreement on what qualifies as reading in the first place. The more one tries to figure out where the border lies between reading and not-reading, the more edge cases will be found to stretch the term’s flexible boundaries. Thus, it is worth attempting to collect together these exceptional forms of reading into a single forum, one ④<u>obscuring</u> the challenges faced by anyone wishing to establish the boundaries where reading begins and ends. The attempt moves toward an understanding of reading as a spectrum that is expansive enough to accommodate the ⑤<u>varied</u> reading activities.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>obscuring</b>(가리는)은 틀려요. 원문은 <i>one highlighting the challenges faced by anyone wishing to establish the boundaries</i>(경계를 정하려는 사람이 마주하는 어려움을 돋보이게 하는)예요. 예외적인 읽기 형태들을 모으는 까닭은 경계 긋기가 어렵다는 것을 드러내 넓은 스펙트럼으로 나아가기 위해서이므로, 어려움을 ‘가린다’는 말은 흐름에 맞지 않아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① contend = <i>argue</i>, ② differentiate = <i>distinguish</i>, ③ bound to = <i>destined to</i>, ⑤ varied = <i>distinct</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Some people argue that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books. Is reading really ⓐ<u>that</u> simple? The most productive way to think about reading is as a loosely related set of behaviors that belong together ⓑ<u>owing to</u> family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait. … The more one tries to figure out ⓒ<u>where</u> the border lies between reading and not-reading, ⓓ<u>the more</u> edge cases will be found to stretch the term’s flexible boundaries. … The attempt moves toward an understanding of reading as a spectrum that is expansive enough ⓔ<u>accommodating</u> the distinct reading activities.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    h: '밑줄 친 말마다 그 앞뒤에 어떤 말(명사구, 절, 동사의 형태)이 와야 하는지 하나씩 따져 보세요.',
+    e: '틀린 것은 ⓔ 1개예요. ⓔ ‘~할 만큼 충분히 …한’은 ‘형용사 + enough + to부정사’이므로 <b>to accommodate</b>여야 해요(원문 <i>a spectrum that is expansive enough to accommodate the distinct reading activities</i>). 맞는 것: ⓐ 형용사 simple을 꾸며 ‘그렇게’라는 뜻을 나타내는 부사 that이라 맞아요. ⓑ owing to는 ‘~ 때문에’라는 뜻의 전치사(구)라 뒤에 명사구 family resemblances가 오는 것이 맞아요(접속사 because처럼 절을 받지 않아요). ⓒ figure out의 목적어가 되는 의문사절(경계가 어디에 있는지)을 이끄는 where라 맞아요. ⓓ ‘~할수록 더 …하다’의 the 비교급, the 비교급 구문이므로 앞의 The more one tries와 짝을 이루는 the more가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Some people argue that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books. Is reading really that simple? ① The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait. ② Reading widely is also one of the most productive ways to build a rich vocabulary. ③ Consequently, efforts to distinguish reading from nonreading are destined to fail because there is no agreement on what qualifies as reading in the first place. ④ The more one tries to figure out where the border lies between reading and not-reading, the more edge cases will be found to stretch the term’s flexible boundaries. ⑤ Thus, it is worth attempting to collect together these exceptional forms of reading into a single forum, one highlighting the challenges faced by anyone wishing to establish the boundaries where reading begins and ends.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '②는 글에 없는 문장이에요. reading·productive 같은 원문 낱말을 쓰지만 ‘폭넓은 독서가 어휘력을 키운다’는 독서의 효과 이야기라, 읽기를 어떻게 정의할 것인가라는 글의 흐름에서 벗어나요. ②가 끼면 ① 읽기는 하나의 공통 특성이 없는 느슨한 행동 묶음 → ③ <i>Consequently, efforts to distinguish reading from nonreading are destined to fail</i>로 이어지는 결론의 연결이 끊겨요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Indeed, the harder anyone tries to draw that line, the more borderline examples turn up to push the word’s already loose limits even further.</span>Some people argue that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books. Is reading really that simple? ( ① ) The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait. ( ② ) Consequently, efforts to distinguish reading from nonreading are destined to fail because there is no agreement on what qualifies as reading in the first place. ( ③ ) Thus, it is worth attempting to collect together these exceptional forms of reading into a single forum, one highlighting the challenges faced by anyone wishing to establish the boundaries where reading begins and ends. ( ④ ) The attempt moves toward an understanding of reading as a spectrum that is expansive enough to accommodate the distinct reading activities. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    h: '주어진 문장과 글 속의 지시어(that, these)가 각각 무엇을 가리키는지 확인하세요.',
+    e: '주어진 문장의 ‘that line’(그 선)은 ③ 앞 문장의 <i>efforts to distinguish reading from nonreading</i>(읽기와 읽기가 아닌 것을 구분하려는 노력)이 긋는 경계를 가리켜요. 또 ③ 뒤 <i>these exceptional forms of reading</i>(이러한 예외적인 읽기의 형태들)은 주어진 문장의 ‘borderline examples’를 가리켜야 하는데, 주어진 문장이 빠지면 바로 앞 문장에는 예외적인 읽기 사례가 나오지 않아 흐름이 끊겨요. 그래서 ③이에요. 주어진 문장은 원문 <i>The more one tries to figure out where the border lies between reading and not-reading, the more edge cases will be found to stretch the term’s flexible boundaries.</i>를 바꿔 쓴 것이에요. ①② 뒤에 넣으면 that line이 가리킬 ‘구분하려는 노력’이 아직 나오기 전이고, these exceptional forms of reading과도 떨어져요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Some people argue that there is a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books. <u>Can reading really be fenced off so tidily?</u> The most productive way to think about reading is as a loosely related set of behaviors that belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase, without having in common a single defining trait.',
+    o: ['Can reading really be separated from everything else by one clear definition?',
+        'Can reading really be protected from people who misuse books?',
+        'Can reading really be done only in quiet, private places?',
+        'Can reading really be limited to printed books alone?',
+        'Can reading really be understood as a purely logical process?'],
+    a: 0,
+    e: '원문은 <i>Is reading really that simple?</i>로, 앞 문장의 <i>a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books</i>를 의심하는 물음이에요. ‘그렇게 깔끔하게 울타리를 칠 수 있을까?’도 읽기를 하나의 분명한 정의로 다른 모든 것과 떼어 놓을 수 있느냐는 뜻이라 ①이 정답이에요. ② 울타리를 ‘보호’로 읽었어요. ③ 울타리를 ‘닫힌 장소’로 글자 그대로 읽었어요. ④ 인쇄된 책에만 한정한다는 말은 글에 없어요. ⑤ logically라는 원문 낱말에서 끌어낸 함정으로, 논리적 과정인지는 글의 쟁점이 아니에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 필자는 Wittgenstein이 쓴 ‘가족 유사성’이라는 표현을 빌려 읽기 행동들이 한데 묶이는 방식을 설명한다.<br>(b) 필자는 읽기와 읽기가 아닌 것을 구분하려는 노력이 기준만 조금 다듬으면 성공할 수 있다고 본다.<br>(c) 예외적인 읽기 형태들을 한데 모으는 일은 읽기의 경계를 정하려는 사람들이 부딪히는 어려움을 드러낸다.<br>(d) 필자는 서로 다른 읽기 활동들을 모두 받아들이려면 읽기의 범위를 더 좁혀야 한다고 주장한다.<br>(e) 읽기를 단일한 개념으로 보는 사람들은 읽기가 책으로 하는 다른 행동들과 깔끔하게 구별될 수 있다고 본다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>belong together owing to family resemblances, as Ludwig Wittgenstein used the phrase</i>. (c) <i>one highlighting the challenges faced by anyone wishing to establish the boundaries where reading begins and ends</i>. (e) <i>a single, logically consistent concept known as reading that can be neatly set apart from everything else people do with books</i>. (b) 원문은 <i>destined to fail</i>(실패할 운명)이라 ‘조금 다듬으면 성공’은 틀려요. (d) 필자는 <i>a spectrum that is expansive enough to accommodate the distinct reading activities</i>, 곧 범위를 넓게 보자고 해요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['현우: 읽기를 하나로 정의할 수 없으니, 읽기를 연구하는 일 자체가 의미 없다는 게 필자의 결론이야.',
+        '다은: 특이 사례가 많이 쌓일수록 읽기와 읽기가 아닌 것의 경계는 점점 더 뚜렷해질 거야.',
+        '태민: 필자는 특이 사례들을 읽기에서 빼야 읽기라는 개념이 다시 일관성을 갖게 된다고 봐.',
+        '채원: 누가 오디오북을 듣는 것도 읽기냐고 묻는다면, 필자는 읽기냐 아니냐로 딱 잘라 판정하기보다 그런 경계 사례를 다른 예외적인 읽기들과 함께 모아 넓은 스펙트럼 속에서 살펴보자고 하겠네.',
+        '선우: 글에서 Wittgenstein은 읽기의 정의를 하나로 정하려다 실패한 학자로 소개되고 있어.'],
+    a: 3,
+    e: '필자는 읽기와 읽기가 아닌 것을 가르려는 노력은 <i>destined to fail</i>이라고 보고, 경계에 걸친 사례들을 <i>collect together these exceptional forms of reading into a single forum</i>해 <i>a spectrum that is expansive enough to accommodate the distinct reading activities</i>로 이해하자고 해요. 읽기인지 애매한 사례를 만나면 딱 잘라 판정하기보다 스펙트럼 안에 함께 놓고 살펴보리라는 채원의 추론이 맞아요. 현우: 필자는 예외적 형태들을 모으는 시도가 <i>worth attempting</i>(해 볼 가치가 있다)하다고 해요. 다은: 경계를 찾으려 할수록 특이 사례가 <i>stretch the term’s flexible boundaries</i>하므로 반대예요. 태민: 필자는 특이 사례를 빼지 않고 모아서 수용하자고 해요. 선우: Wittgenstein은 ‘가족 유사성’이라는 표현을 쓴 사람으로 나올 뿐이에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

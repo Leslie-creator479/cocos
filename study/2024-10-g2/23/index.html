@@ -516,7 +516,89 @@ var DATA = {
     { s: 7, c: ['Well,', 'according to psychiatrist', 'Dr. Anna Lembke,', 'there may be', 'some truth', 'to these words.'] },
     { s: 8, c: ['She says', 'that our attempts', 'to escape being miserable', 'are in fact making us', 'even more miserable.'] },
     { s: 9, c: ['This is because', 'pain is actually', 'an essential component', 'of our ability', 'to maintain a neutral state,', 'and allowing it', 'will in turn reset', 'our internal scale', 'back to balance.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Inside the Brain: Where Pleasure and Pain Are Born',
+        'Homeostasis: The Body’s Secret Formula for Survival',
+        'Stop Running from the Ache: Discomfort as the Road Back to Equilibrium',
+        'Why Feeling Miserable Drives Us to Run from Pain',
+        'Pleasure and Pain: Rivals Fighting for Control of the Brain'],
+    a: 2,
+    e: '쾌락과 고통은 저울의 양 끝처럼 서로 기대어 균형을 이루므로, 고통을 피하려는 시도는 오히려 더 비참하게 만들고 <i>allowing it will in turn reset our internal scale back to balance</i>라는 글이에요. ‘아픔에서 도망치지 말라: 불편함이 평형으로 돌아가는 길’인 ③이 정답이에요. ① 첫 문장의 도입 소재예요. ② 항상성과 생존은 앞부분의 배경이라 범위가 좁아요. ④ 글은 ‘고통을 피함 → 더 비참해짐’인데 ‘비참함 → 고통을 피함’으로 원인과 결과를 뒤집었어요. ⑤ pleasure·pain·brain은 원문 낱말이지만, 원문은 둘이 <i>heavily reliant on one another</i>라고 하므로 서로 싸우는 경쟁자가 아니에요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'We’ve all heard the expression, “No pain, no gain.” Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words. She says that our attempts to escape being miserable are in fact ______________. This is because pain is actually an essential component of our ability to maintain a neutral state, and allowing it will in turn reset our internal scale back to balance.',
+    o: ['sparing us from even small amounts of pain',
+        'helping our bodies reach a state of homeostasis',
+        'making us even less miserable than before',
+        'the only way to maintain a neutral state',
+        'deepening the very misery they are meant to relieve'],
+    a: 4,
+    e: '원문은 <i>making us even more miserable</i>(우리를 훨씬 더 비참하게 만들고 있다)이에요. ⑤ ‘덜어 주려던 바로 그 비참함을 더 깊게 만든다’가 이를 바꿔 쓴 표현이에요. in fact(사실은)는 기대와 다른 결과를 알려 주고, 다음 문장에서 고통이 중립 상태를 유지하는 데 꼭 필요하다고 이유를 대요. ③ 원문 낱말 miserable을 쓰되 less로 바꿔 뜻이 반대예요. ② homeostasis, ④ maintain a neutral state는 원문 낱말이지만, 균형을 되찾게 하는 것은 피하려는 시도가 아니라 고통을 허용하는 것이에요. ① 고통을 덜어 주는 것은 그 시도의 목적일 뿐 실제 결과가 아니에요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Since pleasure and pain act as <u>  (A)  </u> weights within a single system, the effort to shut out pain proves <u>  (B)  </u>.',
+    o: ['opposite — essential',
+        'independent — rewarding',
+        'separate — self-defeating',
+        'counterbalancing — self-defeating',
+        'counterbalancing — effective'],
+    a: 3,
+    h: '(B)에는 고통을 차단하려는 노력이 결국 그 노력의 목적에 어떤 결과를 낳는지를 나타내는 말이 들어가야 해요.',
+    e: '(A) 쾌락과 고통은 저울의 두 지점처럼 <i>as one of the two points rises, the other must correspondingly fall</i>이므로 서로 ‘균형을 맞추는’ <b>counterbalancing</b>, (B) 고통을 피하려는 시도가 <i>in fact making us even more miserable</i>이므로 ‘제 목적을 스스로 무너뜨리는’ <b>self-defeating</b>이에요. 둘 다 원문에 없는 낱말이에요. ① opposite는 원문 낱말이라 (A)에는 어울리지만, essential(필수적인)은 원문에서 고통 자체를 설명한 말이라 ‘고통을 차단하려는 노력’에 붙이면 틀려요. ⑤ effective도 원문 낱말이지만 뜻이 반대예요. ② independent는 <i>heavily reliant on one another</i>와 반대이고, ③ separate도 (A)에 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Based on discoveries in neuroscience, pain and pleasure are formed and processed in the same area of the brain. Our bodies constantly ①<u>pursue</u> homeostasis, which is defined as the ②<u>imbalance</u> of bodily functions. Without the body’s effective compensatory mechanisms, which may cushion potential highs and lows, we would not be capable of surviving. Pleasure and pain are like two sides of the same coin; they seem to work together and are heavily reliant on one another and keep balance. If you ③<u>picture</u> pleasure and pain as the two opposite points on a scale, you can easily understand that as one of the two points rises, the other must correspondingly fall. We’ve all heard the expression, “No pain, no gain.” Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words. She says that our ④<u>efforts</u> to escape being miserable are in fact making us even more miserable. This is because pain is actually an essential component of our ability to ⑤<u>sustain</u> a neutral state, and allowing it will in turn reset our internal scale back to balance.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '② imbalance(불균형)는 틀려요. 원문은 <i>which is defined as the balance of bodily functions</i>이고, 우리 몸이 끊임없이 추구하는 항상성은 몸 기능의 ‘균형’이에요. 뒤에서도 쾌락과 고통이 <i>keep balance</i>한다고 이어져요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① pursue = <i>strive for</i>, ③ picture = <i>imagine</i>, ④ efforts = <i>attempts</i>, ⑤ sustain = <i>maintain</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Pleasure and pain are like two sides of the same coin; they seem ⓐ<u>to work</u> together and are heavily reliant on one another and keep balance. If you imagine pleasure and pain as the two opposite points on a scale, you can easily understand ⓑ<u>that</u> as one of the two points rises, the other must correspondingly ⓒ<u>fall</u>. We’ve all heard the expression, “No pain, no gain.” Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words. She says that our attempts to escape ⓓ<u>to be</u> miserable are in fact making us even more miserable. This is because pain is actually an essential component of our ability ⓔ<u>to maintain</u> a neutral state, and allowing it will in turn reset our internal scale back to balance.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓓ 1개예요. ⓓ escape는 동명사를 목적어로 쓰는 동사라 <b>being</b>이어야 해요(원문 <i>our attempts to escape being miserable</i>). 맞는 것: ⓐ seem 뒤에는 to부정사가 와서 seem to work, ⓑ understand의 목적어가 되는 절을 이끄는 접속사 that(그 안에 as가 이끄는 부사절이 끼어 있고 주절은 the other must … fall이에요), ⓒ 조동사 must 뒤에는 동사원형 fall, ⓔ ability를 꾸미는 형용사적 to부정사 to maintain.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Based on discoveries in neuroscience, pain and pleasure are formed and processed in the same area of the brain. ① Our bodies constantly strive for homeostasis, which is defined as the balance of bodily functions. ② Without the body’s effective compensatory mechanisms, which may cushion potential highs and lows, we would not be capable of surviving. ③ Pleasure and pain are like two sides of the same coin; they seem to work together and are heavily reliant on one another and keep balance. ④ The strength of the pain we feel can differ greatly from one person to another. ⑤ If you imagine pleasure and pain as the two opposite points on a scale, you can easily understand that as one of the two points rises, the other must correspondingly fall. We’ve all heard the expression, “No pain, no gain.” Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④는 글에 없는 문장이에요. pain이라는 같은 낱말을 쓰지만 ‘사람마다 느끼는 고통의 세기가 다르다’는 개인차 이야기라, 쾌락과 고통이 서로 기대어 균형을 이룬다는 흐름에서 벗어나요. ①② 항상성과 보상 기제는 ‘몸은 균형을 지키려 한다’는 바탕을 깔아 쾌락과 고통의 균형 이야기로 이어지는 문장이에요. ④가 빠지면 ③ 동전의 양면 비유가 ⑤ 저울 비유(<i>If you imagine pleasure and pain as the two opposite points on a scale</i>)로 자연스럽게 이어져요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Picture these two partners as opposite ends of a scale, and it becomes clear that whenever one end goes up, the other has to go down to the same degree.</span>Based on discoveries in neuroscience, pain and pleasure are formed and processed in the same area of the brain. Our bodies constantly strive for homeostasis, which is defined as the balance of bodily functions. ( ① ) Without the body’s effective compensatory mechanisms, which may cushion potential highs and lows, we would not be capable of surviving. ( ② ) Pleasure and pain are like two sides of the same coin; they seem to work together and are heavily reliant on one another and keep balance. ( ③ ) We’ve all heard the expression, “No pain, no gain.” ( ④ ) Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words. She says that our attempts to escape being miserable are in fact making us even more miserable. ( ⑤ ) This is because pain is actually an essential component of our ability to maintain a neutral state, and allowing it will in turn reset our internal scale back to balance.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    h: '주어진 문장의 these two partners(이 두 짝)가 글에서 어떻게 묘사된 두 대상을 가리키는지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>If you imagine pleasure and pain as the two opposite points on a scale, you can easily understand that as one of the two points rises, the other must correspondingly fall.</i>을 바꿔 쓴 것이에요. these two partners는 함께 작동하며 서로 크게 기대는 것으로 묘사된 쾌락과 고통(<i>they seem to work together and are heavily reliant on one another</i>)을 가리키므로 ③에 들어가야 해요. ①② 앞은 항상성과 보상 기제 이야기라 ‘짝’으로 부를 두 대상이 없고, 쾌락과 고통을 짝으로 묘사하는 문장보다 먼저 나올 수 없어요. ④ 뒤 <i>these words</i>는 “No pain, no gain.”을 가리켜야 해서 그 사이에 들어갈 수 없어요. ⑤ 뒤 <i>This is because</i>는 Lembke의 말에 대한 이유를 대야 하므로 역시 들어갈 수 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글의 맥락에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'We’ve all heard the expression, <u>“No pain, no gain.”</u> Well, according to psychiatrist Dr. Anna Lembke, there may be some truth to these words. She says that our attempts to escape being miserable are in fact making us even more miserable. This is because pain is actually an essential component of our ability to maintain a neutral state, and allowing it will in turn reset our internal scale back to balance.',
+    o: ['Hard work and effort are always rewarded with success in the end.',
+        'Pain should be avoided whenever a source of pleasure is available.',
+        'Suffering is worthwhile because it makes the pleasure that follows feel more intense.',
+        'The more pain we go through, the more pleasure we are guaranteed later.',
+        'Accepting some suffering, instead of trying to escape it, helps bring our inner state back to neutral.'],
+    a: 4,
+    e: '이 글에서 “No pain, no gain.”에 담긴 ‘진실’은 Lembke의 설명, 곧 <i>pain is actually an essential component of our ability to maintain a neutral state, and allowing it will in turn reset our internal scale back to balance</i>에 있어요. 고통에서 벗어나려 하지 않고 어느 정도 받아들이는 것이 내면을 중립 상태로 되돌린다는 ⑤가 정답이에요. ① 이 표현의 흔한 뜻(노력하면 성공한다)을 그대로 가져온 함정이에요. ② 글의 주장과 반대예요. ③ gain을 ‘더 강한 쾌락’으로 읽은 함정이에요. 고통을 허용하면 쾌락이 더 짜릿해진다는 말은 없고, 원문은 저울이 <i>back to balance</i>, 곧 중립 상태로 돌아간다고 했어요. ④ 고통을 겪으면 쾌락이 보장된다는 것은 지나친 확대 해석이에요. 원문은 쾌락이 커지는 것이 아니라 <i>a neutral state</i>, 곧 균형으로 돌아간다고 했어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 항상성이란 몸의 여러 기능이 균형을 이룬 상태를 가리킨다.<br>(b) 몸의 보상 기제는 일어날 수 있는 큰 변동을 완전히 없애 준다.<br>(c) Lembke는 “No pain, no gain.”이라는 말이 전적으로 옳다고 단언했다.<br>(d) 쾌락과 고통은 서로에게 크게 기대며 함께 작동하는 것처럼 보인다.<br>(e) 보상 기제가 없더라도 우리 몸은 항상성 덕분에 생존할 수 있다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    h: '진술마다 원문의 해당 문장을 찾아, 내용뿐 아니라 말의 세기(단정·가능성)까지 대조하세요.',
+    e: '일치하는 것은 (a)(d) 2개예요. (a) <i>homeostasis, which is defined as the balance of bodily functions</i>, (d) <i>they seem to work together and are heavily reliant on one another</i>. (b) 원문은 <i>which may cushion potential highs and lows</i>로 변동을 ‘완화할 수 있다’는 것이지 완전히 없앤다는 말이 아니에요. (c) <i>there may be some truth to these words</i>(어느 정도 진실이 있을 수도 있다)이므로 ‘전적으로 옳다고 단언했다’는 정도를 부풀린 거예요. (e) <i>Without the body’s effective compensatory mechanisms</i>, <i>we would not be capable of surviving</i>와 반대예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['하은: 기분이 가라앉을 때마다 곧바로 즐거운 일로 덮어 버리면, 오히려 내면의 저울이 균형으로 돌아가는 것을 방해할 수 있어.',
+        '지호: 쾌락과 고통이 뇌의 같은 영역에서 처리되니까 사실 둘은 같은 감정이야.',
+        '수아: 몸의 보상 기제가 잘 작동하면 고통은 아예 느껴지지 않게 돼.',
+        '은호: Lembke는 고통을 일부러 많이 찾아다닐수록 더 행복해진다고 말해.',
+        '채윤: 항상성은 쾌락을 될 수 있는 대로 높게 유지하려는 몸의 노력이야.'],
+    a: 0,
+    e: 'Lembke는 <i>our attempts to escape being miserable are in fact making us even more miserable</i>이라고 하고, 그 이유로 고통을 허용하는 것이 <i>reset our internal scale back to balance</i>한다고 해요. 가라앉은 기분을 곧바로 즐거움으로 덮는 것은 비참함에서 벗어나려는 시도이므로, 균형으로 돌아가는 과정을 방해한다고 추론할 수 있어요. 그래서 하은이 맞아요. 지호: 같은 영역에서 처리된다고 같은 감정인 것은 아니에요. 원문은 둘을 동전의 두 면, 저울의 두 반대 지점으로 봐요. 수아: 보상 기제는 변동을 완화할(<i>cushion</i>) 수 있다고만 했지 고통을 없앤다는 말은 없어요. 은호: 고통을 ‘허용하라’는 것이지 일부러 찾아다니라는 말은 없고, 목표도 행복이 아니라 균형이에요. 채윤: 항상성은 <i>the balance of bodily functions</i>로 균형이지 쾌락을 높이는 것이 아니에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

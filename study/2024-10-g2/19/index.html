@@ -464,7 +464,89 @@ var DATA = {
     { s: 7, en: "“Your reservation is under ‘K-A-T-Y’,” the receptionist explained.", ko: "“당신의 예약은 ‘K-A-T-Y’로 되어 있어요.”라고 접수 담당자가 설명했다.", c: ["“Your reservation","is under ‘K-A-T-Y’,”","the receptionist explained."] },
     { s: 8, c: ["With a sense of ease,","Katie watched","her reservation","appearing on the screen."] },
     { s: 9, c: ["With her heart slowing","to a gentle rhythm,","she proceeded with","her check-in,","thinking that","a simple misspelling","might have ruined","her plans."] }
-  ]
+  ],
+  challenge: [
+  { type: '심경 변화 · 고난도', p: '윗글에 드러난 Katie의 심경 변화로 가장 적절한 것은?', en: true,
+    o: ['puzzled → disappointed',
+        'bewildered → reassured',
+        'calm → bewildered',
+        'hopeful → embarrassed',
+        'frustrated → indifferent'],
+    a: 1,
+    h: 'Katie가 처음 한 말과 속생각, 그리고 마지막 문장의 심장 박동 묘사를 각각 하나의 감정으로 바꿔 보세요.',
+    e: '예약을 찾을 수 없다는 말에 Katie는 <i>Katie said, puzzled</i>, <i>thinking ‘What happened? Did I make a mistake?’</i>로 어리둥절해했다가(bewildered), 예약을 찾은 뒤 <i>With a sense of ease</i>, <i>With her heart slowing to a gentle rhythm</i>으로 마음을 놓아요(reassured). ① puzzled는 원문 낱말 그대로라 맞아 보이지만, 문제가 해결되었으니 disappointed(실망한)가 틀려요. ③ 앞뒤 순서를 뒤집었어요. ④ 처음에 무언가를 기대하며 들떠 있었다는 말은 없고, 마지막은 편안해진 상태예요. ⑤ 마지막에 무관심해진 것이 아니라 안도했어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Katie approached the hotel front desk to check-in but an unexpected event unfolded. The receptionist couldn’t find her reservation ______________. “I’m sorry, but I can’t seem to locate a reservation under that name,” the receptionist said. “No way, I definitely made a reservation on the phone,” Katie said, puzzled. The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, thinking ‘What happened? Did I make a mistake?’ “Just a moment,” the receptionist said, typing deliberately on the keyboard. “I found it! It seems there was a small misspelling. Your reservation is under ‘K-A-T-Y’,” the receptionist explained.',
+    o: ['under the name ‘K-A-T-Y’',
+        'because she had never actually made one',
+        'by using the phone number she had given',
+        'because the hotel’s computer system was down',
+        'when he looked it up by the name she had given'],
+    a: 4,
+    e: '원문은 <i>under the name ‘Katie’</i>(‘Katie’라는 이름으로)예요. ⑤는 이것을 ‘그녀가 알려 준 이름으로 찾아보았을 때’로 바꿔 쓴 표현이고, 바로 뒤 <i>I can’t seem to locate a reservation under that name</i>의 that name이 가리킬 이름이 앞에 있어야 하므로 이어져요. ① K-A-T-Y는 원문 낱말이지만, 예약은 바로 그 이름 아래에서 <i>I found it!</i>으로 찾아졌어요. ② 예약은 실제로 있었어요. ③ 전화번호는 그 뒤에 <i>Can you tell me your phone number?</i>로 물었고, 전화번호로 찾은 뒤에는 예약이 나왔어요. ④ 같은 시스템으로 곧 예약을 찾았으니 고장 난 것이 아니에요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'What seemed to be a lost booking was simply the result of a <u>  (A)  </u> error in her name, and once the error was <u>  (B)  </u>, Katie could check in as planned.',
+    o: ['deliberate — identified',
+        'minor — concealed',
+        'serious — ruined',
+        'minor — identified',
+        'phone — located'],
+    a: 3,
+    h: '요약문의 두 빈칸이 각각 이야기의 어느 장면에 해당하는지 먼저 찾아 보세요.',
+    e: '(A) 예약이 없어진 것이 아니라 <i>a small misspelling</i>, <i>a simple misspelling</i> 때문이었으므로 ‘사소한’ <b>minor</b>, (B) <i>“I found it! It seems there was a small misspelling.</i>으로 그 오류가 ‘밝혀진’ 뒤 체크인을 했으므로 <b>identified</b>가 알맞아요. 둘 다 원문에 없는 낱말이에요. ① deliberate는 원문 deliberately에서 온 말이지만, 일부러 낸 오류라는 말은 없어요. ② 오류를 숨긴 것이 아니라 찾아내 설명했어요. ③ serious(심각한)는 small·simple과 반대이고, ruined는 원문 낱말이지만 계획은 망가지지 않았어요. ⑤ phone·located와 비슷한 원문 낱말로 만든 함정으로, 오류는 전화가 아니라 이름 철자에 있었어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Katie approached the hotel front desk to check-in but an unexpected event ①<u>was avoided</u>. The receptionist couldn’t find her reservation under the name ‘Katie’. “I’m sorry, but I can’t seem to locate a reservation under that name,” the receptionist said. “No way, I definitely ②<u>booked a room</u> on the phone,” Katie said, ③<u>perplexed</u>. The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, thinking ‘What happened? Did I make a mistake?’ “Just a moment,” the receptionist said, typing deliberately on the keyboard. “I ④<u>tracked it down</u>! It seems there was a small misspelling. Your reservation is under ‘K-A-T-Y’,” the receptionist ⑤<u>clarified</u>. With a sense of ease, Katie watched her reservation appearing on the screen.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 0,
+    e: '① <b>was avoided</b>(피해졌다)는 틀려요. 원문은 <i>an unexpected event unfolded</i>(예상하지 못한 사건이 전개되었다)이고, 바로 뒤에 <i>The receptionist couldn’t find her reservation under the name ‘Katie’.</i>로 그 사건이 실제로 벌어지므로 ‘피했다’고 할 수 없어요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ② booked a room = <i>made a reservation</i>, ③ perplexed = <i>puzzled</i>, ④ tracked it down = <i>found it</i>, ⑤ clarified = <i>explained</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Katie ⓐ<u>approached to</u> the hotel front desk to check-in but an unexpected event unfolded. The receptionist couldn’t find her reservation under the name ‘Katie’. “I’m sorry, but I can’t seem ⓑ<u>locating</u> a reservation under that name,” the receptionist said. “No way, I definitely made a reservation on the phone,” Katie said, ⓒ<u>puzzled</u>. The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, ⓓ<u>thinking</u> ‘What happened? Did I make a mistake?’ … With her heart ⓔ<u>slows</u> to a gentle rhythm, she proceeded with her check-in, thinking that a simple misspelling might have ruined her plans.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '틀린 것은 ⓐ·ⓑ·ⓔ 3개예요. ⓐ approach는 전치사 없이 목적어를 바로 받는 타동사이므로 <b>approached</b>(원문 <i>Katie approached the hotel front desk</i>). ⓑ seem 뒤에는 to부정사가 와야 하므로 <b>to locate</b>(원문 <i>I can’t seem to locate a reservation</i>). ⓔ ‘with + 명사 + 분사’ 구문이므로 동사 slows가 아니라 <b>slowing</b>(원문 <i>With her heart slowing to a gentle rhythm</i>). 맞는 것: ⓒ Katie가 ‘어리둥절해진’ 것이므로 과거분사 puzzled가 맞아요. ⓓ Katie가 ‘생각하면서’ 알려 준 것이므로 능동의 분사구문 thinking이 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Katie approached the hotel front desk to check-in but an unexpected event unfolded. ① The receptionist couldn’t find her reservation under the name ‘Katie’. ② “I’m sorry, but I can’t seem to locate a reservation under that name,” the receptionist said. ③ “No way, I definitely made a reservation on the phone,” Katie said, puzzled. ④ The phone on the front desk kept ringing with calls from other guests wanting to book rooms. ⑤ The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, thinking ‘What happened? Did I make a mistake?’',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④는 원문에 없는 문장이에요. phone·book(예약하다) 같은 같은 소재를 쓰지만, Katie의 예약을 찾는 일과 관계없는 다른 손님들의 전화 이야기라 이야기의 흐름에서 벗어나요. 또 ③ <i>I definitely made a reservation on the phone</i>(전화로 예약했다)를 듣고 ⑤ <i>Can you tell me your phone number?</i>(전화번호를 알려 주시겠어요?)라고 묻는 대화가 ④ 때문에 끊겨요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">“That can’t be right. I’m sure I booked by phone,” Katie replied, confused.</span>Katie approached the hotel front desk to check-in but an unexpected event unfolded. ( ① ) The receptionist couldn’t find her reservation under the name ‘Katie’. ( ② ) “I’m sorry, but I can’t seem to locate a reservation under that name,” the receptionist said. ( ③ ) The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, thinking ‘What happened? Did I make a mistake?’ ( ④ ) “Just a moment,” the receptionist said, typing deliberately on the keyboard. ( ⑤ ) “I found it! It seems there was a small misspelling. Your reservation is under ‘K-A-T-Y’,” the receptionist explained.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    h: '주어진 문장을 빼고 읽었을 때 앞뒤 대화가 어색하게 이어지는 곳을 찾아 보세요.',
+    e: '주어진 문장은 원문 <i>“No way, I definitely made a reservation on the phone,” Katie said, puzzled.</i>를 바꿔 쓴 것이에요. ‘그럴 리 없다’는 대답은 <i>“I’m sorry, but I can’t seem to locate a reservation under that name,” the receptionist said.</i> 바로 뒤에 와야 하고, Katie가 전화로 예약했다고 말해야 이어서 접수 담당자가 <i>Can you tell me your phone number?</i>라고 묻는 흐름이 자연스러워요. 그래서 ③이에요. ② 앞 문장은 서술자가 전하는 내용이라 Katie가 아직 듣지 못한 말에 대답하는 꼴이 돼요. ④ 전화번호를 알려 주고 스스로 실수했는지 생각한 뒤에 ‘그럴 리 없다’고 대답할 말이 앞에 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Katie approached the hotel front desk to check-in but an unexpected event unfolded. The receptionist couldn’t find her reservation under the name ‘Katie’. “I’m sorry, but <u>under that name, you’re a ghost in our system</u>,” the receptionist said. “No way, I definitely made a reservation on the phone,” Katie said, puzzled. The receptionist asked, “Can you tell me your phone number?” and Katie told it to him, thinking ‘What happened? Did I make a mistake?’ “Just a moment,” the receptionist said, typing deliberately on the keyboard. “I found it! It seems there was a small misspelling. Your reservation is under ‘K-A-T-Y’,” the receptionist explained.',
+    o: ['Katie looks pale and tired after her long journey',
+        'her reservation was accidentally deleted from the system',
+        'the hotel believes someone else is using her name',
+        'the hotel’s computer system has stopped working entirely',
+        'no booking can be found under the name she has given'],
+    a: 4,
+    e: '원문은 <i>I can’t seem to locate a reservation under that name</i>(그 이름으로 된 예약을 찾을 수 없는 것 같다)예요. ‘그 이름으로는 시스템 속 유령’이라는 비유는 그 이름으로는 기록이 보이지 않는다는 뜻이라 ⑤가 정답이에요. ① ghost를 글자 그대로 ‘창백한 모습’으로 읽은 것이에요. ② 예약은 지워진 것이 아니라 <i>Your reservation is under ‘K-A-T-Y’</i>로 다른 철자 아래 그대로 있었어요. ③ 다른 사람이 이름을 쓴다는 말은 없어요. ④ 접수 담당자가 같은 시스템으로 예약을 찾아냈으니 지나친 확대 해석이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) Katie는 자신이 전화로 예약한 것이 틀림없다고 말했다.<br>(b) 접수 담당자는 Katie의 이메일 주소를 받아 예약을 다시 찾아보았다.<br>(c) 예약 이름이 ‘K-A-T-Y’로 된 것은 Katie가 전화로 철자를 잘못 불러 주었기 때문이다.<br>(d) Katie는 잠시 자신이 실수를 한 것은 아닌지 의심했다.<br>(e) 접수 담당자는 서둘러 키보드를 두드려 예약을 찾아냈다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '일치하는 것은 (a)(d) 2개예요. (a) <i>No way, I definitely made a reservation on the phone</i> (d) <i>thinking ‘What happened? Did I make a mistake?’</i> (b) 접수 담당자가 물은 것은 <i>your phone number</i>(전화번호)예요. (c) 글에는 <i>there was a small misspelling</i>(작은 오타가 있었다)만 나오고, 누가 왜 잘못 적었는지는 나오지 않아요. 원인을 지어냈어요. (e) <i>typing deliberately</i>는 ‘신중하게, 찬찬히’ 친 것이라 ‘서둘러’와 반대예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['서아: 접수 담당자가 이름 대신 다른 정보로 찾아본 덕분에 철자가 다른 예약을 찾아낼 수 있었어.',
+        '은우: Katie가 처음부터 자기 이름을 ‘Katy’라고 말해서 생긴 일이니 결국 Katie 잘못이야.',
+        '하린: 접수 담당자는 처음부터 오타가 있다는 걸 알면서도 일부러 시간을 끌었어.',
+        '유준: 결국 Katie는 원래 예약을 포기하고 방을 새로 예약해야 했어.',
+        '소윤: Katie는 체크인을 마친 뒤에도 실수를 한 자기 자신을 계속 탓했어.'],
+    a: 0,
+    e: '이름 ‘Katie’로는 예약을 찾지 못했는데, 접수 담당자가 <i>Can you tell me your phone number?</i>라고 전화번호를 받은 뒤 <i>I found it!</i>이라며 ‘K-A-T-Y’로 된 예약을 찾아요. 그러니 이름이 아닌 전화번호로 찾아본 덕분에 철자가 다른 예약이 드러났다고 추론할 수 있어 서아가 맞아요. 은우: Katie가 이름을 어떻게 말했는지, 누가 잘못 적었는지는 글에 없어요. 하린: 그런 근거가 없고, 담당자는 <i>typing deliberately</i>로 찾아 주었어요. 유준: <i>Katie watched her reservation appearing on the screen</i>, <i>she proceeded with her check-in</i>으로 원래 예약대로 체크인했어요. 소윤: <i>With her heart slowing to a gentle rhythm</i>으로 마음이 편안해졌어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
