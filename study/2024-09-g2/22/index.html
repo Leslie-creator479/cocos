@@ -392,7 +392,7 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'Any new or threatening situation may require us to make decisions and this requires information.', ko: '어떤 새롭거나 긴박한 상황은 우리가 결정을 내리도록 하고 이것은 정보를 요한다.' },
+    { en: 'Any new or threatening situation may require us to make decisions and this requires information.', ko: '새롭거나 위협적인 상황은 어떤 것이든 우리에게 결정을 내리도록 요구할 수 있고, 이것은 정보를 필요로 한다.' },
     { en: 'So important is communication during a disaster that normal social barriers are often lowered.', ko: '재난 상황 중에는 소통이 매우 중요해서 보통의 사회적 장벽이 자주 낮아진다.' },
     { en: 'We will talk to strangers in a way we would never consider normally.', ko: '우리는 평상시에는 전혀 고려하지 않을 방식으로 낯선 사람에게 말을 걸 것이다.' },
     { en: 'Even relatively low grade disruption of our life such as a fire drill or a very late train seems to give us the permission to break normal etiquette and talk to strangers.', ko: '소방 훈련이나 매우 연착된 기차와 같은 우리 삶에서의 비교적 낮은 수준의 혼란조차도 보통의 에티켓을 어기고 낯선 사람에게 말을 거는 것을 허용해 주는 것처럼 보인다.' },
@@ -513,7 +513,89 @@ var DATA = {
     { s: 6, c: ['Without an authoritative source of facts,', 'whether that is', 'a newspaper', 'or trusted broadcast station,', 'rumours often run riot.'] },
     { s: 7, c: ['Rumours start', 'because people believe', 'their group to be in danger', 'and so,', 'although the rumour is unproven,', 'feel they should', 'pass it on.'] },
     { s: 8, c: ['For example,', 'if a worker heard', 'that their employer’s business', 'was doing badly', 'and people were going to be', 'made redundant,', 'they would pass that information', 'on to colleagues.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Fire Drills and Late Trains: The Small Annoyances of Everyday Life',
+        'Job Insecurity: How Fear of Layoffs Damages Trust at Work',
+        'How Rumours Create the Very Crises That Threaten Our Groups',
+        'Why Authoritative Sources Make Rumours Run Riot',
+        'Desperate to Know: How Uncertainty Opens Our Mouths and Spreads Whispers'],
+    a: 4,
+    e: '위협적인 상황은 정보를 필요로 하게 만들어(<i>this requires information</i>) 낯선 사람에게도 말을 걸게 하고(<i>We will talk to strangers</i>), 공신력 있는 출처가 없으면 소문이 퍼진다(<i>rumours often run riot</i>)는 글이에요. ‘알고 싶어 절박한 마음이 입을 열게 하고 소문을 퍼뜨린다’로 바꿔 쓴 ⑤가 정답이에요. ① 소방 훈련·연착된 기차는 사소한 혼란의 예시일 뿐이에요. ② 해고 소문은 마지막 예시 하나라 범위가 너무 좁아요. ③ 글에서는 집단이 위험하다는 믿음 때문에 소문이 시작되는데, 소문이 위기를 만든다고 원인과 결과를 뒤집었어요. ④ authoritative·run riot 같은 원문 낱말을 그대로 썼지만, 원문은 공신력 있는 출처가 <b>없을 때</b>(<i>Without an authoritative source of facts</i>) 소문이 퍼진다고 했어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The more important an event to a particular public, the more detailed and urgent the requirement for news becomes. Without an authoritative source of facts, whether that is a newspaper or trusted broadcast station, rumours often run riot. Rumours start because people believe their group to be in danger and so, ______________. For example, if a worker heard that their employer’s business was doing badly and people were going to be made redundant, they would pass that information on to colleagues.',
+    o: ['feel obliged to warn others even though the story has not been confirmed',
+        'feel they should not pass on any rumour that is unproven',
+        'wait until an authoritative source confirms the story before telling anyone',
+        'deliberately exaggerate the danger to frighten their colleagues',
+        'stop talking to strangers until the danger has passed'],
+    a: 0,
+    h: '빈칸 뒤 For example 문장이 앞 문장의 어떤 내용을 구체적으로 보여 주는지 생각해 보세요.',
+    e: '원문은 <i>although the rumour is unproven, feel they should pass it on</i>(소문이 입증되지 않았는데도 전해야 한다고 느낀다)이에요. ①은 이것을 ‘확인되지 않은 이야기인데도 남들에게 알려야 한다고 느낀다’로 바꿔 쓴 표현이고, 뒤의 예시 <i>they would pass that information on to colleagues</i>와 이어져요. ② unproven·pass on 같은 원문 낱말을 그대로 썼지만 ‘전하지 않아야 한다’로 뜻이 반대예요. ③ 공신력 있는 출처가 없을 때 소문이 퍼진다는 흐름과 맞지 않아요. ④ 일부러 부풀려 겁을 준다는 말은 글에 없어요. ⑤ 위기 때 낯선 사람에게도 말을 건다는 앞부분과 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'As an event becomes more <u>  (A)  </u> to a particular group, its members demand news more urgently, and without a trustworthy source, their sense of <u>  (B)  </u> leads them to pass along unproven stories.',
+    o: ['important — curiosity',
+        'trivial — vulnerability',
+        'distant — danger',
+        'significant — authority',
+        'significant — vulnerability'],
+    a: 4,
+    h: '(B)는 사람들이 입증되지 않은 소문을 전하는 까닭으로 원문이 무엇을 들었는지 떠올린 뒤, 그 상태를 나타내는 말을 고르세요.',
+    e: '(A) <i>The more important an event to a particular public, the more detailed and urgent the requirement for news becomes.</i>이므로 사건이 더 ‘중대할’수록 <b>significant</b>, (B) <i>Rumours start because people believe their group to be in danger</i>이므로 집단이 위험에 처했다는 ‘취약함’의 느낌 <b>vulnerability</b>예요. 둘 다 원문에 없는 낱말이에요. ① important는 원문 낱말로 (A)에는 맞지만, 소문이 호기심(curiosity)에서 시작된다는 말은 없어요. ③ danger도 원문 낱말로 (B)에는 맞지만 (A) distant(멀어질수록)는 반대예요. ② trivial(사소한)은 (A)와 반대, ④ authority(권위)는 (B)에 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Any ①<u>novel</u> or threatening situation may require us to make decisions and this requires information. So important is communication during a disaster that normal social barriers are often lowered. We will talk to strangers in a way we would ②<u>readily</u> consider normally. Even relatively low grade disruption of our life such as a fire drill or a very late train seems to give us the ③<u>license</u> to break normal etiquette and talk to strangers. The more important an event to a particular public, the more detailed and urgent the requirement for news becomes. Without an authoritative source of facts, whether that is a newspaper or trusted broadcast station, rumours often ④<u>spread unchecked</u>. Rumours start because people believe their group to be in danger and so, although the rumour is unproven, feel they should pass it on. For example, if a worker heard that their employer’s business was doing badly and people were going to be ⑤<u>laid off</u>, they would pass that information on to colleagues.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '② <b>readily</b>(기꺼이, 선뜻)는 틀려요. 원문은 <i>in a way we would never consider normally</i>(평상시에는 전혀 고려하지 않을 방식으로)예요. 바로 앞에서 재난 중에는 <i>normal social barriers are often lowered</i>라고 했으니, 낯선 사람에게 말을 거는 것은 평소에는 하지 않는 일이어야 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① novel = <i>new</i>, ③ license(허가) = <i>permission</i>, ④ spread unchecked = <i>run riot</i>, ⑤ laid off = <i>made redundant</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Even ⓐ<u>relatively</u> low grade disruption of our life such as a fire drill or a very late train seems to give us the permission ⓑ<u>to break</u> normal etiquette and talk to strangers. The more important an event to a particular public, ⓒ<u>the most detailed</u> and urgent the requirement for news becomes. Without an authoritative source of facts, ⓓ<u>whether</u> that is a newspaper or trusted broadcast station, rumours often run riot. Rumours start because people believe their group to be in danger and so, although the rumour is unproven, feel they should ⓔ<u>pass on it</u>.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓒ·ⓔ 2개예요. ⓒ ‘The 비교급 ~, the 비교급 …’(~할수록 더 …하다) 구문이므로 최상급이 아니라 <b>the more detailed</b>(원문 <i>the more detailed and urgent</i>). ⓔ pass on 같은 ‘동사 + 부사’ 이어동사의 목적어가 대명사이면 동사와 부사 사이에 와야 하므로 <b>pass it on</b>(원문 <i>feel they should pass it on</i>). 맞는 것: ⓐ 형용사 low grade를 꾸미는 부사라 맞아요. ⓑ the permission을 꾸미는 to부정사(~할 허가)라 맞아요. ⓓ ‘whether A or B’(A이든 B이든) 양보 부사절이라 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Any new or threatening situation may require us to make decisions and this requires information. So important is communication during a disaster that normal social barriers are often lowered. ① We will talk to strangers in a way we would never consider normally. ② Even relatively low grade disruption of our life such as a fire drill or a very late train seems to give us the permission to break normal etiquette and talk to strangers. ③ Because such minor disruptions rarely put anyone in real danger, most people forget about them within a day or two. ④ The more important an event to a particular public, the more detailed and urgent the requirement for news becomes. ⑤ Without an authoritative source of facts, whether that is a newspaper or trusted broadcast station, rumours often run riot.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장이에요. 바로 앞 문장의 소방 훈련·연착된 기차(사소한 혼란)를 such minor disruptions로 이어받고, 뒤 문장의 ‘중요한 사건’과 대비되는 것처럼 보여 자연스러워 보이지만, ‘사소한 혼란은 하루 이틀이면 잊힌다’는 기억 이야기라 위기 때 정보가 필요해 평소의 장벽을 넘어 소통하고 소문이 퍼진다는 글의 논지에서 벗어나요. ②의 요점은 사소한 혼란조차 <i>the permission to break normal etiquette and talk to strangers</i>를 준다는 것, 곧 소통이 일어난다는 것이에요. ④는 사건이 중요할수록 소식 요구가 커진다는 내용으로, 첫 문장 <i>this requires information</i>(정보가 필요하다)을 이어받고 ⑤의 소문 이야기로 넘어가는 다리 역할을 해요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Amid such pressing demand for news, rumours often run riot unless there is an authoritative source of facts, whether a newspaper or a trusted broadcast station.</span>Any new or threatening situation may require us to make decisions and this requires information. So important is communication during a disaster that normal social barriers are often lowered. ( ① ) We will talk to strangers in a way we would never consider normally. ( ② ) Even relatively low grade disruption of our life such as a fire drill or a very late train seems to give us the permission to break normal etiquette and talk to strangers. ( ③ ) The more important an event to a particular public, the more detailed and urgent the requirement for news becomes. ( ④ ) Such rumours start because people believe their group to be in danger and so, although the rumour is unproven, feel they should pass it on. ( ⑤ ) For example, if a worker heard that their employer’s business was doing badly and people were going to be made redundant, they would pass that information on to colleagues.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '주어진 문장과 글 속 문장에서 such가 붙은 표현이 각각 무엇을 가리켜야 하는지 따져 보세요.',
+    e: '주어진 문장의 such pressing demand for news(그토록 절박한 소식 요구)는 <i>the more detailed and urgent the requirement for news becomes</i>를 가리키므로 이 문장 뒤에 와야 해요. 또 ④ 뒤의 Such rumours(원문 <i>Rumours start because …</i>)는 앞에서 소문이 먼저 나와야 가리킬 수 있는데, 주어진 문장이 빠지면 그 앞에 소문 이야기가 없어요. 그래서 ④에 넣어야 ‘소식 요구가 커짐 → 그 속에서 공신력 있는 출처가 없으면 소문이 퍼짐 → 그런 소문이 시작되는 까닭’으로 이어져요. 주어진 문장은 원문 <i>Without an authoritative source of facts, whether that is a newspaper or trusted broadcast station, rumours often run riot.</i>를 바꿔 쓴 것이에요. ①~③ 뒤는 낯선 사람에게 말을 거는 이야기라 소식 요구가 아직 나오지 않았고, ⑤에 넣으면 Such rumours가 가리킬 말이 그 앞에 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Rumours start because people believe their group to be in danger and so, although the rumour is unproven, feel they should pass it on. For example, if a worker heard that their employer’s business was doing badly and people were going to be made redundant, <u>the whisper would not stay with that worker for long</u>.',
+    o: ['the worker would soon share the unconfirmed news with fellow employees',
+        'the worker would quickly forget the news because it had not been proven',
+        'the employer’s business would soon fail because the rumour had spread',
+        'the worker would leave the company before being made redundant',
+        'the worker would wait for an official source to confirm the news'],
+    a: 0,
+    e: '원문은 <i>they would pass that information on to colleagues</i>(그 정보를 동료들에게 전달할 것이다)예요. ‘그 속삭임은 그 근로자에게 오래 머물지 않는다’는 들은 말이 곧 동료들에게 퍼진다는 뜻이라 ①이 정답이에요. ② ‘머물지 않는다’를 ‘잊는다’로 읽은 것이에요. ④ 머물지 않는 것을 근로자 자신이 떠나는 것으로 글자 그대로 읽었어요. ③ 소문 때문에 회사가 망한다는 것은 원인과 결과를 뒤집은 지나친 해석이에요. ⑤ <i>although the rumour is unproven</i>과 반대예요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 새롭거나 위협적인 상황에서는 결정을 내려야 할 수 있고, 그러려면 정보가 필요하다.<br>(b) 필자는 사람들이 큰 재난이 닥쳤을 때에만 낯선 사람에게 말을 건다고 본다.<br>(c) 필자는 신문이나 믿을 만한 방송국을 사실에 대한 공신력 있는 출처의 예로 든다.<br>(d) 신문이나 믿을 만한 방송국이 있어도 소문은 그와 상관없이 제멋대로 퍼진다고 한다.<br>(e) 재난 중에 평소의 사회적 장벽이 낮아지는 것은 그만큼 소통이 중요하기 때문이다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>Any new or threatening situation may require us to make decisions and this requires information.</i> (c) <i>an authoritative source of facts, whether that is a newspaper or trusted broadcast station</i>, 곧 신문이나 믿을 만한 방송국이 공신력 있는 출처의 예예요. (e) <i>So important is communication during a disaster that normal social barriers are often lowered.</i> (b) <i>Even relatively low grade disruption</i>(비교적 낮은 수준의 혼란)조차 낯선 사람에게 말을 걸게 하므로 ‘큰 재난 때에만’이 틀려요. (d) 원문은 공신력 있는 출처가 <b>없을 때</b>(<i>Without an authoritative source of facts</i>) 소문이 퍼진다고 했어요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['민준: 재난 때 사회적 장벽이 낮아지는 건 사람들이 평소보다 서로를 더 믿게 되기 때문이야.',
+        '서연: 사건이 중요할수록 사람들은 덜 상세하더라도 빨리 나오는 소식을 더 원해.',
+        '예준: 소문을 전하는 사람들은 그 소문이 자기 집단을 위험에 빠뜨릴 걸 알면서도 퍼뜨리는 거야.',
+        '지우: 평소라면 말을 걸지 않을 낯선 사람에게 말을 거는 것도 결국 결정을 내리는 데 필요한 정보를 얻으려는 행동으로 볼 수 있어.',
+        '주원: 소방 훈련처럼 가벼운 혼란에서는 사람들이 오히려 평소 예절을 더 엄격하게 지켜.'],
+    a: 3,
+    e: '첫 문장 <i>Any new or threatening situation may require us to make decisions and this requires information.</i>에서 위기 상황은 결정을 요구하고 결정에는 정보가 필요하다고 했고, 이어서 <i>So important is communication during a disaster that normal social barriers are often lowered.</i> <i>We will talk to strangers in a way we would never consider normally.</i>라고 했어요. 그러니 낯선 사람에게 말을 거는 것은 결정에 필요한 정보를 얻으려는 소통이라고 한 단계 추론할 수 있어서 지우가 맞아요. 민준: 장벽이 낮아지는 까닭은 <i>So important is communication</i>, 곧 소통이 그만큼 중요하기 때문이지 서로를 더 믿게 되어서가 아니에요. 서연: <i>the more detailed and urgent</i>이므로 ‘덜 상세해도’가 틀려요. 예준: 사람들은 <i>believe their group to be in danger</i>, 곧 자기 집단이 위험에 처해 있다고 믿어서 소문을 전하는 것이지, 소문이 집단을 위험에 빠뜨린다는 말이 아니에요. 주원: <i>give us the permission to break normal etiquette</i>와 반대예요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

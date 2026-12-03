@@ -393,7 +393,7 @@ var DATA = {
   },
   sentences: [
     { en: 'There are deep similarities between viral contagion and behavioral contagion.', ko: '바이러스성의 전염과 행동의 전염 사이에 깊은 유사성이 있다.' },
-    { en: 'For example, people in close or extended proximity to others infected by a virus are themselves more likely to become infected, just as people are more likely to drink excessively when they spend more time in the company of heavy drinkers.', ko: '예를 들어, 바이러스에 감염된 다른 사람들과 아주 근접해 있거나 어느 정도 근접해 있는 사람들은 그들도 감염될 가능성이 더 높은데, 이는 사람들이 술을 많이 마시는 사람들과 함께 시간을 많이 보낼 때 술을 과도하게 마실 가능성이 더 높은 것과 마찬가지이다.' },
+    { en: 'For example, people in close or extended proximity to others infected by a virus are themselves more likely to become infected, just as people are more likely to drink excessively when they spend more time in the company of heavy drinkers.', ko: '예를 들어, 바이러스에 감염된 다른 사람들과 가까이 있거나 오랫동안 가까이 지내는 사람들은 그들도 감염될 가능성이 더 높은데, 이는 사람들이 술을 많이 마시는 사람들과 함께 시간을 많이 보낼 때 술을 과도하게 마실 가능성이 더 높은 것과 마찬가지이다.' },
     { en: 'But there are also important differences between the two types of contagion.', ko: '하지만 두 종류의 전염 사이에 중요한 차이점들도 있다.' },
     { en: 'One is that visibility promotes behavioral contagion but inhibits the spread of infectious diseases.', ko: '한 가지는 가시성이 행동의 전염을 촉진하지만, 감염성 질병의 확산은 억제한다는 것이다.' },
     { en: 'Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations.', ko: '예를 들어, 거리에서 볼 수 있는 태양 전지판은 이웃의 설치를 북돋을 가능성이 더 높다.' },
@@ -508,7 +508,89 @@ var DATA = {
     { s: 5, c: ['Solar panels', 'that are visible', 'from the street,', 'for instance,', 'are more likely', 'to stimulate', 'neighboring installations.'] },
     { s: 6, c: ['In contrast,', 'we try to avoid', 'others', 'who are visibly ill.'] },
     { s: 7, c: ['Another important difference', 'is that', 'whereas viral contagion', 'is almost always', 'a bad thing,', 'behavioral contagion', 'is sometimes', 'negative—as in the case', 'of smoking—but sometimes positive,', 'as in the case', 'of solar installations.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Solar Panels Next Door: How Neighbors Go Green Together',
+        'Why We Keep Our Distance from the Visibly Ill',
+        'Catching Habits Like Colds? Yes and No',
+        'Seeing Is Spreading: Why Visible Illness Infects More People',
+        'Behavioral Contagion: As Harmful as Any Virus'],
+    a: 2,
+    e: '글은 행동이 바이러스처럼 옮는다는 <i>deep similarities</i>와 함께, 가시성의 효과와 좋고 나쁨에서 <i>important differences</i>가 있다고 해요. ‘습관도 감기처럼 옮을까? 그렇기도 하고 아니기도 하다’로 바꿔 쓴 ③이 정답이에요. ① 태양 전지판은 예시 속 소재예요. ② 아픈 사람을 피하는 것은 차이점 하나의 예라 범위가 너무 좁아요. ④ 원문은 가시성이 <i>inhibits the spread of infectious diseases</i>라고 하므로 반대예요. ⑤ behavioral contagion이라는 원문 낱말을 썼지만, 행동의 전염은 <i>sometimes positive</i>라서 바이러스만큼 해롭다는 것은 글과 다른 주장이에요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'But there are also important differences between the two types of contagion. One is that ______________. Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations. In contrast, we try to avoid others who are visibly ill.',
+    o: ['visibility promotes the spread of both behaviors and infectious diseases',
+        'hidden behaviors tend to spread faster than those that can be seen',
+        'behaviors spread only among people who live close to one another',
+        'people copy healthy behaviors more readily than harmful ones',
+        'being easy to see helps a behavior catch on but holds an illness back'],
+    a: 4,
+    h: '빈칸 뒤 두 예시가 각각 어떤 결과를 보여 주는지, 그리고 둘을 잇는 연결어가 무엇인지 보세요.',
+    e: '원문은 <i>visibility promotes behavioral contagion but inhibits the spread of infectious diseases</i>예요. ⑤는 이것을 ‘눈에 잘 띄는 것이 행동은 퍼지게 돕지만 병은 막는다’로 바꿔 쓴 표현이고, 뒤의 태양 전지판(퍼짐)과 <i>In contrast</i> 아픈 사람 피하기(막힘)가 이 두 쪽을 보여 줘요. ① visibility promotes라는 원문 낱말을 그대로 썼지만 병도 퍼진다고 해서 차이점이 되지 않아요. ② 보이는 태양 전지판이 설치를 북돋운다는 예와 반대예요. ③ 가까이 있으면 옮는다는 것은 차이점이 아니라 공통점(<i>deep similarities</i>) 쪽 내용이에요. ④ 좋은 행동이 더 잘 퍼진다는 말은 글에 없어요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Behaviors pass from person to person much as viruses do, but while catching a virus is nearly always <u>  (A)  </u>, the effects of picking up other people’s behavior are <u>  (B)  </u>.',
+    o: ['harmful — mixed',
+        'harmful — negative',
+        'positive — mixed',
+        'visible — harmful',
+        'avoidable — positive'],
+    a: 0,
+    e: '(A) <i>viral contagion is almost always a bad thing</i>이므로 ‘해로운’ <b>harmful</b>, (B) 행동의 전염은 <i>sometimes negative … but sometimes positive</i>이므로 ‘좋기도 하고 나쁘기도 한, 엇갈리는’ <b>mixed</b>가 알맞아요. 둘 다 원문에 없는 낱말이에요. ② negative, ⑤ positive는 원문 낱말이지만 원문은 둘 다 <i>sometimes</i>(때로는)라서 한쪽만 고르면 틀려요. ③ positive는 바이러스 전염에 쓰면 반대예요. ④ 가시성은 첫째 차이점의 이야기이고, 행동 전염이 해롭다고만 하면 글과 어긋나요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'There are deep similarities between viral contagion and behavioral contagion. For example, people in close or ①<u>prolonged</u> proximity to others infected by a virus are themselves ②<u>less</u> likely to become infected, just as people are more likely to drink excessively when they spend more time in the ③<u>presence</u> of heavy drinkers. But there are also important differences between the two types of contagion. One is that visibility promotes behavioral contagion but inhibits the spread of infectious diseases. Solar panels that are visible from the street, for instance, are more likely to stimulate ④<u>nearby</u> installations. In contrast, we try to avoid others who are ⑤<u>conspicuously</u> ill. Another important difference is that whereas viral contagion is almost always a bad thing, behavioral contagion is sometimes negative—as in the case of smoking—but sometimes positive, as in the case of solar installations.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '② <b>less</b>(덜)는 틀려요. 원문은 <i>are themselves more likely to become infected</i>예요. 이 문장은 공통점(<i>deep similarities</i>)의 예로, 술꾼과 오래 함께하면 과음할 가능성이 ‘더 높은’ 것과 <i>just as</i>로 나란히 놓여 있으므로 감염 가능성도 ‘더 높아야’ 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① prolonged = <i>extended</i>, ③ presence = <i>company</i>, ④ nearby = <i>neighboring</i>, ⑤ conspicuously(눈에 띄게) = <i>visibly</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'For example, people in close or extended proximity to others infected by a virus are ⓐ<u>themselves</u> more likely to become infected, just as people are more likely to drink excessively when they spend more time in the company of heavy drinkers. But there are also important differences between the two types of contagion. One is that visibility ⓑ<u>promotes</u> behavioral contagion but ⓒ<u>inhibiting</u> the spread of infectious diseases. Solar panels that are visible from the street, for instance, are more likely to stimulate ⓓ<u>neighboring</u> installations. In contrast, we try to avoid others who are ⓔ<u>visibly</u> ill.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓒ 1개예요. ⓒ that절의 주어 visibility에 이어지는 두 동사가 but으로 나란히 이어지므로 promotes와 같은 꼴의 <b>inhibits</b>(원문)여야 해요. 맞는 것: ⓐ 주어 people을 강조하는 재귀대명사(그들 자신도)라 맞아요. ⓑ 주어가 단수 visibility라 promotes가 맞아요. ⓓ 이웃해 있는(이웃의) 설치라는 뜻으로 명사를 꾸미는 neighboring이 맞아요. ⓔ 형용사 ill을 꾸미는 부사라 visibly가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'There are deep similarities between viral contagion and behavioral contagion. ① For example, people in close or extended proximity to others infected by a virus are themselves more likely to become infected, just as people are more likely to drink excessively when they spend more time in the company of heavy drinkers. ② Heavy drinking can also weaken the body’s ability to fight off a virus. ③ But there are also important differences between the two types of contagion. ④ One is that visibility promotes behavioral contagion but inhibits the spread of infectious diseases. ⑤ Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations. In contrast, we try to avoid others who are visibly ill.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '②는 글에 없는 문장으로, heavy drinking·virus라는 같은 낱말을 쓰지만 ‘과음이 면역을 떨어뜨린다’는 건강 이야기라 바이러스 전염과 행동 전염을 비교하는 글의 흐름에서 벗어나요. ① 과음의 예는 술 마시는 ‘행동’이 옆 사람에게 옮는다는 공통점의 예이고, ③ <i>But there are also important differences</i>로 공통점에서 차이점으로 넘어가요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">With illness, though, it works the other way: we try to keep away from people who are visibly sick.</span>There are deep similarities between viral contagion and behavioral contagion. ( ① ) For example, people in close or extended proximity to others infected by a virus are themselves more likely to become infected, just as people are more likely to drink excessively when they spend more time in the company of heavy drinkers. ( ② ) But there are also important differences between the two types of contagion. ( ③ ) One is that visibility promotes behavioral contagion but inhibits the spread of infectious diseases. ( ④ ) Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations. ( ⑤ ) Another important difference is that whereas viral contagion is almost always a bad thing, behavioral contagion is sometimes negative—as in the case of smoking—but sometimes positive, as in the case of solar installations.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    h: '주어진 문장이 일반 진술인지 구체적인 경우인지, 그 앞에 무엇이 먼저 나와야 though·the other way가 성립하는지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>In contrast, we try to avoid others who are visibly ill.</i>을 바꿔 쓴 것이에요. ‘병의 경우는 반대로 작용한다’는 말 앞에는 눈에 보이는 것이 행동을 퍼뜨리는 구체적인 예, 즉 <i>Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations.</i>가 와야 하므로 ⑤가 알맞아요. ④에 넣으면 바로 뒤 태양 전지판 예시의 <i>for instance</i>가 ‘아픈 사람을 피한다’는 문장의 예가 되어 맞지 않아요. ③ 뒤는 아직 차이점이 무엇인지 나오기 전이라 the other way가 가리킬 것이 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'One is that visibility promotes behavioral contagion but inhibits the spread of infectious diseases. Solar panels that are visible from the street, for instance, are more likely to stimulate neighboring installations. In contrast, <u>a visible cough clears the room</u>.',
+    o: ['A cough loud enough to be heard helps clean a virus out of the air.',
+        'People who are sick prefer to stay alone until they get better.',
+        'Behaviors that others can see, like installing solar panels, spread to neighbors.',
+        'When an illness can be noticed, people keep away, which slows its spread.',
+        'Anyone with a cough should be kept out of public places by law.'],
+    a: 3,
+    e: '원문은 <i>In contrast, we try to avoid others who are visibly ill.</i>이고, 앞 문장은 가시성이 <i>inhibits the spread of infectious diseases</i>라고 해요. ‘눈에 보이는 기침이 방을 비운다’는 비유는 병이 눈에 띄면 사람들이 자리를 피해 병이 덜 퍼진다는 뜻이라 ④가 정답이에요. ① clears를 ‘공기를 깨끗이 한다’로 글자 그대로 읽은 것이에요. ② 피하는 쪽은 아픈 사람이 아니라 주변 사람들이에요. ③ 앞 문장(태양 전지판)의 내용이라 밑줄 친 표현의 뜻이 아니에요. ⑤ 법으로 막아야 한다는 것은 지나친 확대 해석이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 필자는 바이러스 전염과 행동 전염 사이에 공통점보다 차이점이 더 많다고 결론짓는다.<br>(b) 흡연은 퍼지면 부정적인 결과를 낳는 행동 전염의 예로 제시된다.<br>(c) 태양 전지판 설치는 가시성의 효과와 좋고 나쁨의 차이, 두 가지 설명에 모두 예로 쓰였다.<br>(d) 필자는 바이러스 전염이 예외 없이 언제나 나쁘다고 말한다.<br>(e) 필자는 두 전염의 중요한 차이점으로 두 가지를 차례로 든다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '진술마다 근거가 되는 원문 문장을 찾아 낱말 하나하나를 대조해 보세요.',
+    e: '일치하는 것은 (b)(c)(e) 3개예요. (b) <i>sometimes negative—as in the case of smoking</i>, (c) <i>Solar panels that are visible from the street</i>(가시성)와 <i>sometimes positive, as in the case of solar installations</i>(좋고 나쁨), (e) <i>One is that …</i>, <i>Another important difference is that …</i>. (a) 필자는 <i>deep similarities</i>와 <i>important differences</i>를 함께 말할 뿐, 어느 쪽이 더 많은지 비교하지 않아요. (d) 원문은 <i>almost always</i>(거의 항상)라서 ‘예외 없이 언제나’는 지나친 일반화예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['이안: 감기에 걸린 친구가 기침을 심하게 하면, 주변 사람들이 오히려 그 친구 곁으로 더 모여들 거야.',
+        '가윤: 행동은 가까이 지내는 사람 사이에서는 잘 옮지 않고, 눈으로 볼 때만 옮아.',
+        '로아: 바이러스와 행동은 둘 다 눈에 잘 띌수록 더 빨리 퍼진다는 점에서 같아.',
+        '태윤: 좋은 습관을 퍼뜨리고 싶다면 그 행동이 다른 사람들 눈에 잘 띄게 하는 것이 도움이 될 수 있어.',
+        '나은: 술 많이 마시는 사람과 어울리는 건 흡연보다 더 해로운 행동 전염이야.'],
+    a: 3,
+    e: '<i>visibility promotes behavioral contagion</i>이고 행동 전염은 <i>sometimes positive, as in the case of solar installations</i>라고 했어요. 두 내용을 합치면 좋은 행동을 눈에 띄게 하면 더 잘 퍼질 수 있다고 추론할 수 있어 태윤이 맞아요. 이안: <i>we try to avoid others who are visibly ill</i>과 반대예요. 가윤: 술꾼과 <i>spend more time in the company of</i>하면 과음하기 쉽다고 했으므로 가까이 지내면 행동도 옮아요. 로아: 가시성은 병의 확산은 <i>inhibits</i>하므로 둘의 차이점이에요. 나은: 과음과 흡연의 해로움을 비교한 말은 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

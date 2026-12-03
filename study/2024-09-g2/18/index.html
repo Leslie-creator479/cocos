@@ -393,7 +393,7 @@ var DATA = {
   sentences: [
     { en: 'My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university provides.', ko: '저의 이름은 Peter Jackson이고, 대학교에서 제공하는 Advanced Licensed Counselor Program에 지원하려고 합니다.' },
     { en: 'I found that the certification for 100 hours of counseling experience is required for the application.', ko: '저는 지원을 위해 100시간의 상담 경력 증명서가 필요하다는 것을 알았습니다.' },
-    { en: 'However, I do not think I could possibly complete the required counseling experience by the current deadline.', ko: '그러나 저는 아마도 현재 마감 기한까지 필요한 상담 경험을 완료할 수 없다고 생각합니다.' },
+    { en: 'However, I do not think I could possibly complete the required counseling experience by the current deadline.', ko: '그러나 저는 현재 마감 기한까지 필요한 상담 경험을 도저히 마칠 수 없을 것 같습니다.' },
     { en: 'So, if possible, I kindly request an extension of the deadline until the end of this summer vacation.', ko: '그래서 가능하시다면 저는 이번 여름 방학 말까지 마감 기한의 연장을 정중하게 요청합니다.' },
     { en: 'I am actively working on obtaining the certification, and I am sure I will be able to submit it by then.', ko: '저는 증명서를 얻으려고 열심히 노력하고 있고, 저는 제가 그때까지 그것을 제출할 수 있을 것이라고 확신합니다.' },
     { en: 'I understand the importance of following the application process, and would greatly appreciate your consideration of this request.', ko: '저는 지원 과정을 따르는 것의 중요성을 이해하며, 이 요청에 대한 귀하의 고려에 대단히 감사하겠습니다.' },
@@ -508,7 +508,89 @@ var DATA = {
     { s: 5, c: ['I am actively working on', 'obtaining the certification,', 'and I am sure', 'I will be able', 'to submit it by then.'] },
     { s: 6, c: ['I understand', 'the importance of', 'following the application process,', 'and would greatly appreciate', 'your consideration', 'of this request.'] },
     { s: 7, c: ['I look', 'forward to', 'your response.'] }
-  ]
+  ],
+  challenge: [
+  { type: '태도 · 고난도', p: '윗글에 드러난 글쓴이의 태도로 가장 적절한 것은?', en: true,
+    o: ['apologetic and remorseful',
+        'anxious and resigned',
+        'formal but indifferent',
+        'courteous yet confident',
+        'grateful and relieved'],
+    a: 3,
+    e: '글쓴이는 <i>if possible, I kindly request</i>, <i>would greatly appreciate your consideration of this request</i>처럼 결정을 상대에게 맡기며 정중하게(courteous) 부탁하면서도, <i>I am sure I will be able to submit it by then</i>이라며 그때까지 낼 수 있다고 자신(confident)해요. ② anxious는 <i>I do not think I could possibly complete the required counseling experience by the current deadline</i>에서 걱정이 보여 그럴듯하지만, resigned(체념한)는 <i>I am actively working on obtaining the certification</i>과 맞지 않아요. ① 잘못을 저질러 뉘우치는(remorseful) 것이 아니라 앞으로의 기한을 미리 부탁하는 것이에요. ③ <i>would greatly appreciate</i>로 보아 무관심(indifferent)하지 않아요. ⑤ 아직 회신을 기다리는 중(<i>I look forward to your response.</i>)이라 안도할(relieved) 일이 없어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university provides. I found that ______________ is required for the application. However, I do not think I could possibly complete the required counseling experience by the current deadline. So, if possible, I kindly request an extension of the deadline until the end of this summer vacation. I am actively working on obtaining the certification, and I am sure I will be able to submit it by then.',
+    o: ['the completion of 100 hours of counseling training at the university',
+        'a certification issued by the Advanced Licensed Counselor Program',
+        'a recommendation letter written by a licensed counselor',
+        '100 hours of counseling experience before the end of this summer vacation',
+        'official proof that I have done 100 hours of counseling work'],
+    a: 4,
+    h: '뒤 문장들에서 글쓴이가 기한까지 ‘채우기 어렵다’고 한 것과 ‘얻으려고’ 노력하는 것을 함께 보세요.',
+    e: '원문은 <i>the certification for 100 hours of counseling experience</i>(100시간의 상담 경력 증명서)예요. ⑤는 이것을 ‘100시간 상담을 했다는 공식 증명’으로 바꿔 쓴 표현이고, 뒤의 <i>complete the required counseling experience</i>와 <i>obtaining the certification</i>이 모두 이 요건을 가리켜요. ② certification이라는 원문 낱말을 썼지만, 아직 지원도 하지 않은 프로그램이 발급하는 증명서가 아니라 상담 ‘경력’을 증명하는 서류예요. ① 대학에서 받는 상담 ‘교육’이 아니라 상담 ‘경력’이고, 증명서 이야기도 빠졌어요. ④ 요건이 여름 방학 말까지라면 그때까지 연장해 달라는 요청이 필요 없어요. ③ 추천서는 글에 나오지 않아요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Writing to ask for a later deadline, the applicant explains that a required <u>  (A)  </u> is not yet in his hands, while expressing <u>  (B)  </u> that he will be able to provide it by the end of summer.',
+    o: ['extension — confidence',
+        'credential — confidence',
+        'credential — doubt',
+        'certification — appreciation',
+        'recommendation — confidence'],
+    a: 1,
+    e: '(A) <i>the certification for 100 hours of counseling experience is required</i>인데 아직 얻는 중(<i>I am actively working on obtaining the certification</i>)이므로 아직 손에 없는 것은 ‘자격 증명서’ <b>credential</b>, (B) <i>I am sure I will be able to submit it by then</i>이므로 ‘자신감, 확신’ <b>confidence</b>가 알맞아요. 둘 다 원문에 없는 낱말이에요. ④ certification은 원문 낱말이라 (A)에는 맞지만, (B) appreciation(감사)은 ‘그때까지 낼 수 있다’는 말과 이어지지 않아요. ① extension은 글쓴이가 요청하는 것이지 갖춰야 할 서류가 아니에요. ③ doubt(의심)는 <i>I am sure</i>와 반대예요. ⑤ 추천서는 글에 없어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university provides. I ①<u>learned</u> that the certification for 100 hours of counseling experience is required for the application. However, I do not think I could possibly complete the required counseling experience by the ②<u>present</u> deadline. ③<u>Nevertheless</u>, if possible, I kindly request an extension of the deadline until the end of this summer vacation. I am ④<u>diligently</u> working on obtaining the certification, and I am sure I will be able to ⑤<u>provide</u> it by then. I understand the importance of following the application process, and would greatly appreciate your consideration of this request. I look forward to your response.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ <b>Nevertheless</b>(그럼에도 불구하고)는 틀려요. 원문은 <i>So</i>예요. 앞 문장 <i>I do not think I could possibly complete the required counseling experience by the current deadline</i>(현재 마감까지 채울 수 없을 것 같다)는 연장을 요청하는 ‘이유’이므로 결과를 잇는 연결어가 와야 해요. 양보의 연결어를 쓰면 ‘못 맞출 것 같은데도 연장을 요청한다’는 어색한 흐름이 돼요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① learned = <i>found</i>, ② present = <i>current</i>, ④ diligently = <i>actively</i>, ⑤ provide = <i>submit</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university ⓐ<u>provides</u>. I found that the certification for 100 hours of counseling experience is required for the application. However, I do not think I could possibly complete the ⓑ<u>required</u> counseling experience by the current deadline. So, if ⓒ<u>possible</u>, I kindly request an extension of the deadline until the end of this summer vacation. I am actively working on obtaining the certification, and I am sure I will be able to submit it ⓓ<u>until</u> then. I understand the importance of following the application process, and would ⓔ<u>greatly</u> appreciate your consideration of this request.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    h: '밑줄마다 문장 안에서 맡은 역할(동사, 명사를 꾸미는 말, 생략 구문, 전치사, 부사)과 함께 쓰인 말을 따져 보세요.',
+    e: '틀린 것은 ⓓ 1개예요. submit(제출하다)은 한 번에 끝나는 동작이라 ‘그때까지(완료 시점)’는 <b>by</b>로 나타내야 해요(원문 <i>I am sure I will be able to submit it by then</i>). until은 그때까지 상태·동작이 ‘계속될’ 때 써요. 그래서 같은 글의 <i>an extension of the deadline until the end of this summer vacation</i>(연장이 방학 말까지 이어짐)에서는 until이 맞아요. 맞는 것: ⓐ 관계절의 주어 the university가 단수라 provides가 맞아요. ⓑ 상담 경력이 ‘요구되는’ 것이므로 과거분사 required가 명사를 꾸며요. ⓒ if possible은 if (it is) possible이 줄어든 꼴이라 형용사가 맞아요. ⓔ 동사 appreciate를 꾸미므로 부사 greatly가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university provides. ① I found that the certification for 100 hours of counseling experience is required for the application. ② However, I do not think I could possibly complete the required counseling experience by the current deadline. ③ So, if possible, I kindly request an extension of the deadline until the end of this summer vacation. ④ I have always dreamed of becoming a counselor who can truly help people in need. ⑤ I am actively working on obtaining the certification, and I am sure I will be able to submit it by then. I understand the importance of following the application process, and would greatly appreciate your consideration of this request.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④는 글에 없는 문장이에요. 상담사(counselor)라는 같은 소재를 쓰지만 ‘상담사가 되는 것이 꿈이었다’는 지원 동기 이야기라, ‘요건 → 기한 안에 채우기 어려움 → 연장 요청 → 그때까지 제출하겠다는 약속’으로 이어지는 연장 요청 편지의 흐름에서 벗어나요. 또 ④가 끼면 ⑤의 <i>by then</i>이 가리키는 <i>until the end of this summer vacation</i>(③)과 떨어져 흐름이 끊겨요. ② <i>However</i>는 지원 요건(①)과 그것을 기한 안에 채우기 어렵다는 사정을 잇는 문장이라 꼭 필요해요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Unfortunately, I doubt that I can finish the necessary hours of counseling before the present cutoff date.</span>My name is Peter Jackson and I am thinking of applying for the Advanced Licensed Counselor Program that the university provides. ( ① ) I found that the certification for 100 hours of counseling experience is required for the application. ( ② ) So, if possible, I kindly request an extension of the deadline until the end of this summer vacation. ( ③ ) I am actively working on obtaining the certification, and I am sure I will be able to submit it by then. ( ④ ) I understand the importance of following the application process, and would greatly appreciate your consideration of this request. ( ⑤ ) I look forward to your response.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    h: '주어진 문장의 the necessary hours가 무엇을 가리키는지, 그리고 글 속 연결어들이 앞 문장과 어떤 관계로 이어지는지 확인해 보세요.',
+    e: '주어진 문장은 원문 <i>However, I do not think I could possibly complete the required counseling experience by the current deadline.</i>을 바꿔 쓴 것이에요. 주어진 문장의 the necessary hours of counseling은 ①과 ② 사이 문장의 <i>100 hours of counseling experience</i>를 가리키므로 그 뒤에 와야 하고, 주어진 문장이 빠지면 ② 뒤 <i>So, if possible, I kindly request an extension</i>의 So가 이어 받을 이유(기한 안에 채우기 어렵다)가 없어져요. 그래서 ②에 들어가야 ‘요건 → 기한 안에 채우기 어려움 → 그래서 연장 요청’이 돼요. ① 아직 몇 시간이 필요한지 나오기 전이라 the necessary hours가 가리킬 말이 없어요. ③ 연장을 요청한 뒤에 그 이유를 늦게 말하게 되고, So 앞의 이유가 빠진 채로 남아요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'So, if possible, I kindly request an extension of the deadline until the end of this summer vacation. I am actively working on obtaining the certification, and I am sure I will be able to submit it by then. I understand that <u>the application process is not a road with shortcuts</u>, and would greatly appreciate your consideration of this request. I look forward to your response.',
+    o: ['the university is located far from where he lives and is hard to reach',
+        'he plans to skip a few steps of the application in order to save time',
+        'the program is too demanding for most applicants to finish',
+        'the deadline will surely be extended for him if he asks politely',
+        'applicants are expected to go through each required step properly'],
+    a: 4,
+    e: '원문은 <i>I understand the importance of following the application process</i>(지원 과정을 따르는 것의 중요성을 이해한다)예요. ‘지원 과정은 지름길이 있는 길이 아니다’는 정해진 절차를 하나하나 제대로 밟아야 한다는 뜻이라 ⑤가 정답이에요. 글쓴이는 이 말로 기한 연장이 절차를 가볍게 여겨서 하는 부탁이 아님을 밝혀요. ① road를 글자 그대로 읽은 것이에요. ② 글쓴이의 태도와 반대예요. ③ 프로그램이 어렵다는 말은 없어요. ④ <i>if possible</i>, <i>would greatly appreciate your consideration</i>처럼 결정은 받는 쪽에 맡기고 있어, ‘반드시 연장된다’는 지나친 해석이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 글쓴이가 지원하려는 프로그램은 대학이 제공하는 것이다.<br>(b) 이 프로그램에 지원하려면 100시간의 상담 경력을 증명하는 서류가 있어야 한다.<br>(c) 글쓴이는 마감 기한을 이번 여름 방학이 시작되기 전까지 늦춰 달라고 한다.<br>(d) 글쓴이는 기한이 늘어나면 그 안에 증명서를 낼 수 있다고 자신한다.<br>(e) 글쓴이는 증명서를 얻기 위한 일을 아직 시작하지 않았다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '일치하는 것은 (a)(b)(d) 3개예요. (a) <i>the Advanced Licensed Counselor Program that the university provides</i>, (b) <i>the certification for 100 hours of counseling experience is required for the application</i>, (d) <i>I am sure I will be able to submit it by then</i>. (c) 원문은 <i>until the end of this summer vacation</i>(여름 방학이 ‘끝날 때’까지)예요. (e) <i>I am actively working on obtaining the certification</i>(증명서를 얻으려고 열심히 노력하고 있다)과 반대예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['하윤: 연장이 받아들여지지 않으면, Peter는 요건을 다 갖춘 지원서를 제때 내기 어려울 거야.',
+        '서준: Peter는 상담 경력 100시간을 이미 다 채웠고, 증명서 발급 절차만 늦어지고 있어.',
+        '지아: Peter는 현재 마감 기한이 지원자들에게 불공평하다고 생각해서 바꿔 달라고 하는 거야.',
+        '도윤: 대학은 Peter 같은 지원자를 위해 여름 방학 말까지 기한을 늘려 주는 제도를 이미 두고 있어.',
+        '시우: Peter는 증명서를 끝내 내지 못하더라도 일단 지원부터 받아 달라고 부탁하고 있어.'],
+    a: 0,
+    e: '지원에는 <i>the certification for 100 hours of counseling experience is required</i>인데, Peter는 <i>I do not think I could possibly complete the required counseling experience by the current deadline</i>이라고 해요. 따라서 기한이 그대로라면 요건을 갖춘 지원서를 제때 낼 수 없다는 것을 추론할 수 있어 하윤이 맞아요. 서준: 경력 자체를 아직 채우지 못한 것이지 발급만 늦는 것이 아니에요. 지아: 불공평하다는 말은 없고, 오히려 <i>I understand the importance of following the application process</i>라고 해요. 도윤: <i>if possible</i>로 부탁하는 것을 보면 그런 제도가 있다는 근거가 없어요. 시우: <i>I am sure I will be able to submit it by then</i>이라며 증명서를 내겠다고 약속해요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
