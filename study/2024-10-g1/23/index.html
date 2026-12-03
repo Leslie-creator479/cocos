@@ -511,7 +511,89 @@ var DATA = {
     { s: 5, c: ['But asking', '“How many times', 'in the past year', 'were you sad enough', 'to call in sick to work?”', 'prompts a concrete answer.'] },
     { s: 6, c: ['Similarly,', 'instead of asking people', 'to rate how bad', 'a procrastinator they are,', 'ask, “How many of your utility bills', 'are you currently late in paying,', 'even though you can afford', 'to pay them?”'] },
     { s: 7, c: ['Questions that seek', 'concrete responses', 'help make abstract concepts clearer', 'and ensure consistency', 'from one study to the next.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: [
+      'Counting Smiles: The Best Way to Measure Happiness',
+      'Vague Questions, Shaky Numbers: Why Research Needs Concrete Questions',
+      'Why Survey Data Can Never Be Trusted',
+      'How Abstract Concepts Make Survey Questions Clearer',
+      'Concrete Answers: Too Narrow a Tool for Studying Emotions'
+    ], a: 1,
+    e: '글은 막연한 질문으로 얻은 숫자는 <i>might not be reliable</i>(신뢰할 만하지 않을 수도 있다)하고, <i>Questions that seek concrete responses help make abstract concepts clearer and ensure consistency from one study to the next.</i>라고 결론지어요. ‘막연한 질문, 흔들리는 숫자’로 바꿔 쓴 ②가 정답이에요. ① 미소 횟수는 도입부의 예시일 뿐이에요. ③ 글은 질문을 구체적으로 바꾸면 믿을 만한 자료를 얻을 수 있다고 하므로 ‘결코 믿을 수 없다’는 지나친 일반화예요. ④ 원문은 구체적인 질문이 추상적인 개념을 명확하게 만든다는 것인데, 원인과 결과를 뒤집었어요. ⑤ concrete라는 원문 핵심어를 썼지만, 글은 감정(슬픔)도 구체적인 질문으로 잴 수 있다고 하므로 논지가 반대예요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Asking people how many times in a year they are sad will also yield quantitative data, but it might not be reliable. Respondents’ recollections may be inaccurate, and ______________. But asking “How many times in the past year were you sad enough to call in sick to work?” prompts a concrete answer.',
+    o: [
+      'their definitions of ‘sad’ could hardly differ from one another',
+      'they may describe their sad moments in great detail',
+      'a question about sadness cannot produce any numbers at all',
+      'they may not have enough time to count their sad days',
+      'people may not mean the same thing when they call themselves ‘sad’'
+    ], a: 4,
+    e: '원문은 <i>their definitions of ‘sad’ could vary widely</i>(‘슬픈’에 대한 그들의 정의는 크게 다를 수 있다)예요. ⑤는 이것을 ‘스스로를 슬프다고 할 때 사람마다 같은 뜻으로 말하지 않을 수 있다’로 바꿔 쓴 표현이에요. 빈칸은 막연한 질문이 <i>might not be reliable</i>한 이유이고, 뒤에서 ‘병가를 낼 만큼 슬펐던’처럼 슬픔의 기준을 정해 주는 질문이 해결책으로 나오는 것과도 맞아요. ① definitions of ‘sad’라는 원문 낱말을 그대로 썼지만 ‘거의 다르지 않다’는 뜻이라 반대예요. ③ 원문은 이 질문도 <i>will also yield quantitative data</i>라고 했어요. ②④는 신뢰성이 떨어지는 이유가 되지 않고 글에 근거도 없어요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Rather than asking people to <u>  (A)  </u> their own feelings or habits, researchers can obtain more dependable data by asking about specific, <u>  (B)  </u> behaviors.',
+    o: [
+      'evaluate — countable',
+      'recall — abstract',
+      'evaluate — emotional',
+      'hide — countable',
+      'define — abstract'
+    ], a: 0,
+    h: '(A)는 글이 ‘이렇게 묻지 말라’고 한 질문 방식, (B)는 글이 ‘대신 이렇게 물으라’고 한 질문이 다루는 행동의 성질이에요.',
+    e: '(A) 글이 피하라고 한 질문은 일 년에 몇 번 슬픈지, <i>how bad a procrastinator they are</i>를 스스로 매기게(<i>rate</i>) 하는 것이므로 ‘평가하다’ <b>evaluate</b>, (B) 대신 병가를 낸 횟수, 늦게 낸 공과금 수처럼 ‘셀 수 있는’ <b>countable</b> 행동을 물으라는 것이에요. 둘 다 원문에 없는 낱말이에요. ② recall(원문 <i>recall</i>)과 abstract(원문 <i>abstract concepts</i>)는 원문 낱말이지만, 구체적인 행동을 ‘추상적인’ 행동이라고 할 수는 없어요. ⑤ define(원문 <i>definitions</i>) — abstract도 같은 함정이에요. ③ (B) emotional은 구체적인 행동의 성질이 아니에요. ④ (A) hide(숨기다)는 글에 근거가 없어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Many forms of research naturally ①<u>result</u> in quantitative data. A study of happiness might measure the number of times someone smiles during a ②<u>conversation</u>, and a study of memory might measure the number of items an individual can recall after one, five, and ten minutes. Asking people how many times in a year they are sad will also yield quantitative data, but it might not be reliable. Respondents’ recollections may be ③<u>faulty</u>, and their definitions of ‘sad’ could vary widely. But asking “How many times in the past year were you sad enough to call in sick to work?” prompts a concrete answer. ④<u>Conversely</u>, instead of asking people to ⑤<u>judge</u> how bad a procrastinator they are, ask, “How many of your utility bills are you currently late in paying, even though you can afford to pay them?” Questions that seek concrete responses help make abstract concepts clearer and ensure consistency from one study to the next.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '④ <b>Conversely</b>(반대로)는 틀려요. 원문은 <i>Similarly</i>(마찬가지로)예요. 미루는 성향을 스스로 평가하게 하는 대신 늦게 낸 고지서 수를 물으라는 것은, 바로 앞의 ‘슬픈 횟수 대신 병가를 낸 횟수를 묻는다’와 같은 방법을 다른 예에 적용한 것이므로 ‘반대로’가 아니라 ‘마찬가지로’로 이어져야 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① (naturally) result in = <i>lead naturally to</i>, ② conversation = <i>interaction</i>, ③ faulty = <i>inaccurate</i>, ⑤ judge = <i>rate</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Respondents’ recollections may be inaccurate, and their definitions of ‘sad’ could vary ⓐ<u>widely</u>. But asking “How many times in the past year were you ⓑ<u>sad enough</u> to call in sick to work?” ⓒ<u>prompt</u> a concrete answer. Similarly, instead of asking people to rate how bad a procrastinator they are, ⓓ<u>ask</u>, “How many of your utility bills are you currently late in paying, even though you can afford to pay them?” Questions that ⓔ<u>seek</u> concrete responses help make abstract concepts clearer and ensure consistency from one study to the next.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 0,
+    e: '틀린 것은 ⓒ 1개예요. ⓒ 주어는 동명사구 asking “…?”(~라고 묻는 것)로 단수이므로 <b>prompts</b>(원문 <i>prompts a concrete answer</i>). 맞는 것: ⓐ 동사 vary를 꾸미는 부사 widely. ⓑ enough가 형용사를 꾸밀 때는 ‘형용사 + enough + to V’ 어순이라 sad enough to call이 맞아요. ⓓ instead of ~ 부사구 뒤에 오는 명령문의 동사원형이라 맞아요(문장의 동사가 없는 것처럼 보여도 명령문이에요). ⓔ 선행사 Questions(복수)를 받는 관계절의 동사라 seek가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Many forms of research lead naturally to quantitative data. A study of happiness might measure the number of times someone smiles during an interaction, and a study of memory might measure the number of items an individual can recall after one, five, and ten minutes. ① Asking people how many times in a year they are sad will also yield quantitative data, but it might not be reliable. ② Respondents’ recollections may be inaccurate, and their definitions of ‘sad’ could vary widely. ③ Sadness that lasts a long time can also lower people’s performance at work. ④ But asking “How many times in the past year were you sad enough to call in sick to work?” prompts a concrete answer. ⑤ Similarly, instead of asking people to rate how bad a procrastinator they are, ask, “How many of your utility bills are you currently late in paying, even though you can afford to pay them?” Questions that seek concrete responses help make abstract concepts clearer and ensure consistency from one study to the next.',
+    o: ['①', '②', '③', '④', '⑤'], a: 2,
+    e: '③은 글에 없는 문장으로, 슬픔·일(work)이라는 같은 낱말을 쓰지만 ‘오래가는 슬픔이 업무 성과를 떨어뜨린다’는 슬픔의 영향 이야기라서, ‘연구 질문을 구체적으로 해야 믿을 만한 자료를 얻는다’는 글의 논지에서 벗어나요. ③이 빠지면 ② 막연한 질문의 문제점(<i>their definitions of ‘sad’ could vary widely</i>) 뒤에 ④ <i>But asking</i> …으로 해결책이 바로 이어져요.' },
+
+  { type: '순서 · 변형', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+    q: '<span class="box">Many forms of research lead naturally to quantitative data. A study of happiness might measure the number of times someone smiles during an interaction, and a study of memory might measure the number of items an individual can recall after one, five, and ten minutes. Asking people how many times in a year they are sad will also yield quantitative data, but it might not be reliable.</span>(A) Questions that seek concrete responses help make abstract concepts clearer and ensure consistency from one study to the next.<br><br>(B) However, asking “How many times in the past year were you sad enough to call in sick to work?” prompts a concrete answer. In the same way, instead of asking people to rate how bad a procrastinator they are, ask, “How many of your utility bills are you currently late in paying, even though you can afford to pay them?”<br><br>(C) Their recollections may be inaccurate, and their definitions of ‘sad’ could vary widely.',
+    o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 4,
+    h: 'However가 무엇에 맞서는 말인지, In the same way가 무엇과 같은 방법이라는 뜻인지 따져 보세요.',
+    e: '주어진 글은 슬픈 횟수를 묻는 질문도 숫자는 주지만 <i>it might not be reliable</i>이라는 문제 제기로 끝나요. → (C) Their(원문 <i>Respondents’</i>)는 질문을 받은 people이고, 믿을 수 없는 이유(회상이 부정확, ‘슬픈’의 정의가 제각각)를 밝혀요. → (B) However(원문 <i>But</i>)로 해결책인 병가 질문을 내놓고, In the same way(원문 <i>Similarly</i>)로 같은 방법을 미루는 성향 질문에 적용해요. → (A) 구체적인 응답을 요구하는 질문의 효과로 결론. ③ (B)가 먼저 오면 해결책 뒤에 문제의 이유가 다시 나오고, Their와 ‘sad’가 공과금 질문 뒤에 놓여 가리킬 대상이 어긋나요. ④ (A)가 (B)보다 앞서면 구체적인 질문의 장점을 말한 뒤 However로 다시 맞서는 꼴이 되어 흐름이 끊겨요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'But asking “How many times in the past year were you sad enough to call in sick to work?” prompts a concrete answer. Similarly, instead of asking people to rate how bad a procrastinator they are, ask, “How many of your utility bills are you currently late in paying, even though you can afford to pay them?” Questions that seek concrete responses help <u>pin down slippery ideas</u> and ensure consistency from one study to the next.',
+    o: [
+      'keep researchers from changing their research topics too often',
+      'make vague concepts precise enough to be measured',
+      'catch respondents who try to give dishonest answers',
+      'remove feelings completely from psychological research',
+      'make survey questions as short and simple as possible'
+    ], a: 1,
+    e: '원문은 <i>help make abstract concepts clearer</i>(추상적인 개념을 더 명확하게 만드는 것을 돕는다)예요. ‘잡히지 않고 미끄러지는 생각을 꽉 붙잡아 고정한다’는 비유는 ‘슬픔’, ‘미루는 성향’처럼 막연한 개념을 잴 수 있을 만큼 분명하게 만든다는 뜻이라 ②가 정답이에요. ① pin down을 ‘주제를 고정한다’로 글자 그대로 읽은 것이에요. ③ slippery를 ‘교활한(거짓말하는) 응답자’로 읽은 것으로 글에 근거가 없어요. ④ 글은 감정을 연구에서 빼라는 것이 아니라 구체적으로 물으라는 것이라 지나친 확대 해석이에요. ⑤ 질문의 길이는 글과 관계없어요. 오히려 예로 든 질문들은 더 길어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 기억에 관한 연구는 시간 간격을 달리해 가며 떠올릴 수 있는 항목의 수를 잴 수 있다.<br>(b) 일 년에 몇 번 슬픈지 묻는 질문으로도 숫자로 된 자료는 얻을 수 있다.<br>(c) 병가를 낼 만큼 슬펐던 횟수를 묻는 질문은 응답자의 기억에 전혀 기대지 않으므로 완벽하게 정확한 답을 준다.<br>(d) 미루는 성향을 알아보는 질문의 예에서는, 낼 형편이 되는데도 지금 늦게 내고 있는 공과금이 몇 건인지 묻는다.<br>(e) 필자는 구체적인 응답을 요구하는 질문이 연구와 연구 사이의 일관성을 지키는 데 도움이 된다고 본다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 3,
+    h: '숫자를 얻는 것과 그 숫자를 믿을 수 있는 것은 다른 이야기예요. 그리고 ‘전혀’, ‘완벽하게’ 같은 말이 원문에 근거가 있는지 보세요.',
+    e: '일치하는 것은 (a)(b)(d)(e) 4개예요. (a) <i>a study of memory might measure the number of items an individual can recall after one, five, and ten minutes</i>, (b) <i>will also yield quantitative data</i>(믿을 만하지 않을 수는 있지만 숫자는 나와요), (d) <i>How many of your utility bills are you currently late in paying, even though you can afford to pay them?</i>, (e) <i>ensure consistency from one study to the next</i>. (c) 원문은 이 질문이 <i>prompts a concrete answer</i>(구체적인 답변을 유발한다)라고만 했어요. ‘기억에 전혀 기대지 않는다’, ‘완벽하게 정확하다’는 글에 없는 지나친 주장이에요(지난 1년을 떠올려야 하는 질문이기도 해요).' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: [
+      '주원: 슬픔 같은 감정은 숫자로 나타낼 수 없으니, 감정 연구에서는 양적 데이터를 포기해야 해.',
+      '수아: 자기가 얼마나 심하게 미루는 사람인지 1점에서 10점 사이로 매기게 하는 질문이 가장 구체적인 질문이야.',
+      '지호: ‘스트레스를 얼마나 받나요?’라고 묻기보다 ‘지난달 스트레스 때문에 잠을 이루지 못한 밤이 며칠인가요?’라고 묻는 편이 이 글의 조언에 더 가깝겠네.',
+      '하은: 병가를 자주 내는 사람일수록 일을 미루는 성향도 강하다는 것이 이 글의 결론이야.',
+      '서연: 같은 질문을 여러 연구에서 되풀이해 쓰면 응답자의 기억이 점점 더 정확해진다는 말이구나.'
+    ], a: 2,
+    e: '글은 ‘슬픈가?’ 대신 <i>sad enough to call in sick to work</i>처럼 감정을 구체적인 행동과 횟수로 바꿔 물으라고 해요. 지호는 같은 원리를 ‘스트레스’라는 다른 추상 개념에 적용했으므로 바르게 이해했어요. 주원은 반대예요(병가 질문처럼 슬픔도 구체적인 숫자로 물을 수 있어요). 수아의 점수 매기기는 글이 피하라고 한 <i>asking people to rate how bad a procrastinator they are</i>와 같은 방식이에요. 하은은 서로 다른 두 예(슬픔·미루기)를 억지로 이은 것으로 글에 근거가 없어요. 서연은 <i>ensure consistency from one study to the next</i>를 잘못 읽었어요. 일관성은 연구 결과를 서로 비교할 수 있다는 뜻이지 응답자의 기억이 좋아진다는 뜻이 아니에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
