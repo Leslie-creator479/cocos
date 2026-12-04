@@ -35,3 +35,8 @@
 - 문제로 바뀐 곳은 PDF 분석 쪽의 정답 문장으로 되돌렸다(어법·낱말 정답 반영, 빈칸 채움). 7장 Make it Yours 3은 무관한 문장(②)을 뺐다. 해석은 PDF의 완역, enTitle은 Topic, 요지는 주제 문장. 큰 제목은 새로 씀. 칩의 원래 유형은 PDF 문제 유형.
 - 성남고 2 수특 Light와 같은 방식: 목차 `school/2026-2-final/seongil-gualdok-g2/`(잠그지 않음), 동의어 `syn/2026-2-final-seongil-gualdok-g2`(잠김), 지문 `study/gualdok/<장>-u<번호>b/`·`<장>-m<번호>/`. 라벨 `Ch.7 Unit 2 B`·`Ch.7 Make it Yours 3`, 동의어 바로가기 `#l7-u2b`·`#l7-m3`(finish_page.py 사본에 라벨 규칙을 더해 만듦).
 - build_saudio.py PRON에 Joshua를 더했다(dʒˈɑːʃjuːə로 읽힘). 단어 발음 failure·turn A against B는 발음 기호로 다시 녹음했다.
+
+## 2026-12-04 숭신고 1학년 기말(원장님이 범위 확인해 주심)
+- 범위: 교과서 공통영어2 YBM(김은형) 3·4과, 올림포스 독해의 기본2 11·12·14·15·16강(Practice 지문만), 2026년 10월 고1 22·24·29·30·33·34·39·40번.
+- 모의고사 8지문: 목차 `school/2026-2-final/sungsin-g1/`, 동의어 `syn/2026-2-final-sungsin-g1`(10월 고1 동의어 세트 재사용, 공개). 1단계 오답에서 막은 것: shape ↔ change, fundamental ↔ standard, routine ↔ basic, relevant ↔ akin, increase(30번) ↔ aggravate·deepen·intensify(반대 mitigate), ordinary(반대) ↔ particular, worsen(반대) ↔ limit·reduce, little ↔ minutest·smallest(반대 broadest), fine(반대) ↔ extensive, constant ↔ calm·tranquil, necessary(반대) ↔ useless·worthless·trivial, maintain(반대) ↔ destabilize·disturb, equal(반대) ↔ partial, confirm(반대) ↔ deny. 인쇄 DOCX·PDF는 원장님께 보냄.
+- 교과서 범위 목차 `school/2026-2-final/sungsin-textbook-g1/`(ce2kim 3과 6·4과 8지문). 올림포스 독해의 기본2는 홈페이지 학습지가 없어 범위만 적음. naesin/sungsin 03 기말 칸에 1·2학년 범위를 채움.
