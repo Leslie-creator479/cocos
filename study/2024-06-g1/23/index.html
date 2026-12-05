@@ -392,7 +392,7 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'We often try to make cuts in our challenges and take the easy route.', ko: '우리는 종종 우리의 도전을 멈추고, 쉬운 길을 택하려고 한다.' },
+    { en: 'We often try to make cuts in our challenges and take the easy route.', ko: '우리는 종종 우리의 도전을 줄이고, 쉬운 길을 택하려고 한다.' },
     { en: 'When taking the quick exit, we fail to acquire the strength to compete.', ko: '쉬운 길을 택하면 경쟁할 수 있는 힘을 얻지 못한다.' },
     { en: 'We often take the easy route to improve our skills.', ko: '우리는 종종 실력을 향상하기 위해 쉬운 길을 택한다.' },
     { en: 'Many of us never really work to achieve mastery in the key areas of life.', ko: '우리 중 다수가 인생의 핵심이 되는 영역에서 숙달을 위한 노력을 하지 않는다.' },
@@ -515,7 +515,85 @@ var DATA = {
     { s: 9, c: ['Strength comes', 'from struggle,', 'not from taking', 'the path', 'of least resistance.'] },
     { s: 10, c: ['Hardship is not', 'just a lesson', 'for the next time', 'in front of us.'] },
     { s: 11, c: ['Hardship will be', 'the greatest teacher', 'we will ever have', 'in life.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['What Separates Champions: Better Gear or Better Genes?',
+        'Mental Preparation: The Only Secret Behind Every Win',
+        'Why Strong People Find Life’s Challenges Easy',
+        'Why Smooth Seas Never Make Skilled Sailors',
+        'Hardship: A Useful Lesson for the Next Time'],
+    a: 3,
+    e: '글은 쉬운 길을 택하면 <i>we fail to acquire the strength to compete</i>라고 하고, <i>Strength comes from struggle, not from taking the path of least resistance.</i>라고 결론지어요. ‘잔잔한 바다는 결코 노련한 선원을 만들지 못한다’는 속담으로 ‘어려움을 겪어야 실력이 자란다’를 바꿔 쓴 ④가 정답이에요. ① 장비는 글이 부정한 소재이고, 타고난 유전자 이야기는 없어요. ② 정신적 준비는 운동선수를 돋보이게 하는 여러 요소 중 하나일 뿐인데 ‘유일한 비결’이라고 범위를 좁혔어요. ③ 글은 ‘고난 → 강해짐’인데 ‘강한 사람 → 도전이 쉬움’으로 원인과 결과를 뒤집었어요. ⑤ Hardship, lesson, the next time을 그대로 썼지만 원문은 <i>Hardship is not just a lesson for the next time in front of us.</i>로, 고난이 ‘다음을 위한 교훈에 그치지 않는다’고 했어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'We often try to make cuts in our challenges and take the easy route. When taking the quick exit, we ______________. We often take the easy route to improve our skills. Many of us never really work to achieve mastery in the key areas of life. These skills are key tools that can be useful to our career, health, and prosperity.',
+    o: ['never build up the toughness needed to stand up to rivals',
+        'acquire the strength to compete without any struggle',
+        'save energy that we can later use to compete',
+        'become more skilled at choosing the best route',
+        'lose interest in competing with others altogether'],
+    a: 0,
+    e: '원문은 <i>we fail to acquire the strength to compete</i>(경쟁할 수 있는 힘을 얻지 못한다)예요. ①은 이것을 ‘경쟁자에 맞설 만큼의 강인함을 결코 기르지 못한다’로 바꿔 쓴 표현이에요. 뒤에 이어지는 <i>Many of us never really work to achieve mastery</i>와도 같은 방향이에요. ② acquire the strength to compete라는 원문 낱말을 그대로 썼지만 ‘애쓰지 않고도 힘을 얻는다’는 뜻이라 반대예요. ③ 쉬운 길을 아낀 힘으로 보는 그럴듯한 오답이지만, 글은 쉬운 길에서는 힘이 생기지 않는다고 했어요. ④ 쉬운 길이 실력을 키운다는 말은 글과 반대예요. ⑤ 경쟁에 흥미를 잃는다는 내용은 글에 없어요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Taking shortcuts may feel <u>  (A)  </u>, but real ability grows out of the <u>  (B)  </u> we choose to face.',
+    o: ['tempting — adversity', 'exhausting — adversity', 'tempting — equipment', 'exhausting — comfort', 'rewarding — comfort'],
+    a: 0,
+    h: '(A)는 but 앞뒤가 서로 대조된다는 점을 생각하고, 보기의 낱말을 하나씩 문장에 넣어 읽어 보세요.',
+    e: '(A) 우리는 <i>We often try to make cuts in our challenges and take the easy route.</i>처럼 쉬운 길에 끌리므로, 지름길은 ‘솔깃하게’ 느껴질 수 있어요: <b>tempting</b>. (B) 운동선수들은 <i>by facing hardship to gain strength and skill</i> 이기고 <i>Strength comes from struggle</i>이므로, 진짜 실력은 우리가 맞서는 ‘역경’에서 자라요: <b>adversity</b>. 둘 다 원문에 없는 낱말이에요. ③ equipment는 원문 낱말이지만 글은 <i>don’t win because of better equipment</i>라고 했어요. ②④ exhausting(진이 빠지는)은 쉬운 지름길과 맞지 않고, ④⑤ comfort(편안함)는 맞서서 실력을 얻는 대상이 아니에요. 요약문: 지름길을 택하는 것이 (A)솔깃하게 느껴질 수 있지만, 진짜 실력은 우리가 맞서기로 한 (B)역경에서 자라난다.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'We often try to ①<u>reduce</u> our challenges and take the easy route. When taking the ②<u>fast way out</u>, we fail to acquire the strength to compete. We often take the easy route to improve our skills. Many of us never really work to achieve mastery in the ③<u>minor</u> areas of life. These skills are key tools that can be useful to our career, health, and prosperity. Highly successful athletes don’t win because of ④<u>superior</u> equipment; they win by facing hardship to gain strength and skill. They win through preparation. It’s the mental preparation, winning mindset, strategy, and skill that set them apart. Strength ⑤<u>arises</u> from struggle, not from taking the path of least resistance.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ <b>minor</b>(사소한)는 틀려요. 원문은 <i>mastery in the key areas of life</i>(인생의 핵심이 되는 영역에서의 숙달)이고, 바로 뒤에서 그 기술을 <i>key tools that can be useful to our career, health, and prosperity</i>라고 하므로 ‘사소한 영역’이 아니라 ‘핵심 영역’이어야 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① reduce = <i>make cuts in</i>, ② fast way out = <i>quick exit</i>, ④ superior = <i>better</i>, ⑤ arises = <i>comes</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Many of us never really work to achieve mastery in the key areas of life. These skills are key tools that can be ⓐ<u>of useful</u> to our career, health, and prosperity. ⓑ<u>Highly</u> successful athletes don’t win because of better equipment; they win by facing hardship ⓒ<u>to gain</u> strength and skill. They win through preparation. It’s the mental preparation, winning mindset, strategy, and skill that ⓓ<u>set apart them</u>. Strength comes from struggle, not from taking the path of least resistance. Hardship is not just a lesson for the next time in front of us. Hardship will be the greatest teacher ⓔ<u>we will ever have</u> in life.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓐ, ⓓ 두 개예요. ⓐ ‘of + 추상명사’가 형용사처럼 쓰이는 것이므로 of 뒤에는 명사 use가 와야 해요. 전치사 of 뒤에 형용사 useful을 둘 수 없어요(<b>of use</b> 또는 원문처럼 <i>useful</i>). ⓓ set apart(돋보이게 하다)처럼 ‘동사 + 부사’로 된 이어동사는 목적어가 대명사이면 반드시 동사와 부사 사이에 넣어야 하므로 <b>set them apart</b>여야 해요(원문 <i>that set them apart</i>). 맞는 것: ⓑ 형용사 successful을 꾸미는 부사 Highly(매우)라 맞아요. ⓒ ‘힘과 실력을 얻기 위해’라는 목적을 나타내는 to부정사라 맞아요. ⓔ the greatest teacher 뒤에 목적격 관계대명사 that이 생략된 관계절이라 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'We often take the easy route to improve our skills. Many of us never really work to achieve mastery in the key areas of life. These skills are key tools that can be useful to our career, health, and prosperity. ① Highly successful athletes don’t win because of better equipment; they win by facing hardship to gain strength and skill. ② Today, top athletes can easily get the latest equipment, which keeps getting lighter and stronger. ③ They win through preparation. ④ It’s the mental preparation, winning mindset, strategy, and skill that set them apart. ⑤ Strength comes from struggle, not from taking the path of least resistance. Hardship is not just a lesson for the next time in front of us. Hardship will be the greatest teacher we will ever have in life.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '②는 글에 없는 문장이에요. athletes, equipment라는 같은 낱말을 쓰지만, ‘요즘 장비가 갈수록 가볍고 튼튼해진다’는 장비 이야기라 ‘장비가 아니라 고난에 맞서는 것이 힘을 준다’는 논지에서 벗어나요. 글은 <i>don’t win because of better equipment</i>라고 장비를 승리의 이유에서 지웠어요. ②를 빼면 ① 고난에 맞서 이긴다 → ③ <i>They win through preparation.</i> → ④ 준비·마음가짐·전략·기술 → ⑤ <i>Strength comes from struggle</i>로 자연스럽게 이어져요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">It is the mental side of this preparation, together with a winning mindset, strategy, and skill, that sets them apart.</span>Many of us never really work to achieve mastery in the key areas of life. ( ① ) These skills are key tools that can be useful to our career, health, and prosperity. ( ② ) Highly successful athletes don’t win because of better equipment; they win by facing hardship to gain strength and skill. ( ③ ) They win through preparation. ( ④ ) Strength comes from struggle, not from taking the path of least resistance. ( ⑤ ) Hardship is not just a lesson for the next time in front of us. Hardship will be the greatest teacher we will ever have in life.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '주어진 문장의 <b>this preparation</b>(이 준비)은 앞에 ‘준비’가 먼저 나와야 가리킬 수 있는데, 글에서 준비가 처음 나오는 곳은 <i>They win through preparation.</i>이에요. 또 them은 이기는 사람, 즉 운동선수들이에요. 그래서 ④에 넣어야 ‘준비를 통해 이긴다 → 그 준비의 정신적 측면과 마음가짐·전략·기술이 그들을 돋보이게 한다 → 힘은 맞서 싸우는 데서 나온다’로 이어져요. ③에 넣으면 아직 준비 이야기가 나오기 전이라 this preparation이 가리킬 말이 없어요. ⑤ 앞 문장은 struggle(맞서 싸움) 이야기라 this preparation과 이어지지 않아요. 주어진 문장은 원문 <i>It’s the mental preparation, winning mindset, strategy, and skill that set them apart.</i>를 바꿔 쓴 것이에요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Strength comes from struggle, not from taking the path of least resistance. <u>Hardship is not just a lesson for the next time in front of us.</u> Hardship will be the greatest teacher we will ever have in life.',
+    o: ['Hardship only teaches us how to avoid the same mistake next time.',
+        'We should face hardship only when we feel fully prepared for it.',
+        'Hardship matters less than having better equipment in the long run.',
+        'Each hardship we go through makes the next one easier to escape.',
+        'Hardship does more than prepare us for the very next challenge; it shapes us for life.'],
+    a: 4,
+    h: 'not just(~만이 아니다)가 무엇을 넘어선다는 말인지, 바로 다음 문장과 이어서 읽어 보세요.',
+    e: '<i>not just a lesson for the next time</i>는 고난이 ‘바로 다음번에 쓸 교훈’에 그치지 않는다는 뜻이고, 이어지는 <i>Hardship will be the greatest teacher we will ever have in life.</i>가 그 너머, 곧 평생에 걸쳐 우리를 키운다는 뜻을 밝혀요. 그래서 ⑤가 정답이에요. ① ‘다음번 실수를 피하는 법만’ 가르친다는 것은 not just를 빼고 읽은 반대 뜻이에요. ② 준비가 다 된 뒤에만 맞서라는 말은 글에 없어요. ③ 글은 <i>don’t win because of better equipment</i>라고 해 장비를 낮게 봤어요. ④ 고난을 ‘피하기 쉬워진다’는 것은 <i>Strength comes from struggle</i>과 어긋나요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 우리는 실력을 기르려 할 때도 쉬운 길을 고르는 경우가 많다.<br>(b) 글쓴이는 삶의 핵심 기술이 건강보다는 경력에만 도움이 된다고 본다.<br>(c) 크게 성공한 운동선수들은 더 좋은 장비 덕분이 아니라 고난에 맞서며 얻은 힘과 실력으로 이긴다.<br>(d) 글쓴이에 따르면 운동선수들을 남들과 다르게 만드는 것은 무엇보다 타고난 체격이다.<br>(e) 글쓴이에 따르면 힘은 저항이 가장 적은 길을 택하는 데서가 아니라 애써 맞서 싸우는 데서 생긴다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '진술마다 근거가 되는 원문 문장을 먼저 찾아 짝지은 뒤, 낱말 하나하나까지 비교하세요.',
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>We often take the easy route to improve our skills.</i> (c) <i>Highly successful athletes don’t win because of better equipment; they win by facing hardship to gain strength and skill.</i> (e) <i>Strength comes from struggle, not from taking the path of least resistance.</i> 틀린 것: (b) 원문은 <i>useful to our career, health, and prosperity</i>로 경력·건강·번영 모두에 도움이 된다고 했어요. (d) 원문은 <i>It’s the mental preparation, winning mindset, strategy, and skill that set them apart.</i>로, 타고난 체격은 나오지 않아요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['예준: 좋은 장비를 갖추는 것이 실력을 키우는 첫걸음이라는 글이야.',
+        '수아: 고난을 겪어 봐야 다음번에 같은 실수를 피할 수 있다는 것이 글의 핵심이지.',
+        '지호: 운동선수처럼 마음가짐만 단단히 하면 실제 연습은 줄여도 된다는 뜻이야.',
+        '은호: 경력이나 건강에 도움이 되지 않는 일이라면 쉬운 길을 택해도 괜찮다는 말이야.',
+        '채윤: 어려운 수학 문제를 해설부터 보고 넘기면 당장은 편해도, 스스로 씨름하며 길러지는 힘은 얻지 못하겠구나.'],
+    a: 4,
+    e: '채윤은 <i>When taking the quick exit, we fail to acquire the strength to compete.</i>와 <i>Strength comes from struggle</i>을 공부 상황에 알맞게 적용했어요. 해설부터 보는 것은 쉬운 길(quick exit)이고, 스스로 씨름하는 것(struggle)에서 힘이 생긴다는 한 단계 추론이에요. 예준: <i>don’t win because of better equipment</i>와 반대예요. 수아: <i>Hardship is not just a lesson for the next time</i>이라고 했으므로 ‘다음번 실수 피하기’를 핵심으로 본 것은 틀렸어요. 지호: 정신적 준비는 전략·기술과 함께 나온 요소일 뿐, 연습을 줄여도 된다는 근거는 없어요. 은호: 글은 핵심 기술의 쓸모를 말했을 뿐, 도움이 안 되는 일이면 쉬운 길도 괜찮다는 말은 하지 않았어요(근거 없는 비약).' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
