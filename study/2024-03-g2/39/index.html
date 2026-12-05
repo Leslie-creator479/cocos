@@ -392,7 +392,7 @@ var DATA = {
   },
   sentences: [
     { en: 'Intuition can be great, but it ought to be hard-earned.', ko: '직관은 탁월할 수 있지만, 힘들여 얻은 것이어야 한다.' },
-    { en: 'Experts, for example, are able to think on their feet because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven.', ko: '예를 들어, 전문가들은 수천 시간을 학습과 경험에 투자하여, 데이터로부터 직관이 얻어졌기 때문에 즉각적으로 생각할 수 있다.' },
+    { en: 'Experts, for example, are able to think on their feet because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven.', ko: '예를 들어, 전문가들은 수천 시간을 학습과 연습에 투자하여, 데이터로부터 직관이 얻어졌기 때문에 즉각적으로 생각할 수 있다.' },
     { en: 'Only then are they able to act quickly in accordance with their internalized expertise and evidence-based experience.', ko: '그래야만 그들이 내재화된 전문 지식과 증거에 기반한 경험에 따라 빠르게 행동할 수 있다.' },
     { en: 'Yet most people are not experts, though they often think they are.', ko: '그러나 대부분의 사람들은 종종 스스로를 전문가라고 생각하지만 실제로는 전문가가 아니다.' },
     { en: 'Most of us, especially when we interact with others on social media, act with expert-like speed and conviction, offering a wide range of opinions on global crises, without the substance of knowledge that supports it.', ko: '우리 중 대부분은, 특히 소셜 미디어에서 다른 사람들과 소통할 때, 전문가와 같은 속도와 확신을 가지고 행동하며, 이를 뒷받침하는 지식의 실체 없이 국제적 위기에 대한 다양한 의견을 제시한다.' },
@@ -513,7 +513,85 @@ var DATA = {
     { s: 5, c: ['Most of us,', 'especially when we interact', 'with others on social media,', 'act with expert-like speed', 'and conviction,', 'offering a wide range of opinions', 'on global crises,', 'without the substance of knowledge', 'that supports it.'] },
     { s: 6, c: ['And thanks to AI,', 'which ensures', 'that our messages are delivered', 'to an audience', 'more inclined to believing it,', 'our delusions of expertise', 'can be reinforced', 'by our personal filter bubble.'] },
     { s: 7, c: ['We have an interesting tendency', 'to find people', 'more open-minded, rational, and sensible', 'when they think', 'just like us.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['How Social Media Spreads News About Global Crises',
+        'The Expert’s Secret: Thousands of Hours of Practice',
+        'Confident but Unqualified: How Algorithms Feed Our Illusion of Knowing',
+        'How Overconfident Users Built the Filter Bubbles of AI',
+        'Trust Your Intuition: Expert-like Speed for Everyone'],
+    a: 2,
+    e: '직관은 <i>hard-earned</i>여야 하는데, 대부분의 사람은 <i>act with expert-like speed and conviction</i>하면서도 <i>without the substance of knowledge that supports it</i>이고, AI 덕분에 <i>our delusions of expertise can be reinforced by our personal filter bubble</i>이라는 글이에요. ‘자신만만하지만 자격은 없다: 알고리즘이 아는 척하는 착각을 키우는 방식’으로 바꿔 쓴 ③이 정답이에요. ① 소셜 미디어·국제적 위기는 글의 소재일 뿐이에요. ② 전문가의 수천 시간은 앞부분의 예시라 범위가 좁아요. ④ 글은 ‘AI의 필터 버블 → 착각 강화’인데, ‘과신하는 사용자 → 필터 버블을 만듦’으로 원인과 결과를 뒤집었어요. ⑤ intuition·expert-like speed는 원문 낱말이지만, 글은 힘들여 얻지 않은 직관을 믿으라는 말과 반대예요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Experts, for example, are able to think on their feet because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven. Only then are they able to act quickly ______________. Yet most people are not experts, though they often think they are.',
+    o: ['with expert-like speed and conviction but little real knowledge',
+        'in accordance with the opinions of an audience inclined to agree',
+        'by trusting first impressions rather than evidence',
+        'without needing any internalized expertise',
+        'guided by knowledge and experience they have absorbed and tested over time'],
+    a: 4,
+    e: '원문은 <i>in accordance with their internalized expertise and evidence-based experience</i>(내재화된 전문 지식과 증거에 기반한 경험에 따라)예요. ⑤는 이것을 ‘오랜 시간 몸에 익히고 검증해 온 지식과 경험에 이끌려’로 바꿔 쓴 표현이에요. Only then(수천 시간을 들여 직관이 데이터에 기반하게 된 뒤에야)과도 이어져요. ① expert-like speed and conviction은 원문 어구지만 전문가가 아닌 <i>Most of us</i>를 묘사한 말이에요. ② in accordance with·audience·inclined는 원문 낱말이지만, 듣는 사람의 의견에 맞추는 것은 글의 내용과 관계없어요. ③ <i>evidence-based</i>와 반대예요. ④ internalized expertise라는 원문 어구를 썼지만 ‘필요 없이’라 뜻이 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'What separates true experts from most of us is not how <u>  (A)  </u> we form opinions but whether those opinions rest on a solid <u>  (B)  </u>, a gap that our personal filter bubbles tend to hide from us.',
+    o: ['rapidly — foundation', 'carefully — following', 'rapidly — following', 'carefully — conviction', 'rarely — consensus'],
+    a: 0,
+    h: '전문가와 대부분의 사람이 ‘같은 점’과 ‘다른 점’을 하나씩 찾아 보세요.',
+    e: '(A) 전문가는 <i>act quickly</i>하고, 대부분의 사람도 <i>act with expert-like speed and conviction</i>하므로 ‘얼마나 빨리’ 의견을 내는지는 둘을 가르지 못해요 → <b>rapidly</b>. (B) 둘을 가르는 것은 전문가의 <i>internalized expertise and evidence-based experience</i>와, 우리에게 없는 <i>the substance of knowledge that supports it</i>, 곧 탄탄한 ‘토대’ <b>foundation</b>이에요. 둘 다 원문에 없는 낱말이에요. ②③ following(지지층)은 AI가 메시지를 전해 주는 <i>an audience more inclined to believing it</i>을 떠올리게 하는 함정으로, 그런 청중은 착각을 키울 뿐 전문성의 근거가 아니에요. ④ conviction은 원문 낱말이지만 전문가가 아닌 사람들에게도 있는 것이라 둘을 가르지 못해요. ⑤ rarely·consensus는 글과 관계없어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Intuition can be great, but it ought to be ①<u>hard-won</u>. Experts, for example, are able to ②<u>decide on the spot</u> because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven. Only then are they able to act quickly in accordance with their internalized expertise and evidence-based experience. Yet most people are not experts, though they often think they are. Most of us, especially when we interact with others on social media, act with expert-like speed and conviction, offering a wide ③<u>array</u> of opinions on global crises, without the substance of knowledge that supports it. And thanks to AI, which ensures that our messages are ④<u>hidden from</u> an audience more inclined to believing it, our delusions of expertise can be reinforced by our personal filter bubble. We have an interesting tendency to find people more open-minded, ⑤<u>reasonable</u>, and sensible when they think just like us.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>hidden from</b>(~에게서 감춰지는)은 틀려요. 원문은 <i>our messages are delivered to an audience more inclined to believing it</i>(우리 메시지가 그것을 더 믿으려는 청중에게 전달되는)예요. AI가 우리 말을 믿어 줄 사람들에게 ‘보내 주기’ 때문에 착각이 <i>reinforced</i>(강화)되는 것이지, 그런 사람들에게서 감춘다면 착각이 강해질 까닭이 없어요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① hard-won = <i>hard-earned</i>, ② decide on the spot = <i>think on their feet</i>, ③ array = <i>range</i>, ⑤ reasonable = <i>rational</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Experts, for example, are able to think on their feet because they’ve ⓐ<u>invested</u> thousands of hours in learning and practice: their intuition has become data-driven. Only then are they able to act quickly in accordance with their internalized expertise and evidence-based experience. Yet most people are not experts, though they often think they ⓑ<u>do</u>. Most of us, especially when we interact with others on social media, ⓒ<u>act</u> with expert-like speed and conviction, offering a wide range of opinions on global crises, without the substance of knowledge that supports it. And thanks to AI, which ensures that our messages are delivered to an audience more inclined to believing it, our delusions of expertise can be ⓓ<u>reinforced</u> by our personal filter bubble. We have an interesting tendency to find people more open-minded, rational, and sensible when they think just like ⓔ<u>us</u>.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    h: '주어와 동사의 수, 동사의 태, 대명사의 격을 밑줄마다 하나씩 확인하세요.',
+    e: '틀린 것은 ⓑ 1개예요. ⓑ 앞 절의 <i>are not experts</i>를 받아 ‘자신이 전문가라고’ 생각한다는 뜻이므로, be동사를 대신하는 <b>are</b>를 써야 해요(원문 <i>though they often think they are</i>). do는 일반동사를 대신할 때 써요. 맞는 것: ⓐ have(’ve) 뒤 과거분사로 현재완료 they’ve invested. ⓒ 주어 Most of us가 복수라 act(especially when … media는 끼어든 부사절). ⓓ 착각이 필터 버블에 의해 ‘강화되는’ 것이라 can be reinforced. ⓔ 전치사 like 뒤라 목적격 us예요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Intuition can be great, but it ought to be hard-earned. ① Experts, for example, are able to think on their feet because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven. ② Many professions now offer data-driven training programs that help beginners learn faster. ③ Only then are they able to act quickly in accordance with their internalized expertise and evidence-based experience. ④ Yet most people are not experts, though they often think they are. ⑤ Most of us, especially when we interact with others on social media, act with expert-like speed and conviction, offering a wide range of opinions on global crises, without the substance of knowledge that supports it.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '②는 글에 없는 문장으로, data-driven·learn이라는 같은 낱말을 쓰지만 ‘초보자를 빨리 가르치는 훈련 프로그램’ 이야기라 힘들여 얻은 직관과 착각된 전문성을 대비하는 글의 흐름에서 벗어나요. 또 ②가 끼면 ③ <i>Only then are they able to act quickly</i>의 then(수천 시간을 들여 직관이 데이터에 기반하게 된 그때)과 they(전문가들)가 가리킬 ①과 떨어져 흐름이 끊겨요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">What is more, AI makes sure that such opinions reach an audience more inclined to believe them, so our personal filter bubble can strengthen our delusions of expertise.</span>Intuition can be great, but it ought to be hard-earned. ( ① ) Experts, for example, are able to think on their feet because they’ve invested thousands of hours in learning and practice: their intuition has become data-driven. ( ② ) Only then are they able to act quickly in accordance with their internalized expertise and evidence-based experience. ( ③ ) Yet most people are not experts, though they often think they are. ( ④ ) Most of us, especially when we interact with others on social media, act with expert-like speed and conviction, offering a wide range of opinions on global crises, without the substance of knowledge that supports it. ( ⑤ ) We have an interesting tendency to find people more open-minded, rational, and sensible when they think just like us.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    h: '주어진 문장의 What is more가 앞의 어떤 내용에 무엇을 더하는 말인지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>And thanks to AI, which ensures that our messages are delivered to an audience more inclined to believing it, our delusions of expertise can be reinforced by our personal filter bubble.</i>을 바꿔 쓴 것이에요. such opinions는 <i>offering a wide range of opinions on global crises, without the substance of knowledge that supports it</i>의 ‘지식의 뒷받침 없이 내놓은 의견들’을 가리키므로 그 문장 바로 뒤 ⑤에 들어가야 해요. 그 뒤 ‘우리와 똑같이 생각하는 사람을 더 합리적이라 여긴다’는 문장이 필터 버블 이야기를 이어 받아요. ④ 앞에는 아직 의견(opinions) 이야기가 나오지 않아 such opinions가 가리킬 말이 없어요. ①~③은 전문가 이야기라 delusions of expertise(전문성에 대한 착각)와 맞지 않아요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'And thanks to AI, which ensures that our messages are delivered to an audience more inclined to believing it, our delusions of expertise can be reinforced by our personal filter bubble. We have an interesting tendency to find people more open-minded, rational, and sensible when they <u>simply hold up a mirror to our own views</u>.',
+    o: ['when they challenge our views with solid evidence',
+        'when they merely echo opinions we already hold',
+        'when they help us see our own mistakes clearly',
+        'when they show the expert knowledge that we lack',
+        'when they admit that they are not experts either'],
+    a: 1,
+    e: '원문은 <i>when they think just like us</i>(그들이 우리와 똑같이 생각할 때)예요. ‘우리 생각에 거울을 비춰 줄 때’는 남이 우리가 이미 가진 생각을 그대로 되비춰 줄 때라는 뜻이라 ②가 정답이에요. 이런 경향 때문에 우리 말을 믿어 주는 청중(<i>an audience more inclined to believing it</i>) 속에서 착각이 강해져요. ③ 거울을 ‘자기 잘못을 돌아보게 한다’는 뜻으로 읽은 함정이에요. ① 글과 반대예요. ④ 전문 지식은 글의 다른 부분(전문가) 이야기예요. ⑤ 글에 근거가 없어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 글쓴이는 직관이 훌륭할 수 있다는 점을 인정한다.<br>(b) 글쓴이는 직관을 믿지 말고 언제나 시간을 들여 천천히 판단하라고 조언한다.<br>(c) 인공 지능은 우리의 메시지가 그것을 더 믿으려는 사람들에게 전달되도록 한다.<br>(d) 개인적 필터 버블은 전문가가 아닌 사람들의 착각을 바로잡아 줄 수 있다.<br>(e) 전문가가 빠르게 행동할 수 있는 것은 오랜 학습과 연습으로 지식과 경험을 쌓은 뒤의 일이다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '일치하는 것은 (a)·(c)·(e) 3개예요. (a) <i>Intuition can be great</i>. (c) <i>AI, which ensures that our messages are delivered to an audience more inclined to believing it</i>. (e) 수천 시간을 투자해 직관이 데이터에 기반하게 된 뒤에야(<i>Only then</i>) <i>able to act quickly</i>해요. 틀린 것: (b) 글은 직관을 버리라는 것이 아니라 <i>it ought to be hard-earned</i>라고 하고, 전문가는 오히려 <i>think on their feet</i>(즉석에서 판단)해요. (d) 필터 버블은 착각을 바로잡는 것이 아니라 <i>reinforced</i>(강화)해요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['가윤: 직관은 결국 믿을 수 없으니 전문가도 직관에 기대지 말아야 한다는 거야.',
+        '로아: 빠르고 자신 있게 판단하는 사람일수록 실제 전문가일 가능성이 높다는 뜻이야.',
+        '준서: AI가 우리와 다른 의견도 골고루 보여 주니 전문성에 대한 착각이 점점 깨지겠네.',
+        '소율: 온라인 기사 몇 개만 읽고 국제 문제를 자신 있게 설명하는 사람은, 아무리 빠르고 확신에 차 있어도 글쓴이가 말하는 믿을 만한 직관을 가진 게 아니겠네.',
+        '태윤: 수천 시간을 연습한 사람이라면 어느 분야에서든 전문가처럼 의견을 내도 된다는 거구나.'],
+    a: 3,
+    e: '글쓴이 기준에서 믿을 만한 직관은 <i>hard-earned</i>여야 하고, 수천 시간의 학습과 연습으로 직관이 <i>data-driven</i>이 된 뒤에야(<i>Only then</i>) 빠르게 행동할 수 있어요. 기사 몇 개로 <i>expert-like speed and conviction</i>을 보이는 사람은 <i>without the substance of knowledge that supports it</i>에 해당하므로 소율의 추론이 맞아요. 가윤: <i>Intuition can be great</i>와 맞지 않아요. 로아: 속도와 확신은 전문가가 아닌 사람에게도 있으니 전문가의 표시가 아니에요. 준서: AI는 우리 말을 믿어 줄 청중에게 메시지를 보내 착각을 강화해요. 태윤: 전문가의 직관은 학습하고 연습한 그 분야의 것이지 ‘어느 분야에서든’으로 넓힐 근거가 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

@@ -393,7 +393,7 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'Christine was a cat owner who loved her furry companion, Leo.', ko: 'Christine은 고양이 주인으로 그녀의 털북숭이 반려동물인 Leo를 사랑한다.' },
+    { en: 'Christine was a cat owner who loved her furry companion, Leo.', ko: 'Christine은 고양이 주인으로 그녀의 털북숭이 반려동물인 Leo를 사랑했다.' },
     { en: 'One morning, she noticed that Leo was not feeling well.', ko: '어느 날 아침, 그녀는 Leo의 몸 상태가 좋지 않다는 것을 알게 되었다.' },
     { en: 'Concerned for her beloved cat, Christine decided to take him to the animal hospital.', ko: '사랑하는 고양이가 걱정되어서, Christine은 Leo를 동물병원에 데려가기로 결심했다.' },
     { en: 'As she always brought Leo to this hospital, she was certain that the vet knew well about Leo.', ko: '그녀가 항상 Leo를 이 병원에 데려왔기 때문에, 수의사가 Leo에 대해 잘 알고 있을 것이라고 그녀는 확신했다.' },
@@ -556,7 +556,81 @@ var DATA = {
     { s: 21, c: ['Back at home,', 'Christine created', 'a comfortable space', 'for Leo', 'to rest and heal.'] },
     { s: 22, c: ['She patted him', 'with love and attention,', 'ensuring', 'that he would recover', 'in no time.'] },
     { s: 23, c: ['As the days passed,', 'Leo gradually regained', 'his strength', 'and playful spirit.'] }
-  ]
+  ],
+  challenge: [
+  { type: '심경 변화 · 고난도', p: '윗글에서 수의사가 Leo에게 감염이 있는 것 같다고 처음 말한 때부터 Leo를 병원에 두고 올 때까지, Christine의 심경 변화로 가장 적절한 것은?', en: true,
+    o: ['alarmed → resigned', 'alarmed → relieved', 'hopeful → furious', 'indifferent → heartbroken', 'relieved → regretful'],
+    a: 0,
+    e: '감염 이야기를 듣자 <i>“Infection? Will he be okay?” asked Christine.</i>으로 깜짝 놀라 걱정하고(alarmed), 검사 때문에 Leo를 두고 가야 하자 <i>It was heartbreaking for Christine to leave Leo at the animal hospital, but she had to accept it was for the best.</i> — 가슴 아프지만 최선이라며 받아들였어요(resigned, 체념하고 받아들이는). 그래서 ①이 정답이에요. ② relieved(안도한)는 그날 늦게 검사 결과를 들은 뒤(<i>Relieved to hear the news</i>)의 심경이라 이 구간에 맞지 않아요. ③ 화를 낸 적은 없어요. ④ 처음부터 걱정했으므로 indifferent(무관심한)가 아니에요. ⑤ 맡기는 것을 후회한 것이 아니라 최선이라고 받아들였어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The vet said, “I think Leo has a minor infection.” “Infection? Will he be okay?” asked Christine. “We need to do some tests to see if he is infected. But for the tests, it’s best for Leo ______________,” replied the vet. … “I’ll call you with updates as soon as we know anything,” said the vet. Throughout the day, Christine anxiously awaited news about Leo.',
+    o: ['to stay home and rest until the results come out',
+        'to see another vet who knows him better',
+        'to take some medication before the tests begin',
+        'to remain in our care for a while',
+        'to be picked up as soon as possible'],
+    a: 3,
+    h: '빈칸 뒤에서 수의사가 무엇을 약속하는지, 그리고 Christine이 그날 무엇을 하며 지내는지 보세요.',
+    e: '원문은 <i>it’s best for Leo to stay here</i>(Leo가 여기 머무는 것이 가장 좋다)예요. ④는 이것을 ‘당분간 저희가 돌보는 곳에 남아 있는 것’으로 바꿔 쓴 표현이에요. 수의사가 <i>I’ll call you with updates as soon as we know anything</i>이라고 하고, Christine은 그날 내내 소식을 기다리므로 Leo는 병원에 남았어요. ① rest는 원문 낱말이지만 집에서 쉬는 것은 나중에 검사 결과가 나온 뒤의 일이에요. ② Christine은 <i>the vet knew well about Leo</i>라고 확신했고 다른 수의사 이야기는 없어요. ③ medication도 원문 낱말이지만 약은 검사 결과가 나온 뒤에 필요하다고 했어요. ⑤ pick up·as soon as possible을 끌어온 함정으로, 검사를 하려면 Leo가 남아 있어야 해요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'After an anxious wait, Christine learned that Leo’s infection was minor, and with the vet’s <u>  (A)  </u> guidance and her own <u>  (B)  </u> nursing at home, he gradually got his strength back.',
+    o: ['thorough — affectionate', 'minor — affectionate', 'thorough — reluctant', 'brief — anxious', 'careless — devoted'],
+    a: 0,
+    e: '(A) 수의사는 <i>provided detailed instructions on how to administer the medication and shared tips for a speedy recovery</i>했으므로 ‘꼼꼼한’ <b>thorough</b> 안내예요. (B) Christine은 편안한 공간을 만들고 <i>patted him with love and attention</i>했으므로 ‘애정 어린’ <b>affectionate</b> 간호예요. 둘 다 원문에 없는 낱말이에요. ② minor는 원문 낱말이지만 감염의 정도를 말한 것이지 수의사의 안내가 ‘사소했다’는 뜻이 아니에요. ③ reluctant(마지못한)는 사랑과 관심으로 돌본 것과 반대예요. ④ brief(짧은)는 detailed와 반대이고, anxious는 소식을 기다릴 때의 마음이에요. ⑤ careless(부주의한)는 수의사의 자세한 설명과 반대예요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Christine was a cat owner who loved her ①<u>fluffy</u> companion, Leo. One morning, she noticed that Leo was not feeling well. Concerned for her ②<u>dear</u> cat, Christine decided to take him to the animal hospital. … Later that day, the phone rang and it was the vet. “The tests revealed a ③<u>mild</u> infection. Leo needs some medication and rest, but he’ll be back to his playful self soon.” Relieved to hear the news, Christine rushed back to the animal hospital to pick up Leo. The vet provided detailed instructions on how to administer the medication and shared tips for a ④<u>delayed</u> recovery. Back at home, Christine created a comfortable space for Leo to rest and heal. She ⑤<u>stroked</u> him with love and attention, ensuring that he would recover in no time. As the days passed, Leo gradually regained his strength and playful spirit.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>delayed</b>(늦어진)는 틀려요. 원문은 <i>shared tips for a speedy recovery</i>(빠른 회복을 위한 조언)예요. 수의사는 Leo가 <i>he’ll be back to his playful self soon</i>이라고 했고, Christine도 <i>ensuring that he would recover in no time</i>(금방 회복하도록) 돌봤으므로 ‘늦은’ 회복을 위한 조언은 흐름에 맞지 않아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① fluffy = <i>furry</i>(털이 복슬복슬한), ② dear = <i>beloved</i>, ③ mild = <i>minor</i>(경미한), ⑤ stroked = <i>patted</i>(쓰다듬었다).' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: '“We need to do some tests to see ⓐ<u>if or not</u> he is infected. But for the tests, it’s best for Leo to stay here,” replied the vet. … “I’ll call you with updates as soon as we ⓑ<u>will know</u> anything,” said the vet. Throughout the day, Christine anxiously ⓒ<u>awaited</u> news about Leo. Later that day, the phone rang and it was the vet. “The tests revealed a minor infection. Leo ⓓ<u>needs</u> some medication and rest, but he’ll be back to his playful self soon.” Relieved to hear the news, Christine rushed back to the animal hospital to ⓔ<u>pick up him</u>.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '확실히 맞는 밑줄을 먼저 골라 낸 뒤, 남은 밑줄을 하나씩 의심해 보세요.',
+    e: '틀린 것은 ⓐ·ⓑ·ⓔ 3개예요. ⓐ ‘~인지 아닌지’를 나타낼 때 if는 바로 뒤에 or not을 붙여 쓸 수 없으므로 if 또는 whether (or not)(원문 <i>to see if he is infected</i>). ⓑ 시간을 나타내는 부사절(as soon as ~)에서는 미래의 일도 현재 시제로 쓰므로 <b>know</b>(원문 <i>as soon as we know anything</i>). ⓔ ‘동사 + 부사’로 된 구동사의 목적어가 대명사이면 동사와 부사 사이에 두어야 하므로 <b>pick him up</b>(원문은 명사라 <i>to pick up Leo</i>). 맞는 것: ⓒ await는 목적어를 바로 쓰는 타동사라 awaited news(for를 쓰지 않아요). ⓓ 주어 Leo가 단수라 needs예요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Concerned for her beloved cat, Christine decided to take him to the animal hospital. … ① She desperately hoped Leo got the necessary care as soon as possible. ② The waiting room was filled with other pet owners. ③ Finally, it was Leo’s turn to see the vet. ④ Christine watched as the vet gently examined him. ⑤ Most vets examine animals gently to keep them calm during checkups. The vet said, “I think Leo has a minor infection.”',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    e: '⑤는 글에 없는 문장으로, examine·gently라는 같은 낱말을 쓰지만 ‘수의사들이 대개 어떻게 진찰하는가’라는 일반적인 이야기라, Christine이 Leo를 데려가 진찰받고 소식을 기다리는 이야기의 흐름에서 벗어나요. ⑤를 빼면 ④ <i>Christine watched as the vet gently examined him.</i> → <i>The vet said, “I think Leo has a minor infection.”</i>으로 진찰과 그 결과를 말하는 수의사의 말이 자연스럽게 이어져요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">The vet explained in detail how to give Leo his medicine and offered advice on helping him get well.</span>“I’ll call you with updates as soon as we know anything,” said the vet. ( ① ) Throughout the day, Christine anxiously awaited news about Leo. ( ② ) Later that day, the phone rang and it was the vet. “The tests revealed a minor infection. Leo needs some medication and rest, but he’ll be back to his playful self soon.” Relieved to hear the news, Christine rushed back to the animal hospital to pick up Leo. ( ③ ) Back at home, Christine created a comfortable space for Leo to rest and heal. ( ④ ) She patted him with love and attention, ensuring that he would recover in no time. ( ⑤ ) As the days passed, Leo gradually regained his strength and playful spirit.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    h: '주어진 문장의 일이 일어나려면 그 전에 어떤 일이 먼저 있어야 하는지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>The vet provided detailed instructions on how to administer the medication and shared tips for a speedy recovery.</i>를 바꿔 쓴 것이에요. 약이 필요하다는 것은 검사 결과(<i>Leo needs some medication and rest</i>)가 나온 뒤에야 알 수 있고, 수의사가 직접 설명하려면 Christine이 병원에 와 있어야 하므로 <i>Christine rushed back to the animal hospital to pick up Leo</i> 바로 뒤 ③에 들어가야 해요. 그다음 <i>Back at home</i>으로 집에서의 돌봄이 이어져요. ①② 약 이야기가 나오기 전이라 his medicine이 맞지 않아요. ④⑤ 이미 집에 돌아온 뒤라 수의사가 곁에서 설명할 수 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Concerned for her beloved cat, Christine decided to take him to the animal hospital. As she always brought Leo to this hospital, she was certain that <u>Leo was an open book to the vet</u>. She desperately hoped Leo got the necessary care as soon as possible.',
+    o: ['The vet had once written a book about cats like Leo.',
+        'Christine was afraid the vet would share Leo’s records with others.',
+        'The vet could cure Leo without running any tests.',
+        'Christine expected to hear the test results right away.',
+        'Christine believed the vet already knew Leo and his health well.'],
+    a: 4,
+    e: '원문은 <i>she was certain that the vet knew well about Leo</i>(수의사가 Leo에 대해 잘 알고 있을 것이라고 확신했다)예요. ‘Leo는 수의사에게 펼쳐진 책이었다’는 늘 이 병원에 데려왔으니(<i>As she always brought Leo to this hospital</i>) 수의사가 Leo를 속속들이 안다고 믿었다는 뜻이라 ⑤가 정답이에요. ① book을 글자 그대로 읽은 것이에요. ② open을 ‘남에게 공개한다’로 잘못 읽은 것이에요. ③ 수의사도 <i>We need to do some tests</i>라고 했으니 지나친 확대예요. ④ 검사 결과 이야기는 글의 다른 부분이고, Christine은 그날 내내 기다렸어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) Christine은 어느 날 아침 Leo의 몸 상태가 좋지 않다는 것을 알아차렸다.<br>(b) 수의사는 검사 결과가 나오면 Christine의 집으로 직접 찾아가 알려 주겠다고 했다.<br>(c) Christine은 그날 내내 초조한 마음으로 Leo의 소식을 기다렸다.<br>(d) Christine은 수의사의 전화를 받고도 Leo를 데리러 가기를 망설였다.<br>(e) 집에 돌아온 Leo는 하루 만에 체력을 완전히 되찾았다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '일치하는 것은 (a)·(c) 2개예요. (a) <i>One morning, she noticed that Leo was not feeling well.</i> (c) <i>Throughout the day, Christine anxiously awaited news about Leo.</i> 틀린 것: (b) 찾아가는 것이 아니라 <i>I’ll call you with updates</i>(전화로 알려 주겠다)라고 했어요. (d) 망설이지 않고 <i>Relieved to hear the news, Christine rushed back</i>(안도하며 서둘러 돌아갔다)했어요. (e) 하루 만이 아니라 <i>As the days passed, Leo gradually regained his strength</i>(며칠이 지나며 점차)예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['유나: Christine이 서둘러 병원으로 간 건 Leo의 병이 심각하다는 소식을 들었기 때문이야.',
+        '연우: 수의사의 첫 진단은 짐작이었으니, 검사를 거친 뒤에야 경미한 감염이라는 게 확인된 거네.',
+        '이안: 검사 결과가 첫 진단과 달라서 Christine이 크게 놀랐겠네.',
+        '소율: Leo가 회복한 건 약 덕분일 뿐, Christine의 돌봄과는 관계없다고 글에서 말해.',
+        '태윤: 수의사가 Leo를 잘 몰랐기 때문에 검사를 해야 했던 거야.'],
+    a: 1,
+    e: '수의사는 처음에 <i>“I think Leo has a minor infection.”</i>이라고 ‘생각한다’고만 했고, <i>We need to do some tests to see if he is infected</i>라며 검사로 확인하려 했어요. 그 뒤 <i>The tests revealed a minor infection.</i>으로 확인되었으므로 연우의 추론이 맞아요. 유나: 소식은 경미한 감염이라 곧 회복한다는 것이었고, Christine은 <i>Relieved to hear the news</i> 서둘러 갔어요. 이안: 검사 결과는 첫 진단과 같은 minor infection이었어요. 소율: 글은 Christine이 <i>patted him with love and attention</i>했다고 할 뿐, 돌봄이 회복과 관계없다는 말은 없어요. 태윤: Christine은 <i>the vet knew well about Leo</i>라고 확신했고, 검사는 감염 여부를 확인하려는 것이었어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
