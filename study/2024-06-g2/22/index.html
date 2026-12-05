@@ -392,9 +392,9 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'If a firm is going to be saved by the government, it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of restructuring the company to be able to be profitable and viable in the long term.', ko: '기업이 정부로부터 구제받으려면, 장기적으로 수익성이 나고 성장할 수 있도록 회사를 구조조정 하는 어려운 결정을 내리기보다는 더 많은 돈을 받기 위해 정부에 로비하는 것에 집중하는 것이 더 쉬울지도 모른다.' },
+    { en: 'If a firm is going to be saved by the government, it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of restructuring the company to be able to be profitable and viable in the long term.', ko: '기업이 정부에 의해 구제받게 된다면, 장기적으로 수익성이 나고 성장할 수 있도록 회사를 구조조정 하는 어려운 결정을 내리기보다는 더 많은 돈을 받기 위해 정부에 로비하는 것에 집중하는 것이 더 쉬울지도 모른다.' },
     { en: 'This is an example of something known as moral hazard—when government support alters the decisions firms take.', ko: '이것은 도덕적 해이라고 알려진 것의 한 예이다—정부의 지원이 기업이 내리는 결정을 바꿀 때.' },
-    { en: 'For example, if governments rescue banks who get into difficulty, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they lose money.', ko: '예를 들어, 2007-08년 신용 위기 때 그들이 그랬던 것처럼, 만약 정부가 어려움에 처한 은행을 구제한다면, 이것은 은행이 앞으로 더 큰 위험을 감수하도록 조장하는데 그 이유는 그들이 손해를 보는 경우 정부가 개입할 가능성이 있다는 것을 그들이 알기 때문이다.' },
+    { en: 'For example, if governments rescue banks who get into difficulty, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they lose money.', ko: '예를 들어, 2007-08년 신용 위기 때 그들이 그랬던 것처럼, 만약 정부가 어려움에 처한 은행을 구제한다면, 이것은 은행이 앞으로 더 큰 위험을 감수하도록 조장할 수 있는데 그 이유는 그들이 손해를 보는 경우 정부가 개입할 가능성이 있다는 것을 그들이 알기 때문이다.' },
     { en: 'Although the government rescue may be well intended, it can negatively affect the behavior of banks, encouraging risky and poor decision making.', ko: '정부의 구제는 좋은 의도일지라도, 그것은 은행의 행동에 부정적으로 영향을 미쳐, 위험하고 형편없는 의사 결정을 조장할 수 있다.' }
   ],
   gloss: [['viable', '성장할 수 있는'], ['moral hazard', '도덕적 해이'], ['lobby', '(정부·의원에게) 로비하다, 압력을 넣다']],
@@ -501,7 +501,85 @@ var DATA = {
     { s: 2, c: ['This is an example', 'of something known as', 'moral hazard—when', 'government support', 'alters the decisions', 'firms take.'] },
     { s: 3, c: ['For example,', 'if governments rescue banks', 'who get into difficulty,', 'as they did', 'during the credit crisis of 2007-08,', 'this could encourage banks', 'to take greater risks', 'in the future', 'because they know there is a possibility', 'that governments will intervene', 'if they lose money.'] },
     { s: 4, c: ['Although the government rescue', 'may be well intended,', 'it can negatively affect', 'the behavior of banks,', 'encouraging risky', 'and poor decision making.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['The Credit Crisis of 2007-08: What Sent Banks into Trouble',
+        'How Governments Shape Every Corner of the Economy',
+        'Reckless Banks: Why Governments Are Forced to Step In',
+        'Well-Intended Rescues: A Cure for Poor Decision Making',
+        'When a Safety Net Becomes an Invitation to Gamble'],
+    a: 4,
+    e: '정부가 구해 줄 것이라는 ‘안전망’이 오히려 기업과 은행이 위험한 ‘도박’을 하도록 부추긴다는 비유로, <i>moral hazard—when government support alters the decisions firms take</i>와 결론 <i>it can negatively affect the behavior of banks, encouraging risky and poor decision making</i>을 바꿔 쓴 ⑤가 정답이에요. ① 2007-08년 신용 위기는 예시로 나온 소재일 뿐이에요. ② 정부가 경제 전반에 미치는 영향은 범위가 너무 넓어요. ③ 글은 ‘정부 구제 → 은행의 위험한 결정’인데, ‘무모한 은행 → 정부 개입’으로 원인과 결과를 뒤집었어요. ④ well intended·poor decision making이라는 원문 낱말을 썼지만, 원문에서 구제는 형편없는 결정을 ‘고치는’ 것이 아니라 ‘부추기는’ 것이에요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'This is an example of something known as moral hazard—when government support alters the decisions firms take. For example, if governments rescue banks who get into difficulty, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because ______________.',
+    o: ['they count on a possible government rescue should their bets fail',
+        'they know there is a possibility that governments will lose money if they intervene',
+        'they fear that governments will refuse to step in the next time',
+        'they have learned to restructure in order to stay profitable',
+        'the crisis taught them to avoid every possible loss'],
+    a: 0,
+    e: '원문은 <i>they know there is a possibility that governments will intervene if they lose money</i>(손해를 보면 정부가 개입할 가능성이 있다는 것을 알기 때문)예요. ①은 이것을 ‘돈을 건 일이 실패하면 정부가 구해 줄 수도 있다고 믿기 때문’으로 바꿔 쓴 표현이라, 은행이 더 큰 위험을 감수하는 이유가 돼요. ② know·possibility·intervene·lose money라는 원문 낱말을 거의 그대로 썼지만 ‘정부가 개입하면 정부가 손해를 본다’로 뜻이 달라져, 은행이 위험을 더 감수할 이유가 되지 않아요. ③ 정부가 도와주지 않을까 봐 걱정한다면 오히려 위험을 줄여야 해요. ④ 구조조정은 1번 문장에서 기업이 피하려는 ‘어려운 결정’이에요. ⑤ 손실을 모두 피하려 한다면 더 큰 위험을 감수한다는 말과 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Firms that can count on government <u>  (A)  </u> in hard times may become <u>  (B)  </u>, preferring lobbying and risk-taking to tough but sound choices.',
+    o: ['penalties — profitable', 'backing — viable', 'restructuring — imprudent', 'backing — imprudent', 'penalties — cautious'],
+    a: 3,
+    h: '요약문의 기업이 정부를 믿게 되면 어떤 방향으로 결정이 바뀌는지 글의 마지막 문장에서 확인하세요.',
+    e: '(A) 정부가 어려움에 처한 기업과 은행을 <i>rescue</i>(구제)하고 <i>government support</i>(정부 지원)를 준다는 내용이므로 ‘후원, 뒷받침’ <b>backing</b>, (B) 그 결과 <i>risky and poor decision making</i>(위험하고 형편없는 의사 결정)을 하게 되므로 ‘경솔한, 신중하지 못한’ <b>imprudent</b>예요. 둘 다 원문에 없는 낱말이에요. ② viable은 원문 낱말이지만 구조조정을 해야 ‘이를 수 있는’ 상태라, 정부만 믿는 기업을 설명하는 말이 아니에요. ③ restructuring도 원문 낱말이지만 정부가 해 주는 것이 아니라 기업이 피하는 어려운 결정이에요. ① ⑤ penalties(처벌)는 구제와 반대이고, profitable·cautious도 글의 결론과 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'If a firm is going to be ①<u>bailed out</u> by the government, it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of ②<u>reorganizing</u> the company to be able to be profitable and viable in the long term. This is an example of something known as moral hazard—when government support alters the decisions firms take. For example, if governments rescue banks who get into ③<u>trouble</u>, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they ④<u>make a profit</u>. Although the government rescue may be well intended, it can ⑤<u>adversely</u> affect the behavior of banks, encouraging risky and poor decision making.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '④ <b>make a profit</b>(이익을 내다)는 틀려요. 원문은 <i>if they lose money</i>(손해를 보면)예요. 정부가 은행을 ‘구제’하는 것은 은행이 손해를 볼 때이고, 손해를 봐도 정부가 나설 것을 알기 때문에 은행이 더 큰 위험을 감수한다는 흐름이에요. 이익을 낼 때 정부가 개입한다면 위험을 더 감수할 이유가 없어요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① bailed out = <i>saved</i>, ② reorganizing = <i>restructuring</i>, ③ trouble = <i>difficulty</i>, ⑤ adversely = <i>negatively</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'If a firm is going to be saved by the government, it might be easier to concentrate on ⓐ<u>lobbying</u> the government for more money rather than ⓑ<u>taking</u> the harder decision of restructuring the company to be able to be profitable and viable in the long term. … For example, if governments rescue banks who get into difficulty, as they ⓒ<u>did</u> during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they ⓓ<u>lose</u> money. Although the government rescue may be well intended, ⓔ<u>but</u> it can negatively affect the behavior of banks, encouraging risky and poor decision making.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 0,
+    e: '틀린 것은 ⓔ 1개예요. ⓔ 접속사 <i>Although</i>가 이미 두 절을 이어 주고 있으므로 접속사 but을 또 쓸 수 없어요. but을 빼야 해요(원문 <i>Although the government rescue may be well intended, it can negatively affect the behavior of banks</i>). 맞는 것: ⓐ 전치사 on 뒤라 동명사 lobbying이 맞아요. ⓑ <i>rather than</i> 뒤에서 lobbying과 나란히 놓인 동명사 taking이 맞아요. ⓒ 앞의 일반동사 rescue를 대신하는 대동사이고, <i>during the credit crisis of 2007-08</i>이라는 과거의 일이라 did가 맞아요. ⓓ 조건을 나타내는 if절에서는 미래의 일도 현재시제로 쓰므로 lose가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: '① If a firm is going to be saved by the government, it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of restructuring the company to be able to be profitable and viable in the long term. ② Restructuring a company usually means cutting costs, selling off weak divisions, and changing how work is organized. ③ This is an example of something known as moral hazard—when government support alters the decisions firms take. ④ For example, if governments rescue banks who get into difficulty, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they lose money. ⑤ Although the government rescue may be well intended, it can negatively affect the behavior of banks, encouraging risky and poor decision making.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '②는 글에 없는 문장으로, restructuring·company라는 같은 낱말을 쓰지만 구조조정이 ‘무엇을 하는 일인지’ 설명할 뿐이라, 정부 지원이 기업의 결정을 바꾼다는 글의 논지에서 벗어나요. 또 ②가 끼면 ③ <i>This is an example of something known as moral hazard</i>의 This가 구조조정의 내용을 가리키게 되어 흐름이 끊겨요. This는 ①의 ‘구조조정 대신 정부에 로비하는 쪽을 택하는 상황’을 가리켜야 해요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'This is an example of something known as moral hazard—when government support alters the decisions firms take. For example, if governments rescue banks who get into difficulty, as they did during the credit crisis of 2007-08, this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they lose money. Although the government rescue may be well intended, ______________, encouraging risky and poor decision making.',
+    o: ['it can help banks become profitable and viable in the long term',
+        'it can make banks far more careful about the risks they take',
+        'it rarely changes the way banks actually behave',
+        'it can negatively affect the government’s own budget',
+        'it can end up steering banks’ conduct in the wrong direction'],
+    a: 4,
+    e: '원문은 <i>it can negatively affect the behavior of banks</i>(그것은 은행의 행동에 부정적으로 영향을 미칠 수 있다)예요. ⑤는 이것을 ‘결국 은행의 행동을 잘못된 방향으로 이끌 수 있다’로 바꿔 쓴 표현이고, <i>Although … well intended</i>(좋은 의도일지라도)와 대조를 이루며 뒤의 <i>encouraging risky and poor decision making</i>으로 이어져요. ① profitable·viable·long term은 원문 낱말이지만 구조조정을 해야 얻는 결과라 정부 구제의 결과가 아니에요. ② 은행이 더 신중해진다면 위험하고 형편없는 결정을 부추긴다는 말과 반대예요. ③ <i>government support alters the decisions firms take</i>와 반대예요. ④ negatively affect라는 원문 낱말을 썼지만 영향을 받는 대상이 정부 예산으로 바뀌어, 뒤의 ‘위험한 결정을 부추긴다’와 이어지지 않아요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'If a firm is going to be saved by the government, it might be easier <u>to keep knocking on the government’s door than to put its own house in order</u>. This is an example of something known as moral hazard—when government support alters the decisions firms take.',
+    o: ['to visit government offices often to report on how the company is doing',
+        'to keep asking the state for more funds instead of reforming itself so it can survive on its own',
+        'to sell the company’s buildings rather than ask the government for a loan',
+        'to take ever greater risks because any losses will be covered',
+        'to refuse government help so that the company can stay fully independent'],
+    a: 1,
+    h: '‘자기 집안을 정리하는 일’이 1번 문장 원문의 어떤 어려운 결정에 해당하는지 찾아보세요.',
+    e: '원문은 <i>it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of restructuring the company to be able to be profitable and viable in the long term</i>이에요. ‘정부의 문을 계속 두드리는 것’은 돈을 더 달라고 정부에 로비하는 것이고, ‘자기 집안을 정리하는 것’은 스스로 살아남을 수 있도록 회사를 구조조정하는 것이라 ②가 정답이에요. ① ③ 문·집이라는 비유를 글자 그대로 읽은 것이에요. ④ 더 큰 위험을 감수하는 것은 은행 예시(3번 문장)의 내용이지 밑줄의 뜻이 아니에요. ⑤ 정부의 도움을 거절하는 것은 글의 내용과 반대예요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 정부가 구제해 줄 것으로 보이는 기업은 회사를 고쳐 오래 버티게 만드는 일보다 정부에 돈을 더 달라고 요청하는 쪽을 손쉽게 여길 수 있다.<br>(b) 도덕적 해이란 기업이 정부의 지원을 얻어 내려고 스스로 자신의 결정을 바꾸는 것을 말한다.<br>(c) 필자는 은행을 구제한 이야기를 도덕적 해이를 보여 주는 하나의 예로 든다.<br>(d) 필자는 정부가 은행을 구제하는 의도부터가 잘못되었다고 본다.<br>(e) 손실이 나면 정부가 나설 수도 있다는 것을 아는 은행은 앞으로 더 위험한 선택을 할 수 있다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    h: '누가 무엇을 바꾸는지(주체), 그리고 필자가 인정하는 것과 비판하는 것을 구별하세요.',
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>it might be easier to concentrate on lobbying the government for more money rather than taking the harder decision of restructuring the company</i>, (c) <i>For example, if governments rescue banks who get into difficulty</i>로 도덕적 해이의 예를 들어요. (e) <i>this could encourage banks to take greater risks in the future because they know there is a possibility that governments will intervene if they lose money</i>. (b) 원문은 <i>when government support alters the decisions firms take</i>로, 정부의 지원이 기업의 결정을 바꾸는 것이에요. 기업이 지원을 얻으려고 결정을 바꾼다는 것은 주체와 방향을 바꾼 진술이에요. (d) <i>Although the government rescue may be well intended</i>라고 했으므로 필자는 의도가 좋을 수 있다고 인정하고, 문제 삼는 것은 그 결과예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['민준: 필자는 2007-08년 위기 때 정부가 은행을 구제하지 말았어야 했다고 분명히 주장해.',
+        '서연: 정부 구제가 문제가 되는 건 처음부터 은행을 돕겠다는 마음이 진심이 아니었기 때문이야.',
+        '예준: 문제는 구제 그 자체보다, 구제받을 수 있다는 기대가 기업의 판단을 미리 바꿔 놓는다는 데 있어.',
+        '지우: 도덕적 해이는 은행에서만 나타나고 일반 기업과는 관계가 없는 현상이야.',
+        '주원: 정부의 지원을 받는 기업일수록 구조조정이라는 어려운 결정을 더 쉽게 내리게 돼.'],
+    a: 2,
+    e: '은행이 더 큰 위험을 감수하는 까닭은 <i>because they know there is a possibility that governments will intervene if they lose money</i>, 곧 아직 일어나지 않은 구제의 ‘가능성을 알기’ 때문이에요. 1번 문장의 기업도 <i>If a firm is going to be saved</i>(구제받게 될 것이라면) 로비 쪽으로 기울어요. 그래서 구제를 기대하는 것만으로 결정이 미리 달라진다는 예준의 이해가 맞아요. 민준: 필자는 구제가 낳는 문제를 설명할 뿐, 그때 구제하지 말았어야 했다는 주장은 하지 않아요. 서연: <i>may be well intended</i>와 맞지 않아요. 지우: 1번 문장은 일반 기업(a firm)의 예예요. 주원: 1번 문장과 반대로, 구제받을 기업은 어려운 구조조정 대신 로비를 택하기 쉬워요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

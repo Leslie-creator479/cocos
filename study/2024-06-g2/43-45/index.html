@@ -412,7 +412,7 @@ var DATA = {
     { en: 'Then Greg added, “Thanks for letting me have my independence.”', ko: '그러자 Greg는 “내가 독립성을 가질 수 있게 해줘서 고맙습니다.”라고 덧붙였다.' },
     { en: '“Of course,” Todd said.', ko: '“물론이죠.”라고 Todd가 말했다.' },
     { en: 'After Todd and Ava climbed into their truck, Ava became curious.', ko: 'Todd와 Ava가 그들의 트럭에 올라탄 후에, Ava는 호기심이 생겼다.' },
-    { en: 'So she asked why he didn’t offer to help the man with his wheelchair.', ko: '그래서 그녀는 왜 그가 그 남자에게 휠체어에 대해 도움을 제공하지 않았는지를 물었다.' },
+    { en: 'So she asked why he didn’t offer to help the man with his wheelchair.', ko: '그래서 그녀는 왜 그가 그 남자에게 휠체어 조립을 도와주겠다고 나서지 않았는지를 물었다.' },
     { en: 'Todd said, “Why do you insist on brushing your teeth without my help?”', ko: 'Todd는 “왜 너는 내 도움 없이 너의 이를 닦으려고 고집하니?”라고 말했다.' },
     { en: 'She answered, “Because I know how to!”', ko: '그녀는 “왜냐하면 제가 어떻게 하는지를 알기 때문이죠!”라고 답했다.' },
     { en: 'He said, “And the man knows how to put together his wheelchair.”', ko: '그는 “그리고 그 남자는 그의 휠체어를 어떻게 조립하는지 알고 있어.”라고 말했다.' },
@@ -555,7 +555,77 @@ var DATA = {
     { s: 22, c: ["She answered,","“Because I know","how to!”"] },
     { s: 23, c: ["He said,","“And the man knows","how to put together","his wheelchair.”"] },
     { s: 24, c: ["Ava understood that","sometimes the best way","to help someone","is to not help","at all."], keep: true }
-  ]
+  ],
+  challenge: [
+  { type: '심경 변화 · 고난도', p: '윗글에 드러난 Greg의 심경 변화로 가장 적절한 것은?', en: true,
+    o: ['suspicious → relieved', 'embarrassed → offended', 'caught off guard → appreciative', 'hopeful → disappointed', 'grateful → irritated'],
+    a: 2,
+    e: 'Todd가 다가와 도와주는 대신 인사만 건네자 Greg는 <i>Greg seemed a bit surprised</i>(약간 놀란 것처럼 보였다)였고, 이어서 <i>“Thanks for letting me have my independence.”</i>라며 고마워했어요. 그래서 ‘허를 찔린 → 고마워하는’ ③이 정답이에요. ① Todd를 의심했다는 근거가 없어요. ② 부끄러워하거나 기분 상한 모습은 없고 좋은 주말을 빌어 주며 답했어요. ④ Greg는 도움을 바라지 않았으므로 ‘기대 → 실망’은 맞지 않아요. ⑤ 고마움은 마지막에 드러난 감정이고, 짜증을 낸 적은 없어요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'As Todd finished loading his groceries, Greg’s door remained open. Todd noticed Greg didn’t get out of his car. But he was pulling something from his car. He put a metal frame on the ground beside his door. Remaining in the driver’s seat, he then reached back into his car to grab something else. Todd ______________ and considered whether he should try to help him. After a moment, he decided to approach Greg. By this time, Greg had already pulled one thin wheel out of his car and attached it to the frame.',
+    o: ['figured out that Greg was getting his wheelchair ready to use by himself',
+        'understood that Greg was taking apart his wheelchair to put it away',
+        'saw that Greg was putting together a bicycle for a ride',
+        'guessed that Greg was replacing a wheel on his car',
+        'realized that Greg could not get out because his door was stuck'],
+    a: 0,
+    e: '원문은 <i>Todd realized what he was doing</i>(Todd는 그가 무엇을 하고 있는지를 깨달았다)예요. Greg는 차에서 내리지 않은 채(<i>Remaining in the driver’s seat</i>) 금속 프레임을 내려놓고, 이어서 <i>attached it to the frame</i>처럼 바퀴를 프레임에 끼웠어요. 뒤에서 Ava가 <i>help the man with his wheelchair</i>라고 하므로, Todd가 깨달은 것은 Greg가 혼자 휠체어를 꺼내 조립하고 있다는 것이라 ①이 정답이에요. ② wheelchair는 맞지만, 바퀴를 떼어 넣는 것이 아니라 꺼내서 끼우고 있었으므로 방향이 반대예요. ③ 프레임과 얇은 바퀴에서 떠올린 함정으로, 그것은 휠체어였어요. ④ 바퀴를 끼운 곳은 차가 아니라 금속 프레임이에요. ⑤ <i>Greg’s door remained open</i>이라 문이 끼여 못 내린 것이 아니에요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Todd used Ava’s own experience to show her that when people are <u>  (A)  </u> of handling a task on their own, holding back can itself be a form of <u>  (B)  </u>.',
+    o: ['capable — independence', 'afraid — respect', 'tired — rudeness', 'proud — neglect', 'capable — respect'],
+    a: 4,
+    h: 'Todd가 Ava의 양치질과 Greg의 휠체어 조립을 나란히 놓은 까닭을 생각해 보세요.',
+    e: '(A) Ava는 <i>“Because I know how to!”</i>, Greg도 <i>the man knows how to put together his wheelchair</i>이므로 혼자 해낼 ‘능력이 있는’ <b>capable</b>, (B) 그럴 때 돕지 않고 물러서는 것이 상대를 위한 ‘존중’ <b>respect</b>가 될 수 있어요(<i>sometimes the best way to help someone is to not help at all</i>). 둘 다 원문에 없는 낱말이에요. ① independence는 원문 낱말이지만 Greg가 가진 것이고, 물러서는 Todd의 행동 자체가 ‘독립성’인 것은 아니에요. ② 혼자 하기를 ‘두려워하는’ 사람이라면 글의 상황과 반대예요. ③④ 물러서는 것이 무례함이나 방치라는 것은 글의 교훈과 반대예요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'By this time, Greg had already pulled one ①<u>slim</u> wheel out of his car and attached it to the frame. He was now pulling a second wheel out when he looked up and ②<u>spotted</u> Todd standing near him. Todd said, “Hi there! Have a great weekend!” Greg seemed a bit surprised, but replied by wishing him a great weekend too. Then Greg added, “Thanks for letting me have my independence.” “Of course,” Todd said. After Todd and Ava ③<u>got into</u> their truck, Ava became curious. So she asked why he didn’t offer to help the man with his wheelchair. Todd said, “Why do you insist on brushing your teeth without my help?” She answered, “Because I ④<u>have no idea</u> how to!” He said, “And the man knows how to put together his wheelchair.” Ava ⑤<u>grasped</u> that sometimes the best way to help someone is to not help at all.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '④ <b>have no idea</b>(전혀 모르다)는 틀려요. 원문은 <i>“Because I know how to!”</i>(왜냐하면 제가 어떻게 하는지를 알기 때문이죠!)예요. 도움 없이 이를 닦겠다고 고집하는 까닭이 ‘방법을 몰라서’일 수는 없고, 바로 뒤 <i>And the man knows how to put together his wheelchair.</i>도 ‘그 남자도 방법을 안다’로 이어지므로 know여야 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① slim = <i>thin</i>, ② spotted = <i>saw</i>, ③ got into = <i>climbed into</i>, ⑤ grasped = <i>understood</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'On Saturday morning, Todd and his ⓐ<u>5-years-old</u> daughter Ava walked out of the store with the groceries they had just purchased. … He put a metal frame on the ground ⓑ<u>besides</u> his door. Remaining in the driver’s seat, he then reached back into his car ⓒ<u>to grab</u> something else. Todd realized ⓓ<u>what</u> he was doing and considered whether he should try to help him. … So she asked why he didn’t offer to help the man with his wheelchair. Todd said, “Why do you insist on brushing your teeth without my help?” She answered, “Because I know how to!” He said, “And the man knows how to ⓔ<u>put together it</u>.”',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    e: '틀린 것은 ⓐ·ⓑ·ⓔ 3개예요. ⓐ ‘숫자-명사-형용사’가 명사를 꾸미는 복합 형용사일 때 가운데 명사는 단수로 쓰므로 <b>5-year-old</b>(원문 <i>his 5-year-old daughter Ava</i>). ⓑ besides는 ‘~ 외에’라는 뜻이라, ‘~ 옆에’는 <b>beside</b>(원문 <i>on the ground beside his door</i>). ⓔ put together처럼 ‘동사 + 부사’로 된 구동사는 목적어가 대명사이면 동사와 부사 사이에 두므로 <b>put it together</b>(원문은 대명사 대신 명사를 쓴 <i>knows how to put together his wheelchair</i>로, 명사는 부사 뒤에 와도 돼요). 맞는 것: ⓒ ‘다른 것을 잡기 위해’라는 목적의 to부정사예요. ⓓ realized의 목적어가 되는 명사절을 이끌고 뒤 절에 doing의 목적어가 빠져 있으므로 what이 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'As they pushed their grocery cart through the parking lot, they saw a red car pulling into the space next to their pick-up truck. ① A young man named Greg was driving. ② “That’s a cool car,” Ava said to her dad. ③ He agreed and looked at Greg, who finished parking and opened his door. ④ As Todd finished loading his groceries, Greg’s door remained open. ⑤ Busy parking lots call for extra care, especially when young children are around. Todd noticed Greg didn’t get out of his car.',
+    o: ['①', '②', '③', '④', '⑤'], a: 4,
+    e: '⑤는 글에 없는 문장으로, 주차장과 어린아이라는 같은 소재를 쓰지만 주차장 안전에 관한 일반적인 이야기라 ‘Greg가 차에서 내리지 않고 무언가를 하는 모습을 Todd가 지켜본다’는 흐름에서 벗어나요. ⑤를 빼면 <i>Greg’s door remained open.</i> → <i>Todd noticed Greg didn’t get out of his car.</i>로 열린 문과 내리지 않는 Greg가 바로 이어져요. ② Ava가 차를 보고 한 말에 ③ <i>He agreed</i>로 아빠가 답하므로 자연스러워요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">With the frame now on the ground, he stayed in the driver’s seat and reached back into the car for something else.</span>As Todd finished loading his groceries, Greg’s door remained open. ( ① ) Todd noticed Greg didn’t get out of his car. ( ② ) But he was pulling something from his car. ( ③ ) He put a metal frame on the ground beside his door. ( ④ ) Todd realized what he was doing and considered whether he should try to help him. ( ⑤ ) After a moment, he decided to approach Greg.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    h: 'Greg가 차에서 물건을 꺼내는 순서와, Todd가 무엇을 보고 나서야 Greg가 하는 일을 깨달을 수 있었을지 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>Remaining in the driver’s seat, he then reached back into his car to grab something else.</i>를 바꿔 쓴 것이에요. With the frame now on the ground는 <i>He put a metal frame on the ground beside his door.</i>를 가리키므로 그 뒤인 ④에 와야 해요. 그래야 Greg가 프레임과 또 다른 것을 꺼내는 모습을 보고 <i>Todd realized what he was doing</i>으로 이어져요. ③은 아직 프레임이 나오기 전이라 the frame이 가리킬 말이 없어요. ⑤ 뒤에 넣으면 he가 Todd를 가리키게 되어, Todd가 운전석에 머물렀다는 엉뚱한 뜻이 돼요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Todd realized what he was doing and considered whether he should try to help him. After a moment, he decided to approach Greg. By this time, Greg had already pulled one thin wheel out of his car and attached it to the frame. He was now pulling a second wheel out when he looked up and saw Todd standing near him. Todd said, <u>“Hi there! Have a great weekend!”</u> Greg seemed a bit surprised, but replied by wishing him a great weekend too. Then Greg added, “Thanks for letting me have my independence.”',
+    o: ['a polite hint that Greg should hurry and move his car',
+        'a friendly hello that showed Todd had chosen not to step in',
+        'an offer to help Greg put his wheelchair together',
+        'an apology for staring at Greg’s cool car',
+        'a sign that Todd had not noticed what Greg was doing'],
+    a: 1,
+    e: 'Todd는 Greg가 무엇을 하는지 깨닫고(<i>Todd realized what he was doing</i>) 도울지 고민한 끝에 다가갔지만, 도움을 권하지 않고 인사만 건넸어요. Greg가 이것을 <i>“Thanks for letting me have my independence.”</i>로 받았으므로, 이 인사는 ‘끼어들지 않기로 했음을 보여 주는 다정한 인사’라 ②가 정답이에요. ③ 도와주겠다는 제안이었다면 Greg가 독립성을 지켜 줘서 고맙다고 하지 않았을 거예요. ⑤ Todd는 이미 Greg가 하는 일을 알아차렸어요. ① 서두르라는 뜻은 없어요. ④ cool car는 앞부분 Ava의 말에서 가져온 함정이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) Todd와 Ava는 장을 본 뒤 카트를 밀며 주차장을 지나가다 빨간 차를 보았다.<br>(b) Greg는 바퀴 두 개를 모두 프레임에 끼운 뒤에 Todd를 보았다.<br>(c) Todd는 Greg에게 다가가기 전에 그를 도와야 할지 잠시 생각했다.<br>(d) Ava는 Greg가 고맙다고 하는 말을 듣자마자 그 자리에서 아빠에게 까닭을 물었다.<br>(e) Ava는 이를 닦을 때 아빠에게 도와 달라고 하는 편이다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 1,
+    h: '일이 일어난 때를 나타내는 말(when, After)과 누가 무엇을 고집했는지를 꼼꼼히 확인하세요.',
+    e: '일치하는 것은 (a)(c) 2개예요. (a) <i>As they pushed their grocery cart through the parking lot, they saw a red car</i>, (c) <i>considered whether he should try to help him. After a moment, he decided to approach Greg.</i> (b) 원문은 <i>He was now pulling a second wheel out when he looked up and saw Todd</i>라 두 번째 바퀴를 꺼내던 중이었어요. (d) <i>After Todd and Ava climbed into their truck, Ava became curious.</i>이므로 트럭에 탄 뒤에 물었어요. (e) <i>Why do you insist on brushing your teeth without my help?</i>이므로 Ava는 도움 없이 닦겠다고 고집해요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 읽고 답할 때, 다음 질문에 대한 답으로 가장 적절한 것은?', en: true,
+    q: 'Q: Why did Greg most likely seem a bit surprised when Todd greeted him?',
+    o: ['He had probably expected Todd to offer help rather than simply wish him a good weekend.',
+        'He had hoped Todd would help him put his wheelchair together.',
+        'He did not want anyone to see him using a wheelchair.',
+        'He was annoyed that Todd had parked too close to his car.',
+        'He thought Todd wanted to talk about his cool car.'],
+    a: 0,
+    e: 'Greg는 놀란 뒤 <i>“Thanks for letting me have my independence.”</i>라고 고마워했어요. 돕지 않고 인사만 한 것을 굳이 고마워한 것을 보면, 다가오는 사람은 대개 도와주겠다고 나설 것이라 예상했는데 Todd가 그러지 않아 놀랐다고 추론할 수 있어 ①이 정답이에요. ② 도움을 바랐다면 독립성을 지켜 줘서 고맙다고 하지 않았을 거예요(반대). ③ 휠체어를 숨기려 했다는 근거는 없어요. ④ 빨간 차가 Todd의 트럭 옆으로 들어온 것이고, 짜증을 낸 모습도 없어요. ⑤ 멋진 차 이야기는 Ava와 아빠 사이의 말이에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

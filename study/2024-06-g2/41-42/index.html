@@ -533,7 +533,80 @@ var DATA = {
     { s: 7, en: "“You must be pretty ambitious, right?” versus “You must not have been very committed, huh?”", ko: "“틀림없이 야망이 꽤 크시겠어요, 그렇죠?” 대 “당신은 그다지 헌신적이지 않았음에 틀림없네요, 그렇죠?”", c: ["“You must be","pretty ambitious, right?” versus","“You must not have been","very committed, huh?”"] },
     { s: 8, c: ["This means that","interviewers can be prone to","overlooking significant information","that would clearly indicate","whether this candidate","was actually the best person","to hire."] },
     { s: 9, c: ["More structured approaches,","like obtaining samples","of a candidate’s work","or asking how he would respond","to difficult hypothetical situations,","are dramatically better","at assessing future success,","with a nearly threefold advantage","over traditional interviews."] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Tell Me About Yourself: Mastering the Classic Interview Question',
+        'Why Human Judgment Can Never Be Trusted',
+        'How Poor Hiring Decisions Give Rise to Our Biases',
+        'Data and Reasons: Our Best Shield Against Confirmation Bias',
+        'Finding Only What We Hoped to Find: The Trap of the Job Interview'],
+    a: 4,
+    e: '우리는 끌리는 선택을 정당화할 정보만 찾고(<i>we tend to search for information that will justify choosing that option</i>), 면접관도 첫인상을 확인하는 증거만 골라 면접이 미래의 성공을 잘 예측하지 못한다는 글이에요. 이를 ‘바라던 것만 찾아내기’로 바꾼 ⑤가 정답이에요. ① 면접 질문이라는 소재만 맞고, 지원자의 답변 요령은 글의 내용이 아니에요. ② 사람의 판단 전체를 믿을 수 없다는 것은 범위가 너무 넓고, 글은 구조화된 방식이 더 낫다고 대안을 제시해요. ③ 글은 ‘편향 → 잘못된 채용 판단’인데 원인과 결과를 뒤집었어요. ④ data·reasons·confirmation bias를 그대로 썼지만, 데이터로 방어할 수 있는 선택도 조심하지 않으면 <i>an imbalanced analysis</i>가 된다는 글이라 ‘최고의 방패’는 논지와 달라요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'We have biases that ______________! If we’re partial to one option—perhaps because it’s more memorable, or framed to minimize loss, or seemingly consistent with a promising pattern—we tend to search for information that will justify choosing that option. On the one hand, it’s sensible to make choices that we can defend with data and a list of reasons. On the other hand, if we’re not careful, we’re likely to conduct an imbalanced analysis, falling prey to a cluster of errors collectively known as “confirmation biases.”',
+    o: ['give extra strength to the leanings we started with',
+        'cancel out the biases we already have',
+        'help us weigh every option fairly',
+        'make us doubt the options we feel drawn to',
+        'fade away once we collect enough data'],
+    a: 0,
+    h: '바로 뒤 문장에서 한 선택지에 끌린 뒤 우리가 어떤 정보를 찾는지 보세요.',
+    e: '원문은 <i>We have biases that support our biases!</i>(우리는 우리의 편견을 뒷받침하는 편견을 가진다!)예요. ①은 이것을 ‘처음 가진 기울어짐에 힘을 더 실어 주는’으로 바꿔 쓴 표현이고, 뒤 문장 <i>we tend to search for information that will justify choosing that option</i>과 이어져요. ② biases라는 원문 낱말을 썼지만 ‘상쇄한다’는 뜻이라 반대예요. ③ <i>an imbalanced analysis</i>와 반대예요. ④ 끌리는 선택지를 의심하는 것이 아니라 정당화할 정보를 찾아요. ⑤ 데이터를 모아도 한쪽으로 치우친 분석이 될 수 있다는 글이에요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Interviewers tend to <u>  (A)  </u> a candidate within moments and then gather only the evidence that fits that first reaction, which makes the traditional interview a far less <u>  (B)  </u> way of forecasting success than structured assessments.',
+    o: ['hire — dependable', 'judge — dependable', 'judge — imbalanced', 'hire — popular', 'judge — popular'],
+    a: 1,
+    h: '(B) 구조화된 방식과 비교할 때 전통적인 면접에 모자란 것이 무엇인지 생각해 보세요.',
+    e: '(A) <i>interviewers often subconsciously make up their minds about interviewees based on their first few moments of interaction</i>이므로 몇 순간 만에 지원자를 ‘판단한다’ <b>judge</b>, (B) 전통적인 면접은 <i>one of the least useful tools for predicting an employee’s future success</i>이고 구조화된 방식이 <i>a nearly threefold advantage</i>를 가지므로 ‘믿을 만한’ <b>dependable</b> 방법이 훨씬 못 돼요. 둘 다 원문에 없는 낱말이에요. ③ imbalanced는 원문 낱말이지만 ‘훨씬 덜 치우친’이 되어 반대예요. ④⑤ 거의 모든 기업이 면접을 쓰므로(<i>nearly all companies include classic “tell me about yourself” job interviews</i>) ‘훨씬 덜 인기 있는’은 틀려요. ①④ 몇 순간 만에 ‘채용한다’는 말은 없어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'If we’re partial to one option—perhaps because it’s more ①<u>easily recalled</u>, or framed to minimize loss, or seemingly ②<u>in line with</u> a promising pattern—we tend to search for information that will justify choosing that option. … This is because interviewers often subconsciously make up their minds about interviewees based on their first few moments of interaction and spend the rest of the interview cherry-picking evidence and phrasing their questions to confirm that initial impression: “I see here you left a good position at your previous job. You must be pretty ambitious, right?” versus “You must not have been very committed, huh?” This means that interviewers can be prone to overlooking significant information that would clearly ③<u>obscure</u> whether this candidate was actually the best person to hire. More structured approaches, like ④<u>collecting</u> samples of a candidate’s work or asking how he would respond to difficult ⑤<u>imaginary</u> situations, are dramatically better at assessing future success, with a nearly threefold advantage over traditional interviews.',
+    o: ['①', '②', '③', '④', '⑤'], a: 2,
+    e: '③ <b>obscure</b>(흐리게 하다, 모호하게 하다)는 틀려요. 원문은 <i>information that would clearly indicate whether this candidate was actually the best person to hire</i>(이 지원자가 실제로 채용하기에 가장 좋은 사람인지 분명히 보여 줄 정보)예요. 면접관이 놓치는 것은 판단에 꼭 필요한 ‘중요한 정보’이므로, 그것을 ‘분명히 흐리게 하는’ 정보라고 하면 앞의 significant information, 뒤의 clearly와 맞지 않아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① easily recalled = <i>memorable</i>, ② in line with = <i>consistent with</i>, ④ collecting = <i>obtaining</i>, ⑤ imaginary = <i>hypothetical</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'On the one hand, it’s sensible ⓐ<u>to make</u> choices that we can defend with data and a list of reasons. On the other hand, if we’re not careful, we’re likely ⓑ<u>to conduct</u> an imbalanced analysis, falling prey to a cluster of errors collectively known as “confirmation biases.” … This means that interviewers can be prone to overlooking significant information that would clearly indicate ⓒ<u>whether</u> this candidate was actually the best person ⓓ<u>to hire</u>. More structured approaches, ⓔ<u>alike</u> obtaining samples of a candidate’s work or asking how he would respond to difficult hypothetical situations, are dramatically better at assessing future success, with a nearly threefold advantage over traditional interviews.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 0,
+    e: '틀린 것은 ⓔ 1개예요. ⓔ 뒤에 목적어(obtaining samples … or asking …)를 이끌며 ‘~와 같은’이라는 뜻으로 예를 드는 자리이므로 전치사 <b>like</b>(원문 <i>More structured approaches, like obtaining samples of a candidate’s work</i>). alike는 ‘비슷한, 비슷하게’라는 뜻의 형용사·부사라 뒤에 목적어를 둘 수 없어요. 맞는 것: ⓐ 가주어 it, 진주어 to부정사(to make choices)라 맞아요. ⓑ be likely to(~할 것 같다)의 to는 to부정사라 동사원형 conduct가 맞아요. ⓒ indicate의 목적어가 되는 명사절을 이끌며 ‘~인지 아닌지’를 나타내므로 whether가 맞아요. ⓓ the best person을 뒤에서 꾸미는 to부정사로, person이 hire의 목적어 역할을 하므로 뒤에 목적어를 따로 쓰지 않아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'For example, nearly all companies include classic “tell me about yourself” job interviews as part of the hiring process, and many rely on these interviews alone to evaluate applicants. ① But it turns out that traditional interviews are actually one of the least useful tools for predicting an employee’s future success. ② Many applicants rehearse their answers carefully so that they can make a strong impression in the first few moments of an interview. ③ This is because interviewers often subconsciously make up their minds about interviewees based on their first few moments of interaction and spend the rest of the interview cherry-picking evidence and phrasing their questions to confirm that initial impression: “I see here you left a good position at your previous job. You must be pretty ambitious, right?” versus “You must not have been very committed, huh?” ④ This means that interviewers can be prone to overlooking significant information that would clearly indicate whether this candidate was actually the best person to hire. ⑤ More structured approaches, like obtaining samples of a candidate’s work or asking how he would respond to difficult hypothetical situations, are dramatically better at assessing future success, with a nearly threefold advantage over traditional interviews.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '②는 글에 없는 문장으로, 면접과 ‘처음 몇 순간’이라는 같은 소재를 쓰지만 지원자가 답변을 연습한다는 이야기라 ‘면접관의 확증 편향 때문에 면접이 미래의 성공을 잘 예측하지 못한다’는 논지에서 벗어나요. 또 ②가 끼면 ③ <i>This is because</i>가 ‘면접이 가장 유용하지 않은 도구’(①)의 이유를 설명하지 못하고 흐름이 끊겨요. ⑤는 구조화된 방식이라는 대안을 제시해 글을 마무리하는 원문 문장이에요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">In other words, by sticking to that first impression, interviewers may end up ignoring the very facts that would show whether the candidate was truly the best choice.</span>On the other hand, if we’re not careful, we’re likely to conduct an imbalanced analysis, falling prey to a cluster of errors collectively known as “confirmation biases.” ( ① ) For example, nearly all companies include classic “tell me about yourself” job interviews as part of the hiring process, and many rely on these interviews alone to evaluate applicants. ( ② ) But it turns out that traditional interviews are actually one of the least useful tools for predicting an employee’s future success. ( ③ ) This is because interviewers often subconsciously make up their minds about interviewees based on their first few moments of interaction and spend the rest of the interview cherry-picking evidence and phrasing their questions to confirm that initial impression: “I see here you left a good position at your previous job. You must be pretty ambitious, right?” versus “You must not have been very committed, huh?” ( ④ ) More structured approaches, like obtaining samples of a candidate’s work or asking how he would respond to difficult hypothetical situations, are dramatically better at assessing future success, with a nearly threefold advantage over traditional interviews. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    h: 'In other words로 시작하므로 앞 내용을 다시 정리하는 문장이에요. 주어진 문장이 문제점을 말하는지, 대안을 말하는지 따져 보세요.',
+    e: '주어진 문장은 원문 <i>This means that interviewers can be prone to overlooking significant information that would clearly indicate whether this candidate was actually the best person to hire.</i>를 바꿔 쓴 것이에요. that first impression은 <i>to confirm that initial impression</i>을 가리키므로 이 문장 뒤인 ④에 와야 하고, 이어서 <i>More structured approaches</i>가 전통적인 면접의 대안으로 자연스럽게 이어져요. ③ 앞에는 아직 첫인상 이야기가 나오지 않아 that first impression이 가리킬 말이 없어요. ⑤ 대안을 제시한 마무리 문장 뒤에 다시 면접관의 문제점을 ‘다시 말해’로 덧붙이면 흐름이 어긋나요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'On the one hand, it’s sensible to make choices that we can defend with data and a list of reasons. On the other hand, if we’re not careful, we’re likely to conduct an imbalanced analysis, <u>acting less like a judge weighing a case than like a lawyer defending a client already chosen</u>.',
+    o: ['hiring experts to make important decisions on our behalf',
+        'changing our minds every time a new piece of data appears',
+        'refusing to decide until every piece of evidence is in',
+        'being punished for poor decisions we made in the past',
+        'looking for support for what we already prefer instead of testing it fairly'],
+    a: 4,
+    e: '원문은 <i>falling prey to a cluster of errors collectively known as “confirmation biases.”</i>(확증 편향이라 불리는 오류들의 희생양이 되다)예요. 양쪽을 공정하게 따지는 판사가 아니라 이미 정한 의뢰인을 변호하는 변호사처럼 군다는 비유는, 앞 문장 <i>we tend to search for information that will justify choosing that option</i>처럼 이미 끌린 선택을 뒷받침할 근거만 찾는다는 뜻이라 ⑤가 정답이에요. ① 비유를 글자 그대로 읽었어요. ② 새 데이터마다 생각을 바꾸는 것은 확증 편향과 반대예요. ③ 모든 증거를 기다린다는 말은 없어요. ④ 판사라는 낱말에서 떠올린 엉뚱한 뜻이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 한 선택지가 더 잘 기억된다는 점은 우리가 그 선택지에 끌리는 이유가 될 수 있다.<br>(b) 필자는 데이터와 이유로 뒷받침할 수 있는 선택을 하는 것 자체가 잘못이라고 본다.<br>(c) 거의 모든 기업이 ‘자기소개’식 면접을 채용 과정에 넣는다.<br>(d) 면접관은 대개 면접이 끝날 무렵에야 지원자에 대한 판단을 내린다.<br>(e) 구조화된 방식은 미래의 성공을 평가하는 데 전통적인 면접보다 세 배 가까이 유리하다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>perhaps because it’s more memorable</i>, (c) <i>nearly all companies include classic “tell me about yourself” job interviews as part of the hiring process</i>, (e) <i>with a nearly threefold advantage over traditional interviews</i>. (b) 원문은 <i>it’s sensible to make choices that we can defend with data and a list of reasons</i>(현명하다)라 반대예요. 문제는 조심하지 않을 때 치우친 분석을 하는 것이에요. (d) 면접관은 <i>based on their first few moments of interaction</i>(처음 몇 순간)으로 판단해요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['윤서: 기업이 면접을 없애고 업무 샘플만 본다면 확증 편향에서 완전히 벗어날 수 있어.',
+        '현우: 면접관이 첫인상을 좋게 받았다면 그 지원자는 실제로도 뛰어난 직원이 될 가능성이 커.',
+        '지민: ‘확증 편향’은 면접관이 저지르는 한 가지 특정한 실수만을 가리키는 이름이야.',
+        '태민: 선택을 뒷받침할 데이터와 이유를 갖췄다고 해서, 그 선택이 균형 잡힌 분석에서 나온 것이라고 장담할 수는 없어.',
+        '소은: 더 잘 기억되는 선택지일수록 실제로도 더 좋은 선택일 가능성이 높아.'],
+    a: 3,
+    e: '우리는 끌리는 선택을 <i>justify</i>(정당화)할 정보를 찾는 경향이 있고, 데이터와 이유로 방어할 수 있는 선택이 현명하긴 하지만 <i>if we’re not careful, we’re likely to conduct an imbalanced analysis</i>예요. 그러니 데이터와 이유가 있어도 그것이 한쪽만 골라 모은 것일 수 있다는 것을 추론할 수 있어 태민이 맞아요. 윤서: 구조화된 방식이 <i>dramatically better</i>라고 했을 뿐, 편향에서 ‘완전히’ 벗어난다는 말은 없어요. 현우: 첫인상은 확인하려고 증거를 골라내는 대상일 뿐 실제 성공을 보여 주지 않아요. 지민: <i>a cluster of errors collectively known as “confirmation biases.”</i>이므로 여러 오류를 묶어 부르는 이름이고, 면접관만의 실수도 아니에요. 소은: 기억에 잘 남는 것은 끌리는 이유일 뿐, 더 좋은 선택이라는 근거는 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
