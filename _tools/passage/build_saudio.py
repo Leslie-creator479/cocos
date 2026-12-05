@@ -9,7 +9,7 @@ from build_audio import ensure_models, VOICE
 
 SPEED = 1.0
 # 잘못 읽는 고유명사 등: 단어 -> 올바른 발음기호(Kokoro/misaki 표기)
-PRON = {'qwerty': 'kwˈɜːɹɾi', 'analyses': 'ɐnˈæləsˌiːz', 'extracts': 'ɪkstɹˈækts', 'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡwˈɛɹnɪkə', 'Juvisy': 'ʒˌuːviːzˈiː',
+PRON = {'Prabhu': 'pɹˈɑːbuː', 'Trisha': 'tɹˈɪʃə', 'qwerty': 'kwˈɜːɹɾi', 'analyses': 'ɐnˈæləsˌiːz', 'extracts': 'ɪkstɹˈækts', 'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡwˈɛɹnɪkə', 'Juvisy': 'ʒˌuːviːzˈiː',
         'Montigny-le-Roi': 'mˌɔntiːnjˈiː ləɹwˈɑː', 'Verrier': 'vˌɛɹiˈeɪ', 'Urbain': 'ʊɹbˈæn',
         'Flammarion': 'flˌæməɹiˈɔːn', 'Concord': 'kˈɑːŋkɚd', 'Caltech': 'kˈælˌtɛk', 'Jacques': 'ʒˈɑːk',
         'Göttingen': 'ɡˈɜːtɪŋən', 'satisficing': 'sˈæɾɪsfˌaɪsɪŋ', 'MacCarthy': 'məkˈɑːɹθi', 'Wohlleben': 'vˈoʊleɪbən',
