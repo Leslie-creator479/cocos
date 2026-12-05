@@ -395,7 +395,7 @@ var DATA = {
   sentences: [
     { en: 'One of the most striking characteristics of a sleeping animal or person is that they do not respond normally to environmental stimuli.', ko: '잠을 자고 있는 동물이나 사람의 가장 두드러진 특징 중 하나는 그들이 환경의 자극에 정상적으로 반응하지 않는다는 것이다.' },
     { en: 'If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind.', ko: '만약 당신이 잠을 자고 있는 포유류의 눈꺼풀을 열면, 그 눈은 정상적으로 볼 수 없을 것인데, 즉 그 눈은 기능적으로는 실명 상태이다.' },
-    { en: 'Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems.', ko: '어떤 시각적 정보는 명백히 눈으로 들어오지만, 그것은 짧아지거나 약화되어서 정상적으로 처리되지 않는데, 이는 다른 감각 체계도 마찬가지다.' },
+    { en: 'Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems.', ko: '어떤 시각적 정보는 눈으로 들어오는 것으로 보이지만, 그것은 짧아지거나 약화되어서 정상적으로 처리되지 않는데, 이는 다른 감각 체계도 마찬가지다.' },
     { en: 'Stimuli are registered but not processed normally and they fail to wake the individual.', ko: '자극은 등록되지만 정상적으로 처리되지 않고 사람을 깨우는 데 실패한다.' },
     { en: 'Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself.', ko: '지각 이탈은 추측하건대 수면을 보호하는 기능을 제공해서 어떤 저자는 그것을 수면 자체의 정의의 일부로 여기지 않는다.' },
     { en: 'But as sleep would be impossible without it, it seems essential to its definition.', ko: '그러나 수면이 그것 없이는 불가능하기 때문에 그것(지각 이탈)은 그것(수면)의 정의에 필수적인 것으로 보여진다.' },
@@ -509,7 +509,89 @@ var DATA = {
     { s: 5, c: ['Perceptual disengagement', 'probably serves the function', 'of protecting sleep,', 'so some authors', 'do not count it', 'as part of the definition', 'of sleep itself.'] },
     { s: 6, c: ['But as sleep', 'would be impossible', 'without it,', 'it seems essential', 'to its definition.'] },
     { s: 7, c: ['Nevertheless,', 'many animals', '(including humans)', 'use the intermediate state', 'of drowsiness', 'to derive some benefits of sleep', 'without total perceptual disengagement.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['What Happens When You Open a Sleeping Animal’s Eyes',
+        'Shutting Out the World: The Very Heart of What Sleep Is',
+        'Drowsiness: A Better Way to Rest Than Deep Sleep',
+        'How Weakened Senses Lead to Poor Sleep',
+        'Perceptual Disengagement: A Guard for Sleep, Not Part of It'],
+    a: 1,
+    e: '글은 잠든 동물이나 사람이 <i>do not respond normally to environmental stimuli</i>라는 특징을 설명한 뒤, <i>as sleep would be impossible without it, it seems essential to its definition</i>이라고 결론을 내려요. ‘세상을 차단하기: 수면이란 무엇인가의 핵심’인 ②가 정답이에요. ① 눈꺼풀을 여는 실험은 설명을 돕는 예시일 뿐이에요. ③ 졸음은 마지막 문장에서 덧붙인 내용이고, 깊은 잠보다 낫다는 비교는 없어요. ④ 글에서 감각 정보가 약해지는 것은 잠을 지켜 주는 쪽인데, ‘잠을 망친다’로 뒤집었어요. ⑤ perceptual disengagement는 원문 낱말이지만, ‘수면의 일부가 아니다’는 필자가 <i>But</i>으로 반박한 일부 저자의 생각이에요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind. Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems. ______________ and they fail to wake the individual. Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself.',
+    o: ['Stimuli are processed normally but never registered',
+        'Stimuli are blocked completely before they reach the senses',
+        'The senses become sharper than usual during sleep',
+        'Signals from outside do reach the senses but are not handled as usual',
+        'Stimuli are registered and processed even faster than usual'],
+    a: 3,
+    h: '빈칸 앞 두 문장이 감각 정보에 대해 ‘된다’고 한 것과 ‘안 된다’고 한 것을 나누어 보세요.',
+    e: '원문은 <i>Stimuli are registered but not processed normally</i>(자극은 등록되지만 정상적으로 처리되지 않는다)예요. ④는 이것을 ‘바깥의 신호가 감각에 닿기는 하지만 평소처럼 다뤄지지 않는다’로 바꿔 쓴 표현으로, 앞 문장 <i>Some visual information apparently gets in, but it is not normally processed</i>를 모든 감각으로 넓혀 정리해요. ① processed·registered는 원문 낱말이지만 뜻을 거꾸로 짝지었어요. ② ‘완전히 막힌다’는 정보가 <i>gets in</i>(들어온다)과 맞지 않아요. ③·⑤ 감각이 더 예민해지거나 더 빨리 처리된다면 개체를 깨우지 못한다는 뒷부분과 맞지 않아요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'During sleep, the senses still <u>  (A)  </u> some outside signals but do not process them normally, and this disconnection is not just a <u>  (B)  </u> for sleep but part of what sleep is.',
+    o: ['receive — safeguard',
+        'process — safeguard',
+        'receive — threat',
+        'ignore — disturbance',
+        'ignore — safeguard'],
+    a: 0,
+    e: '(A) 잠든 동안에도 <i>Some visual information apparently gets in</i>, <i>Stimuli are registered</i>이므로 신호를 ‘받아들인다’ <b>receive</b>, (B) 일부 저자는 지각 이탈이 <i>serves the function of protecting sleep</i>라서 정의에서 뺐지만, 필자는 수면에 필수라고 보므로 ‘그저 수면을 지키는 보호 장치(<b>safeguard</b>)가 아니라 수면 자체의 일부’예요. 둘 다 원문에 없는 낱말이에요. ② process는 원문 낱말이지만 ‘처리하지만 정상적으로 처리하지 않는다’가 되어 앞뒤가 어긋나요. ④·⑤ ignore(무시하다)는 자극이 등록된다는 내용과 맞지 않아요. ③ threat(위협)·④ disturbance(방해)는 수면을 보호한다는 내용과 반대예요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'One of the most striking characteristics of a sleeping animal or person is that they do not ①<u>react</u> normally to environmental stimuli. If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind. Some visual information apparently ②<u>enters</u>, but it is not normally processed as it is ③<u>cut short</u> or weakened; same with the other sensing systems. Stimuli are registered but not processed normally and they fail to wake the individual. Perceptual disengagement ④<u>likely</u> serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself. But as sleep would be impossible without it, it seems essential to its definition. Nevertheless, many animals (including humans) use the intermediate state of drowsiness to derive some benefits of sleep without ⑤<u>partial</u> perceptual disengagement.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    e: '⑤ <b>partial</b>(부분적인)은 틀려요. 원문은 <i>without total perceptual disengagement</i>(완전한 지각 이탈 없이)예요. 졸음은 깨어 있음과 잠 사이의 <i>intermediate state</i>(중간 상태)라 지각 이탈이 ‘부분적으로는’ 일어나고 ‘완전히’ 일어나지 않는 상태예요. ‘부분적인 이탈조차 없이’라고 하면 졸음이 감각이 전혀 차단되지 않은 깨어 있는 상태와 같아져, 중간 상태라는 말과 어긋나요. 또 <i>Nevertheless</i>는 앞 문장(지각 이탈은 수면에 필수)과 맞서므로, ‘완전한 이탈 없이도 수면의 이득 일부를 얻는다’가 되어야 해요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① react = <i>respond</i>, ② enters = <i>gets in</i>, ③ cut short = <i>shortened</i>, ④ likely = <i>probably</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Some visual information apparently ⓐ<u>gets</u> in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems. Stimuli are registered but not processed normally and they fail ⓑ<u>to wake</u> the individual. Perceptual disengagement probably serves the function of ⓒ<u>protecting</u> sleep, so some authors do not count ⓓ<u>it</u> as part of the definition of sleep itself. But as sleep would be impossible without it, it seems essential to ⓔ<u>it’s</u> definition.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓔ 하나예요. ⓔ it’s는 it is의 줄임말이에요. 명사 definition 앞에서 ‘그것(수면)의’라는 소유격이 필요하므로 아포스트로피 없는 <b>its</b>여야 해요(원문 <i>it seems essential to its definition</i>). ⓐ information은 셀 수 없는 명사로 단수 취급하므로 gets가 맞아요(뒤의 it is도 단수). ⓑ fail은 to부정사를 목적어로 써서 ‘~하지 못하다’이므로 맞아요. ⓒ 전치사 of 뒤의 동명사라 맞아요. ⓓ 가리키는 말이 단수 Perceptual disengagement이므로 it이 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'One of the most striking characteristics of a sleeping animal or person is that they do not respond normally to environmental stimuli. ① If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind. ② Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems. ③ Stimuli are registered but not processed normally and they fail to wake the individual. ④ Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself. ⑤ A good night’s sleep, in turn, helps the brain store the information it has taken in during the day. But as sleep would be impossible without it, it seems essential to its definition.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    e: '⑤는 글에 없는 문장이에요. sleep·information처럼 글에 나온 낱말을 쓰지만, 잠이 낮에 받아들인 정보를 저장하도록 돕는다는 잠의 다른 기능으로 화제를 돌려 ‘지각 이탈이 수면의 정의에 필수인가’라는 논지에서 벗어나요. ⑤가 있으면 마지막 문장 <i>But as sleep would be impossible without it</i>의 it이 지각 이탈이 아니라 엉뚱한 말을 가리키게 되고, But이 맞설 앞 내용(일부 저자는 정의에서 뺀다)과도 떨어져요. ④는 그 앞의 설명을 Perceptual disengagement라는 이름으로 묶으며 논의를 이어 가는 문장이라 흐름에 맞아요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">This shutting-out of the senses probably serves to protect sleep, which is why some authors leave it out of the definition of sleep itself.</span>One of the most striking characteristics of a sleeping animal or person is that they do not respond normally to environmental stimuli. ( ① ) If you open the eyelids of a sleeping mammal the eyes will not see normally — they are functionally blind. ( ② ) Some visual information apparently gets in, but it is not normally processed as it is shortened or weakened; same with the other sensing systems. ( ③ ) Stimuli are registered but not processed normally and they fail to wake the individual. ( ④ ) But as sleep would be impossible without it, it seems essential to its definition. ( ⑤ ) Nevertheless, many animals (including humans) use the intermediate state of drowsiness to derive some benefits of sleep without total perceptual disengagement.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '주어진 문장의 This shutting-out of the senses가 앞의 어떤 설명을 묶어 가리키는지, 글 속 But 문장이 누구의 생각과 맞서는지 생각해 보세요.',
+    e: '주어진 문장의 ‘This shutting-out of the senses’(이러한 감각의 차단)는 앞의 눈꺼풀 예시와 <i>Stimuli are registered but not processed normally and they fail to wake the individual</i>까지의 설명 전체를 묶어 가리켜요. 또 ④ 뒤 <i>But as sleep would be impossible without it, it seems essential to its definition.</i>의 But은 ‘일부 저자는 정의에서 뺀다’와 맞서고, it은 주어진 문장의 감각 차단을 가리켜요. 그래서 ④예요. 주어진 문장이 빠지면 But이 맞설 내용도, it이 가리킬 말도 없어요. 주어진 문장은 원문 <i>Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself.</i>를 바꿔 쓴 것이에요. ③에 넣으면 자극 이야기가 끝나기 전에 끼어들고, 뒤의 But 문장 앞에는 다시 자극 이야기만 남아요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Perceptual disengagement probably serves the function of protecting sleep, so some authors do not count it as part of the definition of sleep itself. But as sleep would be impossible without it, it seems essential to its definition. Nevertheless, many animals (including humans) use <u>the half-open door of drowsiness</u> to derive some benefits of sleep without total perceptual disengagement.',
+    o: ['a habit of sleeping with the bedroom door slightly open',
+        'a deep sleep in which all outside stimuli are completely shut out',
+        'a state between waking and sleeping in which the senses are only partly shut off',
+        'a short period of being fully awake in the middle of the night',
+        'the moment when outside stimuli finally wake a sleeping animal'],
+    a: 2,
+    e: '원문은 <i>the intermediate state of drowsiness</i>(졸음이라는 중간 상태)예요. ‘반쯤 열린 문’은 바깥 세상과 완전히 닫히지도, 완전히 열리지도 않은 상태, 곧 감각이 일부만 차단된 깨어 있음과 잠 사이의 상태를 뜻해서 ③이 정답이에요. 뒤의 <i>without total perceptual disengagement</i>(완전한 지각 이탈 없이)와도 맞아요. ① ‘문’을 글자 그대로 읽은 것이에요. ② 완전한 차단은 졸음이 아니라 잠의 모습이라 반대예요. ④ 완전히 깨어 있는 것은 ‘반쯤’과 맞지 않아요. ⑤ 자극이 개체를 깨우는 순간은 글에 없고, 앞에서는 오히려 자극이 <i>fail to wake the individual</i>이라고 했어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 잠든 포유류의 눈이 정상적으로 보지 못하는 것은 눈이 다쳤기 때문이다.<br>(b) 잠든 동안 시각 정보가 정상적으로 처리되지 않는 것은 그 정보가 짧아지거나 약해지기 때문이다.<br>(c) 잠든 동안 정상적으로 처리되지 않는 것은 시각 정보뿐이고, 다른 감각은 평소처럼 작동한다.<br>(d) 필자는 지각 이탈이 수면을 보호하는 기능을 한다는 것을 확실한 사실로 단정한다.<br>(e) 졸음이라는 중간 상태를 이용하는 동물 가운데에는 사람도 포함된다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    h: '까닭을 말하는 진술은 글이 든 까닭과 같은지, 단정하는 말은 원문에도 단정인지 확인하세요.',
+    e: '일치하는 것은 (b)(e) 2개예요. (b) <i>it is not normally processed as it is shortened or weakened</i>(as = ~ 때문에), (e) <i>many animals (including humans) use the intermediate state of drowsiness</i>. (a) 눈은 <i>functionally blind</i>(기능적으로 실명 상태)이고, 그 까닭은 들어온 정보가 정상적으로 처리되지 않기 때문이지 눈이 다쳐서가 아니에요. (c) 원문은 <i>same with the other sensing systems</i>로 다른 감각도 마찬가지예요. (d) 원문은 <i>probably</i>(아마도)라 단정이 아니에요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['윤서: 졸음 상태에서는 지각 이탈이 완전히 일어나므로 깊은 잠과 다를 바가 없어.',
+        '지민: 지각 이탈이 수면을 보호하는 기능을 하므로, 필자도 그것을 수면의 정의에서 빼야 한다고 봐.',
+        '소은: 필자의 생각대로라면, 주변 자극에 평소처럼 반응하고 있는 상태는 완전히 잠든 상태라고 보기 어려워.',
+        '태민: 잠든 사람이 깨지 않는 것은 바깥 자극이 아예 등록되지 않기 때문이야.',
+        '현우: 지각 이탈이 없어도 잠은 들 수 있고, 다만 잠의 질이 조금 떨어질 뿐이야.'],
+    a: 2,
+    e: '필자는 <i>as sleep would be impossible without it, it seems essential to its definition</i>, 곧 지각 이탈 없이는 수면이 불가능하다고 봐요. 그렇다면 자극에 평소처럼 반응하는(지각 이탈이 없는) 상태는 완전한 수면이라고 볼 수 없다고 한 단계 추론할 수 있어 소은이 맞아요. 윤서: 졸음은 <i>without total perceptual disengagement</i>, 곧 지각 이탈이 완전하지 않은 중간 상태예요. 지민: 정의에서 빼는 것은 <i>some authors</i>의 생각이고, 필자는 <i>But</i>으로 반박해요. 태민: <i>Stimuli are registered</i>이므로 자극은 등록되지만 정상적으로 처리되지 않을 뿐이에요. 현우: 지각 이탈 없이는 <i>sleep would be impossible</i>이라고 했으므로 반대예요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
