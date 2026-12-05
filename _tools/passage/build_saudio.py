@@ -9,7 +9,7 @@ from build_audio import ensure_models, VOICE
 
 SPEED = 1.0
 # 잘못 읽는 고유명사 등: 단어 -> 올바른 발음기호(Kokoro/misaki 표기)
-PRON = {'extracts': 'ɪkstɹˈækts', 'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡwˈɛɹnɪkə', 'Juvisy': 'ʒˌuːviːzˈiː',
+PRON = {'qwerty': 'kwˈɜːɹɾi', 'analyses': 'ɐnˈæləsˌiːz', 'extracts': 'ɪkstɹˈækts', 'Goethe': 'ɡˈɜːɹtə', "Goethe's": 'ɡˈɜːɹtəz', 'Guernica': 'ɡwˈɛɹnɪkə', 'Juvisy': 'ʒˌuːviːzˈiː',
         'Montigny-le-Roi': 'mˌɔntiːnjˈiː ləɹwˈɑː', 'Verrier': 'vˌɛɹiˈeɪ', 'Urbain': 'ʊɹbˈæn',
         'Flammarion': 'flˌæməɹiˈɔːn', 'Concord': 'kˈɑːŋkɚd', 'Caltech': 'kˈælˌtɛk', 'Jacques': 'ʒˈɑːk',
         'Göttingen': 'ɡˈɜːtɪŋən', 'satisficing': 'sˈæɾɪsfˌaɪsɪŋ', 'MacCarthy': 'məkˈɑːɹθi', 'Wohlleben': 'vˈoʊleɪbən',
@@ -28,10 +28,10 @@ def year(m):
     w = two(hi) + ' ' + ('oh ' + ONES[lo] if lo < 10 else two(lo))
     if plural: w = w[:-1] + 'ies' if w.endswith('y') else w + 's'
     return w
-TEXTFIX = [(r'\bWorld War II\b', 'World War Two'), (r'\bWorld War I\b', 'World War One'),
+TEXTFIX = [(r'\b12345678\b', 'one two three four five six seven eight'), (r'\b123456\b', 'one two three four five six'), (r'\b12345\b', 'one two three four five'), (r'\bWorld War II\b', 'World War Two'), (r'\bWorld War I\b', 'World War One'),
            (r'\bWilliam I\b', 'William the First'), (r'\bK-A-T-Y\b', 'K, A, T, Y'), (r'\bEI\b', 'E I'), (r'\bUMD\b', 'U M D'),
            (r'\bi\.e\.', 'that is'), (r'\be\.g\.', 'for example'), (r'\bIQ\b', 'I Q'),
-           (r'^(?:Host|Reporter|Interviewer|Dr\. [A-Z][a-z]+):\s*', ''), (r'(?<=\d),(?=\d{3}\b)', ''), (r'\b(1[1-9]\d\d)(s?)\b', year)]
+           (r'^(?:Host|Reporter|Interviewer|Dr\. [A-Z][a-z]+):\s*', ''), (r'10⁴', 'ten to the fourth power'), (r'26⁶', 'twenty-six to the sixth power'), (r'90²⁰', 'ninety to the twentieth power'), (r'mathfirst,Englishlater', 'math first, English later'), (r'mathfirstenglishlater', 'math first english later'), (r'(?<=\d),(?=\d{3}\b)', ''), (r'\b(1[1-9]\d\d)(s?)\b', year)]
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
