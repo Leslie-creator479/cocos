@@ -22,7 +22,7 @@ D.vocab.forEach(v=>{if(!["동","명","형","부","숙"].includes(v.p))err.push("
 ["data:image/png;base64,iVBOR","제4760호","추가 경비","blog.naver.com/cocosedu","place/38464695","코코스학원 온라인 학습지","id=\"yr\""].forEach(k=>{if(!src.includes(k))err.push("브랜드·법적 표시 빠짐: "+k)});
 if(!/<title>\[코코스학원\] .+번 · .+<\/title>/.test(src))err.push("title 형식이 [코코스학원] … N번 · … 이 아님");
 if(!src.includes("var TTS=")||!src.includes("function play(")||src.includes("ttsOK"))err.push("발음 버튼 코드가 템플릿과 다름");
-if(!D.order||!D.order.length)err.push("문장 배열(order) 없음");else D.order.forEach(o=>{const t=D.sentences[o.s-1];if(!t)err.push("문장 배열 문장번호 범위 밖: "+o.s);else if(o.c.join(" ")!==t.en)err.push("문장 배열 "+o.s+"번 어구를 이으면 원문과 다름");});
+if(!D.order||!D.order.length)err.push("문장 배열(order) 없음");else D.order.forEach(o=>{const t=D.sentences[o.s-1];if(!t)err.push("문장 배열 문장번호 범위 밖: "+o.s);else if(o.c.join(" ")!==(o.en||t.en))err.push("문장 배열 "+o.s+"번 어구를 이으면 원문과 다름");else if(o.en&&(!o.ko||t.en.indexOf(o.en.replace(/^[“"]|[”"]$/g,"").slice(0,12))<0))err.push("문장 배열 "+o.s+"번 en·ko 확인");});
 if(!src.includes("function dMove("))err.push("문장 배열 끌어서 옮기기 코드 없음");
 if(!src.includes("div.done{display:flex"))err.push("결과 박스 CSS가 div.done이 아님 (문장 배열 번호 원의 숫자가 왼쪽으로 치우침)");
 if(!src.includes("id=\"order\"")||src.indexOf("id=\"order\"")<src.indexOf("id=\"quiz\""))err.push("문장 배열 섹션이 없거나 확인 퀴즈 앞에 있음");
