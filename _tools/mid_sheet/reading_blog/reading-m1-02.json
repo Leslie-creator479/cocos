@@ -1,0 +1,118 @@
+{
+  "slug": "reading-m1-02",
+  "theme": "첫눈 · 눈과 겨울 날씨의 비밀",
+  "title": "중1 영어 독해 지문 무료 학습지 2회 | 첫눈 · 눈과 겨울 날씨의 비밀 5편 | 비교급·과거형·There is/are·조동사 should·to부정사 | 코코스학원",
+  "tags": "중1영어독해 중학영어독해 영어독해지문 중1영어 첫눈 대설 겨울과학 비교급 과거형 조동사 to부정사 무료학습지",
+  "hook": [
+    "올해 서울 첫눈은 11월 8일, 평년보다 12일이나 일찍 찾아왔어요. 그런데 우리 동네에 눈이 펑펑 내려도 '첫눈'으로 기록되지 않을 수 있다는 사실, 알고 있었나요?",
+    "큰 눈이 내린다는 절기 대설(12월 7일)을 맞아, 코코스 중등 독해 중1 2회는 '눈과 겨울 날씨의 비밀'을 골랐어요. 눈송이의 모양, 첫눈을 정하는 사람, 눈으로 지은 따뜻한 집, 찌릿한 정전기, 분홍색 눈까지 '진짜?' 이야기 다섯 편을 영어 지문으로 만들었어요."
+  ],
+  "sources": "지문에 나온 사실은 칼텍(Caltech) 눈 결정 연구 페이지, 미국 해양대기청(NOAA) SciJinks, 미국 국립대기연구센터(UCAR), 서울시·서울신문의 기상청 첫눈 관측 기사, 노스이스턴대·맥길대 정전기 자료, 미국 국립과학재단(NSF)·Science News Explores의 눈 조류 기사로 확인했어요.",
+  "passages": {
+    "1": {
+      "emoji": "❄️",
+      "name": "눈송이",
+      "tag": "똑같은 눈송이?",
+      "q": "눈송이는 정말<br>모두 다를까?",
+      "did": "눈송이는 구름 속을 지나며 자라요.<br>지나온 길이 다르면 모양도 달라져요.",
+      "ex": "Big snowflakes have <i>more arms</i> and details <i>than</i> small ones.",
+      "rule": "<b>-er / more ~ than</b> = ~보다 더 …한",
+      "story": [
+        "'세상에 똑같은 눈송이는 없다'는 말, 들어 본 적 있나요? 그런데 1988년, 한 과학자가 똑같아 보이는 눈송이 두 개를 찾았대요.",
+        "정말 똑같았을까요? 눈송이가 저마다 다른 모양이 되는 까닭과 과학자들의 대답을 지문에서 확인해 보세요."
+      ],
+      "gram_title": "비교급 (-er / more ~ than)",
+      "gram": [
+        "It grows bigger as it moves through the cloud. (그것은 구름 속을 지나면서 더 커진다.)",
+        "it meets colder or warmer air and wetter or drier air (더 차갑거나 더 따뜻한 공기, 더 습하거나 더 건조한 공기를 만난다)",
+        "짧은 말은 -er, big은 bigger·wet은 wetter처럼 끝 자음을 한 번 더, dry는 drier처럼 y를 i로 바꿔요. 긴 말은 more를 앞에 써요(more alike)."
+      ],
+      "words": "tiny(아주 작은), path(길), detail(세부 모양), alike(비슷한), probably(아마)",
+      "key": "snowflake"
+    },
+    "2": {
+      "emoji": "👀",
+      "name": "첫눈",
+      "tag": "누가 정할까?",
+      "q": "첫눈은<br>누가 정할까?",
+      "did": "서울의 첫눈은 종로의 관측소에서<br>기상청 직원이 직접 눈으로 봐야 기록돼요.",
+      "ex": "Jiho <i>looked</i> out the window. White snow <i>was falling</i>!",
+      "rule": "<b>동사-ed / 불규칙 과거형</b> = ~했다",
+      "story": [
+        "아침 창밖에 하얀 눈이 내리자 지호는 '첫눈이다!' 하고 외치고 친구들에게 자랑합니다. 그런데 저녁 뉴스는 '서울에는 아직 첫눈이 오지 않았다'고 하네요.",
+        "분명히 눈을 봤는데 왜 첫눈이 아닐까요? 엄마가 들려준 첫눈의 규칙을 지문에서 찾아보세요."
+      ],
+      "gram_title": "과거형 (규칙·불규칙)",
+      "gram": [
+        "At school, he told all his friends about it. (학교에서 그는 친구들 모두에게 그 이야기를 했다.)",
+        "Two days later, snow fell all over the city. (이틀 뒤, 도시 곳곳에 눈이 내렸다.)",
+        "look-looked처럼 -ed를 붙이는 말도 있지만 tell-told, see-saw, fall-fell은 따로 외워요. 엄마 말 속 decides·works는 지금도 늘 그렇다는 뜻이라 현재형이에요."
+      ],
+      "words": "shout(외치다), surprised(놀란), explain(설명하다), weather station(기상 관측소), official(공식적인)",
+      "key": "firstsnow"
+    },
+    "3": {
+      "emoji": "🏠",
+      "name": "이글루",
+      "tag": "눈으로 지은 집",
+      "q": "얼음집 이글루는<br>왜 따뜻할까?",
+      "did": "바깥이 영하 40도보다 추워도<br>사람의 체온만으로 안은 0도 위가 될 수 있어요.",
+      "ex": "<i>There are</i> tiny spaces between the bits of ice.",
+      "rule": "<b>There is + 단수 / There are + 복수</b> = ~이 있다",
+      "story": [
+        "차가운 눈으로 지은 집이 어떻게 따뜻할 수 있을까요? 이글루 안에는 난로도 없는데 말이에요.",
+        "비밀은 두 가지예요. 눈 속에 숨은 것, 그리고 문 앞의 낮은 터널! 지문에서 그 비밀을 찾아보세요."
+      ],
+      "gram_title": "There is/are · 조동사 can",
+      "gram": [
+        "First, there is a lot of air inside snow. (첫째, 눈 속에는 공기가 많이 있다.)",
+        "With only body heat, the air inside can stay above 0°C. (체온만으로도 안의 공기는 0도 위로 유지될 수 있다.)",
+        "There is 뒤에는 한 개나 셀 수 없는 것(air), There are 뒤에는 여러 개(spaces)가 와요. can 뒤에는 늘 동사원형(stay)이에요."
+      ],
+      "words": "secret(비밀), space(공간, 틈), heat(열), blanket(담요), freezing(몹시 추운)",
+      "key": "igloo"
+    },
+    "4": {
+      "emoji": "⚡",
+      "name": "정전기",
+      "tag": "소라의 편지",
+      "q": "겨울에 왜<br>문고리가 찌릿할까?",
+      "did": "습한 공기는 몸의 전기를 천천히 빼 줘요.<br>겨울 공기는 건조해서 전기가 쌓여요.",
+      "ex": "You <i>should</i> use a humidifier in your room.",
+      "rule": "<b>should / shouldn’t + 동사원형</b> = ~하는 게 좋다 / ~하지 않는 게 좋다",
+      "story": [
+        "매일 문고리를 잡을 때마다 '찌릿!' 해서 속상한 민준이에게 소라가 편지를 씁니다.",
+        "그 찌릿함의 정체는 무엇이고, 왜 하필 겨울에 더 심할까요? 소라가 알려 주는 정전기 줄이는 방법도 함께 읽어 보세요."
+      ],
+      "gram_title": "조동사 should / shouldn’t",
+      "gram": [
+        "You should put lotion on your dry hands, too. (마른 손에 로션도 바르는 게 좋아.)",
+        "Also, you shouldn’t wear too many polyester clothes. (또 폴리에스터 옷을 너무 많이 입지 않는 게 좋아.)",
+        "should 뒤에는 동사원형이 와요. should to use, should puts는 틀려요. 부정은 should not(shouldn’t)."
+      ],
+      "words": "shock(충격, 찌릿함), static electricity(정전기), metal(금속), humidifier(가습기), cotton(면)",
+      "key": "static"
+    },
+    "5": {
+      "emoji": "🍉",
+      "name": "분홍 눈",
+      "tag": "수박 눈?",
+      "q": "분홍색 눈이<br>내린다고?",
+      "did": "높은 산의 눈이 분홍빛이 되기도 해요.<br>범인은 아주 작은 생물, 눈 조류!",
+      "ex": "Scientists <i>want to know</i> how much the algae speed up the melting.",
+      "rule": "<b>want / need / start + to 동사원형</b> = ~하기를, ~하는 것을",
+      "story": [
+        "초여름 눈 덮인 산길을 걷다가 발밑의 눈이 분홍색이라면? 사람들은 이것을 '수박 눈'이라고 불러요.",
+        "누가 물감을 뿌린 걸까요? 눈을 분홍으로 물들이는 작은 생물과 그 색에 숨은 비밀을 지문에서 확인해 보세요. 2회에서 가장 긴 심화 지문이에요."
+      ],
+      "gram_title": "to부정사의 명사적 쓰임 (~하는 것)",
+      "gram": [
+        "In spring, when the snow starts to melt, the algae begin to grow. (봄에 눈이 녹기 시작하면, 조류가 자라기 시작한다.)",
+        "The algae need to protect themselves. (조류는 자신을 보호할 필요가 있다.)",
+        "want·need·start·begin 뒤의 to + 동사원형은 '~하는 것(을)'이라는 뜻의 목적어예요. to 뒤에는 늘 동사원형(want to know)."
+      ],
+      "words": "alive(살아 있는), melt(녹다), protect(보호하다), sunscreen(자외선 차단제), disappear(사라지다)",
+      "key": "pinksnow"
+    }
+  }
+}
