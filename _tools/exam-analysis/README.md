@@ -6,7 +6,8 @@ school-exam-analysis 스킬의 부록 A~F를 글자 그대로 옮겨 둔 곳이�
 
 | 파일 | 스킬 부록 | 하는 일 |
 |---|---|---|
-| exam_images.js | C | 블로그 이미지 6장(data.json) |
+| exam_images.js | C | 블로그 이미지 6장(data.json) — 중간고사 틀(모눈종이·빨간 채점 펜) |
+| exam_images_final.js | — | 기말고사 틀(2026-12-07 성남고2 기말부터, 선생님 요청: 중간과 다르게). OMR 답안지 콘셉트: 연어색 바탕·왼쪽 타이밍 마크·청록 'FINAL EXAM REVIEW' 띠·검은 마킹 번호·빨간 'FINAL 완전 분석' 도장. 글꼴 fonts/do-hyeon·fonts/gothic-a1(fontsource). data.json은 exam_images.js와 같다 |
 | build_report.py | D | 분석 report.json → COCOS 원지문 틀 .docx |
 | build_compare.py | E | 원문 비교 compare.json → 2단 .docx |
 | find_changes.py | F | 시험지·원지문 낱말 대조 |

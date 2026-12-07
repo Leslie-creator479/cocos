@@ -15,7 +15,7 @@ report.json = {"header": {"series", "label", "sub", "title"}, "blocks": [...]}
 글 안의 **…**는 굵게. h1 앞에 pagebreak를 두면 그 h1은 위 여백 없이 쪽 맨 위에서 시작한다.
 """
 import sys, re, os, glob, json, zipfile, argparse
-CANDS = glob.glob('/root/.claude/plugins/synced/*/cocos/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/*/cocos-wonjimun/scripts')
+CANDS = glob.glob('/root/.claude/plugins/synced/*/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/*/cocos-wonjimun/scripts')
 if not CANDS:
     raise SystemExit('cocos-wonjimun 스킬의 scripts 폴더를 찾지 못했다. 경로를 CANDS에 더한다.')
 sys.path.insert(0, CANDS[0])

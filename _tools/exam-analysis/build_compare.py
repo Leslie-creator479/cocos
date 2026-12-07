@@ -7,7 +7,7 @@ compare.json = {"meta": {series, title, heading, sub, intro, omitted}, "sets": [
       ++…++ 시험지 밑줄, **…** 굵게. 문단 앞 'OPT:' = 선택지(| 로 나눔), 'BOX:' = 테두리 상자."""
 import sys, re, os, glob, json, zipfile, argparse, html
 M, SETS = {}, []
-CANDS = glob.glob('/root/.claude/plugins/synced/*/cocos/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/*/cocos-wonjimun/scripts')
+CANDS = glob.glob('/root/.claude/plugins/synced/*/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/cocos*/skills/cocos-wonjimun/scripts') + glob.glob('/mnt/skills/plugins/*/cocos-wonjimun/scripts')
 if not CANDS:
     raise SystemExit('cocos-wonjimun 스킬의 scripts 폴더를 찾지 못했다.')
 sys.path.insert(0, CANDS[0])
