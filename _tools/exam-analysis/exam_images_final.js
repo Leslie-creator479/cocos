@@ -66,7 +66,7 @@ function img1(s) {   // 시험 구성 · 출처
   const COL = [C.navy, C.navy2, C.red, '#8A6D3B', '#2E7D6B'];
   const src = s.sources.map((r, i) => [...r, r[2] > 0 ? COL[i % COL.length] : C.grey]);
   const total = src.reduce((a, r) => a + r[2], 0);
-  const bar = src.filter(r => r[2] > 0).map(([n, k, p, col]) => `<div style="width:${p / total * 100}%;background:${col};color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;white-space:nowrap">${p / total >= .2 ? p + '점' : ''}</div>`).join('');
+  const bar = src.filter(r => r[2] > 0).map(([n, k, p, col]) => `<div style="width:${p / total * 100}%;background:${col};color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;white-space:nowrap">${p / total >= .07 ? p + '점' : ''}</div>`).join('');
   const rows = src.map(([n, k, p, col]) => `<div style="display:flex;align-items:center;gap:14px;font-size:21px;padding:9px 0;border-bottom:1px solid ${C.line}">
      <span style="width:18px;height:18px;background:${col}"></span><span style="flex:1;font-weight:600">${n}</span><span style="width:110px;text-align:right;color:${C.muted}">${k}문항</span><span style="width:110px;text-align:right;font-weight:700">${p}점</span></div>`).join('');
   const mx = Math.max(...s.lessons.map(r => r[1]));
