@@ -123,6 +123,8 @@ def images(cfg, D, outdir):
     # uses_form: 이미지의 꼴 줄을 짧게(두 줄이면 넘침, 2026-11-18 중1 조동사)
     if cfg.get('uses_lab'):  # 이미지 카드 제목을 짧게(두 줄이면 넘침)
         uses = [dict(c, lab=l) for c, l in zip(uses, cfg['uses_lab'])]
+    if cfg.get('uses_sub'):  # 이미지 카드 작은 설명을 짧게(세 줄이면 넘침, 2026-12-09 중1 비교급)
+        uses = [dict(c, sub=t) for c, t in zip(uses, cfg['uses_sub'])]
     key = next((c for c in R['cards'] if c.get('key')), None)
     cols = ['t-blue', 't-pink', 't-mint', 't-lilac']
     ub = ''.join(f'''<div class="u {cols[i % 4]}"><b>{c['lab']}</b><small>{c.get('sub', '')}</small><p class="w">{' · '.join(c.get('w', []))}</p><p class="ex">{c.get('ex', '')}</p></div>''' for i, c in enumerate(uses[:4]))
@@ -133,7 +135,7 @@ def images(cfg, D, outdir):
         tr = ''.join(f'<tr><th>{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td></tr>' for r in T['rows'])
         cards.append(f'''<section class="card gc g-cmp" id="c4"><div class="sheet"><p class="no2">STEP 3 · 구별하기</p>
   <h2>{cfg.get('compare_title', strip(R.get('tableTitle', '')))}</h2><table class="ct"><thead><tr><th></th><th>{T['head'][1]}</th><th>{T['head'][2]}</th></tr></thead><tbody>{tr}</tbody></table>{foot}</div></section>''')
-    ck = ''.join(f'<li>{strip(x)}</li>' for x in D.get('check', []))
+    ck = ''.join(f'<li>{strip(x)}</li>' for x in cfg.get('check_img', D.get('check', [])))  # check_img: 이미지용 짧은 체크 줄(2026-12-09)
     cards.append(f'''<section class="card gc g-check" id="c5"><div class="sheet"><p class="no2">STEP 4 · 서술형 대비</p>
   <h2>서술형 감점 체크</h2><ul class="ckl">{ck}</ul>{foot}</div></section>''')
     doc = '<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>' + css + '</style></head><body>' + '\n'.join(cards) + '</body></html>'

@@ -1,0 +1,48 @@
+{
+  "slug": "grammar-m1-02",
+  "grammar": "비교급",
+  "title": "중1 영어 문법 무료 학습지 2회 | 비교급 | more bigger는 왜 틀릴까 | 코코스학원",
+  "tags": "중1영어문법 비교급 비교급만들기 비교급강조 much비교급 중학영어문법 영어서술형 중1영어 영어문법학습지 무료학습지 코코스학원",
+  "hook": [
+    "‘이 눈송이가 저것보다 더 커’를 This snowflake is more bigger than that one.이라고 쓰면 서술형에서 감점이에요. ‘더’ 크니까 more를 붙였는데, 왜 틀릴까요?",
+    "이번 편은 첫눈 소식에 맞춰 나간 코코스 중등 독해 중1 2회(첫눈 · 눈과 겨울 날씨의 비밀) 1번, ‘눈송이는 정말 모두 다를까?’ 지문 속 문장으로 비교급을 정리했어요. 기말고사에 자주 나오는 -er와 more 고르기, bigger·drier 같은 철자, better·more 같은 불규칙, 비교급을 꾸미는 much까지 한 번에 잡아 두세요."
+  ],
+  "cover_q": "‘더 크다’는<br><i>more bigger</i>일까?",
+  "cover_wrong": "It is more bigger than that.",
+  "cover_right": "It is bigger than that.",
+  "cover_sub": "눈송이 지문 속 문장으로 배우는 비교급 · 서술형 대비",
+  "uses_title": "비교급, 이것만은 꼭",
+  "compare_title": "-er일까, more일까?",
+  "reading": {
+    "t": "독해 2회 1번 · 눈송이는 정말 모두 다를까?",
+    "u": "study/reading-m1-02/1/"
+  },
+  "reading_line": "이번 편 예문은 코코스 중등 독해 중1 2회 1번 눈송이 지문에서 가져왔어요. 구름 속에서 더 커지는 눈송이(It grows bigger ~), 더 차갑거나 더 건조한 공기(colder or warmer air and wetter or drier air), 서로 더 비슷해 보이는 작은 눈송이(more alike)처럼 한 지문에 비교급이 여러 꼴로 나와요. 직접 찾아보세요.",
+  "uses_pick": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "uses_lab": [
+    "① 짧은 말 + -er",
+    "② 철자 바뀌는 -er",
+    "④ 모양이 바뀌는 말",
+    "⑤ 훨씬 더: much"
+  ],
+  "uses_form": "짧은 말 + -er / more + 긴 말 (+ than)",
+  "uses_sub": [
+    "한 음절 형용사·부사",
+    "big → bigger · dry → drier",
+    "-er도 more도 붙이지 않아요",
+    "very는 안 돼요"
+  ],
+  "check_img": [
+    "-er와 more를 함께 쓰지 않았나요? (more bigger ×)",
+    "철자: bigger, hotter, drier, easier",
+    "good → better, many → more (gooder ×)",
+    "훨씬은 much·even·far·a lot (very warmer ×)",
+    "‘~보다’는 than (then ×)",
+    "첫 글자 대문자, 끝 마침표, 철자"
+  ]
+}

@@ -50,6 +50,16 @@
       "title": "‘내가 너라면’은 왜 If I am you가 아닐까?",
       "published": "2026-12-02",
       "status": "done"
+    },
+    {
+      "slug": "grammar-m1-02",
+      "grade": "중1",
+      "round": 2,
+      "grammar": "비교급",
+      "passage": "study/reading-m1-02/1/",
+      "title": "more bigger는 왜 틀릴까?",
+      "published": "2026-12-09",
+      "status": "done"
     }
   ]
 }
