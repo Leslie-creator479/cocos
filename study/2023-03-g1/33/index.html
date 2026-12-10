@@ -504,7 +504,86 @@ var DATA = {
     { s: 4, c: ['Biologists sometimes use', 'this Red Queen Effect', 'to explain', 'an evolutionary principle.'] },
     { s: 5, c: ['If foxes evolve', 'to run faster', 'so they can catch more rabbits,', 'then only the fastest rabbits', 'will live long enough', 'to make a new generation of bunnies', 'that run even faster', '— in which case, of course,', 'only the fastest foxes', 'will catch enough rabbits', 'to thrive and pass on their genes.'] },
     { s: 6, c: ['Even though they might run,', 'the two species', 'just stay in place.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Through the Looking-Glass: A Children’s Story Full of Science',
+        'How Foxes Learned to Outrun Their Prey',
+        'The Red Queen Effect: How the Fastest Runner Finally Wins',
+        'No Finish Line: Rivals Who Must Keep Changing Just to Keep Up',
+        'Staying in Place: Why Some Species Stop Evolving'],
+    a: 3,
+    e: '글은 여우가 빨라지면 토끼도 빨라지고, 그러면 다시 가장 빠른 여우만 살아남아 결국 <i>the two species just stay in place</i>라고 맺어요. 경쟁자가 ‘따라잡으려면 계속 변해야 하는, 결승선 없는 경주’라는 ④가 이를 바꿔 쓴 제목이에요. ① 소설은 진화 원리를 설명하려고 끌어온 소재일 뿐이에요. ② 여우 한쪽만 다룬 데다, 여우가 토끼를 앞질렀다는 말도 글에 없어요. ③ Red Queen Effect·fastest를 그대로 썼지만 글은 어느 쪽도 이기지 못하고 제자리라고 했어요. ⑤ 제자리에 머무는 것은 두 종이 계속 진화한 결과이지, 진화를 멈추는 이유가 아니에요(인과가 뒤집힘).' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Biologists sometimes use this Red Queen Effect to explain an evolutionary principle. If foxes evolve to run faster so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster — in which case, of course, ______________. Even though they might run, the two species just stay in place.',
+    o: ['the fastest foxes will stop chasing rabbits and stay in the same place',
+        'the rabbits will finally run fast enough to escape the foxes for good',
+        'the foxes will no longer need to evolve to catch enough rabbits',
+        'only the slowest foxes will pass on their genes to the next generation',
+        'only the swiftest foxes will catch enough prey to survive and leave offspring'],
+    a: 4,
+    h: '빈칸 앞의 토끼 이야기와 짝을 이루려면 이번에는 어느 쪽 이야기가 와야 할지 생각해 보세요.',
+    e: '원문은 <i>only the fastest foxes will catch enough rabbits to thrive and pass on their genes</i>예요. ⑤는 이것을 ‘가장 날쌘 여우만 먹이를 충분히 잡아 살아남고 새끼를 남긴다’로 바꿔 쓴 표현이에요. 토끼가 빨라진 만큼 여우도 더 빨라져야 하므로 마지막 문장 <i>the two species just stay in place</i>로 이어져요. ① fastest·stay in the same place는 원문 낱말이지만 여우가 쫓기를 그만둔다는 말은 없어요. ② 토끼가 영영 달아난다면 두 종이 제자리에 머문다는 결론과 맞지 않아요. ③ 여우가 더 이상 진화할 필요가 없다는 것은 글의 흐름과 반대예요. ④ pass on their genes를 그대로 썼지만 가장 느린 여우라고 해 뜻이 거꾸로예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'When predator and prey evolve side by side, any advantage one side gains is soon <u>  (A)  </u> by the other, leaving their positions relative to each other <u>  (B)  </u>.',
+    o: ['canceled out — unchanged', 'passed on — unchanged', 'canceled out — reversed', 'ignored — improved', 'passed on — improved'],
+    a: 0,
+    e: '(A) 여우가 빨라지면 <i>only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster</i>이므로, 한쪽이 얻은 유리함은 상대의 변화로 곧 ‘상쇄된다(canceled out)’. (B) 그래서 <i>the two species just stay in place</i> — 서로에 대한 위치는 ‘변함없다(unchanged)’. ②⑤ passed on은 원문 <i>pass on their genes</i>에서 가져온 낱말이지만, ‘상대가 유리함을 물려준다’는 뜻이 되어 맞지 않아요. ③ 위치가 뒤집힌다(reversed)거나 ④⑤ 나아진다(improved)는 것은 제자리에 머문다는 결론과 어긋나요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'They run and they run, but then Alice discovers that they ①<u>remain</u> under the same tree that they started from. The Red Queen explains to Alice: “here, you see, it takes all the running you can do, to keep in the same place.” Biologists sometimes ②<u>employ</u> this Red Queen Effect to ③<u>refute</u> an evolutionary principle. If foxes evolve to run faster so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even ④<u>more swiftly</u> — in which case, of course, only the fastest foxes will catch ⑤<u>sufficient</u> rabbits to thrive and pass on their genes.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ refute(반박하다)는 원문에서 <b>explain</b>(설명하다)이었어요. 생물학자들은 붉은 여왕 효과로 진화 원리를 ‘설명’하고, 바로 뒤에서 여우와 토끼 예시로 그 원리를 보여 줘요(<i>Biologists sometimes use this Red Queen Effect to explain an evolutionary principle.</i>). 원리를 반박한다면 뒤의 예시가 이어질 수 없어요. ① remain(=are still), ② employ(=use), ④ more swiftly(=faster), ⑤ sufficient(=enough)는 원문 낱말을 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'They run and they run, but then Alice ⓐ<u>is discovered</u> that they’re still under the same tree that they started from. The Red Queen explains to Alice: “here, you see, it takes all the running you can do, to keep in the same place.” Biologists sometimes use this Red Queen Effect to explain an evolutionary principle. If foxes ⓑ<u>evolve</u> to run ⓒ<u>faster</u> so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster — in which case, of course, only the fastest foxes will catch enough rabbits to thrive and ⓓ<u>pass on</u> their genes. Even though they might run, the two species just ⓔ<u>stay</u> in place.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓐ 하나예요. ⓐ Alice가 사실을 ‘발견하는’ 것이고 뒤에 that절이 목적어로 오므로 능동태 <b>discovers</b>여야 해요(원문 <i>Alice discovers that they’re still under the same tree</i>). 목적어가 남아 있는데 수동태(is discovered)를 쓸 수 없어요. ⓑ evolve는 ‘진화하다’라는 자동사라 능동이 맞고, 조건의 부사절(If ~)이므로 미래 대신 현재시제를 써요. ⓒ 동사 run을 꾸미는 부사 faster(fast의 비교급)라 맞아요. ⓓ <i>to thrive and pass on their genes</i>에서 to 뒤의 thrive와 pass on이 동사원형으로 나란히 이어진 병렬이라 맞아요. ⓔ 주어 <i>the two species</i>가 복수(species는 단·복수 같은 꼴)이므로 stay가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'In Lewis Carroll’s Through the Looking-Glass, the Red Queen takes Alice on a race through the countryside. ① They run and they run, but then Alice discovers that they’re still under the same tree that they started from. ② The Red Queen explains to Alice: “here, you see, it takes all the running you can do, to keep in the same place.” ③ Biologists sometimes use this Red Queen Effect to explain an evolutionary principle. ④ If foxes evolve to run faster so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster — in which case, of course, only the fastest foxes will catch enough rabbits to thrive and pass on their genes. ⑤ To catch a rabbit, a fox needs sharp eyes and ears as well as fast legs. Even though they might run, the two species just stay in place.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    h: '각 문장이 ‘서로 맞물려 함께 빨라지는 두 종’이라는 흐름을 이어 가는지 확인하세요.',
+    e: '⑤는 지어낸 문장이에요. fox·rabbit·catch·fast처럼 같은 낱말을 쓰지만, 사냥에 필요한 감각 이야기로 흘러가 ‘두 종이 함께 진화해 제자리에 머문다’는 논지에서 벗어나요. ⑤를 빼면 ④의 여우와 토끼의 경쟁이 <i>Even though they might run, the two species just stay in place.</i>로 바로 이어져요. ②는 Alice가 겪은 일을 여왕이 설명하는 문장이고, ③의 <i>this Red Queen Effect</i>가 바로 그 말을 가리키므로 흐름에 꼭 필요해요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">The Queen’s explanation for this strange result is that here it takes all the running one can do just to remain in the same spot.</span>In Lewis Carroll’s Through the Looking-Glass, the Red Queen takes Alice on a race through the countryside. ( ① ) They run and they run, but then Alice discovers that they’re still under the same tree that they started from. ( ② ) Biologists sometimes use this Red Queen Effect to explain an evolutionary principle. ( ③ ) If foxes evolve to run faster so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster — in which case, of course, only the fastest foxes will catch enough rabbits to thrive and pass on their genes. ( ④ ) Even though they might run, the two species just stay in place. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '주어진 문장은 원문 <i>The Red Queen explains to Alice: “here, you see, it takes all the running you can do, to keep in the same place.”</i>를 바꿔 쓴 것이에요. <b>this strange result</b>(이 이상한 결과)는 달리고 또 달렸는데도 <i>they’re still under the same tree that they started from</i>인 상황을 가리키므로 그 바로 뒤인 ②에 와야 해요. 또 ② 뒤의 <i>this Red Queen Effect</i>가 가리킬 여왕의 말이 그 앞에 있어야 해요. ①에서는 아직 달린 결과가 나오지 않았고, ③~⑤는 생물학 이야기라 여왕의 설명이 끼어들 자리가 아니에요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'In Lewis Carroll’s Through the Looking-Glass, the Red Queen takes Alice on a race through the countryside. They run and they run, but then Alice discovers that they’re still under the same tree that they started from. The Red Queen explains to Alice: “here, you see, it takes all the running you can do, to keep in the same place.” Biologists sometimes use <u>the Red Queen’s race</u> to explain an evolutionary principle. If foxes evolve to run faster so they can catch more rabbits, then only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster — in which case, of course, only the fastest foxes will catch enough rabbits to thrive and pass on their genes. Even though they might run, the two species just stay in place.',
+    o: ['a long journey through the countryside in search of something new',
+        'a contest in which nonstop effort only keeps a competitor from falling behind',
+        'a race in which the fastest runner eventually leaves the others far behind',
+        'a children’s story that biologists use to make science more fun',
+        'a competition that ends as soon as one side stops evolving'],
+    a: 1,
+    h: 'Alice와 여왕이 그렇게 달리고 나서 어디에 있었는지 떠올려 보세요.',
+    e: '밑줄 친 ‘붉은 여왕의 경주’는 원문 <i>this Red Queen Effect</i>를 바꿔 쓴 표현으로, 여왕의 말 <i>it takes all the running you can do, to keep in the same place</i>처럼 ‘쉬지 않고 애써야 겨우 뒤처지지 않는 경쟁’을 뜻해요. 여우와 토끼도 계속 빨라지지만 <i>the two species just stay in place</i>예요. ① 시골길 경주를 문자 그대로 읽은 해석이에요. ③ 가장 빠른 쪽이 앞서 나간다는 것은 제자리에 머문다는 결론과 반대예요. ④ 소설은 설명에 쓰인 소재일 뿐, 과학을 재미있게 하려는 이야기라는 말은 없어요. ⑤ 한쪽이 진화를 멈추면 경주가 끝난다는 내용은 글에 없어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 붉은 여왕과 Alice는 달리고 또 달렸지만, 출발했던 나무 아래를 벗어나지 못했다.<br>(b) 붉은 여왕 효과는 생물학자들이 진화 원리를 설명할 때 이따금 끌어오는 개념이다.<br>(c) 여우가 더 빨리 달리도록 진화하면, 오래 살아남아 새끼를 남기는 것은 주로 느린 토끼들이다.<br>(d) 토끼의 새 세대가 더 빨라지면, 여우 가운데서도 가장 빠른 것들만 먹이를 충분히 잡아 유전자를 물려줄 수 있다.<br>(e) Alice는 경주를 마친 뒤 붉은 여왕보다 앞선 자리에 서 있었다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '일치하는 것은 (a), (b), (d) 세 개예요. (a) <i>They run and they run, but then Alice discovers that they’re still under the same tree that they started from.</i>와 같아요. (b) <i>Biologists sometimes use this Red Queen Effect to explain an evolutionary principle.</i>와 같아요(sometimes = 이따금). (d) 빠른 토끼 세대가 나오면 <i>only the fastest foxes will catch enough rabbits to thrive and pass on their genes</i>와 같아요. (c) <i>only the fastest rabbits will live long enough</i>이므로 ‘느린 토끼’가 틀려요. (e) 두 사람은 함께 <i>still under the same tree</i>에 있었으므로 Alice가 앞섰다는 말은 틀려요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['지호: 토끼가 점점 빨라지는 건 여우를 피하려고 열심히 달리기 연습을 했기 때문이야.',
+        '서연: 붉은 여왕 효과대로라면 결국 두 종 가운데 한 종은 사라지고 다른 종만 남겠네.',
+        '하준: Alice가 같은 나무 아래에 있었던 건 여왕이 경주를 너무 짧게 끝냈기 때문이야.',
+        '민서: 토끼 세대가 더 빨라졌다고 해서 여우에게 덜 잡히게 되는 건 아니겠네. 여우도 그만큼 빨라지니까.',
+        '유나: 두 종이 제자리에 머문다는 건 둘 다 더 이상 진화하지 않는다는 뜻이야.'],
+    a: 3,
+    h: '두 종이 각각 ‘얼마나 빨라졌는지’와 ‘서로에 대해 어디에 있는지’를 나누어 생각해 보세요.',
+    e: '여우가 빨라지면 <i>only the fastest rabbits will live long enough to make a new generation of bunnies that run even faster</i>이고, 그러면 다시 <i>only the fastest foxes will catch enough rabbits to thrive</i>예요. 두 종이 함께 빨라지므로 <i>the two species just stay in place</i> — 토끼가 빨라져도 여우와의 관계에서는 나아진 게 없다고 한 단계 추론할 수 있어요(민서). 지호의 ‘연습’은 글에 없고, 글은 살아남은 빠른 토끼가 새끼를 낳는 진화로 설명해요. 서연의 ‘한 종만 남는다’는 근거가 없어요. 하준은 <i>They run and they run</i>과 어긋나요. 유나는 반대예요. 두 종은 계속 진화하지만 서로 맞서기 때문에 제자리일 뿐이에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
