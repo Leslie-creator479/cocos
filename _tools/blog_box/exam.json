@@ -4,6 +4,11 @@
  "url": "https://claude.ai/artifact/SqZQZGQF2e7XsnbrGvVTpG",
  "posts": [
   {
+   "page": "tools/blog/exam-seongnam-girls-g2-2026-2-final/index.html",
+   "name": "성남여고 2학년 기말",
+   "imgdir": "/home/claude/ex/img"
+  },
+  {
    "page": "tools/blog/exam-seongnam-g2-2026-2-final/index.html",
    "name": "성남고 2학년 기말"
   },
