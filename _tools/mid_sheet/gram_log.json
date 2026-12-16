@@ -60,6 +60,16 @@
       "title": "more bigger는 왜 틀릴까?",
       "published": "2026-12-09",
       "status": "done"
+    },
+    {
+      "slug": "grammar-m2-03",
+      "grade": "중2",
+      "round": 3,
+      "grammar": "분사(현재분사·과거분사, 감정 분사)",
+      "passage": "study/reading-m2-03/4/",
+      "title": "‘나 지루해’는 왜 I’m boring이 아닐까?",
+      "published": "2026-12-16",
+      "status": "done"
     }
   ]
 }

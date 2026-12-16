@@ -11,7 +11,7 @@
 
 설정 파일: slug, grammar(문법 이름, 예 '현재완료'), title·tags(없으면 자동), hook(도입 줄들), cover_q(표지 큰 질문, <br> 가능),
 cover_wrong·cover_right(표지의 틀린 문장·맞는 문장), uses_title(쓰임 카드 제목), reading(짝 독해 {"t": 이름, "u": 'study/…/4/'}),
-outro, uses_pick(쓰임 카드가 4개를 넘을 때 이미지에 넣을 카드 번호, 0부터), uses_lab(이미지 카드 제목을 짧게 바꿀 때).
+outro, uses_pick(쓰임 카드가 4개를 넘을 때 이미지에 넣을 카드 번호, 0부터), uses_lab(이미지 카드 제목을 짧게 바꿀 때), ox_img(이미지용 짧은 O/X 문장).
 """
 import argparse, html, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -114,7 +114,8 @@ def images(cfg, D, outdir):
   <h1>{cfg['cover_q']}</h1>
   <div class="pair"><p class="bad"><span>X</span><em>{cfg['cover_wrong']}</em></p><p class="good"><span>O</span>{cfg['cover_right']}</p></div>{('<p class="sub2">' + cfg['cover_sub'] + '</p>') if cfg.get('cover_sub') else ''}
   <div class="foot"><span>개념 정리·단계별 문제·서술형 연습·PDF</span><span class="url">cocosedu.kr</span></div></div></section>''']
-    rows = ''.join(f'<li><span class="n">{i + 1}</span><span class="s">{it["en"]}</span><span class="ox">O / X</span></li>' for i, it in enumerate(H['items']))
+    oxs = cfg.get('ox_img') or [it['en'] for it in H['items']]  # ox_img: 이미지용 짧은 O/X 문장(학습지 문장에 우리말 뜻을 붙여 넘칠 때, 2026-12-16 중2 분사)
+    rows = ''.join(f'<li><span class="n">{i + 1}</span><span class="s">{t}</span><span class="ox">O / X</span></li>' for i, t in enumerate(oxs))
     cards.append(f'''<section class="card gc g-ox" id="c2"><div class="sheet"><p class="no2">STEP 1 · 먼저 풀어 보기</p>
   <h2>맞는 문장일까,<br>틀린 문장일까?</h2><ol class="oxl">{rows}</ol><p class="hint">정답은 블로그 글 맨 아래, 학습지에서는 바로 채점!</p>{foot}</div></section>''')
     uses = [c for c in R['cards'] if not c.get('key')]

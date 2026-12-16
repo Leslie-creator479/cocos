@@ -1,0 +1,49 @@
+{
+  "slug": "grammar-m2-03",
+  "grammar": "분사",
+  "title": "중2 영어 문법 무료 학습지 3회 | 분사 | ‘나 지루해’는 왜 I’m boring이 아닐까 | 코코스학원",
+  "tags": "중2영어문법 분사 현재분사 과거분사 감정분사 boring bored 중학영어문법 영어서술형 중2영어 영어문법학습지 무료학습지 코코스학원",
+  "hook": [
+    "긴 수업이 지루했다는 말을 I was so boring in class.라고 쓰면 ‘나는 수업 시간에 아주 지루한 사람이었다’는 뜻이 돼요. 지루했던 건 나인데, 왜 boring이 아니라 bored일까요?",
+    "이번 편은 크리스마스 특집으로 나간 코코스 중등 독해 중2 3회(세계의 크리스마스) 4번, ‘거미줄로 트리를 꾸미는 나라’ 이야기 속 문장으로 분사를 정리했어요. 기말고사에 자주 나오는 -ing와 p.p. 고르기, 분사가 명사 앞·뒤에 오는 자리, excited·interested 같은 감정 분사까지 한 번에 잡아 두세요."
+  ],
+  "cover_q": "‘나 지루해’는<br><i>I’m boring</i>일까?",
+  "cover_wrong": "I was so boring in class.",
+  "cover_right": "I was so bored in class.",
+  "cover_sub": "크리스마스 거미 이야기 속 문장으로 배우는 분사 · 서술형 대비",
+  "uses_title": "분사, 이것만은 꼭",
+  "compare_title": "-ing일까, p.p.일까?",
+  "reading": {
+    "t": "독해 3회 4번 · 거미줄로 트리를 꾸미는 나라",
+    "u": "study/reading-m2-03/4/"
+  },
+  "reading_line": "이번 편 예문은 코코스 중등 독해 중2 3회 4번 우크라이나 크리스마스 거미 이야기에서 가져왔어요. 신이 난 아이들(The excited children), 그 집에 사는 거미들(the spiders living in the house), 거미줄로 덮인 나무(the tree covered with webs), 반짝이는 은과 금(shining silver and gold)처럼 한 이야기에 분사가 여러 자리로 나와요. 직접 찾아보세요.",
+  "uses_lab": [
+    "① 명사 앞에서",
+    "② 명사 뒤에서",
+    "③ 감정 분사",
+    "④ 목적어 설명"
+  ],
+  "uses_form": "-ing = ~하는 / p.p. = ~된, ~당한",
+  "uses_sub": [
+    "분사 한 단어는 보통 앞에",
+    "뒤에 말이 붙으면 뒤로",
+    "느끼게 하면 -ing, 느끼면 -ed",
+    "find + 목적어 + 분사"
+  ],
+  "check_img": [
+    "직접 하면 -ing, 받으면 p.p. (making of paper ×)",
+    "느끼면 -ed (I was boring × → bored)",
+    "어구가 붙은 분사는 명사 뒤로",
+    "과거분사 철자: made, told, broken",
+    "조건(꼭 쓸 말·단어 수)·동사 시제",
+    "첫 글자 대문자, 끝 마침표, 철자"
+  ],
+  "ox_img": [
+    "The excited children took care of it.",
+    "I was so boring in class. <small>(지루했다)</small>",
+    "The spiders living in the house saw it.",
+    "I am interesting in music. <small>(관심이 있다)</small>",
+    "They hang decorations making of paper."
+  ]
+}
