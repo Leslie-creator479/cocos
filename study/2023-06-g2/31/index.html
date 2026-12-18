@@ -492,9 +492,9 @@ var DATA = {
       o: ['①', '②', '③', '④', '⑤'],
       a: 0, h: '앞 문장에서 기업이 규제로부터 무엇을 얻는다고 했는지 보세요.', e: '① <i>discouraging</i> → <b>prompting</b>. 기업이 규제로 이익을 얻고, 뒤의 예시에서도 규제가 새로운 방법의 개발로 이어졌으므로 엄격한 규제는 혁신을 ‘유발했다’가 맞아요. ② 세계적으로 ‘유명한’, ③ 결국 ‘달성한’, ④ 품질을 ‘유지하다’, ⑤ ‘더 큰’ 통제는 모두 적절해요.' },
     { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
-      q: 'In the course of his research on business strategy and the environment, Michael Porter ①<u>observed</u> a peculiar pattern: Businesses seemed to be profiting from regulation. He also discovered that the stricter regulations were prompting more innovation than the weaker ones. The Dutch flower industry provides an ②<u>example</u>. For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. In 1991, the Dutch government ③<u>implemented</u> a policy designed to cut pesticide use in half by 2000 — a goal they ultimately achieved. Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they ⑤<u>switched</u> to a cultivation method that circulates water in closed-loop systems and grows flowers in a rock wool substrate. The new system not only reduced the pollution released into the environment; it also ④<u>lowered</u> profits by giving companies greater control over growing conditions.',
+      q: 'In the course of his research on business strategy and the environment, Michael Porter ①<u>observed</u> a peculiar pattern: Businesses seemed to be profiting from regulation. He also discovered that the stricter regulations were prompting more innovation than the weaker ones. The Dutch flower industry provides an ②<u>example</u>. For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. In 1991, the Dutch government ③<u>implemented</u> a policy designed to cut pesticide use in half by 2000 — a goal they ultimately achieved. Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they shifted to a cultivation method that circulates water in closed-loop systems and grows flowers in a rock wool substrate. The new system not only reduced the pollution released into the environment; it also ④<u>lowered</u> profits by giving companies ⑤<u>tighter</u> control over growing conditions.',
       o: ['①', '②', '③', '④', '⑤'],
-      a: 3, h: '밑줄 친 말들은 원문을 바꿔 쓴 것이에요. 1번 문장의 ‘기업이 규제로부터 이익을 얻는다’와 연결해 보세요.', e: '④ <i>lowered</i>(낮췄다) → <b>increased</b>(늘렸다). 재배 조건을 더 잘 통제하게 된 것은 좋은 결과이고, <i>not only</i> … <i>also</i>로 오염 감소와 나란히 놓이므로 이익을 ‘늘렸다’가 맞아요. 1번 문장의 <i>profiting from regulation</i>과도 이어져요. ①②③⑤는 원문의 noticed, illustration, adopted, shifted를 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
+      a: 3, h: '밑줄 친 말들은 원문을 바꿔 쓴 것이에요. 1번 문장의 ‘기업이 규제로부터 이익을 얻는다’와 연결해 보세요.', e: '④ <i>lowered</i>(낮췄다) → <b>increased</b>(늘렸다). 재배 조건을 더 잘 통제하게 된 것은 좋은 결과이고, <i>not only</i> … <i>also</i>로 오염 감소와 나란히 놓이므로 이익을 ‘늘렸다’가 맞아요. 1번 문장의 <i>profiting from regulation</i>과도 이어져요. ①②③⑤는 원문의 noticed, illustration, adopted, greater를 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
     { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
       q: 'For many years, the companies (A) [ producing / produced ] Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. In 1991, the Dutch government adopted a policy (B) [ designed / designing ] to cut pesticide use in half by 2000 — a goal they ultimately achieved. … The new system not only reduced the pollution released into the environment; it also increased profits by (C) [ giving / give ] companies greater control over growing conditions.',
       en: true,
@@ -514,7 +514,85 @@ var DATA = {
     { s: 6, c: ['Facing increasingly strict regulation,', 'greenhouse growers realized', 'they had to', 'develop new methods', 'if they were going to', 'maintain product quality', 'with fewer pesticides.'] },
     { s: 7, c: ['In response,', 'they shifted to', 'a cultivation method', 'that circulates water', 'in closed-loop systems', 'and grows flowers', 'in a rock wool substrate.'] },
     { s: 8, c: ['The new system', 'not only reduced', 'the pollution', 'released into the environment;', 'it also increased profits', 'by giving companies', 'greater control', 'over growing conditions.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['The Secret Behind Holland’s World-Famous Tulips',
+        'Rock Wool: A New Growing Material for Greenhouses',
+        'How Innovative Firms Persuade Governments to Tighten Rules',
+        'Strict Regulation: A Burden That Holds Back Innovation',
+        'When Tougher Rules Pay Off: Turning Green Pressure into Profit'],
+    a: 4,
+    e: 'Porter가 발견한 <i>Businesses seemed to be profiting from regulation</i>과 <i>the stricter regulations were prompting more innovation than the weaker ones</i>를 네덜란드 꽃 산업 사례로 보여 주는 글이에요. ‘더 엄격한 규칙이 보답할 때: 환경 압박을 이익으로 바꾸기’로 바꾼 ⑤가 정답이에요. ① 네덜란드 튤립은 사례의 소재일 뿐이에요. ② 암면은 새 재배 방식의 한 요소라 범위가 너무 좁아요. ③ 글은 ‘규제 → 기업의 혁신’인데 ‘혁신 기업 → 규제 강화’로 원인과 결과를 뒤집었어요. ④ strict regulation·innovation이라는 원문 낱말을 썼지만, 규제가 혁신을 ‘가로막는 짐’이라는 것은 논지와 반대예요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they shifted to a cultivation method that circulates water in closed-loop systems and grows flowers in a rock wool substrate. The new system not only reduced the pollution released into the environment; it also ______________.',
+    o: ['made growers more profitable by letting them fine-tune their growing environment',
+        'increased profits by giving the government greater control over companies',
+        'raised production costs but helped keep the flowers’ quality high',
+        'forced companies to give up control over their growing conditions',
+        'allowed growers to go back to using more pesticides safely'],
+    a: 0,
+    e: '원문은 <i>it also increased profits by giving companies greater control over growing conditions</i>(회사들에 재배 조건에 대한 더 큰 통제력을 주어 이익을 늘렸다)예요. ①은 이것을 ‘재배 환경을 세밀하게 조절하게 해 주어 재배자들을 더 수익성 있게 만들었다’로 바꿔 쓴 표현이에요. ② increased profits by giving ~ greater control이라는 원문 어구를 그대로 썼지만 통제력을 얻는 쪽이 ‘정부’로 바뀌어 틀려요. ④ 원문 낱말 control을 쓰되 뜻을 뒤집었어요. ③ 첫 문장의 <i>Businesses seemed to be profiting from regulation</i>과 달리 비용이 늘었다고 해요. ⑤ <i>fewer pesticides</i>로 품질을 지키려던 것과 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Porter found that <u>  (A)  </u> rules tended to spark more innovation, as shown when Dutch flower growers responded to pesticide limits by adopting a system that was both cleaner and more <u>  (B)  </u>.',
+    o: ['rigorous — lucrative', 'weaker — lucrative', 'rigorous — wasteful', 'flexible — renowned', 'peculiar — costly'],
+    a: 0,
+    h: '(B)에는 새 시스템이 환경 말고 회사에 가져다준 결과가 들어가야 해요.',
+    e: '(A) <i>the stricter regulations were prompting more innovation than the weaker ones</i>이므로 ‘엄격한’ <b>rigorous</b>, (B) 새 시스템은 <i>increased profits</i>했으므로 ‘수익성 있는’ <b>lucrative</b>예요. 둘 다 원문에 없는 낱말이에요. ② weaker는 원문 낱말이지만 혁신을 ‘덜’ 이끈 쪽이에요. ④ flexible(유연한)도 느슨한 규제와 같은 쪽이고, renowned는 원문에서 튤립을 꾸미던 말이에요. ⑤ peculiar도 원문 낱말이지만 Porter가 본 ‘패턴’을 꾸미던 말이고, 새 시스템이 비용이 많이 든다는 말은 없어요. ③ 새 시스템이 낭비가 심하다는 것은 이익이 늘었다는 글과 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'In the course of his research on business strategy and the environment, Michael Porter noticed an ①<u>unusual</u> pattern: Businesses seemed to be profiting from regulation. He also discovered that the stricter regulations were prompting more innovation than the ②<u>more lenient</u> ones. The Dutch flower industry provides an illustration. For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. In 1991, the Dutch government adopted a policy designed to ③<u>halve</u> pesticide use by 2000 — a goal they ultimately achieved. Facing increasingly ④<u>relaxed</u> regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they shifted to a cultivation method that ⑤<u>recycles</u> water in closed-loop systems and grows flowers in a rock wool substrate. The new system not only reduced the pollution released into the environment; it also increased profits by giving companies greater control over growing conditions.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>relaxed</b>(완화된)는 틀려요. 원문은 <i>Facing increasingly strict regulation</i>(점점 더 엄격해지는 규제에 직면하여)이고, 바로 앞에서 정부가 농약 사용을 절반으로 줄이는 정책을 채택했으며 재배자들이 <i>with fewer pesticides</i> 품질을 지킬 새 방법이 필요하다고 깨달았으므로 규제는 ‘느슨해진’ 것이 아니라 ‘엄격해진’ 것이에요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① unusual = <i>peculiar</i>, ② more lenient = <i>weaker</i>, ③ halve = <i>cut pesticide use in half</i>, ⑤ recycles = <i>circulates</i>(폐쇄 루프 안에서 물을 다시 돌려 씀).' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also ⓐ<u>contaminated</u> the country’s water and soil with fertilizers and pesticides. In 1991, the Dutch government ⓑ<u>has adopted</u> a policy designed to cut pesticide use in half by 2000 — a goal they ultimately achieved. Facing ⓒ<u>increasingly</u> strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they shifted to a cultivation method ⓓ<u>where</u> circulates water in closed-loop systems and ⓔ<u>grows</u> flowers in a rock wool substrate.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '밑줄 친 말만 떼어 보지 말고, 문장 전체를 끝까지 이어 읽으며 하나씩 판단해 보세요.',
+    e: '틀린 것은 ⓐ·ⓑ·ⓓ 3개예요. ⓐ 뒤에 목적어 the country’s water and soil이 있고 회사들이 ‘오염시키고 있었던’ 것이므로 능동 진행형 <b>contaminating</b>(원문 <i>were also contaminating</i>). ⓑ In 1991이라는 분명한 과거 시점이 있으므로 현재완료가 아니라 과거시제 <b>adopted</b>(원문 <i>the Dutch government adopted</i>). ⓓ 뒤 절에 주어가 빠져 있으므로 관계부사 where가 아니라 주격 관계대명사 <b>that</b>(원문 <i>a cultivation method that circulates</i>). 맞는 것: ⓒ 형용사 strict를 꾸미는 부사라 맞아요. ⓔ 관계절의 동사 circulates와 and로 나란히 이어지는 동사이고 선행사 a cultivation method가 단수라 grows가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'In the course of his research on business strategy and the environment, Michael Porter noticed a peculiar pattern: Businesses seemed to be profiting from regulation. ① He also discovered that the stricter regulations were prompting more innovation than the weaker ones. ② Innovation, in turn, often depends on how much money a firm is able to invest in research. ③ The Dutch flower industry provides an illustration. ④ For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. ⑤ In 1991, the Dutch government adopted a policy designed to cut pesticide use in half by 2000 — a goal they ultimately achieved. Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1,
+    e: '②는 글에 없는 문장으로, innovation이라는 같은 낱말을 쓰지만 ‘혁신은 기업이 연구에 투자할 수 있는 돈에 달려 있다’는 이야기라, 엄격한 규제가 혁신을 이끈다는 글의 논지에서 벗어나요. ②가 빠지면 ① <i>the stricter regulations were prompting more innovation than the weaker ones</i>의 예로 ③ <i>The Dutch flower industry provides an illustration.</i>이 바로 이어져요. 뒤의 네덜란드 사례도 투자할 돈이 아니라 <i>Facing increasingly strict regulation</i>(점점 더 엄격해지는 규제에 직면하여) 새 방법을 찾게 된 이야기예요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Amid such pollution, the Dutch government in 1991 adopted a policy designed to cut pesticide use in half by 2000 — a goal they ultimately achieved.</span>In the course of his research on business strategy and the environment, Michael Porter noticed a peculiar pattern: Businesses seemed to be profiting from regulation. He also discovered that the stricter regulations were prompting more innovation than the weaker ones. ( ① ) The Dutch flower industry provides an illustration. ( ② ) For many years, the companies producing Holland’s world-renowned tulips and other cut flowers were also contaminating the country’s water and soil with fertilizers and pesticides. ( ③ ) Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. ( ④ ) In response, they shifted to a cultivation method that circulates water in closed-loop systems and grows flowers in a rock wool substrate. ( ⑤ ) The new system not only reduced the pollution released into the environment; it also increased profits by giving companies greater control over growing conditions.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '주어진 문장의 such pollution(그러한 오염)은 <i>contaminating the country’s water and soil with fertilizers and pesticides</i>를 가리키므로 이 문장 뒤에 와야 해요. 또 ③ 뒤 <i>Facing increasingly strict regulation</i>(점점 더 엄격해지는 규제에 직면하여)의 ‘규제’가 처음 나오는 곳이 주어진 문장이라, 주어진 문장이 빠지면 규제가 갑자기 등장해요. 그래서 ③에 넣어야 ‘오염 → 1991년 농약 절반 감축 정책 → 엄격해지는 규제 속 재배자들의 깨달음’으로 이어져요. 원문의 In 1991, the Dutch government adopted를 Amid such pollution으로 시작하게 바꿨어요. ② 앞에는 아직 오염 이야기가 없어 such pollution이 가리킬 말이 없어요. ④ ⑤ 뒤에 넣으면 규제가 정책보다 먼저 나와 순서가 뒤바뀌어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Facing increasingly strict regulation, greenhouse growers realized they had to develop new methods if they were going to maintain product quality with fewer pesticides. In response, they shifted to a cultivation method that <u>never lets its water leave home</u> and grows flowers in a rock wool substrate. The new system not only reduced the pollution released into the environment; it also increased profits by giving companies greater control over growing conditions.',
+    o: ['sends used water back to rivers only after cleaning it',
+        'requires growers to live right next to their greenhouses',
+        'uses far more water than the older growing methods did',
+        'reuses the same water within a closed cycle instead of releasing it',
+        'grows flowers only with rainwater collected on the farm'],
+    a: 3,
+    e: '원문은 <i>circulates water in closed-loop systems</i>(폐쇄 루프 방식으로 물을 순환시킨다)예요. ‘물을 결코 집 밖으로 내보내지 않는다’는 같은 물을 닫힌 순환 안에서 다시 쓰고 밖으로 흘려보내지 않는다는 뜻이라 ④가 정답이에요. 그래서 <i>reduced the pollution released into the environment</i>로 이어져요. ① 깨끗이 해서라도 강으로 내보낸다는 것은 닫힌 순환과 맞지 않아요. ② home을 글자 그대로 읽은 것이에요. ③ 물 사용량이 늘었다는 말은 없어요. ⑤ 빗물만 쓴다는 근거는 없어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) Porter는 기업들이 규제 때문에 손해를 보는 일반적인 경향을 확인했다.<br>(b) 네덜란드 정부는 2000년까지 비료 사용을 절반으로 줄이는 것을 목표로 삼았다.<br>(c) 온실 재배자들은 농약을 덜 쓰면서도 상품의 품질을 지키려면 새로운 방법이 필요하다는 것을 깨달았다.<br>(d) 새 재배 시스템은 환경으로 배출되는 오염을 줄였다.<br>(e) 온실 재배자들은 규제가 엄격해지기 전에 이미 새 재배 방식으로 바꾸어 두었다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    h: '대상과 일이 일어난 순서가 원문과 같은지 하나씩 맞춰 보세요.',
+    e: '일치하는 것은 (c)(d) 2개예요. (c) <i>they had to develop new methods if they were going to maintain product quality with fewer pesticides</i>, (d) <i>The new system not only reduced the pollution released into the environment</i>. (a) 원문은 <i>a peculiar pattern: Businesses seemed to be profiting from regulation</i>(기업이 규제로 이익을 얻는 듯한 독특한 패턴)이므로 ‘손해’가 틀려요. (b) 정책은 <i>cut pesticide use in half</i>, 즉 비료가 아니라 ‘농약’ 사용을 절반으로 줄이는 것이었어요. (e) 재배자들은 <i>Facing increasingly strict regulation</i> 새 방법이 필요하다고 깨닫고 <i>In response</i>(그에 대응하여) 바꿨으므로 규제보다 먼저가 아니에요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['민준: 새 재배 방식은 오염을 줄이는 대신 꽃의 품질을 어느 정도 포기한 결과였어.',
+        '하은: Porter는 규제가 엄격할수록 기업의 비용 부담이 커져 혁신이 줄어든다고 봤어.',
+        '수아: 네덜란드 정부는 목표를 이루지 못해서 결국 규제를 더 강화해야 했어.',
+        '예준: 이 글에 따르면 규제가 엄격하기만 하면 어떤 산업이든 반드시 이익이 늘어나.',
+        '서윤: 규제가 느슨했다면 재배자들이 새 재배 방식을 찾아 나설 이유가 그만큼 적었을 거야.'],
+    a: 4,
+    e: '재배자들은 <i>Facing increasingly strict regulation</i> 새 방법이 필요하다고 깨달았고, Porter는 <i>the stricter regulations were prompting more innovation than the weaker ones</i>라고 했어요. 그러니 규제가 느슨했다면 새 방식을 찾을 압박도 약했을 것이라고 추론할 수 있어 서윤이 맞아요. 민준: 재배자들은 <i>maintain product quality with fewer pesticides</i>하려고 새 방식을 찾았으니 품질을 포기한 것이 아니에요. 하은: Porter의 발견과 반대예요. 수아: <i>a goal they ultimately achieved</i>(결국 달성한 목표)와 반대예요. 예준: 글은 기업이 규제로 이익을 얻는 ‘듯한’ 패턴과 한 사례를 보여 줄 뿐, 어떤 산업이든 ‘반드시’라고 하지 않아요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

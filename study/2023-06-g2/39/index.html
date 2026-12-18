@@ -513,9 +513,9 @@ var DATA = {
       o: ['what — is — missing', 'that — are — missed', 'that — is — missing', 'what — are — missing', 'that — is — missed'],
       a: 2, h: '(B)의 주어 <i>research</i>는 셀 수 있는 명사일까요?', e: '(A) 뒤가 완전한 문장(they are eating a palette of colors)이고 보어 자리이므로 명사절 접속사 <b>that</b>. what은 뒤에 불완전한 절이 와야 해요. (B) 주어 <i>More and more research</i>는 셀 수 없는 명사라 단수 취급하므로 <b>is</b>. (C) 뒤에 목적어 <i>anthocyanins</i>가 있고 ‘당신이 놓치고 있는’ 능동이므로 진행형 <b>missing</b>(miss out on: ~을 놓치다)이에요.' },
     { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?',
-      q: 'Why do people in the Mediterranean live longer and have a lower incidence of disease? Some people say it’s because of what they eat. Their diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. Individuals in these cultures ②<u>drinks</u> red wine and use great amounts of olive oil. Why is that food pattern ①<u>healthy</u>? One reason is that they are eating a palette of colors. More and more research is surfacing that shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that ③<u>exist</u> in foods. These healthful, non-nutritive compounds in plants provide color and function to the plant and ④<u>add</u> to the health of the human body. Each color connects to a particular compound that serves a specific function in the body. For example, if you don’t eat purple foods, you are probably missing out on anthocyanins, important brain protection compounds. Similarly, if you avoid green-⑤<u>colored</u> foods, you may be lacking chlorophyll, a plant antioxidant that guards your cells from damage.',
+      q: 'Why do people in the Mediterranean live longer and have a lower incidence of disease? Some people say it’s because of what they eat. Their diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. Individuals in these cultures ①<u>drinks</u> red wine and use great amounts of olive oil. Why is that food pattern ②<u>healthy</u>? One reason is that they are eating a palette of colors. More and more research is surfacing that shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that ③<u>exist</u> in foods. These healthful, non-nutritive compounds in plants provide color and function to the plant and ④<u>add</u> to the health of the human body. Each color connects to a particular compound that serves a specific function in the body. For example, if you don’t eat purple foods, you are probably missing out on anthocyanins, important brain protection compounds. Similarly, if you avoid green-⑤<u>colored</u> foods, you may be lacking chlorophyll, a plant antioxidant that guards your cells from damage.',
       o: ['①', '②', '③', '④', '⑤'],
-      a: 1, h: '밑줄 친 동사의 진짜 주어를 찾아 수를 맞춰 보세요.', e: '② <i>drinks</i> → <b>drink</b>. 주어는 <i>Individuals</i>(복수)이고 <i>in these cultures</i>는 꾸미는 말이에요. 뒤의 <i>use</i>와도 나란히 이어져요. ① be동사 is의 보어 자리이므로 형용사 healthy, ③ 선행사 <i>phytochemicals</i>(복수)에 맞춘 exist, ④ 주어 compounds의 두 번째 동사로 provide와 병렬, ⑤ ‘녹색으로 색칠된’이라는 수동의 뜻이므로 과거분사 colored가 맞아요.' }
+      a: 0, h: '밑줄 친 동사의 진짜 주어를 찾아 수를 맞춰 보세요.', e: '① <i>drinks</i> → <b>drink</b>. 주어는 <i>Individuals</i>(복수)이고 <i>in these cultures</i>는 꾸미는 말이에요. 뒤의 <i>use</i>와도 나란히 이어져요. ② be동사 is의 보어 자리이므로 형용사 healthy, ③ 선행사 <i>phytochemicals</i>(복수)에 맞춘 exist, ④ 주어 compounds의 두 번째 동사로 provide와 병렬, ⑤ ‘녹색으로 색칠된’이라는 수동의 뜻이므로 과거분사 colored가 맞아요.' }
   ],
   order: [
     { s: 1, c: ['Why do people', 'in the Mediterranean', 'live longer', 'and have a lower incidence', 'of disease?'] },
@@ -529,7 +529,85 @@ var DATA = {
     { s: 9, c: ['Each color', 'connects to', 'a particular compound', 'that serves', 'a specific function', 'in the body.'] },
     { s: 10, c: ['For example,', 'if you don’t eat', 'purple foods,', 'you are probably', 'missing out on', 'anthocyanins,', 'important brain', 'protection compounds.'] },
     { s: 11, c: ['Similarly,', 'if you avoid', 'green-colored foods,', 'you may be lacking', 'chlorophyll,', 'a plant antioxidant', 'that guards your cells', 'from damage.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Red Wine and Olive Oil: Secrets of the Mediterranean Table',
+        'Anthocyanins: The Purple Guardian of the Human Brain',
+        'Eat the Rainbow: What Nature’s Hues Do for Your Body',
+        'Healthy People Naturally Crave Brightly Colored Foods',
+        'Non-Nutritive Compounds: Colorful but Useless to Humans'],
+    a: 2,
+    e: '글의 핵심은 <i>One reason is that they are eating a palette of colors.</i>와 <i>Each color connects to a particular compound that serves a specific function in the body.</i>예요. ‘무지개를 먹어라: 자연의 색깔들이 몸에 해 주는 일’로 바꿔 쓴 ③이 정답이에요. ① 적포도주·올리브유는 지중해 식단의 소재일 뿐이에요. ② 안토시아닌은 보라색 음식의 한 예라 범위가 너무 좁아요. ④ 글은 여러 색깔의 음식을 먹는 것이 건강에 도움이 된다는 것인데, ‘건강한 사람이 색깔 있는 음식을 찾는다’로 원인과 결과를 뒤집었어요. ⑤ non-nutritive compounds라는 원문 표현을 썼지만, 원문은 그 화합물들이 <i>add to the health of the human body</i>라고 하므로 ‘쓸모없다’는 논지와 반대예요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'These healthful, non-nutritive compounds in plants provide color and function to the plant and add to the health of the human body. Each color connects to a particular compound that serves a specific function in the body. For example, if you don’t eat purple foods, ______________. Similarly, if you avoid green-colored foods, you may be lacking chlorophyll, a plant antioxidant that guards your cells from damage.',
+    o: ['you probably get enough anthocyanins from foods of other colors',
+        'your cells will be guarded by extra chlorophyll instead',
+        'your body will soon make up for the nutrients you lose',
+        'you may be avoiding compounds that can damage the brain',
+        'your brain may be deprived of a substance that helps shield it'],
+    a: 4,
+    h: '빈칸 다음 문장이 Similarly로 시작해요. 두 문장의 짜임을 나란히 맞춰 보세요.',
+    e: '원문은 <i>you are probably missing out on anthocyanins, important brain protection compounds</i>(중요한 뇌 보호 화합물인 안토시아닌을 아마도 놓치고 있다)예요. ⑤는 이것을 ‘뇌가 자신을 지켜 주는 물질을 빼앗길 수 있다’로 바꿔 쓴 표현이고, 뒤 문장(녹색 음식을 피하면 세포를 지켜 주는 엽록소가 부족할 수 있다)과 <i>Similarly</i>로 나란히 이어져요. ① anthocyanins라는 원문 낱말을 썼지만, <i>Each color connects to a particular compound</i>이므로 다른 색 음식으로 충분히 얻는다는 말은 틀려요. ② chlorophyll·cells·guard도 원문 낱말이지만 녹색 음식 이야기를 보라색 자리에 끌어온 함정이에요. ③ 이 화합물들은 <i>non-nutritive</i>(영양가 없는)이고, 몸이 보충한다는 근거도 없어요. ④ 보라색 음식의 화합물은 뇌를 해치는 것이 아니라 보호하는 것이라 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The colors of plant foods are not merely <u>  (A)  </u>; each one points to a compound that does a particular job in <u>  (B)  </u> the human body.',
+    o: ['decorative — supporting', 'decorative — damaging', 'nutritive — supporting', 'healthful — weakening', 'harmful — guarding'],
+    a: 0,
+    h: '세미콜론 앞뒤가 ‘단지 ~인 것이 아니라, ~이다’로 이어져요. 원문에 나온 낱말이라고 정답은 아니에요.',
+    e: '(A) 식물의 색깔은 보기 좋으라고만 있는 것이 아니라 <i>Each color connects to a particular compound that serves a specific function in the body</i>이므로 색깔은 단지 <b>decorative</b>(장식용인) 것이 아니에요. (B) 그 화합물들은 <i>add to the health of the human body</i>이므로 몸을 <b>supporting</b>(돕는) 일을 해요. 둘 다 원문에 없는 낱말이에요. ③ nutritive는 원문 non-nutritive에서 온 함정으로, 이 화합물들은 영양가가 없다고 했으므로 ‘단지 영양가 있는 것이 아니다’는 글과 맞지 않아요. ④ healthful은 원문 낱말이지만 (B) weakening(약하게 하는)이 반대예요. ⑤ guarding은 원문 guards에서 온 말이라 (B)에 그럴듯하지만, ‘색깔이 단지 해로운 것만은 아니다’는 글에 없는 말이에요. 요약문: 식물성 음식의 색깔은 단지 (A)장식용이 아니다. 각 색깔은 인체를 (B)돕는 데서 특정한 일을 하는 화합물을 가리킨다.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Why do people in the Mediterranean live longer and have a lower ①<u>rate</u> of disease? Some people say it’s because of what they eat. Their diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. Individuals in these cultures drink red wine and use great amounts of olive oil. Why is that food pattern healthy? One reason is that they are eating a palette of colors. More and more research is ②<u>emerging</u> that shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that exist in foods. These healthful, non-nutritive compounds in plants provide color and function to the plant and ③<u>contribute to</u> the health of the human body. Each color connects to a particular compound that serves a specific function in the body. For example, if you don’t eat purple foods, you are probably ④<u>going without</u> anthocyanins, important brain protection compounds. ⑤<u>In contrast</u>, if you avoid green-colored foods, you may be lacking chlorophyll, a plant antioxidant that guards your cells from damage.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    e: '⑤ <b>In contrast</b>(대조적으로)는 틀려요. 원문은 <i>Similarly</i>(그와 유사하게)예요. 앞 문장(보라색 음식을 먹지 않으면 뇌 보호 화합물을 놓친다)과 뒤 문장(녹색 음식을 피하면 세포 보호 산화 방지제가 부족할 수 있다)은 ‘어떤 색 음식을 빼면 그 색의 화합물이 모자란다’는 같은 짜임의 예시이므로 대조의 연결어는 맞지 않아요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① rate = <i>incidence</i>, ② emerging = <i>surfacing</i>, ③ contribute to = <i>add to</i>, ④ going without = <i>missing out on</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Why do people in the Mediterranean live longer and ⓐ<u>have</u> a lower incidence of disease? Some people say it’s ⓑ<u>because of</u> what they eat. ⓒ<u>Their</u> diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. Individuals in these cultures drink red wine and use great amounts of olive oil. Why is that food pattern healthy? One reason is that they are eating a palette of colors. More and more research is surfacing ⓓ<u>that</u> shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that exist in foods. These healthful, non-nutritive compounds in plants provide color and function to the plant and add to the health of the human body. Each color connects to a particular compound ⓔ<u>served</u> a specific function in the body.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 0,
+    e: '틀린 것은 ⓔ 1개예요. 화합물이 몸에서 특정 기능을 ‘하는’ 것이고 뒤에 목적어 a specific function도 있으므로, 명사 compound를 꾸미는 분사는 능동의 현재분사 <b>serving</b>이어야 해요(원문은 관계절 <i>a particular compound that serves a specific function</i>). 맞는 것: ⓐ 의문문의 do 뒤에서 live와 and로 나란히 이어진 동사원형 have예요. ⓑ what they eat(그들이 먹는 것)은 명사 덩어리이므로 접속사 because가 아니라 전치사 역할의 because of가 맞아요. ⓒ 가리키는 말이 복수 <i>people in the Mediterranean</i>이므로 Their가 맞아요. ⓓ 선행사 research를 꾸미는 주격 관계대명사로, 동사 is surfacing 때문에 선행사와 떨어져 있을 뿐이에요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Why is that food pattern healthy? One reason is that they are eating a palette of colors. ① More and more research is surfacing that shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that exist in foods. ② These healthful, non-nutritive compounds in plants provide color and function to the plant and add to the health of the human body. ③ Each color connects to a particular compound that serves a specific function in the body. ④ Some of these colorful compounds are also taken from plants to give natural color to foods and fabrics. ⑤ For example, if you don’t eat purple foods, you are probably missing out on anthocyanins, important brain protection compounds. Similarly, if you avoid green-colored foods, you may be lacking chlorophyll, a plant antioxidant that guards your cells from damage.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④는 글에 없는 문장으로, 다채로운 화합물이라는 같은 소재를 쓰지만 ‘음식과 옷감의 천연 색소로 쓰인다’는 이야기라 ‘여러 색깔의 음식을 먹으면 몸에 좋다’는 논지에서 벗어나요. 또 ④가 끼면 ⑤ <i>For example</i>이 예로 드는 대상(③ 각 색깔이 몸에서 특정 기능을 하는 화합물과 연결된다)과 떨어져 흐름이 끊겨요. ①②③은 다채로운 생화학 물질의 이점 → 그 화합물의 역할 → 색깔과 화합물의 연결로 이어지는 원문 흐름이에요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">But what exactly makes such a way of eating so good for the body?</span>Why do people in the Mediterranean live longer and have a lower incidence of disease? ( ① ) Some people say it’s because of what they eat. ( ② ) Their diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. ( ③ ) Individuals in these cultures drink red wine and use great amounts of olive oil. ( ④ ) One reason is that they are eating a palette of colors. ( ⑤ ) More and more research is surfacing that shows us the benefits of the thousands of colorful “phytochemicals” (phyto=plant) that exist in foods.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '주어진 문장의 such a way of eating이 무엇을 가리키는지 먼저 정해 보세요.',
+    e: '주어진 문장(그런데 정확히 무엇이 그러한 식사 방식을 몸에 그토록 좋게 만드는가?)은 원문 <i>Why is that food pattern healthy?</i>를 바꿔 쓴 물음이에요. <b>such a way of eating</b>은 앞에서 구체적으로 소개된 식단(과일·생선·채소·통곡물·견과류, 적포도주와 올리브유)을 가리켜야 하고, 바로 뒤에는 그 물음에 답하는 <i>One reason is that they are eating a palette of colors.</i>가 와야 하므로 ④에 들어가요. ②는 그럴듯하지만, <i>what they eat</i>만 나온 자리라 such가 가리킬 식사 방식이 아직 소개되지 않았고, 물음 뒤에 답이 아닌 식단 소개가 이어지며, 뒤의 <i>One reason</i>도 무엇의 이유인지 알 수 없게 돼요. ①은 물음 두 개가 잇달아 나오고, ③은 식단 소개 두 문장 사이를 끊으며, ⑤는 답(One reason)이 물음보다 먼저 나와요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Why do people in the Mediterranean live longer and have a lower incidence of disease? Some people say <u>the secret is sitting right on their plates</u>. Their diet is full of fresh fruits, fish, vegetables, whole grains, and nuts. Individuals in these cultures drink red wine and use great amounts of olive oil.',
+    o: ['the brightly colored dishes they eat from matter more than the food itself',
+        'red wine and olive oil alone hold the key to their long lives',
+        'their everyday food choices may help account for their good health',
+        'science has already fully proven why their diet keeps them healthy',
+        'eating smaller portions is what keeps them free from disease'],
+    a: 2,
+    e: '원문은 <i>Some people say it’s because of what they eat.</i>(몇몇 사람들은 그것이 그들이 먹는 것 때문이라고 말한다)예요. ‘비결이 바로 그들의 접시 위에 놓여 있다’는 비유는 그들이 날마다 먹는 음식이 오래 살고 병에 덜 걸리는 이유일 수 있다는 뜻이라 ③이 정답이에요. ① plates를 그릇 자체로 읽고, 뒤에 나오는 ‘색깔’ 이야기를 그릇 색으로 비튼 함정이에요. 글에서 중요한 것은 음식의 색깔이에요. ② 적포도주·올리브유는 식단의 일부일 뿐이라 ‘그것만’은 지나친 확대 해석이에요. ④ <i>Some people say</i>(몇몇 사람들은 말한다)는 하나의 주장일 뿐이고, 연구도 <i>is surfacing</i>(표면화되고 있다) 중이라 ‘이미 완전히 증명되었다’는 지나쳐요. ⑤ 접시를 ‘양’으로 읽은 것으로, 적게 먹는다는 근거는 없고 식단은 오히려 여러 음식으로 <i>full of</i>(가득하다)예요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 지중해 지역 사람들은 더 오래 살고 질병 발생률도 더 낮은 것으로 소개된다.<br>(b) 지중해 사람들의 식단은 신선한 과일과 채소가 중심이고, 생선과 견과류는 거의 들어가지 않는다.<br>(c) 식물 속 화합물은 식물에 색을 줄 뿐, 식물 자체에는 아무 기능도 하지 않는다.<br>(d) 엽록소는 세포가 손상되지 않도록 지켜 주는 식물성 산화 방지제이다.<br>(e) 보라색 음식에 든 안토시아닌은 주로 세포를 손상으로부터 지켜 주는 물질로 소개된다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '일치하는 것은 (a)(d) 2개예요. (a) <i>Why do people in the Mediterranean live longer and have a lower incidence of disease?</i> (d) <i>chlorophyll, a plant antioxidant that guards your cells from damage</i> (b) 식단은 <i>full of fresh fruits, fish, vegetables, whole grains, and nuts</i>로 생선과 견과류도 가득해요. (c) 화합물은 <i>provide color and function to the plant</i>, 즉 식물에 색뿐 아니라 기능도 줘요. (e) 안토시아닌은 <i>important brain protection compounds</i>(중요한 뇌 보호 화합물)이고, 세포를 손상에서 지켜 주는 것은 엽록소예요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['민준: 보라색 음식만 충분히 먹으면 녹색 음식이 주는 효과까지 함께 얻을 수 있어.',
+        '준서: 영양가가 없는 식물 화합물도 몸에 보탬이 되니, 몸에 좋은 이유가 영양소만은 아니겠네.',
+        '서연: 식물이 색을 띠는 건 오로지 사람 눈에 띄어 먹히기 위해서라고 볼 수 있어.',
+        '하은: 필자는 지중해 사람들이 오래 사는 이유가 적포도주와 올리브유뿐이라고 단정해.',
+        '지호: 색이 진할수록 화합물이 많으니까 한 가지 색 음식만 진한 것으로 골라 먹으면 돼.'],
+    a: 1,
+    e: '<i>These healthful, non-nutritive compounds in plants … add to the health of the human body.</i>에서 영양가가 없는(non-nutritive) 화합물도 인체 건강에 보탬이 된다고 했으므로, 음식이 몸에 좋은 이유가 영양소에만 있지 않다고 추론할 수 있어요. 그래서 준서가 맞아요. 민준: <i>Each color connects to a particular compound</i>이므로 색마다 화합물과 기능이 달라 보라색으로 녹색을 대신할 수 없어요. 서연: 화합물은 <i>provide color and function to the plant</i>라고만 했고, 사람에게 먹히려고 색을 띤다는 근거는 없어요. 하은: 필자는 <i>One reason</i>(한 가지 이유)으로 여러 색깔을 먹는 것을 들었을 뿐 단정하지 않아요. 지호: 색의 진하기에 대한 말은 없고, 글은 여러 색깔(<i>a palette of colors</i>)을 먹는 것이 좋다는 내용이에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

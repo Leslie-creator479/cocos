@@ -514,7 +514,85 @@ var DATA = {
     { s: 6, c: ['One of the most problematic', 'of these distortions', 'is the social desirability bias,', 'which is a tendency', 'to give socially approved answers', 'to questions', 'about oneself.'] },
     { s: 7, c: ['Subjects who are influenced', 'by this bias', 'work overtime', 'trying to create', 'a favorable impression,', 'especially when subjects', 'are asked', 'about sensitive issues.'] },
     { s: 8, c: ['For example,', 'many survey respondents', 'will report', 'that they voted in an election', 'or gave to a charity', 'when in fact', 'it is possible', 'to determine', 'that they did not.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Why Fewer Citizens Now Vote or Donate to Charity',
+        'Research Methods in Psychology: Strengths and Weaknesses',
+        'How Biased Surveys Train People to Crave Approval',
+        'Self-Observation: Why Self-Reports Are the Most Reliable Data',
+        'Looking Good on Paper: How the Wish to Impress Bends Our Answers'],
+    a: 4,
+    e: '자기 보고는 유용하지만 <i>a tendency to give socially approved answers to questions about oneself</i>(사회적으로 인정받는 답을 하려는 경향) 때문에 왜곡될 수 있다는 글이에요. ‘서류상으로 좋아 보이기: 잘 보이고 싶은 마음이 답을 어떻게 구부리는가’로 바꾼 ⑤가 정답이에요. ① 투표·기부는 예시일 뿐이고, 투표하는 사람이 줄었다는 말은 없어요. ② 심리학 연구 방법 전반이라 범위가 너무 넓어요. ③ 글은 ‘사람의 편향 → 설문 왜곡’인데, ‘설문 → 인정 욕구’로 원인과 결과를 뒤집었어요. ④ self-observation·self-report라는 원문 낱말을 썼지만, 글은 자기 보고가 <i>plagued by several kinds of distortion</i>될 수 있다고 하므로 ‘가장 믿을 만한 자료’는 논지와 달라요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Self-report methods can be quite useful. They take advantage of the fact that people have a unique opportunity to observe themselves full-time. However, self-reports can be ______________. One of the most problematic of these distortions is the social desirability bias, which is a tendency to give socially approved answers to questions about oneself.',
+    o: ['pulled away from the truth in more than one way',
+        'plagued by participants who refuse to answer',
+        'more accurate than any outside observer’s reports',
+        'distorted by the researchers’ own expectations',
+        'limited to a small number of measurable variables'],
+    a: 0,
+    e: '원문은 <i>However, self-reports can be plagued by several kinds of distortion.</i>(자기 보고는 몇 가지 종류의 왜곡으로 오염될 수 있다)예요. ①은 이것을 ‘여러 방식으로 진실에서 멀어질 수 있다’로 바꿔 쓴 표현이고, 뒤 문장 <i>these distortions</i>(이러한 왜곡들)가 가리킬 말이 돼요. ② plagued라는 원문 낱말을 그대로 썼지만 ‘답을 거부하는 참가자’는 왜곡이 아니라서 these distortions와 이어지지 않아요. ③ However 뒤에는 앞 문장(유용하다)과 반대되는 약점이 와야 해요. ④ distort라는 말은 맞아 보이지만, 뒤에 나오는 사회적 바람직성 편향은 연구자가 아니라 응답자 쪽의 경향이에요. ⑤ 변인의 수 이야기는 these distortions와 연결되지 않아요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Self-reports let researchers draw on people’s constant access to their own behavior, but their <u>  (A)  </u> can be compromised because respondents tend to paint <u>  (B)  </u> pictures of themselves.',
+    o: ['accuracy — sensitive', 'popularity — flattering', 'variety — unique', 'accuracy — flattering', 'objectivity — modest'],
+    a: 3,
+    h: '(B)는 응답자들이 어떤 인상을 만들려고 애쓰는지와 이어져요.',
+    e: '(A) 자기 보고는 <i>plagued by several kinds of distortion</i>될 수 있으므로 손상되는 것은 ‘정확성’ <b>accuracy</b>, (B) 응답자들은 <i>trying to create a favorable impression</i>하므로 자신을 ‘실제보다 좋게 보이는’ <b>flattering</b> 모습으로 그려요. 둘 다 원문에 없는 낱말이에요. ① sensitive는 원문 낱말이지만 민감한 것은 ‘질문 주제’(<i>sensitive issues</i>)이지 응답자가 그리는 자기 모습이 아니에요. ③ unique도 원문 낱말이지만 사람이 자신을 관찰하는 ‘기회’를 꾸미던 말이에요. ⑤ objectivity는 (A)에 들어갈 수 있어도, 응답자들은 자신을 겸손하게(modest) 그리는 것이 아니라 좋게 꾸며요. ② 자기 보고의 인기(popularity)가 손상된다는 말은 없어요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Research psychologists often work with self-report data, ①<u>composed of</u> participants’ verbal accounts of their behavior. This is the case whenever questionnaires, interviews, or personality inventories are used to measure variables. Self-report methods can be quite useful. They take advantage of the fact that people have a unique opportunity to observe themselves ②<u>around the clock</u>. However, self-reports can be plagued by several kinds of distortion. One of the most ③<u>troublesome</u> of these distortions is the social desirability bias, which is a tendency to give socially approved answers to questions about oneself. Subjects who are ④<u>immune to</u> this bias work overtime trying to create a favorable impression, especially when subjects are asked about sensitive issues. For example, many survey respondents will ⑤<u>claim</u> that they voted in an election or gave to a charity when in fact it is possible to determine that they did not.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <b>immune to</b>(~에 영향을 받지 않는)는 틀려요. 원문은 <i>Subjects who are influenced by this bias</i>(이 편향에 영향을 받은 피실험자들)이고, 편향에 영향을 받지 않는 사람이라면 좋은 인상을 만들려고 애쓸(<i>work overtime trying to create a favorable impression</i>) 까닭이 없어요. 나머지는 원문을 같은 뜻으로 바꾼 말이에요. ① composed of = <i>made up of</i>, ② around the clock = <i>full-time</i>, ③ troublesome = <i>problematic</i>, ⑤ claim = <i>report</i>.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Self-report methods can be quite useful. They take advantage of the fact that people have a unique opportunity to observe themselves full-time. However, self-reports can be ⓐ<u>plagued</u> by several kinds of distortion. One of the most problematic of these distortions is the social desirability bias, which is a tendency to give ⓑ<u>social</u> approved answers to questions about oneself. Subjects who are influenced by this bias work overtime ⓒ<u>trying</u> to create a favorable impression, especially when subjects are asked about sensitive issues. For example, many survey respondents will report ⓓ<u>that</u> they voted in an election or gave to a charity when in fact it is possible to determine that they ⓔ<u>were</u> not.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓑ·ⓔ 2개예요. ⓑ 과거분사 approved를 꾸미는 자리이므로 부사 <b>socially</b>(원문 <i>socially approved answers</i>). ⓔ 앞의 일반동사 voted·gave를 대신 받는 대동사 자리이므로 <b>did</b>(원문 <i>that they did not</i>). 맞는 것: ⓐ 자기 보고가 왜곡에 ‘오염되는’ 것이라 수동태 can be plagued가 맞아요. ⓒ work overtime 뒤에 ‘~하느라’의 뜻으로 -ing가 와요. ⓓ report의 목적어가 되는 명사절이고 뒤가 완전한 절이므로 접속사 that이 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Research psychologists often work with self-report data, made up of participants’ verbal accounts of their behavior. This is the case whenever questionnaires, interviews, or personality inventories are used to measure variables. ① Self-report methods can be quite useful. ② They take advantage of the fact that people have a unique opportunity to observe themselves full-time. ③ Such self-observation also helps people recognize their own strengths and set more realistic personal goals. ④ However, self-reports can be plagued by several kinds of distortion. ⑤ One of the most problematic of these distortions is the social desirability bias, which is a tendency to give socially approved answers to questions about oneself. Subjects who are influenced by this bias work overtime trying to create a favorable impression, especially when subjects are asked about sensitive issues.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장으로, self-observation이라는 같은 소재를 쓰지만 ‘자기 관찰이 개인의 목표 설정에 도움이 된다’는 이야기라 연구 자료로서 자기 보고의 장점과 한계를 다루는 글의 흐름에서 벗어나요. ③이 빠지면 자기 보고의 장점(②) 뒤에 <i>However, self-reports can be plagued by several kinds of distortion.</i>으로 한계가 바로 이어져요. ② <i>They</i>는 ① Self-report methods를 가리키며 왜 유용한지를 설명하는 문장이에요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Those swayed by such a tendency go to great lengths to make a good impression, particularly when the questions touch on sensitive matters.</span>Research psychologists often work with self-report data, made up of participants’ verbal accounts of their behavior. This is the case whenever questionnaires, interviews, or personality inventories are used to measure variables. ( ① ) Self-report methods can be quite useful. ( ② ) They take advantage of the fact that people have a unique opportunity to observe themselves full-time. ( ③ ) However, self-reports can be plagued by several kinds of distortion. ( ④ ) One of the most problematic of these distortions is the social desirability bias, which is a tendency to give socially approved answers to questions about oneself. ( ⑤ ) For example, many survey respondents will report that they voted in an election or gave to a charity when in fact it is possible to determine that they did not.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4,
+    h: '주어진 문장의 지시어가 가리킬 말이 그 앞에 있어야 해요. 또 마지막 문장의 예시가 무엇을 보여 주는지도 생각해 보세요.',
+    e: '주어진 문장의 such a tendency(그런 경향)는 <i>a tendency to give socially approved answers to questions about oneself</i>를 가리키므로 이 문장 뒤 ⑤에 와야 해요. 또 <i>For example, many survey respondents will report that they voted in an election or gave to a charity</i>는 ‘좋은 인상을 주려 애쓴다’는 주어진 문장의 구체적인 예라서 주어진 문장 바로 뒤에 와야 자연스러워요. 주어진 문장은 원문 <i>Subjects who are influenced by this bias work overtime trying to create a favorable impression, especially when subjects are asked about sensitive issues.</i>를 바꿔 쓴 것이에요. ④ 앞 문장은 <i>several kinds of distortion</i>만 말하고 아직 ‘경향’이 나오지 않아 such a tendency가 가리킬 말이 없어요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'One of the most problematic of these distortions is the social desirability bias, which is a tendency to give socially approved answers to questions about oneself. Subjects who are influenced by this bias work overtime trying to create a favorable impression, especially when subjects are asked about sensitive issues. For example, many survey respondents will report that they voted in an election or gave to a charity when in fact <u>the paper trail tells a different story</u>.',
+    o: ['records can show that the actions they claimed never took place',
+        'the respondents misread the questions printed on the survey paper',
+        'people honestly forget whether they voted or donated in the past',
+        'researchers quietly rewrite the answers to fit their own theories',
+        'every self-report must be checked against written evidence first'],
+    a: 0,
+    e: '원문은 <i>when in fact it is possible to determine that they did not</i>(실제로는 그들이 그렇게 하지 않았다는 것을 밝혀낼 수 있는데도)예요. ‘서류 기록은 다른 이야기를 한다’는 표현은 투표·기부 기록을 보면 응답자가 말한 행동이 실제로는 없었다는 것이 드러난다는 뜻이라 ①이 정답이에요. ② 비유의 paper를 글자 그대로 읽은 것이에요. ③ 글은 기억이 아니라 좋은 인상을 주려는 편향을 원인으로 들어요. ④ 연구자가 답을 고친다는 말은 없어요. ⑤ ‘모든 자기 보고를 먼저 확인해야 한다’는 지나친 확대 해석이에요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 자기 보고 방법은 사람이 자기 자신을 언제나 지켜볼 수 있는 특별한 처지에 있다는 점을 활용한다.<br>(b) 필자는 자기 보고를 오염시키는 왜곡이 사회적 바람직성 편향 한 가지뿐이라고 본다.<br>(c) 사회적 바람직성 편향은 자신에 관한 질문에 사회적으로 인정받는 답을 하려는 경향을 말한다.<br>(d) 자기 보고 데이터는 연구자가 참가자의 행동을 직접 관찰해 기록한 것이다.<br>(e) 필자는 자기 보고 방법이 꽤 유용할 수 있다는 점을 인정한다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    h: '수량을 나타내는 말과, 누가 무엇을 하는지(주체)가 원문과 같은지 확인하세요.',
+    e: '일치하는 것은 (a)(c)(e) 3개예요. (a) <i>people have a unique opportunity to observe themselves full-time</i>, (c) <i>a tendency to give socially approved answers to questions about oneself</i>, (e) <i>Self-report methods can be quite useful.</i> (b) 원문은 <i>several kinds of distortion</i> 가운데 <i>One of the most problematic</i>이 사회적 바람직성 편향이라고 하므로 ‘한 가지뿐’이 틀려요. (d) 자기 보고 데이터는 <i>made up of participants’ verbal accounts of their behavior</i>(참가자들이 자기 행동을 말로 설명한 것으로 구성된) 자료이므로, 연구자가 직접 관찰해 기록한 것이 아니에요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['서연: 필자는 자기 보고가 왜곡되기 쉬우므로 심리학 연구에서 쓰지 말아야 한다고 주장해.',
+        '지호: 사회적으로 좋게 보이는 답이 뚜렷한 질문일수록 응답을 액면 그대로 믿기 어렵겠어.',
+        '하은: 사람은 자신을 늘 관찰하니까, 민감한 질문일수록 오히려 더 정확하게 답할 거야.',
+        '도윤: 사회적 바람직성 편향은 응답자가 질문을 잘못 이해해서 생기는 실수에 가까워.',
+        '수아: 응답자들이 좋은 쪽으로 답하는 건 연구자들이 그런 답을 은근히 요구하기 때문이야.'],
+    a: 1,
+    e: '편향은 <i>a tendency to give socially approved answers</i>이고, 응답자들은 <i>especially when subjects are asked about sensitive issues</i> 좋은 인상을 만들려 애써요. 그러니 ‘인정받는 답’이 분명한 질문일수록 답이 그쪽으로 기울어 그대로 믿기 어렵다고 추론할 수 있어 지호가 맞아요. 서연: 필자는 <i>Self-report methods can be quite useful.</i>이라고 하며 쓰지 말자고 주장하지 않아요. 하은: 민감한 질문에서 편향이 특히 강해진다는 글과 반대예요. 도윤: 편향은 오해에서 오는 실수가 아니라 좋은 인상을 주려는 경향이에요. 수아: 연구자가 그런 답을 요구한다는 근거는 글에 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
