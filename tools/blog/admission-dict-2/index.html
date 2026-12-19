@@ -1,0 +1,222 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>대입 용어 사전 2편 블로그 원고</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* Layout: one narrow column — steps, then a card for the whole post and a card for the passage list, each with copy buttons above a preview of what gets pasted */
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-ink:#065A88; --accent-soft:#E2F3FC; --mark:#FFE766;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA;
+  --display:"Gowun Batang","Nanum Myeongjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-ink:#BCE5FA; --accent-soft:#10293A; --mark:#E8C93A;
+    --ok:#6FCF9B; --ok-soft:#18301F; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-ink:#BCE5FA; --accent-soft:#10293A; --mark:#E8C93A;
+  --ok:#6FCF9B; --ok-soft:#18301F; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:760px;margin:0 auto;padding-inline:20px;padding-block:36px 72px;display:flex;flex-direction:column;gap:32px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,36px);line-height:1.25}
+h2{font-size:22px;line-height:1.35}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink)}
+header{display:flex;flex-direction:column;gap:8px}
+header p{margin:0;color:var(--muted);max-width:60ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.6}
+.steps li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent-ink);color:var(--card);font-weight:700;font-size:14px}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.steps li{flex-direction:row;align-items:flex-start;gap:10px}.steps li::before{flex:none}}
+.exam{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px clamp(16px,4vw,28px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.exam-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.exam-head .meta{font-size:14px;color:var(--muted);margin:2px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--accent);background:var(--card);color:var(--accent-ink);border-radius:10px;padding:9px 16px;font-size:15px;font-weight:700}
+.btn.primary{background:var(--accent-ink);border-color:var(--accent-ink);color:var(--card)}
+.btn.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.status{font-size:14px;color:var(--muted);min-height:1.5em;margin:-6px 0 0}
+.preview{border:1.5px dashed var(--line);border-radius:10px;padding:16px 18px;font-size:15px;line-height:1.85;min-width:0}
+.preview.tall{max-height:520px;overflow-y:auto}
+.preview p{margin:0}
+.preview table{margin:8px 0}
+.preview a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.preview a:hover{background:var(--accent-soft)}
+.line{display:flex;flex-direction:column;gap:6px}
+.line .lab{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.line .val{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;background:var(--paper)}
+.note{font-size:14px;color:var(--muted);margin:0;border-left:3px solid var(--mark);padding-left:12px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">코코스학원 · 블로그 글쓰기 도우미</span>
+    <h1>대입 용어 사전 2편 블로그 원고</h1>
+    <p>네이버 블로그에 글 전체를 링크째 붙여 넣을 수 있는 원고예요.</p>
+  </header>
+
+  <ol class="steps" aria-label="사용 방법">
+    <li>‘제목 복사’로 제목을 붙여 넣고, ‘글 전체 복사’로 본문을 붙여 넣어요.</li>
+    <li>[대표 이미지] 자리에 대표 이미지를 올리고, ‘태그 복사’로 태그를 넣어요.</li>
+    <li>[이미지: …] 자리마다 같은 이름의 이미지를 끼우고 그 줄은 지운 뒤 발행해요.</li>
+  </ol>
+
+  <section class="exam" id="post">
+    <div class="exam-head">
+      <div><h2>글 전체</h2><p class="meta" id="post-meta"></p></div>
+      <div class="acts">
+        <button type="button" class="btn primary" id="copy-body">글 전체 복사</button>
+        <button type="button" class="btn" id="copy-title">제목 복사</button>
+        <button type="button" class="btn" id="copy-tags">태그 복사</button>
+      </div>
+    </div>
+    <p class="status" id="st-post" role="status" aria-live="polite"></p>
+    <div class="line"><span class="lab">제목</span><div class="val" id="title-val"></div></div>
+    <div class="preview tall" id="pv-body" aria-label="붙여 넣을 본문 미리보기"></div>
+    <div class="line"><span class="lab" id="tags-lab">태그</span><div class="val" id="tags-val"></div></div>
+  </section>
+
+  <section class="exam" id="list">
+    <div class="exam-head">
+      <div><h2>바로가기만</h2><p class="meta" id="list-meta"></p></div>
+      <div class="acts">
+        <button type="button" class="btn primary" id="copy-list">링크 포함 복사</button>
+        <button type="button" class="btn" id="copy-url">자료실 링크 복사</button>
+      </div>
+    </div>
+    <p class="status" id="st-list" role="status" aria-live="polite"></p>
+    <div class="preview" id="pv-list" aria-label="붙여 넣을 목록 미리보기"></div>
+  </section>
+
+  <p class="note">붙여 넣었는데 링크가 사라졌다면, 미리보기를 마우스로 드래그해 선택한 뒤 Ctrl+C(맥은 ⌘+C)로 복사해 붙여 넣어 보세요. </p>
+</div>
+
+<script>
+var D={"title": "[예비고1 학부모를 위한 대입 용어 사전 ②] 수시 6번, 정시 3번: 전형 이름 한 번에 정리 | 수시·정시와 다섯 가지 전형 | 성남 코코스영어학원", "tags": "예비고1 예비고1대입 대입설명회 예비고1설명회 대입용어 수시 정시 수시6회 정시3회 학생부교과 학생부종합 논술전형 수능위주 대학입학전형기본사항 2030학년도대입 성남예비고1 성남고등학교 성남영어학원 코코스영어학원", "meta": "제목·본문·태그 · 이미지 4장", "url": "", "count": 0, "groups": [], "listMeta": "", "body": [["p", "[대표 이미지: 대입용어사전2_수시정시_00_대표이미지.png]"], ["ser", "예비고1 학부모를 위한 대입 용어 사전 · 2편"], ["p", "안녕하세요, 성남 코코스영어학원입니다."], ["p", "1편에서 우리 아이는 2030학년도 대입이라는 것부터 정리했어요. 2편은 대입 기사에 가장 많이 나오는 말, 수시와 정시, 그리고 학생부교과·학생부종합 같은 전형 이름을 한 번에 정리해요."], ["p", "기사에서 「학종」, 「교과」, 「수시 6장」 같은 말을 보셨다면 이 글 한 편으로 뜻을 잡으실 수 있어요."], ["b", "1. 수시와 정시는 원서를 내는 때예요"], ["p", "[이미지: 대입용어사전2_수시정시_01_원서내는때.png]"], ["p", "수시는 고3 9월에 원서를 내는 입시예요. 수능을 보기 전에 원서를 내고, 주로 학생부(내신과 학교생활 기록), 논술, 실기로 학생을 뽑아요."], ["p", "정시는 수능을 본 뒤 12월 말 무렵에 원서를 내는 입시예요. 수능 점수가 중심이에요."], ["p", "2030학년도 대입으로 보면 수시 원서는 2029년 9월, 수능은 2029년 11월, 정시 원서는 2029년 12월 말 무렵이에요. 1편의 연표에 있던 그 일정이에요."], ["hot", "수시는 수능 전 9월에, 정시는 수능 뒤 12월 말에 원서를 내요."], ["b", "2. 전형 이름은 「무엇으로 뽑는지」를 말해요"], ["p", "대학입학전형 기본사항은 수시를 학생부위주(학생부교과·학생부종합), 논술위주, 실기/실적위주로, 정시를 수능위주, 실기/실적위주로 나눠요. 기사에서 말하는 전형 이름은 대부분 이 다섯 갈래 가운데 하나예요."], ["table", [["전형 유형", "주로 보는 것", "전국 194개 대학", "서울 42개 대학"], ["학생부교과 (수시)", "내신 성적", "45.4%", "15.9%"], ["학생부종합 (수시)", "학생부 기록 전체", "24.4%", "33.6%"], ["논술 (수시)", "대학이 내는 논술 시험", "3.7%", "8.3%"], ["실기/실적 (수시)", "실기, 대회 실적", "6.2%", "5.0%"], ["수능위주 (정시)", "수능 점수", "17.6%", "32.8%"]]], ["note", "비율은 그 지역 대학 전체 모집인원에서 차지하는 몫이에요. 정시 실기/실적, 재외국민·외국인 전형 등은 표에서 뺐어요. 2028학년도 대입전형 시행계획 기준, 코코스학원이 대학별 계획을 모아 센 값이에요. 모집요강에서 일부 바뀔 수 있고, 2030학년도에는 대학마다 달라질 수 있어요."], ["p", "[이미지: 대입용어사전2_수시정시_02_전형유형비율.png]"], ["p", "전국으로 보면 학생부교과가 거의 절반이에요. 그런데 서울에 있는 대학만 보면 학생부교과는 15.9%로 줄고, 학생부종합과 수능위주가 셋 가운데 하나씩을 차지해요."], ["hot", "전국은 학생부교과, 서울은 학생부종합과 수능이 커요. 목표 대학이 어디냐에 따라 봐야 할 전형이 달라져요."], ["b", "줄임말과 대학별 이름"], ["p", "기사에서 「학종」은 학생부종합, 「교과」는 학생부교과를 줄인 말이에요. 「수능위주」는 흔히 그냥 정시라고 불러요."], ["p", "대학은 같은 유형에도 저마다 이름을 붙여요. 고려대 학교추천전형, 연세대 추천형, 한양대 추천형은 이름은 다르지만 모두 학생부교과 유형이에요. 그래서 낯선 전형 이름을 보시면 「이 전형은 다섯 갈래 가운데 무엇인가」부터 확인하시면 돼요."], ["b", "3. 수시는 6번, 정시는 3번"], ["p", "[이미지: 대입용어사전2_수시정시_03_6장과3장.png]"], ["b", "수시는 최대 6번 지원해요"], ["p", "수시는 대학과 전형을 합쳐 최대 6번까지 원서를 낼 수 있어요. 한 대학의 두 전형에 내도 2번으로 세요. 흔히 「수시 6장」이라고 부르는 말이에요."], ["p", "산업대학과 전문대학에 낸 원서는 6번에 들어가지 않아요. 사관학교, 경찰대학, 과학기술원처럼 따로 법으로 세운 학교도 이 규칙과 별개로 지원해요."], ["b", "정시는 가·나·다군에 한 번씩, 3번이에요"], ["p", "정시는 대학이 모집을 가군, 나군, 다군으로 나눠요. 군마다 한 대학에만 원서를 낼 수 있어서 최대 3번이에요."], ["b", "수시에 붙으면 정시 원서는 낼 수 없어요"], ["p", "수시에서 한 곳이라도 합격하면, 처음 합격이든 추가 합격이든 등록할 생각과 관계없이 그해 정시와 추가모집에 지원할 수 없어요."], ["p", "그래서 고3 원서 상담에서는 수시 6장을 쓸 때 수능으로 갈 수 있는 대학과 함께 따져 봐요. 이 판단은 고3 때 하는 일이지만, 규칙은 미리 알아 두시면 기사를 읽기가 훨씬 편해요."], ["hot", "수시는 6장, 정시는 군마다 1장씩 3장. 수시에 합격하면 그해 정시 원서는 낼 수 없어요."], ["note", "출처: 대교협 「2028학년도 대학입학전형기본사항」(2025년 8월). 2030학년도 기본사항은 2027년 8월 무렵 나올 예정이고, 지원 횟수 규칙은 해마다 같은 틀로 이어져 왔어요."], ["b", "4. 기사에서 자주 보는 말 넷"], ["p", "· 모집요강: 대학이 원서 접수 몇 달 전에 내는 최종 안내예요. 수시 모집요강은 고3 5월 말 무렵 나와요."], ["p", "· 수시 이월: 수시에서 다 뽑지 못한 인원이 정시로 넘어가는 것이에요. 그래서 정시 최종 인원은 시행계획보다 늘어나는 경우가 많아요."], ["p", "· 추가 합격(충원 합격): 합격자가 등록하지 않아 다음 순위 학생이 합격하는 것이에요."], ["p", "· 정원 내·정원 외: 정원 외 전형은 농어촌, 기회균형처럼 지원 자격이 따로 정해진 전형이에요. 대부분의 학생은 정원 내 전형에 지원해요."], ["b", "5. 1월 27일(수) 저녁 7시, 예비고1 대입 설명회"], ["p", "오늘 본 수시·정시와 다섯 가지 전형은 1월 27일 설명회에서 2030학년도 연표 위에 다시 놓고, 성남 학생들이 자주 묻는 질문과 함께 정리해 드려요."], ["p", "설명회는 학원 수업을 소개하는 자리가 아니라, 대입 용어와 지금의 입시 체계를 처음부터 함께 짚어 보는 자리예요."], ["p", "· 날짜: 2027년 1월 27일(수) 저녁 7시"], ["p", "· 장소: 코코스학원 수진관 대강의실"], ["p", "· 대상: 성남 예비고1 학생과 학부모님"], ["p", "* 코코스학원 재원생이 아니어도 누구나 신청하실 수 있어요"], ["p", "· 정원: 30명, 선착순"], ["hot", "1월 27일(수) 저녁 7시, 연재에서 다룬 대입 말들을 설명회에서 한 번에 정리해 드려요."], ["p", "신청은 아래 신청서로 받아요. 자리가 30석이라 일찍 마감될 수 있어요."], ["link", "▶ 성남 예비고1 대입 설명회 신청하기", "https://forms.gle/6mS57uBmaDFwXk4F6"], ["p", "연재를 읽으시다 궁금해진 말이 있으면 댓글로 남겨 주세요. 설명회에서 다룰 내용을 고를 때 참고할게요."], ["b", "이어서 보시면 좋은 글"], ["p", "· 예비고1 학부모를 위한 대입 용어 사전 ① 우리 아이는 2030학년도 대입 — 앞 글"], ["p", "· 예비고1 학부모를 위한 대입 용어 사전 ③ 교과·종합·논술, 그리고 수능최저 — 다음 글"], ["link", "· 성남지역 고교 선택 자료 모음 — 지금까지 올린 글 전부 (공지)", "https://blog.naver.com/cocosedu/224429921374"], ["p", "우리 아이 고등학교 준비가 궁금하시면 상담으로 함께 살펴봐 드릴게요. 상담은 평일 오후 3시부터 밤 10시까지, 전화 031-752-3334 또는 네이버 톡톡으로 문의해 주세요."], ["p", "성남 코코스영어학원"], ["note", "이 글의 지원 규칙은 대교협 대학입학전형기본사항을 바탕으로 했고, 전형별 비율은 2028학년도 시행계획을 코코스학원이 대학별로 정리해 센 값이에요."]]};
+function $(id){return document.getElementById(id)}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function a(href,text){return '<a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(text)+'</a>'}
+function listHTML(){
+  var h='';
+  D.groups.forEach(function(g,i){
+    if(i)h+='<p><br></p>';
+    h+='<p><b>['+esc(g.g)+']</b></p>';
+    g.items.forEach(function(it){h+='<p>'+a(it[1],it[0])+'</p>'});
+  });
+  return h;
+}
+function listText(){
+  var t='';
+  D.groups.forEach(function(g,i){t+=(i?'\n':'')+'['+g.g+']\n';g.items.forEach(function(it){t+=it[0]+'\n'+it[1]+'\n'})});
+  return t;
+}
+/*naver-blog-format-2026-11h*/
+function tableHTML(rows){
+  var al=[];for(var j=0;j<rows[0].length;j++){var mx=0;for(var i=1;i<rows.length;i++)mx=Math.max(mx,String(rows[i][j]||'').length);al.push('center')}
+  var h='<table border="1" style="border-collapse:collapse;width:100%">';
+  rows.forEach(function(r,i){h+='<tr>';r.forEach(function(c,j){
+    h+=i?'<td style="color:#000000;font-weight:normal;padding:6px 8px;text-align:'+al[j]+'">'+esc(c)+'</td>'
+        :'<th style="background:#1F3864;color:#fff;padding:6px 8px;text-align:'+al[j]+'">'+esc(c)+'</th>'});h+='</tr>'});
+  return h+'</table>';
+}
+function bodyHTML(){
+  var out=[],kinds=[],txt=[],IT=/^\s*(?:[①-⑳]|[·•‧∙]\s|-\s|\d{1,2}[.)]\s)/,IMG=/^\[(대표 )?이미지(?:\s*[:：]\s*(.+?))?\]$/,g=0;
+  function big(t){return '<p><span style="font-size:19px;color:#1F3864"><b>'+esc(String(t).replace(/^■\s*/,''))+'</b></span></p>'}
+  function slot(l){return '<p><span style="color:#E25100"><b>◆ '+esc(l)+' — 여기에 그림을 붙이고 이 줄은 지우세요</b></span></p>'}
+  D.body.forEach(function(b){
+    var k=b[0],t=b[1],m=k==='p'&&IMG.exec(String(t).trim());
+    if(k==='br')return;
+    txt.push(t);kinds.push(m?'img':(k==='p'&&IT.test(t))?'item':(k==='hot'&&/^[①-⑳]/.test(t))?'s':k);
+    if(m){out.push(slot(m[1]?'대표 이미지':'그림 '+(++g)+(m[2]?' ('+m[2]+')':'')));return}
+    if(k==='b'||k==='ser')out.push(big(t));
+    else if(k==='hot')out.push(/^[①-⑳]/.test(t)?'<p><span style="color:#000000"><b>'+esc(t)+'</b></span></p>'
+      :'<blockquote style="border-left:3px solid #E25100;padding-left:14px;margin:0"><p><span style="font-size:19px;color:#E25100"><b>'+esc(t)+'</b></span></p></blockquote>');
+    else if(k==='note')out.push('<p><span style="font-size:13px;color:#767171;font-weight:normal">'+esc(t)+'</span></p>');
+    else if(k==='link')out.push('<p><span style="font-weight:normal">'+a(b[2],t)+'</span></p>');
+    else if(k==='list')out.push(listHTML().replace(/<p><b>/g,'<p><span style="color:#000000"><b>').replace(/<\/b><\/p>/g,'</b></span></p>').replace(/<p><a /g,'<p><span style="font-weight:normal"><a ').replace(/<\/a><\/p>/g,'</a></span></p>'));
+    else if(k==='table')out.push(tableHTML(t));
+    else out.push('<p><span style="color:#000000;font-weight:normal">'+esc(t)+'</span></p>');
+  });
+  // 한 줄 띄우기 예외(2026-11-11 원장님): 보기 ①~⑤·목록(· • - 1.) 줄은 앞줄(본문·작은 소제목·목록)에 붙인다
+  // 목록 줄(· • - / 1. 2.)은 이어진 것끼리 <ul>/<ol>로 묶어 네이버 목록(두 줄 넘으면 내어쓰기)이 되게 한다(2026-11-12)
+  var UL=/^\s*[·•‧∙-]\s+/,OL=/^\s*\d{1,2}[.)]\s+/,h='',i=0;
+  while(i<out.length){
+    if(i)h+=(kinds[i]==='item'&&/^(p|s|item)$/.test(kinds[i-1]))?'':'<p><br></p>';
+    var t=kinds[i]==='item'?String(txt[i]):'',re=UL.test(t)?UL:OL.test(t)?OL:null;
+    if(re){var tag=re===UL?'ul':'ol',o='<'+tag+'>';
+      while(i<out.length&&kinds[i]==='item'&&re.test(String(txt[i]))){o+='<li><span style="color:#000000;font-weight:normal">'+esc(String(txt[i]).replace(re,''))+'</span></li>';i++}
+      h+=o+'</'+tag+'>';continue}
+    h+=out[i];i++}
+  return h+'<p><br></p>';
+}
+function bodyText(){
+  var t='';
+  D.body.forEach(function(b){
+    if(b[0]==='b')t+='\n'+b[1]+'\n';
+    else if(b[0]==='link')t+=b[1]+'\n';
+    else if(b[0]==='br')t+='\n';
+    else if(b[0]==='list')t+='\n'+listText()+'\n';
+    else if(b[0]==='table')t+='\n'+b[1].map(function(r){return r.join(' | ')}).join('\n')+'\n\n';
+    else t+=b[1]+'\n';
+  });
+  return t;
+}
+function flash(btn,status,note){
+  var old=btn.textContent;btn.textContent='복사했어요';btn.classList.add('done');status.textContent=note||'';
+  setTimeout(function(){btn.textContent=old;btn.classList.remove('done')},2200);
+}
+function copyFromSelection(node){
+  var r=document.createRange();r.selectNodeContents(node);
+  var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+  var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  return ok;
+}
+var BLOCKED='자동 복사가 막혀 있어요. 선택된 부분을 Ctrl+C(맥은 ⌘+C)로 복사해 주세요.';
+function copyRich(html,text,btn,status,preview,note){
+  if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){
+    navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})])
+      .then(function(){flash(btn,status,note)})
+      .catch(function(){if(copyFromSelection(preview))flash(btn,status,note);else status.textContent=BLOCKED});
+  }else if(copyFromSelection(preview))flash(btn,status,note);
+  else status.textContent=BLOCKED;
+}
+function copyPlain(str,btn,status,note,node){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(str).then(function(){flash(btn,status,note)})
+      .catch(function(){if(node&&copyFromSelection(node))flash(btn,status,note);else status.textContent=node?BLOCKED:('자동 복사가 막혀 있어요. 주소: '+str)});
+  }else if(node&&copyFromSelection(node))flash(btn,status,note);
+  else status.textContent=node?BLOCKED:('자동 복사가 막혀 있어요. 주소: '+str);
+}
+
+$('post-meta').textContent=D.meta||'제목·본문·태그';
+$('title-val').textContent=D.title;
+$('tags-val').textContent=D.tags;$('tags-lab').textContent='태그 ('+D.tags.length+'자)';
+$('pv-body').innerHTML=bodyHTML();
+if(!D.groups||!D.groups.length){$('list').remove()}else{
+$('list-meta').textContent=D.listMeta||('바로가기 '+D.count+'개');
+$('pv-list').innerHTML=listHTML();
+}
+
+var stP=$('st-post'),stL=$('st-list');
+$('copy-body').addEventListener('click',function(e){copyRich(bodyHTML(),bodyText(),e.currentTarget,stP,$('pv-body'),'본문을 복사했어요. 네이버 블로그 본문에 붙여 넣으세요.')});
+$('copy-title').addEventListener('click',function(e){copyPlain(D.title,e.currentTarget,stP,'제목을 복사했어요.',$('title-val'))});
+$('copy-tags').addEventListener('click',function(e){copyPlain(D.tags,e.currentTarget,stP,'태그를 복사했어요. 태그 입력 칸에 붙여 넣으세요.',$('tags-val'))});
+if($('copy-list')){
+$('copy-list').addEventListener('click',function(e){copyRich(listHTML(),listText(),e.currentTarget,stL,$('pv-list'),'바로가기 목록을 복사했어요. 본문의 바로가기 자리에 붙여 넣으세요.')});
+$('copy-url').addEventListener('click',function(e){copyPlain(D.url,e.currentTarget,stL,'자료실 주소를 복사했어요.',null)});
+}
+</script>
+
+
+
+</body></html>
