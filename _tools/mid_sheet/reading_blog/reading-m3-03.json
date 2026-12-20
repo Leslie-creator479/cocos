@@ -1,0 +1,119 @@
+{
+  "slug": "reading-m3-03",
+  "theme": "순록과 겨울밤의 비밀",
+  "cover_sub": "크리스마스·동지 특집 영어 독해 5편",
+  "title": "중3 영어 독해 지문 무료 학습지 3회 | 크리스마스·동지 · 순록과 겨울밤의 비밀 5편 | too ~ to·강조 구문·관계대명사 what·so that·분사구문 | 코코스학원",
+  "tags": "중3영어독해 중학영어독해 영어독해지문 중3영어 크리스마스 동지 동지팥죽 순록 루돌프 극야 강조구문 관계대명사what 분사구문 무료학습지",
+  "hook": [
+    "이번 주 화요일(12월 22일)은 일 년 중 밤이 가장 긴 동지예요. 그런데 동지가 있는 한겨울이, 사실은 지구가 태양에 가장 가까워지는 때와 거의 겹친다는 것, 알고 있었나요? 그럼 밤은 왜 이렇게 길까요?",
+    "동지와 크리스마스가 나란히 들어 있는 이번 주, 코코스 중등 독해 중3 3회는 ‘순록과 겨울밤의 비밀’을 골랐어요. 문에 바른 동지 팥죽, 루돌프 코의 진실, 겨울이면 파랗게 바뀌는 순록의 눈, 해가 뜨지 않는 도시에서 온 편지, 동지의 과학까지 ‘진짜?’ 이야기 다섯 편을 영어 지문으로 만들었어요."
+  ],
+  "sources": "지문에 나온 사실은 한국민족문화대백과사전, 영국의학저널(BMJ)에 실린 순록 코 연구, 영국 왕립학회·런던대(UCL)의 순록 눈 연구 소개, 트롬쇠·노르웨이 관광청, 미국 국립보건원, 미국 해군천문대·NASA, 아일랜드 국립박물관 자료로 확인했어요. 팥죽이 나쁜 기운을 쫓는다는 이야기는 옛사람들의 믿음이에요.",
+  "passages": {
+    "1": {
+      "emoji": "🥣",
+      "name": "동지 팥죽",
+      "tag": "왜 문에 발랐을까?",
+      "key": "dongji",
+      "q": "동지에는 왜<br>팥죽을 먹을까?",
+      "did": "옛날에는 팥죽을 먹기만 한 게 아니라<br>문이나 벽에 뿌리기도 했어요!",
+      "ex": "The porridge was <i>too hot to eat</i>.",
+      "rule": "<b>too ~ to</b> = 너무 ~해서 …할 수 없다 / <b>~ enough to</b> = …할 만큼 ~하다",
+      "story": [
+        "동지 아침, Mina는 깜짝 놀라 말을 잇지 못해요. 할머니가 숟가락으로 현관문에 팥죽을 바르고 있었거든요!",
+        "멀쩡한 음식을 왜 문에 바르는 걸까요? 할머니는 정말 그 이야기를 믿고 계실까요? 두 사람의 따뜻한 부엌 이야기로 읽어 보세요."
+      ],
+      "gram_title": "too ~ to와 enough to",
+      "gram": [
+        "On the morning of Dongji, Mina was too surprised to speak. (동지 아침, Mina는 너무 놀라서 말을 할 수 없었다.)",
+        "This year, Mina was old enough to help. (올해는 Mina도 도울 수 있을 만큼 자랐다.)",
+        "too ~ to에는 not이 없어도 ‘할 수 없다’는 뜻이 들어 있어요(= so surprised that she couldn’t speak). enough는 형용사 뒤에 와요(old enough ○, enough old ✗)."
+      ],
+      "words": "porridge(죽), spoon(숟가락), believe(믿다), bad spirit(나쁜 기운), miss(놓치다)"
+    },
+    "2": {
+      "emoji": "🦌",
+      "name": "순록의 코",
+      "tag": "루돌프는 진짜일까?",
+      "key": "nose",
+      "q": "루돌프의 코는<br>정말 빨갈까?",
+      "did": "순록의 콧속에는 사람보다<br>작은 혈관이 더 촘촘히 모여 있어요!",
+      "ex": "<i>It was</i> the nose <i>that</i> looked bright red!",
+      "rule": "<b>It is/was ~ that …</b> = …한 것은 바로 ~이다 (강조)",
+      "story": [
+        "빨간 코를 가진 순록이 정말 있을까요? 과학자들이 아주 작은 카메라로 순록 두 마리와 사람 몇 명의 콧속을 들여다봤어요.",
+        "달린 뒤에 찍은 열 사진에서는 순록의 코가 새빨갛게 나왔대요. 그 빨간색은 무엇을 뜻할까요?"
+      ],
+      "gram_title": "It is ~ that 강조 구문",
+      "gram": [
+        "It was the reindeer that had more small blood vessels in the same space. (같은 공간에 작은 혈관을 더 많이 가진 것은 바로 순록이었다.)",
+        "It is warm blood that helps make it special. (그것을 특별하게 만드는 데 도움을 주는 것은 바로 따뜻한 피이다.)",
+        "It is와 that을 빼도 문장이 되면 강조 구문이에요(Warm blood helps make it special). It is true that ~처럼 that 앞이 형용사이면 가주어 it이에요."
+      ],
+      "words": "reindeer(순록), tiny(아주 작은), blood vessel(혈관), freeze(얼다), heat(열)"
+    },
+    "3": {
+      "emoji": "👁️",
+      "name": "순록의 눈",
+      "tag": "여름 금색, 겨울 파랑",
+      "key": "eye",
+      "q": "순록의 눈은 왜<br>겨울에 파래질까?",
+      "did": "순록의 눈 뒤쪽에는 거울 같은 층이 있는데<br>계절마다 색이 바뀌어요!",
+      "ex": "<i>What surprised scientists</i> was its color.",
+      "rule": "<b>what + (주어) + 동사</b> = ~하는 것 (= the thing that)",
+      "story": [
+        "몇 주 동안 해가 뜨지 않는 곳에서 산다면 어떻게 앞을 볼까요? 먼 북쪽의 순록은 눈 속에 거울을 하나 가지고 있어요.",
+        "여름에는 금색이던 이 거울이 겨울이면 짙은 파란색으로 바뀐대요. 파란 거울은 무슨 일을 하고, 그 대가는 무엇일까요?"
+      ],
+      "gram_title": "관계대명사 what",
+      "gram": [
+        "What matters is finding food and noticing a hungry wolf in time. (중요한 것은 먹이를 찾고 배고픈 늑대를 제때 알아차리는 것이다.)",
+        "Small details are not what they need most in winter. (작고 세세한 모습은 겨울에 그들에게 가장 필요한 것이 아니다.)",
+        "what 앞에는 꾸밈을 받는 명사(선행사)가 없어요. a thin layer that works like a mirror처럼 앞에 명사가 있으면 that을 써요. What would you do?의 What은 ‘무엇’이라고 묻는 의문사예요."
+      ],
+      "words": "layer(층), mirror(거울), spread(퍼뜨리다), detail(세세한 부분), notice(알아차리다)"
+    },
+    "4": {
+      "emoji": "🌌",
+      "name": "극야의 도시",
+      "tag": "노르웨이에서 온 편지",
+      "key": "polarnight",
+      "q": "해가 뜨지 않는 겨울,<br>어떻게 지낼까?",
+      "did": "노르웨이 트롬쇠에서는 1월 21일에<br>‘태양 빵’을 먹으며 해를 반겨요!",
+      "ex": "I wear shiny bands <i>so that</i> drivers <i>can</i> see me.",
+      "rule": "<b>so that + 주어 + can …</b> = ~할 수 있도록 (목적)",
+      "story": [
+        "노르웨이 북쪽 도시 트롬쇠에 사는 Nora가 주호에게 편지를 보냈어요. 그곳은 겨울이면 거의 두 달 동안 해가 뜨지 않는대요.",
+        "그럼 하루 종일 깜깜하기만 할까요? Nora가 외투에 반짝이는 띠를 하는 까닭과, 일 년 중 가장 기다리는 날도 편지에서 찾아보세요."
+      ],
+      "gram_title": "so that (목적)",
+      "gram": [
+        "Some ski trails have lights so that people can ski in the evening. (어떤 스키 길에는 사람들이 저녁에 스키를 탈 수 있도록 불이 켜져 있다.)",
+        "Bring a warm hat so that your ears don’t get cold! (귀가 시리지 않도록 따뜻한 모자를 가져와!)",
+        "so와 that이 붙어 있으면 ‘~하도록’(목적), so heavy that ~처럼 사이에 형용사나 부사가 끼면 ‘너무 ~해서 …하다’(결과)예요."
+      ],
+      "words": "polar night(극야), noon(정오), trail(길), welcome(맞이하다), celebrate(축하하다)"
+    },
+    "5": {
+      "emoji": "🌍",
+      "name": "동지의 과학",
+      "tag": "밤이 가장 긴 까닭",
+      "key": "solstice",
+      "q": "동지에는 왜<br>밤이 가장 길까?",
+      "did": "지구는 한여름이 아니라 1월 초에<br>태양과 가장 가까워요!",
+      "ex": "<i>Hearing this question</i>, many people say that Earth is far from the sun.",
+      "rule": "<b>-ing ~, 주어 + 동사</b> = ~할 때 / ~하면서 / ~해서 (분사구문)",
+      "story": [
+        "서울의 동짓날 밤은 거의 열네 시간 반이에요. 겨울이라 지구가 태양에서 멀어졌기 때문일까요? 답은 전혀 뜻밖이에요.",
+        "해가 가장 일찍 지는 날도 동지가 아니래요. 5,000년 넘은 돌무덤에 일 년에 며칠만 들어오는 빛 이야기까지, 3회에서 가장 긴 심화 지문이에요."
+      ],
+      "gram_title": "분사구문",
+      "gram": [
+        "Traveling around the sun, Earth always leans about 23.5 degrees. (태양 주위를 돌면서, 지구는 항상 약 23.5도 기울어 있다.)",
+        "Seeing this light, people long ago may have felt hope. (이 빛을 보고, 먼 옛날 사람들은 희망을 느꼈을지도 모른다.)",
+        "접속사와 주어를 빼고 동사를 -ing로 바꾼 꼴이에요(Seeing this light = When they saw this light). Swimming is fun.처럼 -ing 바로 뒤에 동사가 이어지면 ‘~하는 것’이라는 동명사 주어예요."
+      ],
+      "words": "lean(기울다), degree(도), sunset(해넘이), narrow(좁은), passage(통로)"
+    }
+  }
+}

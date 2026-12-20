@@ -1,0 +1,216 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>코코스 중등 독해 중3 3회 블로그 원고</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* Layout: one narrow column — steps, then a card for the whole post and a card for the passage list, each with copy buttons above a preview of what gets pasted */
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-ink:#065A88; --accent-soft:#E2F3FC; --mark:#FFE766;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA;
+  --display:"Gowun Batang","Nanum Myeongjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-ink:#BCE5FA; --accent-soft:#10293A; --mark:#E8C93A;
+    --ok:#6FCF9B; --ok-soft:#18301F; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-ink:#BCE5FA; --accent-soft:#10293A; --mark:#E8C93A;
+  --ok:#6FCF9B; --ok-soft:#18301F; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:760px;margin:0 auto;padding-inline:20px;padding-block:36px 72px;display:flex;flex-direction:column;gap:32px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,36px);line-height:1.25}
+h2{font-size:22px;line-height:1.35}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent-ink)}
+header{display:flex;flex-direction:column;gap:8px}
+header p{margin:0;color:var(--muted);max-width:60ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;flex-direction:column;gap:6px;font-size:14.5px;line-height:1.6}
+.steps li::before{content:counter(s);display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent-ink);color:var(--card);font-weight:700;font-size:14px}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.steps li{flex-direction:row;align-items:flex-start;gap:10px}.steps li::before{flex:none}}
+.exam{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px clamp(16px,4vw,28px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.exam-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.exam-head .meta{font-size:14px;color:var(--muted);margin:2px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--accent);background:var(--card);color:var(--accent-ink);border-radius:10px;padding:9px 16px;font-size:15px;font-weight:700}
+.btn.primary{background:var(--accent-ink);border-color:var(--accent-ink);color:var(--card)}
+.btn.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.status{font-size:14px;color:var(--muted);min-height:1.5em;margin:-6px 0 0}
+.preview{border:1.5px dashed var(--line);border-radius:10px;padding:16px 18px;font-size:15px;line-height:1.85;min-width:0}
+.preview.tall{max-height:520px;overflow-y:auto}
+.preview p{margin:0}
+.preview a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.preview a:hover{background:var(--accent-soft)}
+.line{display:flex;flex-direction:column;gap:6px}
+.line .lab{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.line .val{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px;background:var(--paper)}
+.note{font-size:14px;color:var(--muted);margin:0;border-left:3px solid var(--mark);padding-left:12px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">코코스학원 · 블로그 글쓰기 도우미</span>
+    <h1>코코스 중등 독해 중3 3회 · 순록과 겨울밤의 비밀 블로그 원고</h1>
+    <p>네이버 블로그에 글 전체를 링크째 붙여 넣을 수 있는 원고예요.</p>
+  </header>
+
+  <ol class="steps" aria-label="사용 방법">
+    <li>‘제목 복사’로 제목을 붙여 넣고, ‘글 전체 복사’로 본문을 붙여 넣어요.</li>
+    <li>[대표 이미지] 자리에 대표 이미지를 올리고, ‘태그 복사’로 태그를 넣어요.</li>
+    <li>목록에서 한 줄을 눌러 링크가 제대로 열리는지 확인하고 발행해요.</li>
+  </ol>
+
+  <section class="exam" id="post">
+    <div class="exam-head">
+      <div><h2>글 전체</h2><p class="meta" id="post-meta"></p></div>
+      <div class="acts">
+        <button type="button" class="btn primary" id="copy-body">글 전체 복사</button>
+        <button type="button" class="btn" id="copy-title">제목 복사</button>
+        <button type="button" class="btn" id="copy-tags">태그 복사</button>
+      </div>
+    </div>
+    <p class="status" id="st-post" role="status" aria-live="polite"></p>
+    <div class="line"><span class="lab">제목</span><div class="val" id="title-val"></div></div>
+    <div class="preview tall" id="pv-body" aria-label="붙여 넣을 본문 미리보기"></div>
+    <div class="line"><span class="lab" id="tags-lab">태그</span><div class="val" id="tags-val"></div></div>
+  </section>
+
+  <section class="exam" id="list">
+    <div class="exam-head">
+      <div><h2>바로가기만</h2><p class="meta" id="list-meta"></p></div>
+      <div class="acts">
+        <button type="button" class="btn primary" id="copy-list">링크 포함 복사</button>
+        <button type="button" class="btn" id="copy-url">3회 목차 링크 복사</button>
+      </div>
+    </div>
+    <p class="status" id="st-list" role="status" aria-live="polite"></p>
+    <div class="preview" id="pv-list" aria-label="붙여 넣을 목록 미리보기"></div>
+  </section>
+
+  <p class="note">붙여 넣었는데 링크가 사라졌다면, 미리보기를 마우스로 드래그해 선택한 뒤 Ctrl+C(맥은 ⌘+C)로 복사해 붙여 넣어 보세요. </p>
+</div>
+
+<script>
+var D={"url": "https://cocosedu.kr/study/reading-m3-03/", "title": "중3 영어 독해 지문 무료 학습지 3회 | 크리스마스·동지 · 순록과 겨울밤의 비밀 5편 | too ~ to·강조 구문·관계대명사 what·so that·분사구문 | 코코스학원", "tags": "중3영어독해 중학영어독해 영어독해지문 중3영어 크리스마스 동지 동지팥죽 순록 루돌프 극야 강조구문 관계대명사what 분사구문 무료학습지", "count": 6, "groups": [{"g": "3회 바로가기", "items": [["3회 목차 · 순록과 겨울밤의 비밀", "https://cocosedu.kr/study/reading-m3-03/"], ["1번 · 왜 문에 팥죽을 발랐을까?", "https://cocosedu.kr/study/reading-m3-03/1/"], ["2번 · 루돌프의 빨간 코는 진짜일까?", "https://cocosedu.kr/study/reading-m3-03/2/"], ["3번 · 왜 겨울이 되면 파랗게 바뀔까?", "https://cocosedu.kr/study/reading-m3-03/3/"], ["4번 · 해가 뜨지 않는 도시에서는 어떻게 지낼까?", "https://cocosedu.kr/study/reading-m3-03/4/"], ["5번 · 일 년 중 밤이 가장 긴 날, 무슨 일이 일어날까?", "https://cocosedu.kr/study/reading-m3-03/5/"]]}], "body": [["p", "[대표 이미지: 독해3회_01_cover.png]"], ["p", "이번 주 화요일(12월 22일)은 일 년 중 밤이 가장 긴 동지예요. 그런데 동지가 있는 한겨울이, 사실은 지구가 태양에 가장 가까워지는 때와 거의 겹친다는 것, 알고 있었나요? 그럼 밤은 왜 이렇게 길까요?"], ["p", "동지와 크리스마스가 나란히 들어 있는 이번 주, 코코스 중등 독해 중3 3회는 ‘순록과 겨울밤의 비밀’을 골랐어요. 문에 바른 동지 팥죽, 루돌프 코의 진실, 겨울이면 파랗게 바뀌는 순록의 눈, 해가 뜨지 않는 도시에서 온 편지, 동지의 과학까지 ‘진짜?’ 이야기 다섯 편을 영어 지문으로 만들었어요."], ["p", "다섯 편 모두 학원이 직접 쓴 글이고, 지문마다 중학교에서 꼭 배우는 문법이 하나씩 들어 있어요. 아래 맛보기 문제를 먼저 풀어 보고, 학습지에서 해석·듣기·퀴즈 15문항까지 이어서 공부해 보세요."], ["p", "학습지 사용법은 지난 글 '중학 영어 독해·문법 무료 학습지 공개'에 정리해 두었어요."], ["link", "▶ 학습지 사용법 안내 글", "https://blog.naver.com/cocosedu/224465333543"], ["link", "▶ 3회 목차 바로가기 (지문 5편)", "https://cocosedu.kr/study/reading-m3-03/"], ["b", "■ 1번 · 왜 문에 팥죽을 발랐을까?"], ["p", "[이미지: 독해3회_02_dongji.png]"], ["p", "중3 · 기본 · 이야기 · 157단어"], ["p", "동지 아침, Mina는 깜짝 놀라 말을 잇지 못해요. 할머니가 숟가락으로 현관문에 팥죽을 바르고 있었거든요!"], ["p", "멀쩡한 음식을 왜 문에 바르는 걸까요? 할머니는 정말 그 이야기를 믿고 계실까요? 두 사람의 따뜻한 부엌 이야기로 읽어 보세요."], ["p", "📌 오늘의 문법 · too ~ to와 enough to"], ["p", "On the morning of Dongji, Mina was too surprised to speak. (동지 아침, Mina는 너무 놀라서 말을 할 수 없었다.)"], ["p", "This year, Mina was old enough to help. (올해는 Mina도 도울 수 있을 만큼 자랐다.)"], ["p", "too ~ to에는 not이 없어도 ‘할 수 없다’는 뜻이 들어 있어요(= so surprised that she couldn’t speak). enough는 형용사 뒤에 와요(old enough ○, enough old ✗)."], ["p", "📒 꼭 알아 둘 단어: porridge(죽), spoon(숟가락), believe(믿다), bad spirit(나쁜 기운), miss(놓치다)"], ["p", "🧩 맛보기 문제 1. Grandma does not really believe in bad spirits. Then why does she still make red bean porridge?"], ["p", "① Because dark nights make her afraid."], ["p", "② Because Mina asked her to teach the recipe."], ["p", "③ Because it is so good that she does not want to miss it."], ["p", "④ Because she needs to paint the front door again."], ["p", "⑤ Because it must be eaten while it is very hot."], ["link", "▶ 1번 학습지에서 풀어 보기", "https://cocosedu.kr/study/reading-m3-03/1/"], ["b", "■ 2번 · 루돌프의 빨간 코는 진짜일까?"], ["p", "[이미지: 독해3회_03_nose.png]"], ["p", "중3 · 기본 · 설명문 · 160단어"], ["p", "빨간 코를 가진 순록이 정말 있을까요? 과학자들이 아주 작은 카메라로 순록 두 마리와 사람 몇 명의 콧속을 들여다봤어요."], ["p", "달린 뒤에 찍은 열 사진에서는 순록의 코가 새빨갛게 나왔대요. 그 빨간색은 무엇을 뜻할까요?"], ["p", "📌 오늘의 문법 · It is ~ that 강조 구문"], ["p", "It was the reindeer that had more small blood vessels in the same space. (같은 공간에 작은 혈관을 더 많이 가진 것은 바로 순록이었다.)"], ["p", "It is warm blood that helps make it special. (그것을 특별하게 만드는 데 도움을 주는 것은 바로 따뜻한 피이다.)"], ["p", "It is와 that을 빼도 문장이 되면 강조 구문이에요(Warm blood helps make it special). It is true that ~처럼 that 앞이 형용사이면 가주어 it이에요."], ["p", "📒 꼭 알아 둘 단어: reindeer(순록), tiny(아주 작은), blood vessel(혈관), freeze(얼다), heat(열)"], ["p", "🧩 맛보기 문제 2. According to scientists, why do reindeer need so much blood in their noses?"], ["p", "① To make their noses shine in the dark."], ["p", "② To help keep their noses from freezing."], ["p", "③ To run faster on a running machine."], ["p", "④ To grow more short hair on their noses."], ["p", "⑤ To make their dark noses turn red."], ["link", "▶ 2번 학습지에서 풀어 보기", "https://cocosedu.kr/study/reading-m3-03/2/"], ["b", "■ 3번 · 왜 겨울이 되면 파랗게 바뀔까?"], ["p", "[이미지: 독해3회_04_eye.png]"], ["p", "중3 · 표준 · 설명문 · 187단어"], ["p", "몇 주 동안 해가 뜨지 않는 곳에서 산다면 어떻게 앞을 볼까요? 먼 북쪽의 순록은 눈 속에 거울을 하나 가지고 있어요."], ["p", "여름에는 금색이던 이 거울이 겨울이면 짙은 파란색으로 바뀐대요. 파란 거울은 무슨 일을 하고, 그 대가는 무엇일까요?"], ["p", "📌 오늘의 문법 · 관계대명사 what"], ["p", "What matters is finding food and noticing a hungry wolf in time. (중요한 것은 먹이를 찾고 배고픈 늑대를 제때 알아차리는 것이다.)"], ["p", "Small details are not what they need most in winter. (작고 세세한 모습은 겨울에 그들에게 가장 필요한 것이 아니다.)"], ["p", "what 앞에는 꾸밈을 받는 명사(선행사)가 없어요. a thin layer that works like a mirror처럼 앞에 명사가 있으면 that을 써요. What would you do?의 What은 ‘무엇’이라고 묻는 의문사예요."], ["p", "📒 꼭 알아 둘 단어: layer(층), mirror(거울), spread(퍼뜨리다), detail(세세한 부분), notice(알아차리다)"], ["p", "🧩 맛보기 문제 3. Why are small details not so important for reindeer in winter?"], ["p", "① Because finding food and noticing a wolf in time matter more."], ["p", "② Because the sun stays up all day in winter."], ["p", "③ Because the blue mirror makes everything look clearer."], ["p", "④ Because reindeer keep their eyes closed for weeks."], ["p", "⑤ Because people help them find food in the dark."], ["link", "▶ 3번 학습지에서 풀어 보기", "https://cocosedu.kr/study/reading-m3-03/3/"], ["b", "■ 4번 · 해가 뜨지 않는 도시에서는 어떻게 지낼까?"], ["p", "[이미지: 독해3회_05_polarnight.png]"], ["p", "중3 · 표준 · 편지 · 181단어"], ["p", "노르웨이 북쪽 도시 트롬쇠에 사는 Nora가 주호에게 편지를 보냈어요. 그곳은 겨울이면 거의 두 달 동안 해가 뜨지 않는대요."], ["p", "그럼 하루 종일 깜깜하기만 할까요? Nora가 외투에 반짝이는 띠를 하는 까닭과, 일 년 중 가장 기다리는 날도 편지에서 찾아보세요."], ["p", "📌 오늘의 문법 · so that (목적)"], ["p", "Some ski trails have lights so that people can ski in the evening. (어떤 스키 길에는 사람들이 저녁에 스키를 탈 수 있도록 불이 켜져 있다.)"], ["p", "Bring a warm hat so that your ears don’t get cold! (귀가 시리지 않도록 따뜻한 모자를 가져와!)"], ["p", "so와 that이 붙어 있으면 ‘~하도록’(목적), so heavy that ~처럼 사이에 형용사나 부사가 끼면 ‘너무 ~해서 …하다’(결과)예요."], ["p", "📒 꼭 알아 둘 단어: polar night(극야), noon(정오), trail(길), welcome(맞이하다), celebrate(축하하다)"], ["p", "🧩 맛보기 문제 4. Why does Nora wear bands on her coat?"], ["p", "① Because she wants drivers to notice her."], ["p", "② Because she wants to see the drivers better."], ["p", "③ Because she wants to get more sunlight."], ["p", "④ Because she wants to keep her ears warm."], ["p", "⑤ Because she wants to look special on Sun Day."], ["link", "▶ 4번 학습지에서 풀어 보기", "https://cocosedu.kr/study/reading-m3-03/4/"], ["b", "■ 5번 · 일 년 중 밤이 가장 긴 날, 무슨 일이 일어날까?"], ["p", "[이미지: 독해3회_06_solstice.png]"], ["p", "중3 · 심화 · 설명문 · 226단어"], ["p", "서울의 동짓날 밤은 거의 열네 시간 반이에요. 겨울이라 지구가 태양에서 멀어졌기 때문일까요? 답은 전혀 뜻밖이에요."], ["p", "해가 가장 일찍 지는 날도 동지가 아니래요. 5,000년 넘은 돌무덤에 일 년에 며칠만 들어오는 빛 이야기까지, 3회에서 가장 긴 심화 지문이에요."], ["p", "📌 오늘의 문법 · 분사구문"], ["p", "Traveling around the sun, Earth always leans about 23.5 degrees. (태양 주위를 돌면서, 지구는 항상 약 23.5도 기울어 있다.)"], ["p", "Seeing this light, people long ago may have felt hope. (이 빛을 보고, 먼 옛날 사람들은 희망을 느꼈을지도 모른다.)"], ["p", "접속사와 주어를 빼고 동사를 -ing로 바꾼 꼴이에요(Seeing this light = When they saw this light). Swimming is fun.처럼 -ing 바로 뒤에 동사가 이어지면 ‘~하는 것’이라는 동명사 주어예요."], ["p", "📒 꼭 알아 둘 단어: lean(기울다), degree(도), sunset(해넘이), narrow(좁은), passage(통로)"], ["p", "🧩 맛보기 문제 5. Why does the northern half have long nights in December?"], ["p", "① Because Earth is farthest from the sun at that time of the year."], ["p", "② Because the southern half leans away from the sun in December."], ["p", "③ Because Earth stops leaning to one side when winter comes."], ["p", "④ Because the earliest sunset of the year comes on Dongji."], ["p", "⑤ Because it leans away from the sun, which takes a low and short path across the sky."], ["link", "▶ 5번 학습지에서 풀어 보기", "https://cocosedu.kr/study/reading-m3-03/5/"], ["b", "■ 맛보기 문제 정답"], ["p", "1번 ③ · 2번 ② · 3번 ① · 4번 ① · 5번 ⑤"], ["p", "해설은 각 학습지 '확인 퀴즈' 14번에서 볼 수 있어요. 퀴즈 15문항을 모두 풀면 점수도 바로 나와요."], ["br"], ["p", "지문에 나온 사실은 한국민족문화대백과사전, 영국의학저널(BMJ)에 실린 순록 코 연구, 영국 왕립학회·런던대(UCL)의 순록 눈 연구 소개, 트롬쇠·노르웨이 관광청, 미국 국립보건원, 미국 해군천문대·NASA, 아일랜드 국립박물관 자료로 확인했어요. 팥죽이 나쁜 기운을 쫓는다는 이야기는 옛사람들의 믿음이에요."], ["p", "다음 회도 재미있는 주제로 찾아올게요. 링크와 PDF는 친구에게 자유롭게 공유해도 좋아요."]]};
+function $(id){return document.getElementById(id)}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function a(href,text){return '<a href="'+esc(href)+'" target="_blank" rel="noopener">'+esc(text)+'</a>'}
+function listHTML(){
+  var h='';
+  D.groups.forEach(function(g,i){
+    if(i)h+='<p><br></p>';
+    h+='<p><b>['+esc(g.g)+']</b></p>';
+    g.items.forEach(function(it){h+='<p>'+a(it[1],it[0])+'</p>'});
+  });
+  return h;
+}
+function listText(){
+  var t='';
+  D.groups.forEach(function(g,i){t+=(i?'\n':'')+'['+g.g+']\n';g.items.forEach(function(it){t+=it[0]+'\n'+it[1]+'\n'})});
+  return t;
+}
+/*naver-blog-format-2026-11h*/
+function tableHTML(rows){
+  var al=[];for(var j=0;j<rows[0].length;j++){var mx=0;for(var i=1;i<rows.length;i++)mx=Math.max(mx,String(rows[i][j]||'').length);al.push('center')}
+  var h='<table border="1" style="border-collapse:collapse;width:100%">';
+  rows.forEach(function(r,i){h+='<tr>';r.forEach(function(c,j){
+    h+=i?'<td style="color:#000000;font-weight:normal;padding:6px 8px;text-align:'+al[j]+'">'+esc(c)+'</td>'
+        :'<th style="background:#1F3864;color:#fff;padding:6px 8px;text-align:'+al[j]+'">'+esc(c)+'</th>'});h+='</tr>'});
+  return h+'</table>';
+}
+function bodyHTML(){
+  var out=[],kinds=[],txt=[],IT=/^\s*(?:[①-⑳]|[·•‧∙]\s|-\s|\d{1,2}[.)]\s)/,IMG=/^\[(대표 )?이미지(?:\s*[:：]\s*(.+?))?\]$/,g=0;
+  function big(t){return '<p><span style="font-size:19px;color:#1F3864"><b>'+esc(String(t).replace(/^■\s*/,''))+'</b></span></p>'}
+  function slot(l){return '<p><span style="color:#E25100"><b>◆ '+esc(l)+' — 여기에 그림을 붙이고 이 줄은 지우세요</b></span></p>'}
+  D.body.forEach(function(b){
+    var k=b[0],t=b[1],m=k==='p'&&IMG.exec(String(t).trim());
+    if(k==='br')return;
+    txt.push(t);kinds.push(m?'img':(k==='p'&&IT.test(t))?'item':(k==='hot'&&/^[①-⑳]/.test(t))?'s':k);
+    if(m){out.push(slot(m[1]?'대표 이미지':'그림 '+(++g)+(m[2]?' ('+m[2]+')':'')));return}
+    if(k==='b'||k==='ser')out.push(big(t));
+    else if(k==='hot')out.push(/^[①-⑳]/.test(t)?'<p><span style="color:#000000"><b>'+esc(t)+'</b></span></p>'
+      :'<blockquote style="border-left:3px solid #E25100;padding-left:14px;margin:0"><p><span style="font-size:19px;color:#E25100"><b>'+esc(t)+'</b></span></p></blockquote>');
+    else if(k==='note')out.push('<p><span style="font-size:13px;color:#767171;font-weight:normal">'+esc(t)+'</span></p>');
+    else if(k==='link')out.push('<p><span style="font-weight:normal">'+a(b[2],t)+'</span></p>');
+    else if(k==='list')out.push(listHTML().replace(/<p><b>/g,'<p><span style="color:#000000"><b>').replace(/<\/b><\/p>/g,'</b></span></p>').replace(/<p><a /g,'<p><span style="font-weight:normal"><a ').replace(/<\/a><\/p>/g,'</a></span></p>'));
+    else if(k==='table')out.push(tableHTML(t));
+    else out.push('<p><span style="color:#000000;font-weight:normal">'+esc(t)+'</span></p>');
+  });
+  // 한 줄 띄우기 예외(2026-11-11 원장님): 보기 ①~⑤·목록(· • - 1.) 줄은 앞줄(본문·작은 소제목·목록)에 붙인다
+  // 목록 줄(· • - / 1. 2.)은 이어진 것끼리 <ul>/<ol>로 묶어 네이버 목록(두 줄 넘으면 내어쓰기)이 되게 한다(2026-11-12)
+  var UL=/^\s*[·•‧∙-]\s+/,OL=/^\s*\d{1,2}[.)]\s+/,h='',i=0;
+  while(i<out.length){
+    if(i)h+=(kinds[i]==='item'&&/^(p|s|item)$/.test(kinds[i-1]))?'':'<p><br></p>';
+    var t=kinds[i]==='item'?String(txt[i]):'',re=UL.test(t)?UL:OL.test(t)?OL:null;
+    if(re){var tag=re===UL?'ul':'ol',o='<'+tag+'>';
+      while(i<out.length&&kinds[i]==='item'&&re.test(String(txt[i]))){o+='<li><span style="color:#000000;font-weight:normal">'+esc(String(txt[i]).replace(re,''))+'</span></li>';i++}
+      h+=o+'</'+tag+'>';continue}
+    h+=out[i];i++}
+  return h+'<p><br></p>';
+}
+function bodyText(){
+  var t='';
+  D.body.forEach(function(b){
+    if(b[0]==='b')t+='\n'+b[1]+'\n';
+    else if(b[0]==='link')t+=b[1]+'\n';
+    else if(b[0]==='br')t+='\n';
+    else if(b[0]==='list')t+='\n'+listText()+'\n';
+    else t+=b[1]+'\n';
+  });
+  return t;
+}
+function flash(btn,status,note){
+  var old=btn.textContent;btn.textContent='복사했어요';btn.classList.add('done');status.textContent=note||'';
+  setTimeout(function(){btn.textContent=old;btn.classList.remove('done')},2200);
+}
+function copyFromSelection(node){
+  var r=document.createRange();r.selectNodeContents(node);
+  var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+  var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  return ok;
+}
+var BLOCKED='자동 복사가 막혀 있어요. 선택된 부분을 Ctrl+C(맥은 ⌘+C)로 복사해 주세요.';
+function copyRich(html,text,btn,status,preview,note){
+  if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){
+    navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})])
+      .then(function(){flash(btn,status,note)})
+      .catch(function(){if(copyFromSelection(preview))flash(btn,status,note);else status.textContent=BLOCKED});
+  }else if(copyFromSelection(preview))flash(btn,status,note);
+  else status.textContent=BLOCKED;
+}
+function copyPlain(str,btn,status,note,node){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(str).then(function(){flash(btn,status,note)})
+      .catch(function(){if(node&&copyFromSelection(node))flash(btn,status,note);else status.textContent=node?BLOCKED:('자동 복사가 막혀 있어요. 주소: '+str)});
+  }else if(node&&copyFromSelection(node))flash(btn,status,note);
+  else status.textContent=node?BLOCKED:('자동 복사가 막혀 있어요. 주소: '+str);
+}
+
+$('post-meta').textContent='제목·본문·태그 · 이미지 6장';
+$('list-meta').textContent='바로가기 '+D.count+'개 · 3회 목차·지문 5편';
+$('title-val').textContent=D.title;
+$('tags-val').textContent=D.tags;$('tags-lab').textContent='태그 ('+D.tags.length+'자)';
+$('pv-body').innerHTML=bodyHTML();
+$('pv-list').innerHTML=listHTML();
+
+var stP=$('st-post'),stL=$('st-list');
+$('copy-body').addEventListener('click',function(e){copyRich(bodyHTML(),bodyText(),e.currentTarget,stP,$('pv-body'),'본문을 복사했어요. 네이버 블로그 본문에 붙여 넣으세요.')});
+$('copy-title').addEventListener('click',function(e){copyPlain(D.title,e.currentTarget,stP,'제목을 복사했어요.',$('title-val'))});
+$('copy-tags').addEventListener('click',function(e){copyPlain(D.tags,e.currentTarget,stP,'태그를 복사했어요. 태그 입력 칸에 붙여 넣으세요.',$('tags-val'))});
+$('copy-list').addEventListener('click',function(e){copyRich(listHTML(),listText(),e.currentTarget,stL,$('pv-list'),'바로가기 목록을 복사했어요. 본문의 바로가기 자리에 붙여 넣으세요.')});
+$('copy-url').addEventListener('click',function(e){copyPlain(D.url,e.currentTarget,stL,'3회 목차 주소를 복사했어요.',null)});
+</script>
+
+
+
+</body></html>
