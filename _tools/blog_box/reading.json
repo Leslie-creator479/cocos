@@ -4,16 +4,16 @@
  "url": "https://claude.ai/artifact/LPTsNDXFxg8A7277SXawQM",
  "posts": [
   {
+   "page": "tools/blog/reading-m3-03/index.html",
+   "name": "중3 3회 순록과 겨울밤"
+  },
+  {
    "page": "tools/blog/reading-m2-03/index.html",
    "name": "중2 3회 크리스마스"
   },
   {
    "page": "tools/blog/reading-m1-02/index.html",
    "name": "중1 2회 첫눈"
-  },
-  {
-   "page": "tools/blog/reading-m3-02/index.html",
-   "name": "중3 2회 겨울 시작"
   }
  ]
 }
