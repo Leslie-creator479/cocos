@@ -500,7 +500,7 @@ var DATA = {
     { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?',
       q: 'The old saying is ①<u>that</u> “knowledge is power,” but when it comes to scary, threatening news, research suggests the exact opposite. … Public health research shows that when the news ②<u>presents</u> health-related information in a pessimistic way, people are actually less likely to take steps ③<u>to protect</u> themselves from illness as a result. A news article that’s ④<u>intending</u> to warn people about increasing cancer rates, for example, can result in fewer people choosing to get screened for the disease because they’re so terrified of what they might find. … When a news story is all doom and gloom, people feel depressed and become less interested in ⑤<u>taking</u> small, personal steps to fight ecological collapse.',
       o: ['①', '②', '③', '④', '⑤'],
-      a: 4, h: '뉴스 기사가 경고를 ‘의도하는’ 것인지, ‘의도된’ 것인지 생각해 보세요.', e: '④ <i>intending</i> → <b>intended</b>. 기사는 사람들에게 경고하도록 ‘의도된’ 것이므로 <i>be intended to</i>(~하려고 의도되다)의 수동태가 되어야 해요. ① 보어 역할을 하는 명사절 접속사, ② 단수 주어 <i>the news</i>에 맞춘 동사, ③ 목적을 나타내는 to부정사, ⑤ 전치사 in 뒤의 동명사로 모두 맞아요.' }
+      a: 3, h: '뉴스 기사가 경고를 ‘의도하는’ 것인지, ‘의도된’ 것인지 생각해 보세요.', e: '④ <i>intending</i> → <b>intended</b>. 기사는 사람들에게 경고하도록 ‘의도된’ 것이므로 <i>be intended to</i>(~하려고 의도되다)의 수동태가 되어야 해요. ① 보어 역할을 하는 명사절 접속사, ② 단수 주어 <i>the news</i>에 맞춘 동사, ③ 목적을 나타내는 to부정사, ⑤ 전치사 in 뒤의 동명사로 모두 맞아요.' }
   ],
   order: [
     { s: 1, c: ['The old saying is', 'that “knowledge is power,”', 'but when it comes to', 'scary, threatening news,', 'research suggests', 'the exact opposite.'] },
@@ -509,7 +509,52 @@ var DATA = {
     { s: 4, c: ['A news article', 'that’s intended', 'to warn people', 'about increasing cancer rates,', 'for example,', 'can result in', 'fewer people choosing', 'to get screened for the disease', 'because they’re so terrified', 'of what they might find.'] },
     { s: 5, c: ['This is', 'also true', 'for issues', 'such as climate change.'] },
     { s: 6, c: ['When a news story', 'is all doom and gloom,', 'people feel depressed', 'and become less interested', 'in taking', 'small, personal steps', 'to fight', 'ecological collapse.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Knowledge Is Power: How the News Keeps Us Healthy', 'Shaken into Inaction: The Unwanted Effect of Grim Headlines', 'Feeling Powerless: Why Worried People Look for Scary News', 'Cancer and Climate: Two Crises That Need More News Coverage', 'Bad News, Quick Action: How Fear Pushes Us to Stay Safe'], a: 1,
+    e: '무서운 뉴스가 사람들을 <i>less likely to take care of themselves and other people</i>하게 만든다는 글이에요. ‘충격에 빠져 움직이지 못하다: 암울한 기사 제목의 원치 않은 효과’라고 바꿔 쓴 ②가 정답이에요. ① 격언을 그대로 썼지만, 글은 무서운 뉴스에 관해서는 <i>the exact opposite</i>라고 해요. ③ 뉴스가 통제력을 빼앗는 것인데, 무력한 사람이 그런 뉴스를 찾는다고 해서 원인과 결과가 뒤집혔어요. ④ 암과 기후 변화는 예로 나왔을 뿐이에요. ⑤ 두려움이 행동을 이끈다는 말은 글과 반대예요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'A news article that’s intended to warn people about increasing cancer rates, for example, can result in fewer people choosing to get screened for the disease because they’re so terrified of what they might find. This is also true for issues such as climate change. When a news story is all doom and gloom, ______________.',
+    o: ['people feel depressed and take small steps to cheer themselves up', 'people turn from personal efforts to larger, collective action', 'readers begin to doubt that the climate is really changing', 'readers lose heart and care less about doing their own modest part', 'readers feel gloomy at first but grow more eager to fight the crisis'], a: 3,
+    h: '앞 문장의 This가 어떤 흐름을 가리키는지 먼저 정리해 보세요.',
+    e: '원문은 <i>people feel depressed and become less interested in taking small, personal steps to fight ecological collapse</i>예요. 암 기사의 예처럼 겁을 먹으면 필요한 행동을 덜 하게 된다는 흐름이 기후 변화에도 해당된다고 했으므로(<i>This is also true</i>), ‘낙담해서 자기 몫의 작은 일을 하는 데 관심이 줄어든다’는 ④가 정답이에요. ① depressed, small steps 같은 원문 낱말을 썼지만, 기분을 달래려는 행동은 앞의 예와 이어지지 않아요. ② 더 큰 행동으로 옮겨 간다면 행동이 줄어드는 흐름과 어긋나요. ③ 앞의 예에서 사람들은 뉴스를 의심한 것이 아니라 두려워했어요. ⑤ 더 열심히 하게 된다는 것은 반대예요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Even if a gloomy report is written to <u>  (A)  </u> the public, it can <u>  (B)  </u> the very actions that would help.',
+    o: ['alert — discourage', 'alert — prompt', 'terrify — discourage', 'protect — increase', 'depress — prevent'], a: 0,
+    e: '(A) 암 기사는 <i>intended to warn people</i>, 곧 사람들에게 ‘경고하려고(alert)’ 쓴 것이에요. (B) 그런데 결과는 <i>fewer people choosing to get screened</i>이므로 도움이 될 행동을 ‘막는(discourage)’ 셈이에요. ② prompt(불러일으키다)는 결과가 반대예요. ③⑤ 겁을 주거나 우울하게 하는 것은 뉴스의 결과이지 글을 쓴 의도가 아니에요. ④ protect와 increase는 원문에 나온 낱말이지만, 행동이 늘어난다는 말이 되어 틀려요.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'The old saying is that “knowledge is power,” but when it comes to scary, threatening news, research suggests the exact ①<u>reverse</u>. Frightening news can actually ②<u>deprive</u> people of their inner sense of control, making them less likely to take care of themselves and other people. Public health research shows that when the news presents health-related information in a pessimistic way, people are actually less likely to take ③<u>measures</u> to protect themselves from illness as a result. A news article that’s ④<u>meant</u> to warn people about increasing cancer rates, for example, can result in fewer people choosing to get screened for the disease because they’re so terrified of what they might ⑤<u>overlook</u>.',
+    o: ['①', '②', '③', '④', '⑤'], a: 4,
+    e: '⑤ overlook(못 보고 지나치다)은 원문에서 <b>find</b>(발견하다)였어요. 병을 놓칠까 봐 두려운 것이라면 오히려 검사를 더 받으려 할 거예요. 검사를 받는 사람이 줄어드는 까닭이 되려면 검사에서 무언가를 ‘발견할까 봐’ 두려워해야 해요. ① reverse(=opposite), ② deprive(=rob, 빼앗다), ③ measures(=steps, 조치), ④ meant(=intended)는 같은 뜻으로 바꾼 말이에요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'The old saying is that “knowledge is power,” but when it comes to scary, threatening news, research ⓐ<u>suggesting</u> the exact opposite. Frightening news can actually rob people of their inner sense of control, making them less likely ⓑ<u>taking</u> care of themselves and other people. Public health research shows that when the news presents health-related information in a pessimistic way, people are actually less likely to take steps to protect ⓒ<u>themselves</u> from illness as a result. A news article that’s intended to warn people about increasing cancer rates, for example, can result in fewer people choosing to get ⓓ<u>screened</u> for the disease ⓔ<u>because of</u> they’re so terrified of what they might find.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    h: '밑줄마다 그 말이 속한 절의 주어와 동사를 먼저 찾아보세요.',
+    e: '틀린 것은 ⓐ, ⓑ, ⓔ 세 개예요. ⓐ but 뒤 절의 주어 research에 이어질 동사가 없으므로 <b>suggests</b>여야 해요. ⓑ ‘~할 가능성이 낮은’이라는 뜻의 less likely 뒤에는 to부정사가 와야 하므로 <b>to take</b>여야 해요. ⓔ 뒤에 주어와 동사(they’re)가 이어지므로 접속사 <b>because</b>여야 해요. ⓒ 조치를 취하는 사람과 보호받는 사람이 같은 people이므로 재귀대명사가 맞아요. ⓓ 사람들이 검사를 ‘받는’ 것이므로 get 뒤에 과거분사가 와서 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'The old saying is that “knowledge is power,” but when it comes to scary, threatening news, research suggests the exact opposite. ① Frightening news can actually rob people of their inner sense of control, making them less likely to take care of themselves and other people. ② Public health research shows that when the news presents health-related information in a pessimistic way, people are actually less likely to take steps to protect themselves from illness as a result. ③ Reporters who handle such health-related information often check the details with medical experts before a story goes out. ④ A news article that’s intended to warn people about increasing cancer rates, for example, can result in fewer people choosing to get screened for the disease because they’re so terrified of what they might find. ⑤ This is also true for issues such as climate change.',
+    o: ['①', '②', '③', '④', '⑤'], a: 2,
+    e: '③은 지어낸 문장이에요. 앞 문장의 health-related information을 그대로 이어받지만, 기자가 내용을 확인하는 과정에 관한 이야기라 ‘비관적인 뉴스가 사람들의 행동을 줄인다’는 흐름에서 벗어나요. ③을 빼면 ②의 연구 결과가 ④의 암 기사 예(<i>for example</i>)로 바로 이어져요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">One such step is cancer screening, but a news article that’s intended to warn people about increasing cancer rates can result in fewer people choosing it because they’re so terrified of what they might find.</span>( ① ) The old saying is that “knowledge is power,” but when it comes to scary, threatening news, research suggests the exact opposite. ( ② ) Frightening news can actually rob people of their inner sense of control, making them less likely to take care of themselves and other people. ( ③ ) Public health research shows that when the news presents health-related information in a pessimistic way, people are actually less likely to take steps to protect themselves from illness as a result. ( ④ ) This is also true for issues such as climate change. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '주어진 문장은 원문의 암 기사 예에서 for example을 빼고 One such step으로 이어지게 바꿔 쓴 것이에요. ‘그런 조치 가운데 하나’가 가리킬 말은 <i>steps to protect themselves from illness</i>뿐이므로 그 바로 뒤인 ④가 정답이에요. ③에 넣으면 아직 steps가 나오지 않아 가리킬 말이 없어요. ⑤에 넣으면 기후 변화로 화제가 넘어간 뒤에 암 검사 이야기가 나와 흐름이 끊겨요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'The old saying is that <u>“knowledge is power,”</u> but when it comes to scary, threatening news, research suggests the exact opposite. Frightening news can actually rob people of their inner sense of control, making them less likely to take care of themselves and other people.',
+    o: ['Being informed puts people in a better position to deal with things.', 'Those in power decide how much the public is allowed to know.', 'Learning about a threat makes people feel that they have no control.', 'People who know a lot gain the right to give orders to others.', 'The news has great influence over what the public believes.'], a: 0,
+    h: '밑줄 친 말과 but 뒤의 내용이 서로 어떤 관계인지 따져 보세요.',
+    e: '연구 결과는 이 격언과 <i>the exact opposite</i>라고 했고, 그 내용은 무서운 뉴스를 접하면 통제력을 잃고 자신을 덜 돌보게 된다는 것이에요. 그러니 격언은 그 반대인 ‘알면 상황에 더 잘 대처할 수 있다’는 뜻이고 ①이 정답이에요. ③은 격언이 아니라 격언과 정반대인 연구 쪽 내용이에요. ②④ power를 ‘권력’으로 읽은 것인데, 이 글의 관심은 자신과 남을 돌보는 힘이에요. ⑤ 뉴스의 영향력은 격언이 말하는 내용이 아니에요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 무섭고 위협적인 뉴스에 관해서는 오래된 격언이 들어맞지 않는다는 연구가 있다.<br>(b) 두려움을 주는 뉴스는 자신을 돌볼 가능성은 낮추지만, 다른 사람을 돌볼 가능성은 높인다.<br>(c) 암 발생률 기사를 접한 뒤 검사받는 사람이 줄 수 있는 까닭은 기사를 믿지 않기 때문이다.<br>(d) 건강 정보가 비관적으로 제시되면, 사람들이 병을 막으려고 조치를 취할 가능성은 더 낮아진다.<br>(e) 글쓴이는 건강 뉴스에서 나타나는 현상이 기후 변화 뉴스에서는 나타나지 않는다고 본다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 1,
+    e: '일치하는 것은 (a), (d) 두 개예요. (a) <i>research suggests the exact opposite</i>와 같아요. (d) <i>less likely to take steps to protect themselves from illness</i>와 같아요. (b) <i>less likely to take care of themselves and other people</i>이므로 다른 사람을 돌볼 가능성도 낮아져요. (c) 까닭은 <i>because they’re so terrified of what they might find</i>, 곧 두려움이에요. (e) <i>This is also true for issues such as climate change</i>이므로 기후 변화에서도 나타나요.' },
+  { type: '추론 · 고난도', p: '윗글의 내용으로 보아, 다음 질문에 대한 답으로 가장 적절한 것은?', en: true,
+    q: 'Q: Which report on a spreading disease would best avoid the problem the writer describes?',
+    o: ['One that repeats the same serious warning every day', 'One that shows only the worst cases so that no one ignores them', 'One that lists how many lives could be lost in the coming years', 'One that gives the facts calmly but says ordinary people can do little about it', 'One that gives the facts and shows how well early treatment works'], a: 4,
+    h: '글쓴이가 문제 삼는 것이 뉴스의 어떤 점인지 생각해 보세요.',
+    e: '글쓴이가 문제로 보는 것은 정보를 전하는 일 자체가 아니라 <i>in a pessimistic way</i>로 전해 <i>their inner sense of control</i>을 빼앗는 것이에요. 사실을 알리면서 일찍 치료하면 효과가 좋다는 점도 보여 주는 ⑤는 겁만 주지 않고 스스로 할 수 있는 일이 있다고 느끼게 하므로 정답이에요. ①②③ 경각심을 주려는 의도는 좋아 보이지만 두려움만 키워 암 기사의 예와 같은 결과를 낳을 수 있어요. ④ 말투가 차분해도, 할 수 있는 일이 거의 없다고 하면 통제력을 빼앗는 것은 마찬가지예요.' },
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
