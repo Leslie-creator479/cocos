@@ -392,8 +392,8 @@ var DATA = {
     ]
   },
   sentences: [
-    { en: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.”', ko: '우리 행성의 서로 다른 부분들에 대한 달 중력의 차이는 효과적으로 ‘잡아 늘리는 힘’을 만든다.' },
-    { en: 'It makes our planet slightly stretched out along the line of sight to the Moon and slightly compressed along a line perpendicular to that.', ko: '그것은 우리 행성을 달을 보는 방향으로 약간 늘어나게 하고 그것에 직각을 이루는 선을 따라 약간 눌리게 된다.' },
+    { en: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.”', ko: '우리 행성의 서로 다른 부분들에 대한 달 중력의 차이는 사실상 ‘잡아 늘리는 힘’을 만든다.' },
+    { en: 'It makes our planet slightly stretched out along the line of sight to the Moon and slightly compressed along a line perpendicular to that.', ko: '그것은 우리 행성을 달을 보는 방향으로 약간 늘어나게 하고 그것에 직각을 이루는 선을 따라 약간 눌리게 한다.' },
     { en: 'The tidal stretching caused by the Moon’s gravity affects our entire planet, including both land and water, inside and out.', ko: '달의 중력에 의해 발생되는 조수의 늘어남은 땅과 물을 포함한 우리의 전체 행성에 안팎으로 영향을 미친다.' },
     { en: 'However, the rigidity of rock means that land rises and falls with the tides by a much smaller amount than water, which is why we notice only the ocean tides.', ko: '하지만 암석의 단단함은 땅이 물보다는 훨씬 적은 양만큼 조수와 함께 오르락내리락한다는 것을 의미하며, 이것이 우리가 오직 바다의 조수만을 알아차리는 이유이다.' },
     { en: 'The stretching also explains why there are generally two high tides (and two low tides) in the ocean each day.', ko: '그 늘어남은 또한 왜 일반적으로 매일 바다에서 ‘두 번의’ 만조(그리고 두 번의 간조)가 발생하는지 설명한다.' },
@@ -427,7 +427,7 @@ var DATA = {
   ],
   map: {
     sub: '글의 구조: 늘이는 힘의 원인 → 땅과 바다의 차이 → 하루 두 번 만조의 설명',
-    core: { t: '달의 늘이는 힘', k: 'a “stretching force”', s: [1, 3], note: '<b>달의 늘이는 힘</b> — 지구의 부분마다 달 중력이 다르게 작용해서 생기는 <i>a “stretching force.”</i>. 조수를 만드는 원인이에요.' },
+    core: { t: '달의 늘이는 힘', k: 'a “stretching force”', s: [1, 3], note: '<b>달의 늘이는 힘</b> — 지구의 부분마다 달 중력이 다르게 작용해서 생기는 <i>a “stretching force”</i>. 조수를 만드는 원인이에요.' },
     left: [
       { t: '원인', sub: '부분마다 다른 중력', k: 'the difference in gravitational pull', s: [1, 2], note: '<b>원인</b> — 달 중력의 차이 때문에 지구는 달을 보는 방향으로 늘어나고, 그와 직각인 방향으로는 눌려요(<i>slightly compressed</i>).' },
       { t: '땅과 바다', sub: '땅은 조금, 바다는 크게', k: 'the rigidity of rock', s: [3, 4], note: '<b>땅과 바다</b> — 늘어남은 땅과 물 모두에 영향을 주지만, <i>the rigidity of rock</i> 때문에 땅은 훨씬 조금 움직여서 우리는 바다의 조수만 알아차려요.' }
@@ -510,7 +510,51 @@ var DATA = {
     { s: 5, c: ['The stretching also explains', 'why there are generally', 'two high tides', '(and two low tides)', 'in the ocean each day.'] },
     { s: 6, c: ['Because Earth is stretched', 'much like a rubber band,', 'the oceans bulge out', 'both on the side', 'facing toward the Moon', 'and on the side', 'facing away from the Moon.'] },
     { s: 7, c: ['As Earth rotates,', 'we are carried through', 'both of these tidal bulges', 'each day,', 'so we have high tide', 'when we are in each of the two bulges', 'and low tide', 'at the midpoints in between.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Pulled Out of Shape: Why the Sea Rises Twice a Day', 'Land Against Sea: Which One Feels No Pull from the Moon?', 'Spinning into Shape: How Earth’s Rotation Stretches Its Oceans', 'Facing the Moon: Why Only the Nearer Ocean Swells', 'Hard as Rock: How Solid Ground Protects Us from High Tides'], a: 0,
+    e: '달 중력의 차이가 지구를 잡아 늘리고, 그 결과로 <i>why there are generally two high tides (and two low tides) in the ocean each day</i>를 설명하는 글이에요. 늘어나고 눌리는 것을 Pulled Out of Shape(모양이 변하도록 당겨진)로 바꿔 쓴 ①이 정답이에요. ② 땅도 적은 양이지만 조수와 함께 오르내려요. ③ 바다를 늘이는 것은 자전이 아니라 달의 중력 차이예요. ④ 달에서 멀어지는 쪽 바다도 함께 부풀어요. ⑤ 암석의 단단함은 땅이 적게 움직이는 까닭일 뿐, 만조를 막아 준다는 말은 없어요.' },
+  { type: '빈칸 · 변형', p: '다음 빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.” … The tidal stretching caused by the Moon’s gravity ______________. However, the rigidity of rock means that land rises and falls with the tides by a much smaller amount than water, which is why we notice only the ocean tides.',
+    o: ['acts on the oceans while leaving the land as it was', 'lifts land and water by the same amount', 'is as easy to see on land as it is at sea', 'is blocked completely by the hardness of rock', 'leaves no part of Earth untouched, whether solid or liquid'], a: 4,
+    h: 'However 뒤의 내용이 빈칸의 내용을 어디까지 인정하고 무엇을 덧붙이는지 살펴보세요.',
+    e: '원문은 <i>affects our entire planet, including both land and water, inside and out</i>이에요. 땅과 물을 solid or liquid로, 전체에 영향을 준다는 것을 ‘손대지 않은 곳이 없다’로 바꾼 ⑤가 정답이에요. 뒤에서 However로 땅은 훨씬 적게 오르내린다는 차이를 덧붙이므로, 빈칸에는 땅과 물이 모두 영향을 받는다는 말이 와야 해요. ①·④ 땅도 조수와 함께 오르내린다고 했어요. ② <i>by a much smaller amount than water</i>와 어긋나요. ③ 우리가 알아차리는 것은 바다의 조수뿐이라고 했어요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The pull of the Moon <u>  (A)  </u> the shape of Earth, and the planet’s own turning <u>  (B)  </u> us to both of the swellings that result.',
+    o: ['preserves — exposes', 'alters — confines', 'stretches — restricts', 'alters — exposes', 'preserves — confines'], a: 3,
+    e: '(A) 지구는 한쪽으로는 <i>slightly stretched out</i>, 그와 직각인 선을 따라서는 <i>slightly compressed</i>되므로 모양이 ‘달라져요(alters)’. (B) 지구가 자전하면서 <i>we are carried through both of these tidal bulges each day</i>라고 했으므로 우리는 두 팽창부를 모두 ‘겪게(exposes)’ 돼요. ② confines(가두다)는 두 팽창부 안에만 머문다는 뜻이 되어, 중간 지점에서 간조를 겪는다는 내용과 어긋나요. ③ stretches는 원문에 나온 말이지만 restricts(제한하다)가 같은 까닭으로 맞지 않아요. ①·⑤ preserves(보존하다)는 (A)와 반대예요.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'The difference in the Moon’s gravitational ①<u>force</u> on different parts of our planet effectively creates a “stretching force.” … However, the rigidity of rock ②<u>magnifies</u> the rise and fall of land with the tides, which is why we notice only the ocean tides. The stretching also ③<u>clarifies</u> why there are generally two high tides (and two low tides) in the ocean each day. Because Earth is stretched much like a rubber band, the oceans bulge out both on the side facing toward the Moon and on the side ④<u>turned</u> away from the Moon. As Earth rotates, we are ⑤<u>transported</u> through both of these tidal bulges each day.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '② 원문은 <i>land rises and falls with the tides by a much smaller amount than water</i>예요. 단단한 암석 때문에 땅이 오르내리는 폭이 작아서 우리가 바다의 조수만 알아차리는 것이므로, 그 움직임을 ‘크게 한다(magnifies)’고 하면 뒤의 결과와 어긋나요 → <b>limits</b>. ① force(=pull, 끌어당기는 힘), ③ clarifies(=explains, 설명해 주다), ④ turned(=facing, 향한), ⑤ transported(=carried, 실려 가는)는 모두 원문과 뜻이 통해요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively ⓐ<u>creates</u> a “stretching force.” It makes our planet ⓑ<u>slight</u> stretched out along the line of sight to the Moon and slightly compressed along a line perpendicular to that. … However, the rigidity of rock means that land rises and ⓒ<u>falling</u> with the tides by a much smaller amount than water, which is why we notice only the ocean tides. The stretching ⓓ<u>is also explained</u> why there are generally two high tides (and two low tides) in the ocean each day. … As Earth rotates, we are carried through both of these tidal bulges each day, so we have high tide ⓔ<u>when</u> we are in each of the two bulges and low tide at the midpoints in between.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    e: '틀린 것은 ⓑ, ⓒ, ⓓ 세 개예요. ⓑ 과거분사 stretched를 꾸미는 자리이므로 형용사가 아니라 부사가 와야 해요 → <b>slightly</b>. ⓒ 주어 land의 동사 rises와 and로 나란히 이어지는 자리이므로 같은 동사 꼴이어야 해요 → <b>falls</b>. ⓓ 늘어남이 두 번의 만조가 생기는 까닭을 ‘설명하는’ 것이고 뒤에 목적어인 why절이 이어지므로 능동태여야 해요 → <b>also explains</b>. ⓐ 주어가 단수인 The difference이므로 creates가 맞아요. ⓔ ‘~할 때’라는 뜻으로 완전한 절을 이끄는 접속사로 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.” … ① However, the rigidity of rock means that land rises and falls with the tides by a much smaller amount than water, which is why we notice only the ocean tides. ② The ocean tides we notice can be recorded with a marked pole set up near the shore and checked at fixed hours. ③ The stretching also explains why there are generally two high tides (and two low tides) in the ocean each day. ④ Because Earth is stretched much like a rubber band, the oceans bulge out both on the side facing toward the Moon and on the side facing away from the Moon. ⑤ As Earth rotates, we are carried through both of these tidal bulges each day, so we have high tide when we are in each of the two bulges and low tide at the midpoints in between.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '②는 지어낸 문장이에요. 앞 문장의 the ocean tides와 notice를 이어받지만 조수를 기록하는 방법으로 빠져, 잡아 늘리는 힘이 조수를 어떻게 일으키는지 설명하는 흐름에서 벗어나요. ②를 빼면 늘어남이 땅과 바다에 다르게 나타난다는 ①에서 <i>The stretching also explains</i>로 설명을 하나 더 보태는 ③으로 바로 이어져요. ④는 두 번의 만조가 생기는 까닭을, ⑤는 우리가 그것을 겪는 과정을 말하므로 필요해요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">This is because Earth is drawn out like a rubber band, with the sea swelling on the side turned toward the Moon as well as on the one turned away from it.</span>The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.” ( ① ) The tidal stretching caused by the Moon’s gravity acts on both land and water. ( ② ) But rock is rigid, so land rises and falls with the tides by a much smaller amount than water, and we notice only the ocean tides. ( ③ ) The stretching also explains why there are generally two high tides (and two low tides) in the ocean each day. ( ④ ) As Earth rotates, we are carried through both of these bulges each day. ( ⑤ ) So we have high tide when we are in each of the two and low tide at the midpoints in between.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    h: '주어진 문장의 This가 어떤 사실을 받아야 하는지, 본문의 these는 무엇을 받는지 나누어 생각해 보세요.',
+    e: '주어진 문장은 원문 <i>Because Earth is stretched much like a rubber band, the oceans bulge out both on the side facing toward the Moon and on the side facing away from the Moon.</i>을 바꿔 쓴 것이에요. This is because는 바다가 두 곳에서 부푸는 것으로 설명되는 사실, 곧 하루에 두 번 만조가 온다는 ④ 앞 문장을 받아야 해요. 또 ④ 뒤의 both of these bulges(이 두 팽창부)는 주어진 문장의 달을 향한 쪽과 그 반대쪽 바다를 받아요. ③에 넣으면 우리가 바다의 조수만 알아차리는 까닭을 말하게 되는데, 그 까닭은 암석의 단단함이에요. ①·②의 앞 문장도 바다가 두 곳에서 부푸는 것으로 설명할 사실이 아니에요. ⑤에 넣으면 these bulges가 받을 말이 앞에 없어져요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'The difference in the Moon’s gravitational pull on different parts of our planet effectively creates a “stretching force.” It <u>leaves our planet a little less like a soccer ball and a little more like a rugby ball</u>. … Because Earth is stretched much like a rubber band, the oceans bulge out both on the side facing toward the Moon and on the side facing away from the Moon.',
+    o: ['Earth is pressed in toward the Moon and drawn out across that line.', 'Earth grows a little larger by the same amount on every side.', 'The sea changes its shape while the solid ground stays round.', 'Earth turns less smoothly than it would without the Moon.', 'Earth is drawn out toward the Moon and pressed in across that line.'], a: 4,
+    e: '밑줄은 원문 <i>makes our planet slightly stretched out along the line of sight to the Moon and slightly compressed along a line perpendicular to that</i>을 비유로 바꾼 표현이에요. 둥근 공이 럭비공처럼 된다는 것은 한쪽으로는 길어지고 그와 직각인 쪽으로는 눌린다는 뜻이고, 늘어나는 쪽이 달을 보는 방향이므로 ⑤가 정답이에요. ① 늘어나는 방향과 눌리는 방향을 서로 바꾸었어요. ② 모든 쪽으로 똑같이 커지면 둥근 모양 그대로예요. ③ 늘어남은 <i>both land and water</i>에 영향을 미쳐요. ④ 럭비공을 구르는 모습으로 읽은 것으로, 글은 모양의 변화를 말하고 있어요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 지구는 달을 보는 방향에 직각을 이루는 선을 따라서는 약간 눌린다.<br>(b) 달의 중력은 지구의 모든 부분을 똑같은 세기로 끌어당긴다.<br>(c) 우리가 바다의 조수만 알아차리는 까닭은 암석이 물보다 달에서 더 멀리 있기 때문이다.<br>(d) 우리는 두 팽창부 사이의 중간 지점에 있을 때 간조를 겪는다.<br>(e) 바다에는 일반적으로 만조와 간조가 하루에 같은 횟수로 나타난다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 2,
+    e: '일치하는 것은 (a), (d), (e) 세 개예요. (a) <i>slightly compressed along a line perpendicular to that</i>. (d) <i>low tide at the midpoints in between</i>. (e) <i>generally two high tides (and two low tides) in the ocean each day</i>라고 했으므로 둘 다 두 번이에요. (b) 잡아 늘리는 힘은 지구의 서로 다른 부분에 미치는 <i>The difference in the Moon’s gravitational pull</i>에서 생기므로 세기가 똑같지 않아요. (c) 까닭은 거리가 아니라 <i>the rigidity of rock</i>, 곧 암석의 단단함이에요.' },
+  { type: '추론 · 고난도', p: '윗글을 바탕으로 할 때, 다음 질문에 대한 답으로 가장 적절한 것은?', en: true,
+    q: 'Q: Suppose an ocean area is having high tide because it is facing the Moon. What can we infer about an ocean area on the exact opposite side of Earth?',
+    o: ['It is having high tide too, since the sea swells there as well.', 'It is having low tide, since its water has been drawn toward the Moon.', 'It has no tide at all, since the Moon’s pull cannot reach that far.', 'It is between high and low tide, since it lies at a midpoint.', 'It will have its high tide only after Earth has made one full turn.'], a: 0,
+    h: '지구가 고무줄처럼 늘어날 때 바다가 어떤 모양이 되는지 그림으로 그려 보세요.',
+    e: '<i>the oceans bulge out both on the side facing toward the Moon and on the side facing away from the Moon</i>이고, 팽창부에 있을 때 만조를 겪어요. 달을 향한 곳의 정반대편은 달에서 멀어지는 쪽의 팽창부이므로 그곳도 동시에 만조예요. ② 물이 달 쪽으로만 쏠린다고 생각한 것으로, 양쪽이 모두 부푼다는 글과 어긋나요. ③ 늘어남은 <i>our entire planet</i>에 영향을 미쳐요. ④ 중간 지점은 두 팽창부의 사이이지 반대편이 아니고, 그곳에서는 간조를 겪어요. ⑤ 두 팽창부는 함께 있으므로 한 바퀴를 기다릴 필요가 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

@@ -376,7 +376,7 @@ var DATA = {
     flow: [
       { s: [1, 2, 3], t: '실험의 시작', d: '연구자들이 덴마크 십 대들에게 처음 보는 두 사람 중 누구랑 일할지 고르게 했어. 선입견이 돈으로 따지면 얼마나 손해인지 알아보려고.' },
       { s: [4, 5], t: '두 사람의 이름', d: '한 명은 나와 비슷한 인종·종교 출신 같은 이름이고, 다른 한 명은 다른 배경 같은 이름이었어.' },
-      { s: [6, 7], t: '결과 · 8% 덜 벌어도 괜찮아', d: '십 대들은 같은 배경 같은 사람과 일할 수 있다면 평균 8% 덜 버는 것도 받아들였어. 다수 인종이든 소수 인종이든 똑같았지.' },
+      { s: [6, 7], t: '결과 · 8% 덜 벌어도 괜찮아', d: '십 대들은 같은 배경 같은 사람과 일할 수 있다면 평균 8% 덜 버는 것도 받아들였어. 다수 인종이든 소수 인종이든 둘 다 그랬지.' },
       { s: [8, 9, 10], t: '맹목적인 짐작', d: '이름만 보고 인종을 짐작하고, 그 짐작에 선입견을 붙여서 자기 돈까지 줄인 거야. 겨우 90분 같이 일하는 건데도 말이야.' },
       { s: [11], turn: '결국', t: '연구가 말해 주는 것', d: '짐작에서 나온 선입견이 손익을 따지는 합리적인 판단보다 더 셀 수 있다는 거야.' }
     ],
@@ -444,7 +444,7 @@ var DATA = {
     ],
     right: [
       { t: '실험 · 덴마크 십 대', sub: '이름만 보고 동료 고르기', s: [2, 3, 4, 5], note: '<b>실험 · 덴마크 십 대</b> — 만난 적 없는 두 사람 중 한 명과 일하기. 한 명은 비슷한 배경, 다른 한 명은 다른 배경을 암시하는 이름이었어요.' },
-      { t: '결과 1 · 8% 덜 벌기', sub: '다수·소수 모두 같음', s: [6, 7], note: '<b>결과 1 · 8% 덜 벌기</b> — 같은 배경이라 생각한 사람과 일하려고 <i>an average of 8% less</i>를 감수했고, 다수 인종과 소수 인종 모두 그랬어요.' },
+      { t: '결과 1 · 8% 덜 벌기', sub: '다수·소수 모두에서 나타남', s: [6, 7], note: '<b>결과 1 · 8% 덜 벌기</b> — 같은 배경이라 생각한 사람과 일하려고 <i>an average of 8% less</i>를 감수했고, 다수 인종과 소수 인종 모두 그랬어요.' },
       { t: '결과 2 · 단 90분', sub: '짧은 일인데도 손해 감수', s: [10], note: '<b>결과 2 · 단 90분</b> — 함께 일하는 시간은 <i>just 90 minutes</i>였어요. 그렇게 짧은 일에도 손해를 감수했다는 점이 선입견의 힘을 보여 줘요.' }
     ],
     end: { t: '결론 (요지)', sub: '선입견 > 이성적 경제 행위', k: 'prejudice can outweigh rational behavior', s: [11], note: '<b>결론(요지)</b> — 맹목적인 가정에 근거한 선입견은 이성적인 경제 행위보다 더 큰 영향을 미칠 수 있다. 십 대들은 자신과 배경이 같다고 여긴 사람과 일하려고 평균 8% 적게 버는 것도 감수했다.' }
@@ -525,7 +525,50 @@ var DATA = {
     { s: 9, c: ['They then applied prejudice', 'to those assumptions,', 'to the point', 'where they actually allowed', 'that prejudice', 'to reduce', 'their own potential income.'] },
     { s: 10, c: ['The job required', 'the two teenagers', 'to work together', 'for just 90 minutes.'] },
     { s: 11, c: ['A study', 'in which teenagers expressed a preference', 'to work with someone', 'of a similar background,', 'even at a financial cost', 'to themselves,', 'suggests that', 'an assumption-based prejudice', 'can outweigh', 'rational economic behavior.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Equal Pay for Equal Work: What Teenagers Expect from a First Job', 'What’s in a Name? Why Some Teenagers Are Offered Lower Pay', 'Ninety Minutes Together: How Strangers Get Past Their Prejudice', 'Paying to Work with “People Like Me”: A Bias with a Price Tag', 'Majority or Minority: Whose Prejudice Costs Them More?'], a: 3,
+    e: '십 대들은 같은 배경에서 왔다고 생각한 사람과 일할 수 있다면 <i>prepared to earn an average of 8% less</i>였어요. 선입견 때문에 스스로 손해를 받아들인 것을 ‘가격표가 붙은 편견(A Bias with a Price Tag)’으로 바꿔 쓴 ④가 정답이에요. ② 이름과 8%를 잘못 이은 것으로, 이름 때문에 돈을 적게 제안받은 것이 아니라 고르는 쪽이 덜 벌기를 받아들인 것이에요. ③ 함께 일하며 선입견을 이겨 냈다는 내용은 없어요. ⑤ 다수와 소수 인종의 이름을 가진 십 대 모두에게 선입견이 나타났다고 했을 뿐, 누구의 손해가 더 큰지는 비교하지 않았어요. ① 공정한 보수에 관한 글이 아니에요.' },
+  { type: '빈칸 · 변형', p: '다음 빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The study showed that the teenagers were prepared to earn an average of 8% less if they could work with someone they thought came from the same ethnic or religious background. … The teenagers were blindly making assumptions about the race of their potential colleagues. They then applied prejudice to those assumptions, to the point where they actually ______________.',
+    o: ['cut the pay of the colleagues they had not chosen', 'put their prejudice aside to raise their potential income', 'gave up the job rather than work with anyone they had not met', 'let a bias eat into what they themselves could have earned', 'refused to work with anyone for less money than usual'], a: 3,
+    h: '발췌문의 첫 문장에서 누구의 돈이 어떻게 달라지는지 확인해 보세요.',
+    e: '원문은 <i>allowed that prejudice to reduce their own potential income</i>이에요. 소득을 줄이도록 놓아둔 것을 eat into(갉아먹다)로 바꾼 ④가 정답이고, 첫 문장의 <i>prepared to earn an average of 8% less</i>가 근거예요. ① 줄어드는 것은 다른 사람의 보수가 아니라 자신의 소득이에요. ② prejudice, potential income은 원문의 낱말이지만 방향이 반대예요. 선입견을 버린 것이 아니라 따랐어요. ③ 일을 그만둔 것이 아니라 상대를 골라 일하려 했어요. ⑤ 덜 벌더라도 일할 준비가 되어 있었어요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'The teenagers held a bias about people they were <u>  (A)  </u> with, and this tendency was <u>  (B)  </u> by the majority and the minority groups.',
+    o: ['unacquainted — shared', 'familiar — shared', 'unacquainted — rejected', 'familiar — rejected', 'matched — reduced'], a: 0,
+    e: '(A) <i>The teenager had never met either of them.</i>라고 했으므로 두 사람과 ‘알지 못하는(unacquainted)’ 사이였어요. (B) 이 선입견은 <i>evident among teenagers with ethnic majority names as well as those with ethnic minority names</i>라고 했으므로 두 집단이 ‘함께 지닌(shared)’ 것이에요. ② familiar(잘 아는)는 만난 적이 없다는 내용과 반대예요. ③ rejected(거부된)는 두 집단에서 모두 분명했다는 내용과 맞지 않아요. ⑤ reduce는 원문에 나온 말이지만, 줄어든 것은 선입견이 아니라 십 대들의 잠재적인 소득이에요.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Researchers gave a group of Danish teenagers the ①<u>option</u> of working with one of two people. … The study showed that the teenagers were prepared to earn an average of 8% less if they could work with someone they ②<u>believed</u> came from the same ethnic or religious background. … The teenagers were blindly making ③<u>guesses</u> about the race of their potential colleagues. … The job ④<u>obliged</u> the two teenagers to work together for just 90 minutes. A study in which teenagers expressed a preference to work with someone of a similar background, even at a financial cost to themselves, suggests that an assumption-based prejudice can outweigh ⑤<u>unreasonable</u> economic behavior.',
+    o: ['①', '②', '③', '④', '⑤'], a: 4,
+    e: '⑤ 원문은 <i>rational economic behavior</i>(이성적인 경제 행위)예요. 십 대들은 돈을 덜 벌게 되는데도 배경이 비슷하다고 여긴 사람을 골랐으므로, 선입견이 밀어낸 것은 ‘비이성적인(unreasonable)’ 행동이 아니라 이익을 제대로 따지는 행동이에요 → <b>sensible</b>. ① option(=choice, 선택권), ② believed(=thought, 생각한), ③ guesses(=assumptions, 가정·추측), ④ obliged(=required, 요구했다)는 모두 원문과 뜻이 통해요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'A study investigated the economic cost of prejudice ⓐ<u>based</u> on blind assumptions. … The study showed ⓑ<u>what</u> the teenagers were prepared to earn an average of 8% less if they could work with someone they thought came from the same ethnic or religious background. And this prejudice was ⓒ<u>evident</u> among teenagers with ethnic majority names as well as those with ethnic minority names. … A study ⓓ<u>which</u> teenagers expressed a preference to work with someone of a similar background, even at a financial cost to ⓔ<u>themselves</u>, suggests that an assumption-based prejudice can outweigh rational economic behavior.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 1,
+    e: '틀린 것은 ⓑ, ⓓ 두 개예요. ⓑ 뒤에 주어 the teenagers, 동사 were prepared, earn의 목적어까지 모두 갖춘 완전한 절이 이어지므로 what이 아니라 접속사가 와야 해요 → <b>that</b>. ⓓ 뒤에 주어 teenagers, 동사 expressed, 목적어 a preference를 모두 갖춘 완전한 절이 이어지므로 관계대명사만으로는 이어질 수 없고 ‘그 연구에서’라는 뜻의 전치사가 필요해요 → <b>in which</b>. ⓐ 선입견은 가정에 ‘근거를 둔’ 것이므로 앞의 명사를 꾸미는 과거분사 based가 맞아요. ⓒ was의 보어인 형용사로 맞아요. ⓔ 비용을 치르는 사람이 십 대들 자신이므로 재귀대명사가 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Researchers gave a group of Danish teenagers the choice of working with one of two people. ① The teenager had never met either of them. ② One of the people had a name that suggested they were from a similar ethnic or religious background to the teenager. ③ The other had a name that suggested they were from a different ethnic or religious background. ④ The study showed that the teenagers were prepared to earn an average of 8% less if they could work with someone they thought came from the same ethnic or religious background. ⑤ Earning a little less can also lead teenagers to plan with more care how they spend their money. And this prejudice was evident among teenagers with ethnic majority names as well as those with ethnic minority names.',
+    o: ['①', '②', '③', '④', '⑤'], a: 4,
+    e: '⑤는 지어낸 문장이에요. 앞 문장의 earn, less, teenagers를 이어받지만 돈을 쓰는 계획으로 빠져, 선입견 때문에 소득을 포기한다는 연구 결과의 흐름에서 벗어나요. ⑤를 빼면 같은 배경이라 생각한 사람을 택한다는 ④의 내용을 마지막 문장의 <i>this prejudice</i>가 바로 받아요. ①은 십 대가 두 사람을 모른다는 조건을, ②·③은 두 사람의 차이가 이름에 있음을 알려 주므로 필요해요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">What they were doing was blindly guessing at the race of those who might become their colleagues.</span>One of the people had a name that suggested they were from a similar ethnic or religious background to the teenager, and the other had a name that suggested a different one. ( ① ) The study showed that the teenagers were prepared to earn an average of 8% less if they could work with someone they thought came from the same ethnic or religious background. ( ② ) And this prejudice was evident among teenagers with ethnic majority names as well as those with ethnic minority names. ( ③ ) It was to these guesses that the teenagers then applied prejudice. ( ④ ) The job required the two teenagers to work together for just 90 minutes. ( ⑤ ) Even at a financial cost to themselves, the teenagers preferred to work with someone of a similar background.',
+    o: ['①', '②', '③', '④', '⑤'], a: 2,
+    h: '본문에서 these가 붙은 말을 찾아, 그 말이 앞 문장의 무엇을 받아야 하는지 확인해 보세요.',
+    e: '주어진 문장은 원문 <i>The teenagers were blindly making assumptions about the race of their potential colleagues.</i>를 바꿔 쓴 것이에요. ③ 뒤의 these guesses(이러한 추측)는 바로 앞에 십 대들이 추측을 했다는 말이 있어야 받을 수 있으므로 ③이 알맞아요. ① 앞에는 이름이 다른 두 사람만 나와 they가 십 대들을 받을 수 없어요. ②에 넣으면 And this prejudice로 이어지는 연구 결과의 두 문장이 갈라지고, these guesses도 바로 앞에서 받을 말을 잃어요. ④에 넣으면 추측이 나오기도 전에 these guesses라고 말하게 돼요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Researchers gave a group of Danish teenagers the choice of working with one of two people. The teenager had never met either of them. One of the people had <u>a name that sounded like home</u>, and the other did not. The study showed that the teenagers were prepared to earn an average of 8% less if they could work with someone they thought came from the same ethnic or religious background.',
+    o: ['The name hinted at roots like the teenager’s own.', 'The name proved that the two shared the same roots.', 'The name was one the teenager’s own family used.', 'The name belonged to someone the teenager knew well.', 'The name showed that the person was easy to work with.'], a: 0,
+    e: '밑줄은 원문 <i>a name that suggested they were from a similar ethnic or religious background to the teenager</i>를 비유로 바꾼 표현이에요. ‘고향처럼 들리는 이름’은 자신과 비슷한 배경을 떠올리게 하는 이름이라는 뜻이므로 ①이 정답이에요. ② 십 대들은 같은 배경에서 왔다고 ‘생각한’(<i>someone they thought came from</i>) 것일 뿐, 이름이 그것을 증명해 준 것은 아니에요. ③ home을 가족이라는 뜻으로만 읽은 것이에요. ④ <i>had never met either of them</i>이라고 했어요. ⑤ 함께 일하기 편한 사람인지 알려 준다는 말은 글에 없어요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 연구자들은 십 대들에게 함께 일할 사람을 둘 가운데서 고르게 했다.<br>(b) 두 사람의 이름은 모두 십 대와 비슷한 배경을 암시했다.<br>(c) 십 대들은 배경이 같다고 생각한 사람과 일하면 평균 8%를 더 벌게 되어 있었다.<br>(d) 함께 일하는 시간이 90분에 지나지 않았는데도 배경이 비슷한 사람과 일하려는 선호가 나타났다.<br>(e) 글쓴이는 이 연구가 선입견이 언제나 이성적인 경제 행위를 이긴다는 것을 증명했다고 말한다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 1,
+    e: '일치하는 것은 (a), (d) 두 개예요. (a) <i>the choice of working with one of two people</i>. (d) <i>work together for just 90 minutes</i>와 <i>expressed a preference to work with someone of a similar background</i>에서 알 수 있어요. (b) 다른 한 사람의 이름은 <i>a different ethnic or religious background</i>를 암시했어요. (c) 더 버는 것이 아니라 <i>an average of 8% less</i>, 곧 덜 버는 것이에요. (e) <i>suggests that an assumption-based prejudice can outweigh</i>라고 하여 그럴 수 있음을 시사했을 뿐, 언제나 그렇다고 증명한 것이 아니에요.' },
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['시우: 일하는 시간이 더 길었다면 십 대들은 8%보다 더 큰 손해도 받아들였을 거야.', '채원: 십 대들이 이름을 보고 고른 것은 그 사람이 일을 더 잘할 것이라고 판단했기 때문이야.', '은호: 십 대들이 돈을 덜 받으면서까지 고른 사람이 실제로는 배경이 다른 사람일 수도 있어.', '다인: 다수 인종의 이름을 가진 십 대들은 선입견보다 소득을 앞세워 상대를 골랐어.', '재민: 두 사람을 미리 만나 보았더라도 십 대들의 선택은 똑같았을 거야.'], a: 2,
+    h: '십 대들이 상대에 대해 실제로 알고 있던 것이 무엇인지 정리해 보세요.',
+    e: '십 대들이 고른 사람은 <i>someone they thought came from the same ethnic or religious background</i>, 곧 같은 배경이라고 ‘생각한’ 사람이에요. 이름은 배경을 암시할 뿐이고 십 대들의 판단은 <i>blindly making assumptions</i>였으므로 실제 배경은 다를 수도 있어요(은호). 시우: 일한 시간과 손해의 크기가 함께 커진다는 근거는 없어요. 채원: 일하는 능력을 따졌다는 내용은 없고, 배경에 대한 가정이 기준이었어요. 다인: 이 선입견은 다수 인종의 이름을 가진 십 대들에게서도 분명했어요. 재민: 만난 적이 없는 상황만 다루었으므로 만났을 때의 결과는 알 수 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */

@@ -374,7 +374,7 @@ var DATA = {
   brief: {
     one: '세계 금융 시장은 서로 연결돼 있어서 한 곳의 실패가 <b>감염처럼 번질 수 있어요</b>. 그런데 실제로 잘못된 게 없어도 ‘저 은행 망한대’라는 <b>두려움만으로 은행이 정말 무너질 수 있어요</b>.',
     flow: [
-      { s: [1, 2], t: '금융 시장의 감염', d: '세계 경제는 다 연결돼 있어서, 한 곳이 무너지면 독감처럼 채무자에서 은행, 보증인으로 번져 나가.' },
+      { s: [1, 2], t: '금융 시장의 감염', d: '세계 경제는 다 연결돼 있어서, 한 곳이 무너지면 독감처럼 채무자에서 은행, 보험사로 번져 나가.' },
       { s: [3, 4, 5, 6], turn: '그런데', t: '예상 밖의 특징', d: '그런데 이 감염은 직접 닿지 않아도 생겨. 투자에 실패한 게 없어도 은행이 망할 수 있고, 두려움과 불확실성 자체가 큰 피해를 줘.' },
       { s: [7, 8], t: '예시 · X은행', d: '모두가 X은행이 망한다고 믿으면 진짜로 망해. 심지어 ‘남들이 그렇게 믿을까 봐’ 겁내는 것만으로도 충분해.' },
       { s: [9], t: '튼튼한 은행도 위험', d: 'X은행이 튼튼한 걸 알아도, 남들이 돈을 뺄 것 같으면 나만 늦게 빼는 사람이 될까 봐 무서워서 다들 돈을 빼게 돼.' },
@@ -394,7 +394,7 @@ var DATA = {
   },
   sentences: [
     { en: 'The connectedness of the global economic market makes it vulnerable to potential “infection.”', ko: '전 세계 경제 시장의 연결성은 그것을 잠재적 ‘감염’에 취약하게 만든다.' },
-    { en: 'A financial failure can make its way from borrowers to banks to insurers, spreading like a flu.', ko: '금융상의 실패는 독감처럼 퍼지면서 채무자에서부터 은행, 보증인까지 나아갈 수 있다.' },
+    { en: 'A financial failure can make its way from borrowers to banks to insurers, spreading like a flu.', ko: '금융상의 실패는 독감처럼 퍼지면서 채무자에서부터 은행, 보험사까지 나아갈 수 있다.' },
     { en: 'However, there are unexpected characteristics when it comes to such infection in the market.', ko: '그러나 시장에서의 그러한 감염에 관한 예상치 못한 특징들이 있다.' },
     { en: 'Infection can occur even without any contact.', ko: '감염이 심지어 어떤 접촉 없이도 일어날 수 있다.' },
     { en: 'A bank might become insolvent even without having any of its investments fail.', ko: '은행은 어떠한 투자에 실패하지 않고도 지급 불능이 될 수 있다.' },
@@ -412,7 +412,7 @@ var DATA = {
     { w: 'financial', p: '형', m: '금융의, 재정의' },
     { w: 'make one’s way', p: '숙', m: '나아가다, 퍼져 가다' },
     { w: 'borrower', p: '명', m: '채무자, 돈을 빌린 사람' },
-    { w: 'insurer', p: '명', m: '보증인, 보험사' },
+    { w: 'insurer', p: '명', m: '보험사, 보증인' },
     { w: 'characteristic', p: '명', m: '특징, 특성' },
     { w: 'when it comes to', p: '숙', m: '~에 관해서라면' },
     { w: 'insolvent', p: '형', m: '지급 불능의, 파산한' },
@@ -431,7 +431,7 @@ var DATA = {
     sub: '글의 구조: 감염 비유 → 접촉 없는 감염 → X은행 예시 → 결론',
     core: { t: '금융 시장의 감염', k: 'financial “infection”', s: [1, 2], note: '<b>금융 시장의 감염</b> — 서로 연결된 시장에서 금융상의 실패가 독감처럼 번지는 현상이에요.' },
     left: [
-      { t: '연결성과 감염', sub: '실패가 독감처럼 번짐', k: 'spreading like a flu', s: [1, 2], note: '<b>연결성과 감염</b> — 세계 경제 시장의 연결성 때문에 실패가 채무자에서 은행, 보증인으로 <i>spreading like a flu</i>해요.' },
+      { t: '연결성과 감염', sub: '실패가 독감처럼 번짐', k: 'spreading like a flu', s: [1, 2], note: '<b>연결성과 감염</b> — 세계 경제 시장의 연결성 때문에 실패가 채무자에서 은행, 보험사로 <i>spreading like a flu</i>해요.' },
       { t: '예상 밖의 특징', sub: '접촉 없이도 감염', k: 'even without any contact', s: [3, 4, 5, 6], note: '<b>예상 밖의 특징</b> — 감염은 <i>even without any contact</i> 일어나요. 투자 실패가 없어도 두려움과 불확실성만으로 은행이 지급 불능이 될 수 있어요.' }
     ],
     right: [
@@ -444,7 +444,7 @@ var DATA = {
   quiz: [
     { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true,
       o: ['the benefits of a globally connected economy', 'ways banks choose safe investments', 'why borrowers fail to pay back their loans', 'the role of insurers in preventing financial crises', 'how fear alone can spread failure through financial markets'],
-      a: 4, h: '‘감염’이 어떤 방식으로 일어난다고 했는지 3~6번 문장을 보세요.', e: '영어 제목 <i>Financial Contagion: How Fear Alone Can Bring Down a Bank</i>(금융 시장의 감염: 멀쩡한 은행도 왜 두려움만으로 무너질 수 있을까)와 같은 내용이에요. ③④는 2번 문장 속 소재(채무자, 보증인)만 가져온 오답이에요.' },
+      a: 4, h: '‘감염’이 어떤 방식으로 일어난다고 했는지 3~6번 문장을 보세요.', e: '영어 제목 <i>Financial Contagion: How Fear Alone Can Bring Down a Bank</i>(금융 시장의 감염: 멀쩡한 은행도 왜 두려움만으로 무너질 수 있을까)와 같은 내용이에요. ③④는 2번 문장 속 소재(채무자, 보험사)만 가져온 오답이에요.' },
     { type: '요지', p: '윗글의 요지로 가장 적절한 것은?',
       o: ['은행이 파산하는 주된 원인은 언제나 나쁜 투자이다.', '세계 경제 시장의 연결성을 줄여야 금융 위기를 막을 수 있다.', '금융 시장에서는 실제 투자 실패가 없어도 두려움과 불확실성만으로 위기가 퍼져 현실이 될 수 있다.', '건전하게 운영되는 은행은 어떤 상황에서도 파산하지 않는다.', '금융 위기가 오면 가장 먼저 돈을 인출하는 것이 현명하다.'],
       a: 2, e: '<i>Fear and uncertainty can be damaging to financial markets</i>와 마지막 문장 <i>Financial distress can be self-fulfilling</i>이 글의 요지예요. 위쪽 요지 문장과 같은 뜻이에요. ④는 9번 문장(건전한 은행도 인출 사태를 맞을 수 있음)과 반대예요.' },
@@ -452,7 +452,7 @@ var DATA = {
       o: ['위기가 올 것이라는 사람들의 두려움이 실제로 그 위기를 일으킬 수 있다.', '금융 위기는 시간이 지나면 저절로 해결된다.', '재정적 어려움은 개인의 노력으로 극복할 수 있다.', '나쁜 투자만이 금융 위기를 일으킬 수 있다.', '은행은 고객의 두려움을 이용해 이익을 얻는다.'],
       a: 0, h: '7번 문장의 ‘믿으면 → 실제로 그렇게 된다’를 떠올려 보세요.', e: '<i>If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent</i> — 망할 거라는 믿음과 두려움이 실제 파산을 낳는다는 것이 ‘자기충족적’의 뜻이에요. ④는 투자 실패 없이도 위기가 온다는 글과 반대예요.' },
     { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?',
-      o: ['금융상의 실패는 채무자에서 은행, 보증인으로 퍼질 수 있다.', '시장에서의 감염은 접촉 없이도 일어날 수 있다.', '은행은 투자에 실패하지 않고도 지급 불능이 될 수 있다.', '두려움과 불확실성은 나쁜 투자보다 금융 시장에 끼치는 피해가 훨씬 적다.', '다른 사람들이 돈을 인출할 것이라 예상하면 사람들은 마지막으로 인출하는 사람이 되기를 두려워한다.'],
+      o: ['금융상의 실패는 채무자에서 은행, 보험사로 퍼질 수 있다.', '시장에서의 감염은 접촉 없이도 일어날 수 있다.', '은행은 투자에 실패하지 않고도 지급 불능이 될 수 있다.', '두려움과 불확실성은 나쁜 투자보다 금융 시장에 끼치는 피해가 훨씬 적다.', '다른 사람들이 돈을 인출할 것이라 예상하면 사람들은 마지막으로 인출하는 사람이 되기를 두려워한다.'],
       a: 3, e: '<i>Fear and uncertainty can be damaging to financial markets, just as cascading failures due to bad investments</i> — 두려움과 불확실성도 나쁜 투자로 인한 연속된 실패‘처럼’ 손해를 끼친다고 했으므로, 피해가 훨씬 적다는 ④는 글과 달라요.' },
     { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
       q: 'In a closely linked financial market, failure can spread even without any actual <u>  (A)  </u>, since shared fear alone may cause a soundly run bank to <u>  (B)  </u>.',
@@ -494,7 +494,7 @@ var DATA = {
     { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
       q: 'The ①<u>isolation</u> of the global economic market makes it vulnerable to potential “infection.” A financial failure can make its way from borrowers to banks to insurers, ②<u>traveling</u> like a flu. However, there are unexpected characteristics when it comes to such infection in the market. Infection can occur even without any contact. A bank might become ③<u>bankrupt</u> even without having any of its investments fail. Fear and uncertainty can be damaging to financial markets, just as cascading failures due to bad investments. If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent. In fact, it would be enough for us to fear that others believed that Bank X was going to fail, or just to fear our collective fear! We might all even know that Bank X was ④<u>well-run</u> with healthy investments, but if we expected others to pull their money out, then we would fear being the last to pull our money out. Financial distress can be self-fulfilling and is a particularly troublesome ⑤<u>feature</u> of financial markets.',
       o: ['①', '②', '③', '④', '⑤'],
-      a: 0, h: '밑줄 친 단어들은 원문 단어를 바꿔 쓴 것이에요. 시장이 감염에 취약한 까닭을 생각해 보세요.', e: '① <i>isolation</i>(고립) → <b>connectedness</b>(연결성). 실패가 채무자에서 은행, 보증인으로 번지는 것은 시장이 서로 ‘연결되어’ 있기 때문이에요. ②③④⑤는 원문의 spreading, insolvent, well-managed, aspect를 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
+      a: 0, h: '밑줄 친 단어들은 원문 단어를 바꿔 쓴 것이에요. 시장이 감염에 취약한 까닭을 생각해 보세요.', e: '① <i>isolation</i>(고립) → <b>connectedness</b>(연결성). 실패가 채무자에서 은행, 보험사로 번지는 것은 시장이 서로 ‘연결되어’ 있기 때문이에요. ②③④⑤는 원문의 spreading, insolvent, well-managed, aspect를 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
     { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
       q: 'A financial failure can make its way from borrowers to banks to insurers, (A) [ spreading / spread ] like a flu. … A bank might become insolvent even without having any of its investments (B) [ to fail / fail ]. … In fact, it would be enough for us (C) [ fearing / to fear ] that others believed that Bank X was going to fail, or just to fear our collective fear!',
       en: true,
@@ -516,7 +516,50 @@ var DATA = {
     { s: 8, c: ['In fact,', 'it would be enough', 'for us to fear', 'that others believed', 'that Bank X was going to fail,', 'or just to fear', 'our collective fear!'] },
     { s: 9, c: ['We might all even know', 'that Bank X was well-managed', 'with healthy investments,', 'but if we expected', 'others to pull their money out,', 'then we would fear', 'being the last', 'to pull our money out.'] },
     { s: 10, c: ['Financial distress', 'can be self-fulfilling', 'and is', 'a particularly troublesome aspect', 'of financial markets.'] }
-  ]
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Bad Investments: The Real Virus Behind Every Bank Failure', 'Closer Ties, Stronger Banks: The Gift of a Global Economy', 'First the Bank Fails, Then the Fear Begins', 'Healthy Investments: A Bank’s Sure Cure for Infection', 'When Worry Is the Disease: How Belief Brings Down Banks'], a: 4,
+    e: '글은 투자에 실패하지 않은 은행도 <i>If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent.</i>처럼 사람들의 믿음과 두려움만으로 무너질 수 있다고 해요. 이를 ‘걱정이 곧 병일 때’로 나타낸 ⑤가 정답이에요. ① 투자 실패 없이도 지급 불능이 될 수 있다고 했어요. ② 연결성은 시장을 튼튼하게 하는 것이 아니라 감염에 취약하게 만들어요. ③ 두려움이 파산을 부르는 것인데 원인과 결과가 뒤집혔어요. ④ healthy investments와 infection은 원문 낱말이지만, 건전한 투자를 해도 사람들의 두려움은 막지 못할 수 있어요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent. In fact, it would be enough for us ______________, or just to fear our collective fear! We might all even know that Bank X was well-managed with healthy investments. …',
+    o: ['to learn that the fears about Bank X had no basis', 'to know that others trusted Bank X’s investments', 'to worry that everyone else had lost faith in Bank X', 'to have solid proof that Bank X was badly managed', 'to stop caring about what others believed of Bank X'], a: 2,
+    h: 'enough와 or just가 앞 문장보다 더 큰 조건을 말하는지, 더 작은 조건을 말하는지 생각해 보세요.',
+    e: '원문은 <i>to fear that others believed that Bank X was going to fail</i>(다른 사람들이 X은행이 실패할 것이라고 믿고 있음을 두려워하는 것)이에요. 이를 ‘다른 모두가 X은행에 대한 믿음을 잃었을까 봐 걱정하는 것’으로 바꾼 ③이 정답이에요. 직접 믿지 않아도 남들이 믿을까 두려워하기만 하면 충분하다는 흐름이에요. ①·② 두려움이 사라지거나 믿음이 생기는 쪽이라 은행이 무너지는 조건이 될 수 없어요. ④ enough는 조건이 더 가벼워진다는 말인데 확실한 증거는 믿음보다 무거운 조건이고, 뒤에서 잘 운영되는 은행이어도 그럴 수 있다고 했어요. ⑤ others believed는 원문 낱말이지만, 글은 오히려 남들의 생각을 의식해서 두려워한다고 해요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Financial trouble can travel along real <u>  (A)  </u> among borrowers, banks, and insurers, but it can also be <u>  (B)  </u> by nothing more than what people are afraid of.',
+    o: ['ties — contained', 'ties — triggered', 'fears — triggered', 'fears — managed', 'investments — contained'], a: 1,
+    e: '(A) <i>The connectedness of the global economic market</i> 때문에 실패가 채무자에서 은행, 보험사로 나아간다고 했으므로 이들 사이의 ‘연결(ties)’이에요. (B) <i>Infection can occur even without any contact.</i>라고 했고 두려움만으로도 은행이 지급 불능이 될 수 있다고 했으므로 ‘촉발되는(triggered)’ 것이에요. ①·⑤ contained(억제되는)는 (B)가 반대예요. ③ but 뒤에서 두려움을 따로 말하므로 앞에도 fears가 오면 두 경우가 맞서지 않아요. ④ managed는 은행이 잘 운영된다는 데 쓰인 원문 낱말로, 두려움이 문제를 관리해 준다는 뜻이 되어 버려요.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'A financial failure can ①<u>pass</u> from borrowers to banks to insurers, spreading like a flu. … Fear and uncertainty can be harmful to financial markets, just as ②<u>successive</u> failures due to bad investments can. If we all woke up tomorrow and ③<u>assumed</u> that Bank X would be insolvent, then it would become insolvent. … We might all even know that Bank X was well-managed with healthy investments, but if we expected others to ④<u>deposit</u> their money, then we would fear being the last to get our own money back. Financial ⑤<u>hardship</u> can be self-fulfilling and is a particularly troublesome aspect of financial markets.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '④ 원문은 <i>if we expected others to pull their money out</i>(다른 사람들이 돈을 인출해 갈 것이라고 예상한다면)이므로 <b>withdraw</b>(인출하다)가 와야 해요. 다른 사람들이 돈을 맡길(deposit) 것이라고 예상한다면, 내 돈을 되찾는 마지막 사람이 될까 봐 두려워할 까닭이 없어요. ① pass(=make its way, 옮겨 가다), ② successive(=cascading, 연속된), ③ assumed(=believed, 믿었다), ⑤ hardship(=distress, 어려움)은 뜻이 통하는 말로 바꾼 것이에요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'The connectedness of the global economic market makes it ⓐ<u>vulnerable</u> to potential “infection.” … Fear and uncertainty can be ⓑ<u>damaged</u> to financial markets. … If we all woke up tomorrow and believed ⓒ<u>that</u> Bank X would be insolvent, then it would become insolvent. … We might all even know that Bank X was ⓓ<u>well-managed</u> with healthy investments. … Financial distress can be self-fulfilling and is a ⓔ<u>particularly</u> troublesome aspect of financial markets.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 0,
+    h: '밑줄 친 말이 문장에서 맡은 역할을 하나씩 적으며 따져 보세요.',
+    e: '틀린 것은 ⓑ 한 개예요. ⓑ 두려움과 불확실성은 금융 시장에 해를 ‘끼치는’ 쪽이지 해를 입는 쪽이 아니므로 능동의 뜻인 현재분사가 와야 해요 → <b>damaging</b>. ⓐ makes의 목적어 it을 설명하는 목적격 보어이므로 형용사가 맞아요. ⓒ 뒤에 주어 Bank X, 동사 would be, 보어 insolvent를 모두 갖춘 완전한 절이 와서 believed의 목적어가 되므로 접속사 that이 맞아요. ⓓ 은행은 ‘운영되는’ 대상이므로 과거분사가 맞아요. ⓔ 형용사 troublesome을 꾸미는 부사로 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Infection in the market can occur even without any contact. ① Fear and uncertainty can do harm to financial markets, just as bad investments can. ② Customers who are curious about a bank’s investments can look them up in the reports that the bank puts out. ③ If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent. ④ In fact, it would be enough for us just to fear our collective fear! ⑤ Financial distress can be self-fulfilling and is a particularly troublesome aspect of financial markets.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '②는 지어낸 문장이에요. 앞 문장의 investments를 이어받지만, 고객이 투자 내용을 알아보는 방법으로 새어 두려움만으로도 은행이 무너질 수 있다는 흐름에서 벗어나요. ②를 빼면 두려움과 불확실성이 해를 끼칠 수 있다는 ①에 이어, 모두의 믿음이 X은행을 무너뜨리는 예인 ③이 바로 이어져요. ④는 그 예를 한 걸음 더 밀고 나가고, ⑤가 이를 <i>self-fulfilling</i>으로 정리해요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">Suppose we all woke up tomorrow and believed that a certain bank, Bank X, would be insolvent: it would then become insolvent.</span>The connectedness of the global economic market makes it vulnerable to potential “infection.” ( ① ) A financial failure can make its way from borrowers to banks to insurers, spreading like a flu. ( ② ) Yet infection can occur even without any contact, and fear and uncertainty can do harm to financial markets just as bad investments can. ( ③ ) In fact, we would not even have to hold such a belief about the bank ourselves: just fearing our collective fear would be enough. ( ④ ) We might all even know that this same bank was well-managed, and still be afraid of being the last to get our money back. ( ⑤ ) Financial distress, in short, can be self-fulfilling.',
+    o: ['①', '②', '③', '④', '⑤'], a: 2,
+    h: '빈자리마다 바로 뒤 문장을 읽고, 그 문장의 지시어가 받을 말이 앞에 있는지 확인해 보세요.',
+    e: '주어진 문장은 원문 <i>If we all woke up tomorrow and believed that Bank X would be insolvent, then it would become insolvent.</i>를 바꿔 쓴 것이에요. ③ 뒤의 such a belief(그러한 믿음)와 the bank는 X은행이 지급 불능이 될 것이라는 믿음과 X은행을 받으므로, 둘을 처음 꺼내는 주어진 문장이 그 바로 앞에 있어야 해요. ②에 넣으면 연결을 따라 퍼지는 실패를 말하다가 믿음의 예가 갑자기 나오고, 뒤의 such a belief가 받을 말과도 멀어져요. ④·⑤에 넣으면 such a belief와 the bank가 먼저 나온 뒤에야 X은행을 a certain bank로 소개하게 되어 순서가 뒤바뀌어요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'However, there are unexpected characteristics when it comes to such infection in the market. Infection can occur even without any contact. A bank might <u>fall seriously ill even though all its test results look fine</u>.',
+    o: ['become unable to pay although none of its investments went wrong', 'hide its losses so well that no one outside the bank can notice', 'run out of money because its investments were poorly chosen', 'recover from a failure without any help from other banks', 'go under because a borrower it dealt with failed to pay it back'], a: 0,
+    e: '밑줄은 원문 <i>become insolvent even without having any of its investments fail</i>(어떠한 투자에 실패하지 않고도 지급 불능이 되다)를 병에 빗대어 바꾼 표현이에요. 검사 결과가 멀쩡하다는 것은 실패한 투자가 없다는 뜻이고, 심하게 앓는다는 것은 지급 불능이 된다는 뜻이므로 ①이 정답이에요. ② 손실을 숨긴 것이 아니라 실패한 투자가 아예 없는 경우예요. ③ 투자를 잘못 골랐다면 검사 결과부터 나빴을 것이므로 반대예요. ④ 밑줄은 회복이 아니라 무너지는 일을 말해요. ⑤ 거래하던 채무자에게서 옮은 실패는 접촉을 통한 감염이라, 접촉 없이도 일어난다는 앞 문장과 맞지 않아요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 채무자 쪽의 금융 실패는 은행을 거쳐 보험사에까지 이를 수 있다.<br>(b) 세계 경제 시장은 서로 이어져 있어서 감염에 취약하다.<br>(c) 시장에서 일어나는 감염에는 예상하지 못한 특징이 있다.<br>(d) 글쓴이는 재정적 고통을 금융 시장에서 비교적 다루기 쉬운 측면으로 본다.<br>(e) 불확실성은 나쁜 투자로 인한 연속된 실패처럼 금융 시장에 해로울 수 있다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 3,
+    e: '일치하는 것은 (a), (b), (c), (e) 네 개예요. (a) <i>A financial failure can make its way from borrowers to banks to insurers</i>. (b) <i>The connectedness of the global economic market makes it vulnerable to potential “infection.”</i> (c) <i>there are unexpected characteristics when it comes to such infection in the market</i>. (e) <i>Fear and uncertainty can be damaging to financial markets</i>라고 하면서 나쁜 투자로 인한 연속된 실패에 견주었어요. (d) 원문은 <i>a particularly troublesome aspect of financial markets</i>, 곧 특별히 골치 아픈 측면이라고 했어요.' },
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['건우: X은행이 무너진다면 사람들이 그 은행의 투자에 숨은 문제를 찾아냈기 때문이야.', '나윤: 은행이 튼튼하다는 것을 모두가 알고 있다면 두려움 때문에 무너질 일은 없겠어.', '선우: 접촉 없이도 감염된다는 말은 세계 시장이 서로 이어져 있지 않다는 뜻이야.', '채원: 사람들의 두려움은 이미 일어난 파산의 결과일 뿐 파산의 원인이 되지는 않아.', '재민: 은행의 운명은 투자 실적뿐 아니라 사람들이 서로를 어떻게 예상하느냐에도 달려 있어.'], a: 4,
+    e: '글은 투자가 실패하지 않아도 은행이 지급 불능이 될 수 있고, <i>if we expected others to pull their money out, then we would fear being the last to pull our money out</i>라고 해요. 다른 사람들이 어떻게 할지에 대한 예상이 은행의 운명에 영향을 준다는 뜻이에요(재민). 건우: 숨은 문제가 없어도 믿음만으로 무너질 수 있어요. 나윤: 잘 운영된다는 것을 모두 알아도 두려워할 수 있다고 했어요. 선우: 첫 문장에서 시장이 서로 연결되어 있다고 했고, 접촉 없는 감염은 거기에 더해지는 뜻밖의 특징이에요. 채원: 두려움이 파산을 불러올 수 있으므로 원인과 결과를 거꾸로 본 것이에요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
