@@ -506,7 +506,89 @@ var DATA = {
     { s: 6, c: ['It', 'will be held', 'on March 26.'] },
     { s: 7, c: ['In this concert,', 'we shall be able', 'to show you', 'how big', 'our passion for music is.'] },
     { s: 8, c: ['Thank you', 'in advance', 'for your kind support', 'and help.'] }
-  ]
+  ],
+  challenge: [
+  { type: '목적 · 고난도', p: '윗글의 목적으로 가장 적절한 것은?', en: true,
+    o: [
+      'to ask Ms. Robinson to back the choir’s dream of competing in London by coming to hear it sing in March',
+      'to let Ms. Robinson know that the choir has been invited to an international contest in London',
+      'to invite Ms. Robinson to travel to London and watch the choir compete on May 20',
+      'to ask Ms. Robinson for money so that the choir can hold a concert in London',
+      'to explain why the choir must give up its chance to compete in London'
+    ], a: 0,
+    h: '편지의 앞부분은 소식, 뒷부분은 부탁이에요. 글쓴이가 결국 Robinson 씨에게 바라는 행동이 무엇인지 찾아보세요.',
+    e: '편지는 대회 초청 소식으로 시작하지만, 결국 <i>So we are kindly asking you to support us by coming to our fundraising concert.</i>라고 부탁하는 글이에요. 3월 음악회에 와서 노래를 들어 주는 것(coming to hear it sing in March)으로 런던 대회에 나가려는 합창단의 꿈을 밀어 달라(back)는 ①이 목적이에요. ② 초청 소식은 부탁을 꺼내기 위한 도입일 뿐 편지의 목적이 아니에요. ③ Robinson 씨에게 런던에 와서 대회를 보라고 한 적은 없어요(소재만 맞음). ④ 런던에서 음악회를 열려고 돈을 구하는 것이 아니라, 음악회를 열어 런던에 갈 돈을 마련하려는 것이라 인과가 뒤집혔어요. ⑤ <i>Though we wish to participate in the event</i>라고 했으므로 참가를 포기한다는 말은 틀려요.' },
+
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Though we wish to participate in the event, we do not have the necessary funds to travel to London. So we are kindly asking you to support us by coming to our fundraising concert. It will be held on March 26. In this concert, we shall be able to ______________.',
+    o: [
+      'show you how big the competition in London will be',
+      'celebrate the prize we won at the International Young Choir Competition',
+      'give back the money you lend us for our trip',
+      'explain why we have decided not to go to London',
+      'let you hear for yourself how much music means to us'
+    ], a: 4,
+    e: '원문은 <i>show you how big our passion for music is</i>(음악에 대한 저희의 열정이 얼마나 큰지 보여 드리다)예요. 합창단이 여는 음악회이니, 노래를 직접 들려주며 음악이 자신들에게 얼마나 소중한지 보여 줄 수 있다는 ⑤가 알맞아요. ① show you how big은 원문 그대로지만, 음악회에서 보여 줄 것은 대회의 규모가 아니에요. ② 음악회는 <i>March 26</i>, 대회는 <i>May 20</i>이라 아직 열리지도 않은 대회의 상을 축하할 수 없어요. ③ Robinson 씨에게 부탁한 것은 돈을 빌려 달라는 것이 아니라 음악회에 와 달라는 것이에요. ④ 런던에 가고 싶어서 후원을 부탁하는 편지이므로, 가지 않기로 했다는 말은 흐름과 반대예요.' },
+
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'By asking for Ms. Robinson’s <u>  (A)  </u> at a concert, the choir hopes to cover the <u>  (B)  </u> of a trip it could not otherwise make.',
+    o: [
+      'applause — expenses',
+      'presence — risks',
+      'performance — expenses',
+      'invitation — funds',
+      'presence — expenses'
+    ], a: 4,
+    e: '(A) 합창단이 Robinson 씨에게 바라는 것은 <i>coming to our fundraising concert</i>, 즉 음악회 자리에 와 주는 것(presence, 참석)이에요. (B) <i>we do not have the necessary funds to travel to London</i>이므로 음악회로 메우려는 것은 여행 경비(expenses)예요. ① 박수(applause)를 받는다고 경비가 마련되지는 않아요. ② 메우려는 것은 위험(risks)이 아니라 돈이 드는 경비예요. ③ 음악회에서 공연하는 쪽은 합창단이지 Robinson 씨가 아니에요. ④ invitation·funds는 원문 낱말이지만, 초청을 받은 쪽은 합창단이고, funds는 경비를 치를 돈이지 ‘메워야 할’ 비용이 아니라 뜻이 맞지 않아요.' },
+
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'The Warblers Choir is happy to announce that we are invited to ①<u>contend</u> in the International Young Choir Competition. The competition is ②<u>staged</u> in London on May 20. Though we are ③<u>eager</u> to participate in the event, we ④<u>possess</u> the necessary funds to travel to London. So we are kindly asking you to support us by coming to our ⑤<u>benefit</u> concert. It will be held on March 26.',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    e: '④ possess(가지고 있다)는 원문에서 <b>do not have</b>(가지고 있지 않다)였어요. 앞의 Though는 ‘참가하고 싶지만 ~’이라는 대조를 이끌고, 뒤에서 <i>So we are kindly asking you to support us</i>라고 후원을 부탁하므로, 런던에 갈 돈이 ‘없다’여야 흐름이 맞아요. ① contend(겨루다)는 compete, ② staged(개최되다)는 takes place, ③ eager(간절히 바라는)는 wish, ⑤ benefit concert(자선·모금 음악회)는 fundraising concert를 같은 뜻의 말로 바꾼 것이라 모두 적절해요.' },
+
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'The Warblers Choir is happy to announce ⓐ<u>that</u> we are invited to compete in the International Young Choir Competition. The competition takes place in London on May 20. Though we wish ⓑ<u>to participate</u> in the event, we do not have the necessary funds ⓒ<u>to travel</u> to London. So we are ⓓ<u>kindly</u> asking you to support ⓔ<u>we</u> by coming to our fundraising concert.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 0,
+    e: '틀린 것은 ⓔ 한 개예요. ⓔ support의 목적어 자리이므로 주격 we가 아니라 목적격 <b>us</b>여야 해요(원문 <i>to support us</i>). ⓐ 뒤에 <i>we are invited to compete in the International Young Choir Competition</i>이라는 완전한 절이 와서 announce의 목적어가 되므로 명사절 접속사 that이 맞아요(what은 뒤에 불완전한 절이 와요). ⓑ wish는 to부정사를 목적어로 취하므로 맞아요. ⓒ <i>the necessary funds</i>를 뒤에서 꾸미는 to부정사(~할)라 맞아요. ⓓ 진행형 동사 asking을 꾸미는 자리이므로 부사 kindly가 맞아요.' },
+
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Dear Ms. Robinson, The Warblers Choir is happy to announce that we are invited to compete in the International Young Choir Competition. ① The competition takes place in London on May 20. ② Each year, our choir chooses its new members through an audition held in March. ③ Though we wish to participate in the event, we do not have the necessary funds to travel to London. ④ So we are kindly asking you to support us by coming to our fundraising concert. ⑤ It will be held on March 26.',
+    o: ['①', '②', '③', '④', '⑤'], a: 1,
+    e: '②는 지어낸 문장이에요. choir·held·March처럼 글에 나오는 낱말을 쓰지만, 편지는 대회 소식 → 자금 부족 → 모금 음악회 참석 부탁으로 이어지는데 ②는 새 단원을 뽑는 오디션 이야기로 화제를 돌려요. ②를 빼면 ①의 대회 날짜·장소 다음에 ③ <i>Though we wish to participate in the event</i>가 와서 <i>the event</i>가 바로 그 대회를 가리켜요. ⑤의 <i>It</i>는 바로 앞 ④의 <i>our fundraising concert</i>를 가리키므로 흐름에 맞아요.' },
+
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">We are kindly asking you to support us by coming to our fundraising concert.</span>Dear Ms. Robinson, ( ① ) The Warblers Choir is happy to announce that we are invited to compete in the International Young Choir Competition. ( ② ) The competition takes place in London on May 20. ( ③ ) Though we wish to participate in the event, we do not have the necessary funds to travel to London. ( ④ ) It will be held on March 26. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'], a: 3,
+    h: '주어진 문장이 빠진 글에서, 어느 문장의 대명사가 가리킬 말을 잃었는지 살펴보세요.',
+    e: '주어진 문장은 원문 <i>So we are kindly asking you to support us by coming to our fundraising concert.</i>에서 So를 뺀 것이에요. ④ 뒤 <i>It will be held on March 26.</i>의 <i>It</i>가 가리킬 수 있는 것은 주어진 문장의 <i>our fundraising concert</i>뿐이고, ④ 앞의 <i>we do not have the necessary funds to travel to London</i>이 후원을 부탁하는 까닭이 되므로 ④가 알맞아요. ⑤에 넣으면 <i>It</i>가 앞의 대회를 가리키게 되어 5월 20일과 3월 26일이 어긋나고, ①~③에 넣으면 돈이 없다는 사정을 말하기도 전에 후원부터 부탁하게 되고 <i>It</i>도 여전히 대회를 가리키게 돼요.' },
+
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', en: true,
+    q: 'Though we wish to participate in the event, we do not have the necessary funds to travel to London. So we are kindly asking you to support us by coming to our fundraising concert. It will be held on March 26. … <u>Our thanks are on their way to you even before your help is on its way to us.</u> Sincerely, Arnold Reynolds',
+    o: [
+      'We have already received your help, so we are thanking you for it.',
+      'We will mail you a thank-you card after we come back from London.',
+      'We are thanking you now, even though you have not helped us yet.',
+      'We hope you will send your donation to us by mail before the concert.',
+      'Your help will be useful only if it reaches us before the competition.'
+    ], a: 2,
+    e: '밑줄 친 ‘저희의 감사는 귀하의 도움이 저희에게 오기도 전에 이미 귀하께 가고 있다’는 원문 <i>Thank you in advance for your kind support and help.</i>(친절한 후원과 도움에 미리 감사드립니다)를 비유로 바꾼 표현이에요. 편지를 쓰는 지금은 음악회(<i>March 26</i>)가 열리기 전이라 Robinson 씨가 아직 도와주지 않았으므로, 도움을 받기 전에 먼저 감사한다는 ③이 정답이에요. ① 도움을 이미 받았다는 것은 순서가 거꾸로예요. ②·④ on its way(가는 중)를 우편으로 무언가를 보낸다는 문자 그대로의 뜻으로 읽은 것이에요. ⑤ 도움이 대회 전에 와야만 쓸모 있다는 조건은 글에 없어요.' },
+
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 합창단은 Robinson 씨에게 음악회 무대에서 함께 노래해 달라고 부탁했다.<br>(b) 모금 음악회는 합창 대회와 같은 달에 열린다.<br>(c) 합창단은 대회에 초청받은 것을 기쁜 소식으로 여긴다.<br>(d) 합창단은 런던에 갈 돈은 마련했지만, 음악회를 열 비용이 모자란다.<br>(e) 합창단은 대회 참가를 원하지만, 그것을 가로막는 사정이 있다.',
+    o: ['1개', '2개', '3개', '4개', '5개'], a: 1,
+    e: '일치하는 것은 (c), (e) 두 개예요. (c) <i>The Warblers Choir is happy to announce that we are invited</i>라고 했어요. (e) <i>Though we wish to participate in the event, we do not have the necessary funds to travel to London.</i>에서 참가를 원하지만 자금이 없다는 걸림돌을 말해요. (a) 부탁한 것은 함께 노래하는 것이 아니라 <i>coming to our fundraising concert</i>, 즉 음악회에 와 주는 것이에요. (d) <i>we do not have the necessary funds to travel to London</i>이므로 모자란 것은 런던에 갈 돈이에요. (b) 대회는 <i>The competition takes place in London on May 20.</i>로 5월이고, 음악회는 <i>It will be held on March 26.</i>로 3월이라 같은 달이 아니에요.' },
+
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: [
+      '민준: Robinson 씨가 합창단의 단원이라서 음악회에 와 달라는 부탁을 받은 거야.',
+      '지우: 음악회에 사람이 적게 오면 합창단은 대회 초청이 취소되겠구나.',
+      '서연: 음악회로 돈이 충분히 모이지 않으면, 초청을 받았더라도 런던에 가지 못할 수도 있겠구나.',
+      '하준: 합창단은 런던 대회에서 부를 곡을 음악회에서 처음으로 공개할 계획이야.',
+      '예린: 합창단은 대회 날짜에 맞추려고 모금 음악회를 런던에서 열 계획이야.'
+    ], a: 2,
+    h: '음악회의 결과에 따라 달라질 수 있는 것과, 이미 정해진 것을 나누어 생각해 보세요.',
+    e: '합창단은 <i>we are invited to compete</i>로 이미 초청을 받았지만 <i>we do not have the necessary funds to travel to London</i>이라서 모금 음악회를 열어요. 그러니 음악회로 돈이 충분히 모이지 않으면 초청을 받고도 런던에 못 갈 수 있다고 한 단계 추론할 수 있어요(서연). 지우는 그럴듯하지만, 음악회 결과가 좌우하는 것은 여비이지 이미 받은 초청이 아니에요. 민준의 ‘단원이라서’, 하준의 ‘새 곡 공개’는 글에 근거가 없어요. 예린은 음악회가 <i>March 26</i>, 대회가 <i>May 20</i>이라 대회 날짜에 맞춘다는 말이 틀리고, 음악회를 런던에서 연다는 말도 없어요.' }
+]
 };
 /* ==== DATA:END ==== */
 /* ==== AUDIO:START ==== */
