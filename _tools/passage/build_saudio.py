@@ -17,6 +17,7 @@ PRON = {'Prabhu': 'pɹˈɑːbuː', 'Trisha': 'tɹˈɪʃə', 'qwerty': 'kwˈɜː�
         'Klara': 'klˈɑːɹə', "Klara's": 'klˈɑːɹəz', 'Kazuo': 'kˈɑːzuːoʊ', 'Ishiguro': 'ˌɪʃɪɡˈʊɹoʊ', 'Yongdalsa': 'jˈɔŋdɑːlsɑː'}
 PRON['taekbae'] = 'tˈɛkbˌɛ'; PRON['Taekbae'] = 'tˈɛkbˌɛ'  # 택배(ce2kim 2과)
 PRON.update({'Hwang': 'hwˈɑːŋ', "Hwang's": 'hwˈɑːŋz', 'Yun-seok': 'jˈuːnsˌʌk', 'gwageo': 'ɡwˈɑːɡʌ', 'naengmyeon': 'nˈɛŋmjʌn', 'jeonin': 'dʒˈʌnɪn', 'Joseon': 'dʒˈoʊsʌn'})  # 황윤석·과거·냉면·전인·조선(ce2kim 2과 2번)
+PRON.update({'Seyfarth': 'sˈaɪfɑːɹθ', 'Braque': 'bɹˈɑːk', 'Gris': 'ɡɹˈiːs', 'mopane': 'moʊpˈɑːni', 'esports': 'ˈiːspɔːɹts', 'terracentric': 'tˌɛɹəsˈɛntɹɪk', 'biomass': 'bˈaɪoʊmæs', 'preloaded': 'pɹˌiːlˈoʊdᵻd', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs', 'line lives on': 'lˈaɪn lˈɪvz ˈɔn'})  # 2027학년도 수능(suneung-2026-11)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()

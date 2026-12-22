@@ -9,6 +9,8 @@ MODEL_DIR = os.environ.get('KOKORO_DIR', '/home/claude/.kokoro')
 BASE = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 FILES = {'kokoro-v1.0.int8.onnx': 'model', 'voices-v1.0.bin': 'voices'}
 VOICE, SPEED = 'af_heart', 0.9
+# 단어 발음 고침(철자는 같고 발음이 다른 말 등): 단어 -> 발음기호
+WPRON = {'live through': 'lˈɪv θɹˈuː', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs'}
 
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
@@ -29,7 +31,7 @@ def main(path):
     k = Kokoro(*ensure_models())
     out, tmp = {}, tempfile.mkdtemp()
     for w in words:
-        s, sr = k.create(w, voice=VOICE, speed=SPEED, lang='en-us')
+        s, sr = k.create(WPRON.get(w, w), voice=VOICE, speed=SPEED, lang='en-us', is_phonemes=w in WPRON)
         wav, mp3 = os.path.join(tmp, 'a.wav'), os.path.join(tmp, 'a.mp3')
         sf.write(wav, s, sr)
         trim = 'silenceremove=start_periods=1:start_threshold=-45dB'
