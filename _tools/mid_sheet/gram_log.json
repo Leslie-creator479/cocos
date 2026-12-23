@@ -70,6 +70,16 @@
       "title": "‘나 지루해’는 왜 I’m boring이 아닐까?",
       "published": "2026-12-16",
       "status": "done"
+    },
+    {
+      "slug": "grammar-m3-03",
+      "grade": "중3",
+      "round": 3,
+      "grammar": "관계대명사 what",
+      "passage": "study/reading-m3-03/3/",
+      "title": "the thing what은 왜 틀릴까?",
+      "published": "2026-12-23",
+      "status": "done"
     }
   ]
 }

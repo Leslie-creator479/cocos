@@ -1,0 +1,33 @@
+{
+  "slug": "grammar-m3-03",
+  "grammar": "관계대명사 what",
+  "title": "중3 영어 문법 무료 학습지 3회 | 관계대명사 what | the thing what은 왜 틀릴까 | 코코스학원",
+  "tags": "중3영어문법 관계대명사what 관계대명사 what과that 중학영어문법 영어서술형 중3영어 영어문법학습지 무료학습지 코코스학원",
+  "hook": [
+    "‘이것이 내가 원하는 것이다’를 This is the thing what I want.라고 쓰면 서술형에서 감점이에요. ‘것’을 그대로 옮겼을 뿐인데 왜 틀릴까요? This is that I want.는 또 왜 안 될까요?",
+    "이번 편은 크리스마스·동지 특집으로 나간 코코스 중등 독해 중3 3회(순록과 겨울밤의 비밀) 3번, ‘순록의 눈 속 거울은 왜 겨울에 파랗게 바뀔까?’ 지문 속 문장으로 관계대명사 what을 정리했어요. 기말고사·서술형에 자주 나오는 what과 that 구별, the thing what, what절 주어의 동사 수까지 한 번에 잡아 두세요."
+  ],
+  "cover_q": "‘내가 원하는 것’은<br><i>the thing what</i>일까?",
+  "cover_wrong": "This is the thing what I want.",
+  "cover_right": "This is what I want.",
+  "cover_sub": "순록의 눈 지문 속 문장으로 배우는 관계대명사 what · 서술형 대비",
+  "uses_title": "관계대명사 what, 이것만은 꼭",
+  "compare_title": "what일까, that일까?",
+  "reading": {
+    "t": "독해 3회 3번 · 순록의 눈 속 거울은 왜 겨울에 파랗게 바뀔까?",
+    "u": "study/reading-m3-03/3/"
+  },
+  "reading_line": "이번 편 예문은 코코스 중등 독해 중3 3회 3번 순록의 눈 지문에서 가져왔어요. 과학자들을 놀라게 한 것(What surprised scientists), 고양이의 눈을 빛나게 하는 것(what makes a cat’s eyes shine), 순록이 보는 것(What they see)처럼 한 지문에 what이 여러 자리로 나오고, 앞에 명사가 있는 a thin layer that works like a mirror와도 비교할 수 있어요. 직접 찾아보세요.",
+  "uses_pick": [0, 1, 3, 4],
+  "uses_lab": ["① 주어 자리", "② 보어 자리", "④ What ~ is …", "⑤ 비교: 명사 + that"],
+  "uses_form": "what = the thing(s) that (앞에 명사 ✕)",
+  "uses_sub": ["~하는 것은 (보통 단수)", "is + what ~", "중요한 것은 ~이다", "앞에 명사가 있으면 that"],
+  "check_img": [
+    "what 앞에 명사 ✕ (the thing what ✕)",
+    "앞에 명사가 있으면 that / which",
+    "what 뒤에 목적어 또 쓰지 않기",
+    "what절 주어 → 동사는 is, was",
+    "조건(꼭 쓸 말·단어 수·줄임말)",
+    "첫 글자 대문자, 끝 마침표, 철자"
+  ]
+}
