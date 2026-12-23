@@ -18,6 +18,7 @@ PRON = {'Prabhu': 'pɹˈɑːbuː', 'Trisha': 'tɹˈɪʃə', 'qwerty': 'kwˈɜː�
 PRON['taekbae'] = 'tˈɛkbˌɛ'; PRON['Taekbae'] = 'tˈɛkbˌɛ'  # 택배(ce2kim 2과)
 PRON.update({'Hwang': 'hwˈɑːŋ', "Hwang's": 'hwˈɑːŋz', 'Yun-seok': 'jˈuːnsˌʌk', 'gwageo': 'ɡwˈɑːɡʌ', 'naengmyeon': 'nˈɛŋmjʌn', 'jeonin': 'dʒˈʌnɪn', 'Joseon': 'dʒˈoʊsʌn'})  # 황윤석·과거·냉면·전인·조선(ce2kim 2과 2번)
 PRON.update({'Seyfarth': 'sˈaɪfɑːɹθ', 'Braque': 'bɹˈɑːk', 'Gris': 'ɡɹˈiːs', 'mopane': 'moʊpˈɑːni', 'esports': 'ˈiːspɔːɹts', 'terracentric': 'tˌɛɹəsˈɛntɹɪk', 'biomass': 'bˈaɪoʊmæs', 'preloaded': 'pɹˌiːlˈoʊdᵻd', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs', 'line lives on': 'lˈaɪn lˈɪvz ˈɔn'})  # 2027학년도 수능(suneung-2026-11)
+PRON.update({'Virchow': 'fˈɪɹkoʊ', 'record students': 'ɹᵻkˈɔːɹd stˈuːdənts', 'how we live': 'hˌaʊ wiː lˈɪv'})  # 2021 6월 고1(2021-06-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -36,6 +37,7 @@ TEXTFIX = [(r'\b12345678\b', 'one two three four five six seven eight'), (r'\b12
            (r'\bi\.e\.', 'that is'), (r'\be\.g\.', 'for example'), (r'\bIQ\b', 'I Q'),
            (r'^(?:Host|Reporter|Interviewer|Dr\. [A-Z][a-z]+):\s*', ''), (r'10⁴', 'ten to the fourth power'), (r'26⁶', 'twenty-six to the sixth power'), (r'90²⁰', 'ninety to the twentieth power'), (r'mathfirst,Englishlater', 'math first, English later'), (r'mathfirstenglishlater', 'math first english later'), (r'(?<=\d),(?=\d{3}\b)', ''), (r'\b1950-1953\b', 'nineteen fifty to nineteen fifty-three'), (r'\b(1[1-9]\d\d)(s?)\b', year)]
 TEXTFIX.insert(0, (r'\b(\d{1,2}):(\d\d)(?=\s*[ap]\.m\.)', lambda m: two(int(m.group(1))) + ('' if m.group(2) == '00' else ' ' + (('oh ' + ONES[int(m.group(2))]) if int(m.group(2)) < 10 else two(int(m.group(2)))))))  # 시각 9:00 a.m. → nine a.m., 12:30 p.m. → twelve thirty p.m.(ce2kim 2과 7번)
+TEXTFIX[:0] = [(r'\b660m\b', '660 meters'), (r'\bhim/herself\b', 'him or herself'), (r'A \$50 billion plan', 'A fifty billion dollar plan'), (r'\b80 - 90 percent', '80 to 90 percent')]  # 2021 6월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):

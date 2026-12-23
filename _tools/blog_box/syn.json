@@ -2,5 +2,12 @@
  "title": "동의어·반의어 블로그 발행함",
  "badge": "동의어·반의어",
  "url": "",
- "posts": []
+ "posts": [
+  {
+   "page": "tools/syn-blog/2021-06-g1/index.html",
+   "name": "2021년 6월 고1",
+   "imgdir": "/home/claude/exam/img",
+   "thumb": "2021_06월_고1_동의어반의어_대표이미지.png"
+  }
+ ]
 }
