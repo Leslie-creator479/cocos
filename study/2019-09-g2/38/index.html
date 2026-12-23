@@ -1,0 +1,981 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2019 9월 고2 38번 · 평평한 지구 은유</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2019 9월 학력평가 · 고2', '38번 · 문장 삽입'],
+  h1: '평평한 지구 은유: 온라인에서 정보는 정말 막힘없이 움직일까?',
+  enTitle: 'Is the Online World Really Flat? The Hidden Friction of Global Information',
+  gist: '온라인 정보가 ‘평평한 지구’ 위를 막힘없이 이동하는 것처럼 보이지만, 실제로는 기술·정치·경제·문화·언어 등 여러 요소가 마찰을 만들어 정보의 이동에 영향을 미친다.',
+  footer: '지문 출처: 2019년 9월 인천광역시 교육청 학력평가 38번',
+  brief: { one: '인터넷 덕분에 정보가 전 세계로 술술 퍼지는 것 같죠? 하지만 겉보기에 평평한 아이스 링크도 가까이서 보면 울퉁불퉁하듯, <b>온라인 세계에도 정보의 흐름을 방해하는 걸림돌</b>이 있어요. <b>평평해 보여도 마찰은 있다</b>는 이야기예요.', flow: [
+    { s: [1, 2], t: '‘평평한 지구’라는 비유', d: '온라인 세상을 평평한 지구라고 불러. 정보가 얼음판 위 하키 퍽처럼 쉽게 퍼진다는 뜻이야.' },
+    { s: [3], turn: '그런데', t: '이 비유를 더 밀고 나가면?', d: '이 생각은 오해를 부를 수 있어. 특히 비유를 끝까지 따라가 보면 말이야.' },
+    { s: [4, 5], t: '얼음판의 진짜 모습', d: '얼음판은 평평해 보여도 꼭 매끄럽지는 않아. 파이고 갈라지고 솟은 곳이 많아서 지나가는 물체가 걸려.' },
+    { s: [6, 7], t: '온라인 세상도 마찬가지', d: '기술, 정치, 돈, 문화, 언어 같은 것이 얼음판의 울퉁불퉁한 곳처럼 정보를 붙잡아.' },
+    { s: [8], turn: '그러므로', t: '결론', d: '지구가 점점 평평해 보일지는 몰라도, 마찰이 없는 세상은 전혀 아니야.' }
+  ], keys: [
+    ['flat earth', '정보가 쉽게 오가는 평평한 세상'],
+    ['misleading', '오해하게 만드는'],
+    ['friction', '마찰, 움직임을 방해하는 힘']
+  ], tips: [
+    ['2번', '<i>as easily as a hockey puck seems to slide</i> → ‘하키 퍽이 미끄러지는 것처럼 보이는 만큼 쉽게’. <i>seems</i>가 벌써 ‘겉보기에는’이라는 느낌을 줘요.'],
+    ['4번', '<i>just because</i>부터 <i>flat and open</i>까지가 통째로 주어 역할을 해요. ‘단지 ~해 보인다고 해서 꼭 ~인 것은 아니다’로 읽으세요.'],
+    ['6번', '<i>In much the same way</i>(이와 매우 비슷한 방식으로) → 얼음판 이야기가 끝나고 온라인 세상 이야기로 넘어가는 신호예요.'],
+    ['7번', '<i>They</i>는 바로 앞 6번의 기술·정치·경제·문화·언어 요소들이에요. 이런 대명사가 순서·삽입 문제의 단서예요.']
+  ], ask: [
+    ['글쓴이가 아이스 링크를 예로 든 까닭은 무엇일까?', '평평하고 트여 보인다고 해서 정말 매끄러운 것은 아니라는 점을 보여 주려고요. (4~5번)'],
+    ['온라인에서 정보의 이동에 마찰을 만드는 것은 무엇일까?', '기술적, 정치적, 경제적, 문화적, 언어적 요소들이에요. (6번)']
+  ] },
+  brief: { one: '인터넷 덕분에 정보가 전 세계로 술술 퍼지는 것 같죠? 하지만 겉보기에 평평한 아이스 링크도 가까이서 보면 울퉁불퉁하듯, <b>온라인 세계에도 정보의 흐름을 방해하는 걸림돌</b>이 있어요. <b>평평해 보여도 마찰은 있다</b>는 이야기예요.', flow: [
+    { s: [1, 2], t: '‘평평한 지구’라는 비유', d: '온라인 세상을 평평한 지구라고 불러. 정보가 얼음판 위 하키 퍽처럼 쉽게 퍼진다는 뜻이야.' },
+    { s: [3], turn: '그런데', t: '이 비유를 더 밀고 나가면?', d: '이 생각은 오해를 부를 수 있어. 특히 비유를 끝까지 따라가 보면 말이야.' },
+    { s: [4, 5], t: '얼음판의 진짜 모습', d: '얼음판은 평평해 보여도 꼭 매끄럽지는 않아. 파이고 갈라지고 솟은 곳이 많아서 지나가는 물체가 걸려.' },
+    { s: [6, 7], t: '온라인 세상도 마찬가지', d: '기술, 정치, 돈, 문화, 언어 같은 것이 얼음판의 울퉁불퉁한 곳처럼 정보를 붙잡아.' },
+    { s: [8], turn: '그러므로', t: '결론', d: '지구가 점점 평평해 보일지는 몰라도, 마찰이 없는 세상은 전혀 아니야.' }
+  ], keys: [
+    ['flat earth', '정보가 쉽게 오가는 평평한 세상'],
+    ['misleading', '오해하게 만드는'],
+    ['friction', '마찰, 움직임을 방해하는 힘']
+  ], tips: [
+    ['2번', '<i>as easily as a hockey puck seems to slide</i> → ‘하키 퍽이 미끄러지는 것처럼 보이는 만큼 쉽게’. <i>seems</i>가 벌써 ‘겉보기에는’이라는 느낌을 줘요.'],
+    ['4번', '<i>just because</i>부터 <i>flat and open</i>까지가 통째로 주어 역할을 해요. ‘단지 ~해 보인다고 해서 꼭 ~인 것은 아니다’로 읽으세요.'],
+    ['6번', '<i>In much the same way</i>(이와 매우 비슷한 방식으로) → 얼음판 이야기가 끝나고 온라인 세상 이야기로 넘어가는 신호예요.'],
+    ['7번', '<i>They</i>는 바로 앞 6번의 기술·정치·경제·문화·언어 요소들이에요. 이런 대명사가 순서·삽입 문제의 단서예요.']
+  ], ask: [
+    ['글쓴이가 아이스 링크를 예로 든 까닭은 무엇일까?', '평평하고 트여 보인다고 해서 정말 매끄러운 것은 아니라는 점을 보여 주려고요. (4~5번)'],
+    ['온라인에서 정보의 이동에 마찰을 만드는 것은 무엇일까?', '기술적, 정치적, 경제적, 문화적, 언어적 요소들이에요. (6번)']
+  ] },
+  sentences: [
+    { en: 'Open international online access is understood using the metaphor “flat earth.”', ko: '국제적인 온라인 오픈 액세스는 ‘평평한 지구’라는 은유를 사용하여 이해된다.' },
+    { en: 'It represents a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface.', ko: '그것은 하키 퍽이 아이스 링크의 평평한 표면을 미끄러져 가는 것만큼 쉽게 정보가 전 세계로 이동하는 세상을 나타낸다.' },
+    { en: 'This framework, however, can be misleading — especially if we extend the metaphor.', ko: '그러나 이러한 사고방식은 특히 우리가 그 은유를 확장해 보면 오해하게 만드는 것일 수 있다.' },
+    { en: 'As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even.', ko: '아이스 링크를 건너 본 사람은 누구든 확인할 수 있듯이, 단지 링크 표면이 평평하고 탁 트인 듯 보인다는 것이 그 표면이 반드시 매끄럽고 고르다는 것을 의미하지는 않는다.' },
+    { en: 'Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it.', ko: '오히려, 그러한 표면은 링크를 가로질러 이동하는 물체에 가해지는 어느 정도의 인력, 저항력 또는 마찰력을 만들어 내는 수많은 움푹 들어간 부분과 갈라지고 솟아오른 부분들로 덮여 있는 경향이 있다.' },
+    { en: 'In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction.', ko: '이와 매우 유사한 방식으로, 수많은 기술적, 정치적, 경제적, 문화적 그리고 언어적 요소들이 존재할 수 있고, 유사한 종류의 인력, 저항력 또는 마찰력을 만들어 낼 수 있다.' },
+    { en: 'They affect how smoothly or directly information can move from point to point in global cyberspace.', ko: '그 요소들은 정보가 전 세계 사이버 공간에서 지점 간에 얼마나 원활하게, 또는 곧바로 이동할 수 있는가에 영향을 미친다.' },
+    { en: 'Thus, while the earth might appear to be increasingly flat from the perspective of international online communication, it is far from frictionless.', ko: '그러므로 국제적인 온라인 의사소통이라는 관점에서 지구가 점차 평평하게 보일지는 모르지만 마찰이 없는 것과는 거리가 멀다.' }
+  ],
+  gloss: [
+    ['open access', '오픈 액세스 (누구나 자유롭게 접근할 수 있음)'],
+    ['metaphor', '은유'],
+    ['dip', '움푹 들어간 부분'],
+    ['drag', '저항력, 끌림'],
+    ['friction', '마찰(력)']
+  ],
+  vocab: [
+    { w: 'access', p: '명', m: '접근, 이용' },
+    { w: 'metaphor', p: '명', m: '은유, 비유' },
+    { w: 'represent', p: '동', m: '나타내다, 상징하다' },
+    { w: 'slide', p: '동', m: '미끄러지다' },
+    { w: 'surface', p: '명', m: '표면' },
+    { w: 'framework', p: '명', m: '사고방식, 틀' },
+    { w: 'misleading', p: '형', m: '오해하게 만드는' },
+    { w: 'extend', p: '동', m: '확장하다, 넓히다' },
+    { w: 'confirm', p: '동', m: '확인하다' },
+    { w: 'not necessarily', p: '숙', m: '반드시 ~인 것은 아닌' },
+    { w: 'even', p: '형', m: '고른, 평평한' },
+    { w: 'tend to', p: '숙', m: '~하는 경향이 있다' },
+    { w: 'a wide array of', p: '숙', m: '수많은, 다양한' },
+    { w: 'crack', p: '명', m: '갈라진 틈' },
+    { w: 'bump', p: '명', m: '솟아오른 부분' },
+    { w: 'degree', p: '명', m: '정도' },
+    { w: 'friction', p: '명', m: '마찰(력)' },
+    { w: 'linguistic', p: '형', m: '언어의, 언어적인' },
+    { w: 'factor', p: '명', m: '요소, 요인' },
+    { w: 'affect', p: '동', m: '영향을 미치다' },
+    { w: 'increasingly', p: '부', m: '점차, 점점 더' },
+    { w: 'perspective', p: '명', m: '관점' },
+    { w: 'far from', p: '숙', m: '~와 거리가 먼, 결코 ~가 아닌' },
+    { w: 'frictionless', p: '형', m: '마찰이 없는' }
+  ],
+  map: { sub: '글의 구조: 은유 소개 → 문제 제기 → 아이스 링크 → 온라인 세계에 적용 → 결론', core: { t: '‘평평한 지구’ 은유', k: 'the metaphor “flat earth”', s: [1, 2], note: '<b>‘평평한 지구’ 은유</b> — 온라인에서 정보가 아이스 링크 위의 하키 퍽처럼 쉽게 전 세계로 이동한다고 보는 생각이에요.' }, left: [
+    { t: '문제 제기', sub: '은유를 확장하면 오해', k: 'can be misleading', s: [3], note: '<b>문제 제기</b> — <i>however</i>로 방향을 바꿔, 특히 은유를 더 넓혀 보면 이 틀이 오해를 부를 수 있다고 해요.' },
+    { t: '온라인 세계의 마찰', sub: '정보 이동에 영향', k: 'affect how smoothly or directly', s: [6, 7], note: '<b>온라인 세계의 마찰</b> — 기술·정치·경제·문화·언어 요소가 링크의 울퉁불퉁한 곳처럼 마찰을 만들어, 정보가 얼마나 원활하게 움직이는지에 영향을 줘요.' }
+  ], right: [
+    { t: '비유 1 · 링크의 겉모습', sub: '평평해 보여도 고르지 않다', k: 'flat and open', s: [4], note: '<b>비유 1 · 링크의 겉모습</b> — 평평하고 탁 트여 보인다고 해서 꼭 매끄럽고 고른 것은 아니에요.' },
+    { t: '비유 2 · 링크의 실제', sub: '울퉁불퉁한 곳이 마찰을 만든다', k: 'dips and cracks and bumps', s: [5], note: '<b>비유 2 · 링크의 실제</b> — 파이고 갈라지고 솟은 곳이 많아 지나가는 물체에 저항과 마찰을 만들어요.' }
+  ], end: { t: '결론 (요지)', sub: '평평해 보여도 마찰이 있다', k: 'far from frictionless', s: [8], note: '<b>결론(요지)</b> — 온라인 정보가 ‘평평한 지구’ 위를 막힘없이 이동하는 것처럼 보이지만, 실제로는 여러 요소가 마찰을 만들어 정보의 이동에 영향을 미쳐요.' } },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true, o: ['the hidden resistance that information meets in a seemingly flat online world', 'various ways to keep the surface of an ice rink flat', 'the role of metaphors in teaching difficult scientific ideas', 'the need to protect personal information in cyberspace', 'economic benefits of opening online information to everyone'], a: 0, h: 'however로 방향이 바뀐 뒤, 아이스 링크 이야기가 무엇에 적용되는지 보세요.', e: '온라인 세계는 평평해 보이지만 <i>it is far from frictionless</i>라는 것이 글의 중심이에요. ②는 비유로 든 소재만 가져왔고, ③은 은유가 과학 교육에 쓰인다는 말이라 글과 달라요.' },
+    { type: '요지', p: '윗글의 요지로 가장 적절한 것은?', o: ['온라인 정보는 누구나 자유롭게 이용할 수 있도록 공개되어야 한다.', '은유는 복잡한 개념을 쉽고 정확하게 이해하도록 돕는다.', '온라인 세계는 평평해 보이지만 여러 요소가 정보의 이동에 마찰을 일으킨다.', '기술이 발전하면서 국가 간의 정보 격차가 빠르게 줄어들고 있다.', '국제적인 의사소통에서는 상대방의 문화와 언어를 존중해야 한다.'], a: 2, e: '기술적·정치적·경제적·문화적·언어적 요소가 <i>create a similar kind of pull or drag or friction</i>라고 했고, 마지막 문장에서 마찰이 없는 것과는 거리가 멀다고 결론지어요. ⑤는 문화와 언어라는 낱말만 가져온 오답이에요.' },
+    { type: '내용 이해', p: '윗글에서 아이스 링크를 건너 본 사람의 이야기가 보여 주는 것으로 가장 적절한 것은?', o: ['직접 해 본 일도 시간이 지나면 정확히 기억하기 어렵다.', '표면이 매끄러울수록 물체는 더 멀리 미끄러진다.', '많은 사람이 이용하는 장소일수록 관리가 필요하다.', '은유는 누구나 겪어 본 일에서 가져와야 이해하기 쉽다.', '평평하고 트여 보이는 것과 실제로 매끄러운 것은 다를 수 있다.'], a: 4, e: '링크가 <i>flat and open</i>해 보인다고 해서 꼭 <i>smooth or even</i>한 것은 아니라는 이야기예요. 글쓴이는 이 차이를 온라인 세계에 그대로 적용해요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['‘평평한 지구’는 정보가 전 세계로 쉽게 이동하는 세상을 나타낸다.', '‘평평한 지구’ 은유를 확장해 볼수록 정보의 이동을 더 정확히 이해하게 된다.', '아이스 링크 표면에는 파이거나 갈라지거나 솟은 곳이 많은 경향이 있다.', '언어와 문화도 정보의 이동에 마찰을 만들 수 있다.', '국제 온라인 의사소통의 관점에서는 지구가 점점 평평해 보일 수도 있다.'], a: 1, h: '<i>especially if</i>가 들어 있는 문장을 다시 읽어 보세요.', e: '글쓴이는 이 틀이 <i>can be misleading — especially if we extend the metaphor</i>라고 했어요. 확장해 보면 오히려 오해를 부른다는 말이므로 ②가 글과 달라요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true, q: 'Although the picture of a flat earth suggests that information crosses the globe <u>  (A)  </u>, a variety of technical and social conditions actually <u>  (B)  </u> its journey through cyberspace.', o: ['effortlessly — hinder', 'effortlessly — simplify', 'secretly — hinder', 'gradually — simplify', 'gradually — record'], a: 0, e: '(A) 은유가 그리는 세상에서는 정보가 <i>as easily as a hockey puck seems to slide</i> 이동하므로 <b>effortlessly</b>(힘들이지 않고). (B) 실제로는 여러 요소가 <i>pull or drag or friction</i>을 만들므로 <b>hinder</b>(방해하다). ② simplify는 마찰을 만든다는 내용과 반대예요. 요약문: 평평한 지구라는 그림은 정보가 전 세계를 (A)힘들이지 않고 건너간다고 암시하지만, 여러 기술적·사회적 조건이 실제로는 사이버 공간에서 정보의 이동을 (B)방해한다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'They affect how smoothly or directly information can move from point to point in global cyberspace. Thus, while the earth might appear to be increasingly flat from the perspective of international online communication, it is ______________.', o: ['smaller than it used to be', 'open to anyone who goes online', 'just as smooth as it appears', 'closer to a perfectly level rink', 'far from frictionless'], a: 4, h: 'while이 앞뒤 내용을 어떤 관계로 이어 주는지 생각해 보세요.', e: '<i>while</i>은 ‘~이지만’으로, 평평해 보이는 겉모습과 반대되는 실제가 와야 해요. 여러 요소가 정보의 이동에 영향을 주므로 <b>마찰이 없는 것과는 거리가 멀다</b>가 알맞아요. ③④는 겉모습과 실제가 같다는 말이라 흐름과 반대예요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and ______________.', o: ['make the flat surface of the rink easier to cross', 'create a similar kind of pull or drag or friction', 'bring people from different countries closer together', 'turn the metaphor into a scientific fact', 'remove the bumps that slow information down'], a: 1, e: '<i>In much the same way</i>가 앞 문장과 같은 일이 일어난다고 알려 줘요. 링크의 울퉁불퉁한 곳이 마찰을 만들듯, 이 요소들도 <b>유사한 종류의 인력, 저항력, 마찰력을 만들어요</b>. ⑤는 반대되는 내용이에요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'Open international online access is understood using the metaphor “flat earth.” It represents a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. This framework, however, can be misleading — especially if we extend the metaphor. As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even. Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction. They affect ______________. Thus, while the earth might appear to be increasingly flat from the perspective of international online communication, it is far from frictionless.', o: ['whether people believe the news they read on the Internet', 'how quickly an object slides over the ice of a rink', 'how freely online content travels from one place to another', 'which countries invented the technology we use online', 'how often people meet others from different cultures'], a: 2, h: '<i>They</i>가 무엇인지 먼저 찾고, 마지막 문장이 어떤 세계에 대한 결론인지 보세요.', e: '원문은 <i>how smoothly or directly information can move from point to point in global cyberspace</i>예요. ③은 이것을 ‘온라인 콘텐츠가 한곳에서 다른 곳으로 얼마나 자유롭게 오가는지’로 바꿔 쓴 말이에요. ②는 비유로 든 링크 이야기예요. They는 링크의 파인 곳이 아니라 기술적·정치적 요소들을 가리켜요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">Open international online access is understood using the metaphor “flat earth.” It represents a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface.</span>(A) This framework, however, can be misleading — especially if we extend the metaphor. As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even.<br><br>(B) They affect how smoothly or directly information can move from point to point in global cyberspace. Thus, while the earth might appear to be increasingly flat from the perspective of international online communication, it is far from frictionless.<br><br>(C) Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction.', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 0, e: '은유를 소개한 주어진 글 → (A) <i>This framework, however</i>로 문제를 제기하고 링크가 꼭 매끄러운 것은 아니라고 함 → (C) <i>Rather, such surfaces</i>가 (A)의 링크 표면을 받아 실제 모습을 말하고 온라인 요소로 넘어감 → (B) <i>They</i>가 (C)의 여러 요소를 받아 결론을 맺어요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it.</span>Open international online access is understood using the metaphor “flat earth.” ( ① ) It represents a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. ( ② ) This framework, however, can be misleading — especially if we extend the metaphor. ( ③ ) As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even. ( ④ ) In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction. ( ⑤ ) They affect how smoothly or directly information can move from point to point in global cyberspace. Thus, while the earth might appear to be increasingly flat from the perspective of international online communication, it is far from frictionless.', o: ['①', '②', '③', '④', '⑤'], a: 3, h: '<i>Rather</i>는 앞에서 ‘~이 아니다’라고 한 뒤에 이어져요.', e: '<i>Rather</i>(오히려)는 ‘꼭 매끄럽고 고른 것은 아니다’라는 부정 뒤에 와야 하고, <i>such surfaces</i>는 링크 표면을 받아요. 또 ④ 뒤의 <i>a similar kind of pull or drag or friction</i>은 주어진 문장의 마찰을 전제로 해요. ③은 뒤에 링크의 겉모습 이야기가 다시 시작되어 맞지 않아요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?', en: true, q: 'It represents a world where information moves across the globe as (A) [ easily / awkwardly ] as a hockey puck seems to slide across an ice rink’s flat surface. This framework, however, can be (B) [ accurate / misleading ] — especially if we extend the metaphor. … Thus, while the earth might appear to be increasingly (C) [ flat / rough ] from the perspective of international online communication, it is far from frictionless.', o: ['easily — accurate — flat', 'easily — misleading — flat', 'easily — misleading — rough', 'awkwardly — accurate — rough', 'awkwardly — misleading — flat'], a: 1, e: '(A) 평평한 표면을 미끄러지는 퍽에 빗댔으므로 <b>easily</b>. (B) <i>however</i>로 앞의 틀에 문제를 제기하므로 <b>misleading</b>. (C) 뒤의 <i>far from frictionless</i>와 대조되는 겉모습이므로 <b>flat</b>이에요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'It ①<u>represents</u> a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. This framework, however, can be misleading — especially if we ②<u>extend</u> the metaphor. As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and ③<u>open</u> does not necessarily mean that surface is smooth or even. Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create an ④<u>opposite</u> kind of pull or drag or friction. They affect how ⑤<u>smoothly</u> or directly information can move from point to point in global cyberspace.', o: ['①', '②', '③', '④', '⑤'], a: 3, h: '문장 첫머리의 연결 표현이 앞뒤를 어떻게 이어 주는지 하나씩 확인하세요.', e: '④ <i>In much the same way</i>(매우 유사한 방식으로)로 이어지므로 링크와 ‘비슷한’ 종류의 마찰이어야 해요. opposite → <b>similar</b>(원문은 <i>a similar kind</i>).' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Open international online access is ①<u>grasped</u> using the metaphor “flat earth.” It represents a world where information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. This framework, however, can be misleading — especially if we extend the metaphor. As anyone who has crossed an ice rink can ②<u>verify</u>, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even. Rather, such surfaces tend to be covered by a wide ③<u>range</u> of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction. They ④<u>ignore</u> how smoothly or directly information can move from point to point in global cyberspace. Thus, while the earth might appear to be increasingly flat from the ⑤<u>viewpoint</u> of international online communication, it is far from frictionless.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④ ignore(무시하다) → 원문은 <b>affect</b>(영향을 미치다). 마찰을 만드는 요소들이니 정보가 얼마나 원활하게 이동하는지에 영향을 줘요. 나머지는 원문의 understood, confirm, array, perspective를 같은 뜻의 말로 바꾼 것이에요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?', en: true, q: 'Open international online access is understood (A) [ using / used ] the metaphor “flat earth.” It represents a world where information moves across the globe as (B) [ easy / easily ] as a hockey puck seems to slide across an ice rink’s flat surface. … Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps (C) [ that / what ] create a certain degree of pull or drag or friction.', o: ['used — easy — that', 'used — easily — what', 'using — easy — what', 'using — easy — that', 'using — easily — that'], a: 4, e: '(A) 뒤에 목적어 <i>the metaphor</i>가 있으므로 능동의 <b>using</b>. (B) 동사 <i>moves</i>를 꾸미므로 부사 <b>easily</b>. (C) 앞의 <i>dips and cracks and bumps</i>를 꾸미는 관계대명사이므로 <b>that</b>. what은 앞에 선행사가 올 수 없어요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?', q: 'It represents a world ①<u>where</u> information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. … As anyone ②<u>who</u> has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even. Rather, such surfaces tend ③<u>to cover</u> by a wide array of dips and cracks and bumps. … They affect how ④<u>smoothly</u> or directly information can move from point to point in global cyberspace. Thus, while the earth might appear ⑤<u>to be</u> increasingly flat from the perspective of international online communication, it is far from frictionless.', o: ['①', '②', '③', '④', '⑤'], a: 2, h: '밑줄마다 의미상 주어를 찾아, 하는 쪽인지 당하는 쪽인지 따져 보세요.', e: '③ 표면이 파인 곳과 틈으로 ‘덮여 있는’ 것이고 뒤에 목적어 없이 <i>by</i>가 이어지므로 수동의 <b>to be covered</b>. ① a world를 꾸미고 뒤가 완전한 절인 관계부사, ② anyone을 꾸미는 주격 관계대명사, ④ can move를 꾸미는 부사, ⑤ appear 뒤의 to부정사로 모두 맞아요.' }
+  ],
+  order: [
+    { s: 1, c: ['Open international online access', 'is understood', 'using the metaphor', '“flat earth.”'] },
+    { s: 2, c: ['It represents a world', 'where information moves', 'across the globe', 'as easily as', 'a hockey puck', 'seems to slide', 'across an ice rink’s flat surface.'] },
+    { s: 3, c: ['This framework, however,', 'can be misleading —', 'especially if', 'we extend', 'the metaphor.'] },
+    { s: 4, c: ['As anyone', 'who has crossed an ice rink', 'can confirm,', 'just because', 'the surface of the rink', 'appears flat and open', 'does not necessarily mean', 'that surface is', 'smooth or even.'] },
+    { s: 5, c: ['Rather,', 'such surfaces', 'tend to be covered by', 'a wide array of', 'dips and cracks and bumps', 'that create', 'a certain degree of', 'pull or drag or friction', 'on any object', 'moving across it.'] },
+    { s: 6, c: ['In much the same way,', 'an array of', 'technological, political, economic, cultural, and linguistic', 'factors can exist', 'and create', 'a similar kind of', 'pull or drag or friction.'] },
+    { s: 7, c: ['They affect', 'how smoothly or directly', 'information can move', 'from point to point in global cyberspace.'] },
+    { s: 8, c: ['Thus,', 'while the earth', 'might appear to be', 'increasingly flat from the perspective of', 'international online communication,', 'it is far from', 'frictionless.'] }
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true, o: ['How Ice Rinks Reveal the Scientific Laws of Friction', 'At Last, Going Online Has Made the Whole World Flat', 'Why Good Metaphors Make Hard Ideas Easy to Grasp', 'Open Access: The Key to Tearing Down Cultural Barriers', 'The Web Looks Level, but Information Still Meets Resistance'], a: 4, e: '지구가 <i>increasingly flat</i>해 보여도 실제로는 <i>far from frictionless</i>라는 결론을 ‘웹은 평평해 보이지만 정보는 여전히 저항을 만난다’로 바꾼 ⑤가 정답이에요. ① 링크는 비유로 든 소재일 뿐이에요. ② 글쓴이가 반박하는 생각이에요. ③ 글은 은유가 오히려 오해를 부를 수 있다고 해요. ④ 온라인 접근이 문화의 벽을 없앤다는 말은 문화도 마찰을 만든다는 내용과 맞지 않아요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'This framework, however, can be misleading — especially if we extend the metaphor. As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that ______________. Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it.', o: ['there are no rough or uneven spots on it', 'it is covered by dips and cracks and bumps', 'anyone can cross it without special training', 'a puck will meet some friction on its way', 'the metaphor was based on a real ice rink'], a: 0, h: '빈칸 뒤의 Rather가 빈칸의 내용을 뒤집는다는 점을 이용하세요.', e: '원문은 <i>surface is smooth or even</i>(표면이 매끄럽고 고르다)이에요. ①은 이것을 ‘거칠거나 고르지 않은 곳이 없다’로 바꿔 쓴 말이에요. ② 원문 낱말을 그대로 썼지만 <i>Rather</i> 뒤의 내용과 같은 말이라, 부정한 뒤 다시 똑같이 말하는 꼴이 돼요. ④도 뒤 문장과 같은 쪽이라 <i>Rather</i>로 이어질 수 없어요. ③⑤는 표면의 상태와 관계가 없어요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true, q: 'The very comparison chosen to show how open the online world is can, once it is <u>  (A)  </u>, draw our attention to the <u>  (B)  </u> that information faces on its way around the globe.', o: ['stretched — shortcuts', 'abandoned — obstacles', 'stretched — obstacles', 'abandoned — perspectives', 'understood — perspectives'], a: 2, h: '글쓴이가 은유를 버렸는지, 아니면 그 은유로 무엇을 했는지 생각해 보세요.', e: '(A) 글쓴이는 은유를 <i>extend</i>, 즉 <b>stretched</b>(더 넓혀) 링크 표면의 실제 모습까지 따라가 봐요. (B) 그러면 온라인 정보가 만나는 <i>pull or drag or friction</i>, 즉 <b>obstacles</b>(걸림돌)가 보여요. ②④ 은유를 버린(abandoned) 것이 아니라 끝까지 이어 쓴 글이에요. ① shortcuts(지름길)는 마찰과 반대예요. ⑤ 두 낱말 모두 원문에 나오지만, perspectives(관점)는 정보가 이동하면서 부딪히는 것이 아니에요.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'To picture the online world as a “flat earth” is to imagine information gliding around the globe as ①<u>effortlessly</u> as a puck on ice. Take the comparison further, however, and it starts to ②<u>deceive</u> us. People who have walked over a rink know that its ③<u>level</u> look says little about how smooth it really is; the cracks and bumps in the ice ④<u>assist</u> whatever travels over it. Conditions such as politics, money, and language act on online information in the same manner, so communication across borders is not as ⑤<u>unobstructed</u> as it seems.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④ assist(돕다)는 틀려요. 원문에서 갈라지고 솟은 부분은 물체에 <i>pull or drag or friction</i>을 만들므로 ‘느리게 하다(slow)’나 ‘방해하다(hinder)’가 되어야 해요. ①은 <i>easily</i>, ②는 <i>misleading</i>, ③은 <i>flat</i>, ⑤는 <i>frictionless</i>를 바꿔 쓴 말이에요. ⑤는 앞에 not이 있어 ‘보이는 것만큼 막힘없지는 않다’로 맞아요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?', q: 'It represents a world where information moves across the globe as easily as a hockey puck seems ⓐ<u>to slide</u> across an ice rink’s flat surface. This framework, however, can be ⓑ<u>misleading</u> — especially if we extend the metaphor. As anyone who ⓒ<u>have</u> crossed an ice rink can confirm, just because the surface of the rink appears ⓓ<u>flat</u> and open does not necessarily mean that surface is smooth or even. … Thus, ⓔ<u>despite</u> the earth might appear to be increasingly flat from the perspective of international online communication, it is far from frictionless.', o: ['1개', '2개', '3개', '4개', '5개'], a: 1, e: '틀린 것은 ⓒ·ⓔ 2개예요. ⓒ 관계대명사 who의 선행사가 단수 <i>anyone</i>이므로 <b>has</b>. ⓔ 뒤에 주어와 동사(<i>the earth might appear</i>)가 있는 절이 오므로 전치사 despite가 아니라 접속사 <b>while</b>. ⓐ seem 뒤의 to부정사, ⓑ 틀이 ‘오해하게 만드는’ 것이므로 능동의 형용사, ⓓ appear의 보어인 형용사로 모두 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?', q: 'The “flat earth” metaphor can be misleading — especially if we extend it. ① As anyone who has crossed an ice rink can confirm, just because the surface of the rink appears flat and open does not necessarily mean that surface is smooth or even. ② Rather, such surfaces tend to be covered by a wide array of dips and cracks and bumps that create a certain degree of pull or drag or friction on any object moving across it. ③ In much the same way, an array of technological, political, economic, cultural, and linguistic factors can exist and create a similar kind of pull or drag or friction. ④ Economic and cultural factors like these may also explain why sports played on ice are more popular in some countries than in others. ⑤ They affect how smoothly or directly information can move from point to point in global cyberspace.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '링크 표면의 마찰을 온라인 정보의 이동에 빗대는 글이에요. ④는 factors와 ice라는 같은 소재를 쓰지만 얼음 위 스포츠의 인기에 대한 이야기라 정보의 이동과 관계가 없어요. ④를 빼면 ③의 여러 요소를 ⑤의 <i>They</i>가 바로 받아요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은? (일부 표현을 바꾸었음)', q: '<span class="box">Such effortless travel, however, is a misleading picture, and this becomes clear when we look at the rink itself more closely.</span>Open international online access is understood using the metaphor “flat earth.” ( ① ) In this world, information moves across the globe as easily as a hockey puck seems to slide across an ice rink’s flat surface. ( ② ) As anyone who has crossed one can confirm, just because its surface appears flat and open does not necessarily mean that surface is smooth or even. ( ③ ) Dips and cracks and bumps tend to cover it, creating a certain degree of friction on any object moving across it. ( ④ ) Technological, political, economic, cultural, and linguistic factors can create a similar kind of friction online. ( ⑤ ) So while the earth might appear to be increasingly flat from the perspective of online communication, it is far from frictionless.', o: ['①', '②', '③', '④', '⑤'], a: 1, e: '‘그런 힘들이지 않는 이동(Such effortless travel)’은 정보가 퍽처럼 쉽게 움직인다는 문장을 받아요. 또 ‘링크 자체를 더 자세히 보면’은 바로 뒤에서 링크를 건너 본 사람의 이야기로 이어져요. 그래서 ②가 알맞아요. ①은 아직 링크도 쉬운 이동도 나오기 전이고, ③부터는 앞이 이미 매끄럽지 않은 표면이나 마찰 이야기라 ‘그런 힘들이지 않는 이동’이 가리킬 말이 없어요. 원문은 <i>This framework, however, can be misleading — especially if we extend the metaphor.</i>예요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은? (일부 표현을 바꾸었음)', en: true, q: 'An ice rink may look flat, yet its surface creates a certain degree of pull or drag or friction on any object moving across it. In much the same way, global cyberspace has <u>dips and cracks and bumps of its own</u>. They affect how smoothly or directly information can move from point to point.', o: ['differences in things like politics or language that hold information back', 'breaks in the cables that carry information between distant countries', 'false stories that mislead people as they search for information', 'weak points in a metaphor that make it hard for people to understand', 'the small number of websites that people around the world can visit'], a: 0, h: '원래 글에서 사이버 공간에 마찰을 만든다고 한 것이 무엇이었는지 떠올려 보세요.', e: '원문은 <i>technological, political, economic, cultural, and linguistic factors</i>가 링크의 파인 곳처럼 마찰을 만든다고 해요. 사이버 공간의 울퉁불퉁한 곳은 이렇게 정보의 이동을 붙잡는 요소들이므로 ①이 정답이에요. ② 갈라진 틈을 글자 그대로 받아들인 오답이에요. ③ 원문의 misleading은 거짓 정보가 아니라 은유에 대한 말이에요. ④⑤는 글에 근거가 없어요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?', q: '(a) ‘평평한 지구’라는 말은 국제적인 온라인 접근을 이해하는 데 쓰인다.<br>(b) 글쓴이는 ‘평평한 지구’라는 틀이 비유를 넓혀 볼 때 특히 오해를 부를 수 있다고 본다.<br>(c) 아이스 링크를 건너 본 사람만이 링크가 평평해 보인다는 것을 알 수 있다.<br>(d) 정보의 이동에 영향을 주는 요소로 기술과 경제뿐 아니라 언어도 꼽힌다.<br>(e) 국제 온라인 의사소통의 관점에서 보면 지구는 갈수록 덜 평평해 보인다.', o: ['1개', '2개', '3개', '4개', '5개'], a: 2, e: '일치하는 것은 (a)·(b)·(d) 3개예요. (a) <i>Open international online access is understood using the metaphor</i>. (b) <i>especially if we extend the metaphor</i>. (d) <i>technological, political, economic, cultural, and linguistic factors</i>. (c) 건너 본 사람이 확인해 줄 수 있는 것은 평평해 보여도 꼭 매끄럽지는 않다는 점이에요. 평평해 보인다는 것을 그 사람들만 안다는 말은 없어요. (e) <i>might appear to be increasingly flat</i>, 점점 더 평평해 보일 수 있다고 했어요.' },
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?', o: ['민준: 인터넷에 연결되기만 하면 어느 나라에서든 정보가 똑같이 원활하게 오간다는 것이 글쓴이의 생각이야.', '서연: 글쓴이는 온라인 세계가 평평해 보인다는 인상조차 인정하지 않아.', '지호: 기술이 충분히 발전하면 정보의 이동을 막는 마찰이 모두 사라질 거라고 글쓴이는 내다봐.', '하은: 글쓴이는 아이스 링크가 정말 매끄럽기 때문에 ‘평평한 지구’에 잘 어울리는 비유라고 봐.', '도윤: 공개된 외국 자료를 열어 볼 수는 있어도 언어 때문에 활용하기 어렵다면, 글쓴이가 말한 마찰의 예가 될 수 있어.'], a: 4, e: '글쓴이는 <i>linguistic</i> 요소도 마찰을 만들어 정보가 <i>smoothly or directly</i> 이동하는 데 영향을 준다고 했으니, 열려 있어도 언어 때문에 막히는 경우는 알맞은 예예요. ① 여러 요소에 따라 달라진다고 했어요. ② <i>might appear to be increasingly flat</i>이라며 그렇게 보일 수 있다는 점은 인정해요. ③ 기술도 마찰을 만드는 요소로 꼽았고, 마찰이 사라진다는 말은 없어요. ④ 링크가 꼭 매끄러운 것은 아니라고 했어요.' }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "access": "/assets/say/access.mp3",
+  "metaphor": "/assets/say/metaphor.mp3",
+  "represent": "/assets/say/represent.mp3",
+  "slide": "/assets/say/slide.mp3",
+  "surface": "/assets/say/surface.mp3",
+  "framework": "/assets/say/framework.mp3",
+  "misleading": "/assets/say/misleading.mp3",
+  "extend": "/assets/say/extend.mp3",
+  "confirm": "/assets/say/confirm.mp3",
+  "not necessarily": "/assets/say/not-necessarily.mp3",
+  "even": "/assets/say/even.mp3",
+  "tend to": "/assets/say/tend-to.mp3",
+  "a wide array of": "/assets/say/a-wide-array-of.mp3",
+  "crack": "/assets/say/crack.mp3",
+  "bump": "/assets/say/bump.mp3",
+  "degree": "/assets/say/degree.mp3",
+  "friction": "/assets/say/friction.mp3",
+  "linguistic": "/assets/say/linguistic.mp3",
+  "factor": "/assets/say/factor.mp3",
+  "affect": "/assets/say/affect.mp3",
+  "increasingly": "/assets/say/increasingly.mp3",
+  "perspective": "/assets/say/perspective.mp3",
+  "far from": "/assets/say/far-from.mp3",
+  "frictionless": "/assets/say/frictionless.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3",
+  "s7.mp3",
+  "s8.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>
