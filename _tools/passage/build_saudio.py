@@ -32,6 +32,7 @@ PRON.update({'may no longer use': 'mˈeɪ nˌoʊ lˈɑːŋɡɚ jˈuːz', 'clubs 
 PRON.update({'Saint Louis': 'sˈeɪnt lˈuːɪs', 'Medici': 'mˈɛdɪtʃi', 'shoe size increases': 'ʃˈuː sˈaɪz ɪnkɹˈiːsᵻz', 'also use other': 'ˈɔːlsoʊ jˈuːz ˈʌðɚ', 'zeitgeber': 'zˈaɪtɡˌeɪbɚ', 'in-group': 'ˈɪnɡɹˌuːp'})  # 2020 11월 고1(2020-11-g1)
 PRON.update({'had to use': 'hædtə jˈuːz', 'Bridgend': 'bɹɪdʒˈɛnd', 'Dainin': 'dˈaɪnɪn', 'Katagiri': 'kˌɑːtɑːɡˈɪɹi', 'Christiaan': 'kɹˈɪstʃən', 'Huygens': 'hˈaɪɡənz', 'Byrne': 'bˈɜːn', 'Hediger': 'hˈɛdɪɡɚ'})  # 2020 3월 고2(2020-03-g2)
 PRON.update({'plant uses': 'plˈænt jˈuːzᵻz', 'distributing': 'dɪstɹˈɪbjuːɾɪŋ', 'recency': 'ɹˈiːsənsi', 'Rokeach': 'ɹoʊkˈiːtʃ', 'Uluru': 'ˌuːləɹˈuː', 'Ayers': 'ˈɛɹz', 'combat it': 'kəmbˈæt ɪt'})  # 2020 6월 고2(2020-06-g2)
+PRON.update({'turn lead into': 'tˈɜːn lˈɛd ˌɪntʊ', 'from lead to gold': 'fɹʌm lˈɛd tə ɡˈoʊld', 'many alternate paths': 'mˈɛni ˈɔːltɚnət pˈæθs', 'Noah': 'nˈoʊə', 'Harari': 'hɑːɹˈɑːɹi', 'Byrd': 'bˈɜːd', 'Granovetter': 'ɡɹˈænəvˌɛɾɚ', 'Christakis': 'kɹɪstˈɑːkɪs', 'sapiens': 'sˈeɪpiənz', 'Ariane': 'ˌɑːɹiˈæn', 'recreation of a similar': 'ɹˌiːkɹiːˈeɪʃən əvə sˈɪmɪlɚ'})  # 2020 11월 고2(2020-11-g2)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
