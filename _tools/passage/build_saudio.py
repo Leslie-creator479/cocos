@@ -26,6 +26,7 @@ PRON.update({'Diderot': 'dˈiːdəɹoʊ'})  # 2021 6월 고2(2021-06-g2) 31번
 PRON.update({'inhabitants live together': 'ɪnhˈæbɪtənts lˈɪv təɡˈɛðɚ', 'Tchaikovsky': 'tʃaɪkˈɔːfski', 'Berlioz': 'bˈɛɹliˌoʊz', 'compound the stress': 'kəmpˈaʊnd ðə stɹˈɛs'})  # 2021 3월 고2(2021-03-g2)
 PRON.update({'Inuit': 'ˈɪnjuːɪt', 'ethos': 'ˈiːθɑːs'})  # 2021 9월 고2(2021-09-g2) 36번
 PRON.update({'Ariely': 'ˌɑːɹiˈɛli', 'uplift': 'ˈʌplɪft', 'Montesquieu': 'mˌɑːntəskjˈuː'})  # 2021 11월 고2(2021-11-g2)
+PRON.update({'record everything': 'ɹᵻkˈɔːɹd ˈɛvɹɪθˌɪŋ', 'interrupt': 'ˌɪntɚɹˈʌpt'})  # 2020 3월 고1(2020-03-g1) 20·41-42번
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()

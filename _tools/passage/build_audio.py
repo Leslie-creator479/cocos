@@ -10,7 +10,7 @@ BASE = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-file
 FILES = {'kokoro-v1.0.int8.onnx': 'model', 'voices-v1.0.bin': 'voices'}
 VOICE, SPEED = 'af_heart', 0.9
 # 단어 발음 고침(철자는 같고 발음이 다른 말 등): 단어 -> 발음기호
-WPRON = {'live through': 'lˈɪv θɹˈuː', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs', 'graduate from': 'ɡɹˈædʒuːˌeɪt fɹʌm', 'ethos': 'ˈiːθɑːs'}
+WPRON = {'live through': 'lˈɪv θɹˈuː', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs', 'graduate from': 'ɡɹˈædʒuːˌeɪt fɹʌm', 'ethos': 'ˈiːθɑːs', 'interrupt': 'ˌɪntɚɹˈʌpt', 'suspect': 'səspˈɛkt'}
 
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)

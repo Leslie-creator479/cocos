@@ -1,0 +1,1109 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2020 3월 고1 43~45번 · 불이 난 날의 교훈</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2020 3월 학력평가 · 고1', '43~45번 · 장문(순서·지칭·내용)'],
+  h1: '불이 난 날의 교훈: Dorothy는 무엇을 배웠을까?',
+  enTitle: 'The Lid on the Pot: What Dorothy Learned from a Kitchen Fire',
+  gist: '프렌치프라이를 만들려다 불을 낸 Dorothy를 부모님은 고함치지 않고 따뜻하게 대했다. Dorothy는 부모님처럼 친절한 말을 더 많이 쓰기로 마음먹었다.',
+  footer: '지문 출처: 2020년 3월 서울특별시 교육청 학력평가 43~45번',
+  brief: {
+    one: 'Dorothy가 통화하다가 부엌에 <b>불을 내고 손을 데었어요</b>. 그런데 부모님이 고함치지 않고 따뜻하게 대해 주자, Dorothy는 <b>친절한 말을 더 많이 쓰기로</b> 마음먹었어요.',
+    flow: [
+      { s: [1, 2, 3, 4, 5, 6], t: '통화하다 잊은 냄비', d: '프렌치프라이를 만들려고 기름 냄비를 올려 뒀는데 친구에게 전화가 왔어. 한참 수다를 떨다 보니 부엌에서 이상한 불빛이 보여!' },
+      { s: [7, 8, 9, 10, 11, 12, 13, 14], t: '침착하게 불 끄기', d: '기름에 불이 붙었어. 물을 끼얹으면 안 된다는 걸 떠올리고 뚜껑을 덮어 껐지만 손을 데었어.' },
+      { s: [15, 16, 17, 18, 19, 20], t: '달려온 부모님', d: '이상하게 여긴 Samantha가 부모님께 전화한 거야. 어머니는 우는 Dorothy를 꼭 안고 무슨 일인지 물었어.' },
+      { s: [21, 22, 23, 24], turn: '그런데', t: '혼날 줄 알았는데', d: '아버지는 화내는 대신 웃으면서, 폭발하지 않게 자기도 뚜껑을 덮는다고 했어. 다시는 그러지 말라는 말도 잊지 않았지.' },
+      { s: [25, 26, 27, 28, 29, 30], turn: '결국', t: '뜻밖의 교훈', d: '부모님은 불 이야기를 할 줄 알았는데, Dorothy는 부모님처럼 친절한 말을 더 쓰겠다고 했어. 욱하는 성질이 있던 딸이라 부모님은 정말 고마웠지.' }
+    ],
+    keys: [['put out the flames', '불을 끄다'], ['keep me from exploding', '내가 폭발하지 않게 하다'], ['use kind words', '친절한 말을 쓰다']],
+    tips: [
+      ['11번', '<i>put it out</i>의 <i>it</i>은 불이에요. 이 문장은 Dorothy가 머릿속으로 떠올린 말이라 따옴표가 없어요.'],
+      ['16번', '<i>had suspected</i>, <i>had phoned</i> → 부모님이 집에 온 것보다 먼저 일어난 일이에요. 부모님이 왜 급히 왔는지 뒤에서 설명해 줘요.'],
+      ['22번', '<i>I also put my lid on</i> → 냄비에 뚜껑을 덮은 일(12번)에 빗대어, 화가 터지지 않게 참는다는 뜻으로 한 말이에요.'],
+      ['24번', '누가 말했는지 적혀 있지 않지만, 앞에서 아버지가 하던 말이 <i>But</i>으로 이어진 거예요. 대화문에서는 누가 누구에게 하는 말인지 표시하며 읽으세요.']
+    ],
+    ask: [
+      ['부모님은 Dorothy에게 무슨 일이 생긴 것을 어떻게 알고 급히 왔을까?', 'Dorothy가 갑자기 전화기를 떨어뜨리자 Samantha가 뭔가 잘못되었다고 의심하고 부모님께 전화했기 때문이에요. (15~16번)'],
+      ['Dorothy가 배운 ‘큰 교훈’은 무엇일까?', '부모님처럼 친절한 말을 더 많이 쓰는 것이에요. 부모님은 불에 관한 이야기를 예상했지만 그것과는 다른 내용이었어요. (26~29번)']
+    ]
+  },
+  sentences: [
+    { en: 'Dorothy was home alone.', ko: 'Dorothy는 혼자 집에 있었다.' },
+    { en: 'She was busy with a school project, and suddenly wanted to eat French fries.', ko: '그녀는 학교 프로젝트로 바빴고, 갑자기 프렌치프라이를 먹고 싶었다.' },
+    { en: 'She peeled two potatoes, sliced them up and put a pot with cooking oil on the stove.', ko: '그녀는 감자 두 개를 깎아 얇게 썰고 식용유를 넣은 냄비를 스토브에 올렸다.' },
+    { en: 'Then the telephone rang.', ko: '그때 전화벨이 울렸다.' },
+    { en: 'It was her best friend Samantha.', ko: '그녀의 가장 친한 친구 Samantha였다.' },
+    { en: 'While chatting away on the phone, Dorothy noticed a strange light shining from the kitchen, and then she remembered about the pot of oil on the stove!', ko: '전화로 수다를 떨다가 Dorothy는 부엌에서 비치는 이상한 불빛을 알아차렸고, 그때 그녀는 기름을 넣은 냄비를 스토브에 올려 둔 것이 기억났다!' },
+    { en: 'Dorothy dropped the phone and rushed to the kitchen.', ko: 'Dorothy는 전화기를 떨어뜨리고 부엌으로 달려갔다.' },
+    { en: 'The oil was on fire.', ko: '기름에 불이 붙어 있었다.' },
+    { en: '“Chill! Take a deep breath,” she said to herself.', ko: '“진정해! 심호흡해.”라고 그녀는 혼잣말을 했다.' },
+    { en: 'What did they teach us not to do in a situation like this?', ko: '이런 상황에서 하지 말라고 배운 것은 뭐였지?' },
+    { en: 'Don’t try to put it out by throwing water on it, because it will cause an explosion, she remembered.', ko: '물을 끼얹어서 불을 끄려고 하지 마라, 왜냐하면 그렇게 하면 폭발을 일으킬 테니까, 하고 그녀는 기억해 냈다.' },
+    { en: 'She picked up the pot’s lid and covered the pot with it to put out the flames.', ko: '그녀는 냄비 뚜껑을 집어 들었고 불을 끄려고 그것으로 냄비를 덮었다.' },
+    { en: 'In the process she burned her hands.', ko: '그 과정에서 그녀는 손을 데었다.' },
+    { en: 'Dorothy felt dizzy and sat down at the kitchen table.', ko: 'Dorothy는 머리가 어질어질해서 부엌 식탁에 앉았다.' },
+    { en: 'A couple of minutes later, her parents came rushing into the house.', ko: '몇 분 후 그녀의 부모님이 집으로 급히 들어왔다.' },
+    { en: 'Samantha had suspected that something might be wrong after Dorothy dropped the phone just like that, and she had phoned Dorothy’s parents.', ko: 'Samantha는 Dorothy가 그렇게 전화기를 떨어뜨린 후에 뭔가 잘못된 것이 아닌가 하고 의심했고, Dorothy의 부모님께 전화를 걸었던 것이다.' },
+    { en: 'Dorothy started to cry.', ko: 'Dorothy는 울기 시작했다.' },
+    { en: 'Her mother hugged her tightly and looked at the wound.', ko: '그녀의 어머니는 그녀를 꼭 껴안고 상처를 봤다.' },
+    { en: '“Tell me what happened,” she said.', ko: '“무슨 일이 있었는지 말해 봐.”라고 어머니가 말했다.' },
+    { en: 'Dorothy told her, sobbing and sniffing.', ko: 'Dorothy는 흐느껴 울면서 코를 훌쩍거리며 어머니에게 말했다.' },
+    { en: '“Aren’t you going to yell at me?” she asked them through the tears.', ko: '“저한테 고함지르지 않으실 건가요?”라고 그녀는 눈물을 흘리며 그들에게 물었다.' },
+    { en: 'Her father answered with a smile, “I also put my lid on to keep me from exploding.”', ko: '그녀의 아버지는 미소를 지으면서 “폭발하지 않게 나도 내 뚜껑을 덮는단다.”라고 대답했다.' },
+    { en: 'Dorothy looked at him, relieved.', ko: 'Dorothy는 안심한 채 그를 바라보았다.' },
+    { en: '“But be careful not to be so irresponsible again.”', ko: '“하지만 다시는 그렇게 무책임하게 행동하지 않도록 조심하렴.”' },
+    { en: 'A while later, after the wound had been treated, the family sat around the kitchen table and talked.', ko: '얼마 후 그 상처를 치료한 뒤, 가족들은 부엌 식탁에 둘러앉아 이야기를 나누었다.' },
+    { en: '“I learned a big lesson today,” Dorothy said.', ko: '“저는 오늘 큰 교훈을 배웠어요.”라고 Dorothy는 말했다.' },
+    { en: 'Her parents expected her to say something about the fire.', ko: '그녀의 부모님은 그녀가 불이 난 것에 대해 뭐라고 말할 것이라고 예상했다.' },
+    { en: 'But she talked about something different.', ko: '하지만 그녀는 다른 것에 관해 말했다.' },
+    { en: '“I have decided to use kind words more just like you.”', ko: '“저도 엄마와 아빠처럼 친절한 말을 더 많이 쓰기로 했어요.”' },
+    { en: 'Her parents were very grateful, because Dorothy had quite a temper.', ko: 'Dorothy는 꽤나 욱하는 성질이 있었기 때문에 그녀의 부모님은 매우 감사함을 느꼈다.' }
+  ],
+  gloss: [['chill', '진정하다'], ['sob', '흐느껴 울다'], ['sniff', '코를 훌쩍거리다'], ['have a temper', '욱하는 성질이 있다']],
+  vocab: [
+    { w: 'peel', p: '동', m: '깎다, 껍질을 벗기다' },
+    { w: 'slice', p: '동', m: '얇게 썰다' },
+    { w: 'chat away', p: '숙', m: '한참 수다를 떨다' },
+    { w: 'notice', p: '동', m: '알아차리다' },
+    { w: 'rush', p: '동', m: '급히 가다, 달려가다' },
+    { w: 'on fire', p: '숙', m: '불이 붙은, 불타는' },
+    { w: 'chill', p: '동', m: '진정하다' },
+    { w: 'put out', p: '숙', m: '(불을) 끄다' },
+    { w: 'cause', p: '동', m: '일으키다, 초래하다' },
+    { w: 'explosion', p: '명', m: '폭발' },
+    { w: 'lid', p: '명', m: '뚜껑' },
+    { w: 'flame', p: '명', m: '불길, 불꽃' },
+    { w: 'burn', p: '동', m: '(불에) 데다, 태우다' },
+    { w: 'dizzy', p: '형', m: '어질어질한' },
+    { w: 'suspect', p: '동', m: '(~이 아닌가 하고) 의심하다' },
+    { w: 'tightly', p: '부', m: '꼭, 단단히' },
+    { w: 'wound', p: '명', m: '상처' },
+    { w: 'sob', p: '동', m: '흐느껴 울다' },
+    { w: 'yell at', p: '숙', m: '~에게 고함지르다' },
+    { w: 'explode', p: '동', m: '폭발하다' },
+    { w: 'relieved', p: '형', m: '안심한' },
+    { w: 'irresponsible', p: '형', m: '무책임한' },
+    { w: 'treat', p: '동', m: '치료하다' },
+    { w: 'expect', p: '동', m: '예상하다, 기대하다' },
+    { w: 'grateful', p: '형', m: '감사하는, 고마워하는' },
+    { w: 'temper', p: '명', m: '욱하는 성질, 화' }
+  ],
+  map: {
+    sub: '글의 구조: 부엌의 불 → 부모님의 반응 → Dorothy의 다짐',
+    core: { t: '불이 난 날의 교훈', k: 'I learned a big lesson today', s: [26, 29], note: '<b>불이 난 날의 교훈</b> — 불에 관한 교훈일 것 같지만, Dorothy가 말한 교훈은 <i>to use kind words more</i>, 곧 말하는 태도에 관한 것이었어요.' },
+    left: [
+      { t: '사건', sub: '통화하다 잊은 기름 냄비', k: 'The oil was on fire', s: [2, 3, 6, 8], note: '<b>사건</b> — 프렌치프라이를 만들려고 기름 냄비를 올려 두고 통화하다가 불이 났어요.' },
+      { t: '대처', sub: '물 대신 뚜껑으로', k: 'covered the pot with it', s: [9, 10, 11, 12, 13], note: '<b>대처</b> — 물을 끼얹으면 안 된다는 것을 떠올리고 뚜껑으로 냄비를 덮었어요. 그 과정에서 손을 데었어요.' }
+    ],
+    right: [
+      { t: '반응 1 · 어머니', sub: '꼭 안아 주고 상처를 봄', k: 'hugged her tightly', s: [18, 19], note: '<b>반응 1 · 어머니</b> — 나무라기 전에 Dorothy를 꼭 안고 상처를 본 뒤 무슨 일이 있었는지 물었어요.' },
+      { t: '반응 2 · 아버지', sub: '미소로 답한 뚜껑 이야기', k: 'I also put my lid on', s: [21, 22, 23, 24], note: '<b>반응 2 · 아버지</b> — 화가 폭발하지 않게 자신도 뚜껑을 덮는다고 재치 있게 답했어요. 그러면서도 <i>be careful not to be so irresponsible again</i>이라고 분명히 일러 주었어요.' }
+    ],
+    end: { t: '다짐 (요지)', sub: '친절한 말을 더 많이', k: 'use kind words more', s: [28, 29, 30], note: '<b>결론(요지)</b> — 부모님의 따뜻한 태도를 본 Dorothy는 부모님처럼 친절한 말을 더 많이 쓰기로 했어요. 욱하는 성질이 있던 딸의 변화라 부모님은 매우 고마워했어요.' }
+  },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true,
+      o: ['the safest way to put out an oil fire at home', 'a lesson in kindness a girl learned after a kitchen fire', 'the danger of staying on the phone for too long', 'reasons why teenagers should not be left home alone', 'a friendship that grew stronger through an accident'],
+      a: 1, h: '이야기의 소재가 아니라, 마지막에 Dorothy가 무엇을 배웠다고 말하는지 보세요.', e: 'Dorothy는 큰 교훈을 배웠다며 <i>I have decided to use kind words more just like you</i>라고 말해요. 부엌에서 불을 낸 뒤 부모님에게서 친절함을 배운 이야기이므로 ②가 주제예요. ①·③은 이야기의 앞부분 소재만 가져온 오답이에요.' },
+    { type: '요지', p: '윗글에서 얻을 수 있는 교훈으로 가장 적절한 것은?',
+      o: ['위급한 상황일수록 당황하지 말고 배운 대로 침착하게 행동해야 한다.', '요리를 하는 동안에는 자리를 비우거나 다른 일을 하지 말아야 한다.', '좋은 친구는 위험한 순간에 먼저 알아차리고 도움의 손길을 내민다.', '자녀가 큰 잘못을 했을 때는 엄하게 꾸짖어 책임을 지게 해야 한다.', '잘못한 자녀를 화내지 않고 따뜻하게 대하면 자녀도 그 태도를 배운다.'],
+      a: 4, h: '①~③처럼 이야기의 한 장면에만 맞는 말은 아닌지 확인하세요.', e: '부모님은 고함치는 대신 안아 주고 미소로 답했고, Dorothy는 <i>just like you</i>(부모님처럼) 친절한 말을 더 쓰겠다고 했어요. ①·②·③은 각각 불을 끄는 장면, 통화 장면, Samantha의 행동에만 맞는 말이라 결말을 담지 못해요. ④는 부모님이 한 행동과 반대예요.' },
+    { type: '내용 이해', p: '윗글에서 Dorothy가 “Aren’t you going to yell at me?”라고 물은 까닭으로 가장 적절한 것은?',
+      o: ['부모님이 자신의 말을 믿지 않는 것처럼 보여서', '어머니가 상처를 보고도 아무 말을 하지 않아서', '자기 때문에 불이 났으니 부모님이 화를 낼 줄 알아서', 'Samantha가 부모님께 사실과 다르게 말했다고 생각해서', '덴 손이 아파서 이야기를 빨리 끝내고 싶어서'],
+      a: 2, e: 'Aren’t you going to ~?는 ‘~하지 않으실 건가요?’라는 뜻이에요. 자기가 올려 둔 냄비에서 불이 났는데도 어머니가 꼭 안아 주기만 하자, 혼날 줄 알았던 Dorothy가 뜻밖이라 물은 말이에요. ② 어머니는 상처를 보고 <i>Tell me what happened</i>라고 말했어요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?',
+      o: ['Dorothy는 학교 프로젝트를 하던 중에 프렌치프라이가 먹고 싶어졌다.', 'Dorothy는 친구와 통화하다가 부엌에서 비치는 이상한 불빛을 보았다.', 'Dorothy는 불을 끈 뒤 어지러워서 부엌 식탁에 앉았다.', 'Dorothy는 부모님께 직접 전화를 걸어 집에 와 달라고 했다.', '가족은 상처를 치료한 뒤에 식탁에 둘러앉아 이야기했다.'],
+      a: 3, h: '부모님이 어떻게 집에 급히 오게 되었는지 16번 문장에서 확인하세요.', e: '부모님께 전화한 사람은 Dorothy가 아니라 Samantha예요. <i>Samantha had suspected that something might be wrong</i>, 그래서 Dorothy의 부모님께 전화를 걸었어요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+      q: 'After a fire she had caused in the kitchen, Dorothy was met with <u>  (A)  </u> instead of anger, which made her want to speak more <u>  (B)  </u>.',
+      en: true,
+      o: ['understanding — gently', 'understanding — honestly', 'punishment — gently', 'punishment — honestly', 'silence — quickly'],
+      a: 0, e: '(A) 어머니는 꼭 안아 주었고 아버지는 <i>with a smile</i> 답했으므로 화 대신 <b>understanding</b>(이해)을 만난 거예요. (B) Dorothy는 <i>to use kind words more</i>를 다짐했으므로 <b>gently</b>(상냥하게)예요. ② honestly는 솔직하게 말한다는 뜻인데, Dorothy의 다짐은 솔직함이 아니라 친절함에 관한 것이에요. ③ punishment(벌)를 받지는 않았어요. 요약문: 부엌에서 불을 낸 뒤 Dorothy는 화가 아니라 (A)이해를 받았고, 그래서 더 (B)상냥하게 말하고 싶어졌다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: '“I learned a big lesson today,” Dorothy said. Her parents expected her to say something about the fire. But she talked about something different. “I have decided to ______________ just like you.” Her parents were very grateful, because Dorothy had quite a temper.',
+      en: true,
+      o: ['cook meals for the family', 'watch the pot carefully', 'use kind words more', 'call my friends less often', 'keep the kitchen clean'],
+      a: 2, h: '빈칸 뒤에서 부모님이 고마워한 이유를 보세요.', e: '부모님이 고마워한 이유가 <i>because Dorothy had quite a temper</i>(욱하는 성질이 있어서)이므로, 다짐은 말과 성격에 관한 것이어야 해요. ②는 불에 관한 이야기인데, 바로 앞에서 불이 아닌 <i>something different</i>에 관해 말했다고 했어요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'A while later, after the wound had been treated, the family sat around the kitchen table and talked. “I learned a big lesson today,” Dorothy said. Her parents expected her to ______________. But she talked about something different. “I have decided to use kind words more just like you.”',
+      en: true,
+      o: ['promise to speak more kindly', 'ask for another plate of fries', 'explain her school project', 'complain about her best friend', 'say something about the fire'],
+      a: 4, e: 'But she talked about something different가 이어지므로, 빈칸에는 실제로 한 말과 다른 내용이 와야 해요. 불이 난 날 큰 교훈을 배웠다고 하면 불에 관한 말을 기대하는 것이 자연스러우므로 ⑤가 정답이에요. ①은 Dorothy가 실제로 한 말이라 something different가 될 수 없어요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Dorothy started to cry. Her mother hugged her tightly and looked at the wound. “Tell me what happened,” she said. Dorothy told her, sobbing and sniffing. “Aren’t you going to yell at me?” she asked them through the tears. Her father answered with a smile, “I also put my lid on to ______________.” Dorothy looked at him, relieved. “But be careful not to be so irresponsible again.” A while later, after the wound had been treated, the family sat around the kitchen table and talked. “I learned a big lesson today,” Dorothy said. Her parents expected her to say something about the fire. But she talked about something different. “I have decided to use kind words more just like you.” Her parents were very grateful, because Dorothy had quite a temper.',
+      en: true,
+      o: ['show you how to put out a fire', 'stop my anger from boiling over', 'save the oil left in the pot', 'keep you from crying any longer', 'hide how badly my hands hurt'],
+      a: 1, h: 'Dorothy가 바로 앞에서 무엇을 물었는지, 뚜껑이 앞에서 어떤 일을 했는지 함께 생각해 보세요.', e: '원문은 <i>keep me from exploding</i>(내가 폭발하지 않게 하다)이에요. 고함지르지 않을 거냐는 물음에 대한 답이므로 ‘내 화가 끓어 넘치지 않게 하다’로 바꾼 ②가 정답이에요. ①·③은 lid를 진짜 냄비 뚜껑으로만 읽은 함정이에요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+      q: '<span class="box">A couple of minutes later, her parents came rushing into the house. Samantha had suspected that something might be wrong after Dorothy dropped the phone just like that, and she had phoned Dorothy’s parents.</span>(A) Her father answered with a smile, “I also put my lid on to keep me from exploding.” Dorothy looked at him, relieved. “But be careful not to be so irresponsible again.”<br><br>(B) Dorothy told her, sobbing and sniffing. “Aren’t you going to yell at me?” she asked them through the tears.<br><br>(C) Dorothy started to cry. Her mother hugged her tightly and looked at the wound. “Tell me what happened,” she said.',
+      o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+      a: 4, h: '누가 묻고 누가 답하는지 짝을 지어 보세요.', e: '부모님이 들어오자 Dorothy가 울고 어머니가 무슨 일인지 묻는 (C) → 어머니에게 대답하고 고함지르지 않을 거냐고 묻는 (B) → 그 물음에 아버지가 답하는 (A)의 순서예요. (B)의 told her는 (C)의 <i>Tell me what happened</i>에 대한 대답이고, (A)의 answered는 (B)의 물음에 대한 대답이에요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+      q: '<span class="box">In the process she burned her hands.</span>The oil was on fire. ( ① ) “Chill! Take a deep breath,” she said to herself. ( ② ) What did they teach us not to do in a situation like this? ( ③ ) Don’t try to put it out by throwing water on it, because it will cause an explosion, she remembered. She picked up the pot’s lid and covered the pot with it to put out the flames. ( ④ ) Dorothy felt dizzy and sat down at the kitchen table. ( ⑤ ) A couple of minutes later, her parents came rushing into the house.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3, h: '손을 델 만한 ‘과정’이 어떤 행동인지 찾으세요.', e: '<i>In the process</i>(그 과정에서)는 뚜껑으로 냄비를 덮어 불을 끄는 행동을 가리켜요. 그래서 그 문장 바로 뒤인 ④가 맞아요. ①~③ 앞에는 아직 불을 끄는 행동이 없고, ⑤ 앞의 식탁에 앉는 일은 손을 델 과정이 아니에요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?',
+      q: 'Don’t try to put it out by throwing water on it, because it will (A) [ cause / prevent ] an explosion, she remembered. … Dorothy started to cry. Her mother hugged her (B) [ tightly / loosely ] and looked at the wound. … “I have decided to use kind words more just like you.” Her parents were very (C) [ grateful / disappointed ], because Dorothy had quite a temper.',
+      en: true,
+      o: ['cause — tightly — grateful', 'cause — tightly — disappointed', 'cause — loosely — grateful', 'prevent — tightly — grateful', 'prevent — loosely — disappointed'],
+      a: 0, e: '(A) 물을 끼얹지 말아야 하는 이유이므로 폭발을 <b>cause</b>(일으키다). (B) 우는 딸을 달래는 장면이므로 <b>tightly</b>(꼭). (C) 욱하는 성질이 있던 딸이 친절한 말을 더 쓰겠다고 했으니 부모님은 <b>grateful</b>(고마워하는)해요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Dorothy dropped the phone and ①<u>rushed</u> to the kitchen. The oil was on fire. … Dorothy felt ②<u>dizzy</u> and sat down at the kitchen table. A couple of minutes later, her parents came rushing into the house. Samantha had suspected that something might be wrong after Dorothy ③<u>dropped</u> the phone just like that, and she had phoned Dorothy’s parents. … “Aren’t you going to yell at me?” she asked them through the tears. Her father answered with a smile, “I also put my lid on to keep me from exploding.” Dorothy looked at him, ④<u>terrified</u>. … “I learned a big lesson today,” Dorothy said. Her parents expected her to say something about the fire. But she talked about something ⑤<u>different</u>.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3, h: '밑줄마다 바로 앞에서 어떤 일이 있었는지 확인해 보세요.', e: '④ terrified(겁에 질린) → <b>relieved</b>(안심한). 혼날까 봐 걱정하던 Dorothy에게 아버지가 미소를 지으며 화내지 않겠다는 뜻으로 답했으므로, 마음이 놓였다고 해야 자연스러워요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'While chatting away on the phone, Dorothy ①<u>spotted</u> a strange light shining from the kitchen, and then she remembered about the pot of oil on the stove! … She picked up the pot’s lid and covered the pot with it to ②<u>extinguish</u> the flames. … Her father answered with a smile, “I also put my lid on to keep me from exploding.” Dorothy looked at him, relieved. “But be careful not to be so ③<u>cautious</u> again.” A while later, after the wound had been ④<u>cared for</u>, the family sat around the kitchen table and talked. … “I have ⑤<u>chosen</u> to use kind words more just like you.”',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 2, h: '밑줄 친 말은 원문의 낱말을 바꿔 쓴 것이에요. 아버지가 다시는 하지 말라고 한 행동이 무엇인지 떠올려 보세요.', e: '③ cautious(조심스러운) → <b>irresponsible</b>(careless). 기름 냄비를 올려 두고 잊어버린 일을 다시 하지 말라는 말이므로 ‘무책임한’이라는 뜻이어야 해요. 나머지는 원문의 noticed, put out, treated, decided를 비슷한 뜻으로 바꾼 말이에요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
+      q: 'While (A) [ chatting / chatted ] away on the phone, Dorothy noticed a strange light shining from the kitchen. … Samantha had suspected (B) [ that / what ] something might be wrong after Dorothy dropped the phone just like that. … A while later, after the wound had (C) [ treated / been treated ], the family sat around the kitchen table and talked.',
+      en: true,
+      o: ['chatting — that — treated', 'chatting — that — been treated', 'chatting — what — been treated', 'chatted — that — treated', 'chatted — what — been treated'],
+      a: 1, e: '(A) 수다를 떤 사람은 주어 Dorothy이므로 능동의 현재분사 <b>chatting</b>. (B) 뒤에 something might be wrong이라는 완전한 절이 오므로 접속사 <b>that</b>. (C) 상처는 치료를 ‘받는’ 것이므로 수동태 <b>been treated</b>예요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?',
+      q: 'She peeled two potatoes, sliced ①<u>it</u> up and put a pot with cooking oil on the stove. … Dorothy noticed a strange light ②<u>shining</u> from the kitchen, and then she remembered about the pot of oil on the stove! … Don’t try to put it out by ③<u>throwing</u> water on it, because it will cause an explosion, she remembered. She picked up the pot’s lid and covered the pot with it ④<u>to put</u> out the flames. … “Tell me ⑤<u>what</u> happened,” she said.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 0, h: '대명사가 앞의 어떤 말을 받는지, 하나인지 여럿인지 확인하세요.', e: '① it → <b>them</b>. 얇게 썬 것은 복수인 <i>two potatoes</i>이므로 them으로 받아야 해요. ② 불빛이 ‘비치는’ 것이므로 현재분사, ③ 전치사 by 뒤의 동명사, ④ ‘끄기 위해’라는 목적의 to부정사, ⑤ happened의 주어이면서 ‘무슨 일’을 뜻하는 what은 모두 맞아요.' }
+  ],
+  order: [
+    { s: 2, c: ['She was busy', 'with a school project,', 'and suddenly wanted', 'to eat', 'French fries.'] },
+    { s: 3, c: ['She peeled', 'two potatoes,', 'sliced them up', 'and put a pot', 'with cooking oil', 'on the stove.'] },
+    { s: 5, c: ['It', 'was', 'her best friend', 'Samantha.'] },
+    { s: 6, c: ['While chatting away', 'on the phone,', 'Dorothy noticed', 'a strange light', 'shining from the kitchen,', 'and then she remembered', 'about the pot of oil', 'on the stove!'] },
+    { s: 7, keep: true, c: ['Dorothy dropped', 'the phone', 'and rushed', 'to the kitchen.'] },
+    { s: 8, c: ['The oil', 'was', 'on', 'fire.'] },
+    { s: 9, en: '“Take a deep breath,” she said to herself.', ko: '“심호흡해.”라고 그녀는 혼잣말을 했다.', c: ['“Take', 'a deep breath,”', 'she said', 'to herself.'] },
+    { s: 10, c: ['What did they', 'teach us', 'not to do', 'in a situation', 'like this?'] },
+    { s: 11, c: ['Don’t try', 'to put it out', 'by throwing water', 'on it,', 'because it will cause', 'an explosion,', 'she remembered.'] },
+    { s: 12, c: ['She picked up', 'the pot’s lid', 'and covered', 'the pot', 'with it', 'to put out', 'the flames.'] },
+    { s: 13, c: ['In the process', 'she', 'burned', 'her hands.'] },
+    { s: 14, keep: true, c: ['Dorothy', 'felt dizzy', 'and sat down', 'at the kitchen table.'] },
+    { s: 15, c: ['A couple of minutes later,', 'her parents', 'came rushing', 'into the house.'] },
+    { s: 16, keep: true, c: ['Samantha had suspected', 'that something', 'might be wrong', 'after Dorothy dropped', 'the phone', 'just like that,', 'and she had phoned', 'Dorothy’s parents.'] },
+    { s: 18, c: ['Her mother', 'hugged her tightly', 'and looked at', 'the wound.'] },
+    { s: 19, c: ['“Tell me', 'what', 'happened,”', 'she said.'] },
+    { s: 20, keep: true, c: ['Dorothy', 'told her,', 'sobbing', 'and sniffing.'] },
+    { s: 21, c: ['“Aren’t you going', 'to yell at me?”', 'she asked them', 'through the tears.'] },
+    { s: 22, c: ['Her father answered', 'with a smile,', '“I also put', 'my lid on', 'to keep me', 'from exploding.”'] },
+    { s: 23, keep: true, c: ['Dorothy', 'looked', 'at him,', 'relieved.'] },
+    { s: 24, c: ['“But be careful', 'not to be', 'so irresponsible', 'again.”'] },
+    { s: 25, c: ['A while later,', 'after the wound had been treated,', 'the family', 'sat around', 'the kitchen table', 'and talked.'] },
+    { s: 26, c: ['“I learned', 'a big lesson', 'today,”', 'Dorothy said.'] },
+    { s: 27, c: ['Her parents', 'expected her', 'to say something', 'about the fire.'] },
+    { s: 28, c: ['But she', 'talked', 'about something', 'different.'] },
+    { s: 29, c: ['“I have decided', 'to use', 'kind words', 'more', 'just like you.”'] },
+    { s: 30, c: ['Her parents', 'were very grateful,', 'because Dorothy had', 'quite', 'a temper.'] }
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Water or a Lid? The Science Behind Kitchen Fires', 'Never Cook While You Are on the Phone', 'The Best Friend Who Saved a Family’s House', 'Two Fires Put Out: One in a Pot, One in the Heart', 'A Strict Father and the Daughter He Finally Forgave'],
+    a: 3, h: '이 이야기에서 ‘폭발’할 뻔한 것이 냄비 말고 또 무엇이었는지 생각해 보세요.',
+    e: '냄비의 불은 뚜껑으로 껐고, 아버지는 <i>I also put my lid on to keep me from exploding</i>이라며 마음속 화도 다스렸어요. 욱하는 성질이 있던 Dorothy까지 친절한 말을 쓰기로 했으니, ‘냄비의 불’과 ‘마음의 불’을 함께 담은 ④가 알맞아요. ①·② 앞부분의 소재만 담았어요. ③ Samantha는 부모님께 전화했을 뿐 집을 구한 이야기가 중심은 아니에요. ⑤ 아버지는 처음부터 화내지 않았어요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: '“I learned a big lesson today,” Dorothy said. Her parents expected her to say something about the fire. But she talked about something different. “I have decided to use kind words more just like you.” Her parents were very grateful, because Dorothy ______________.',
+    o: ['was known at home for losing her cool easily', 'had always spoken gently to everyone around her', 'had finally learned her lesson about the fire', 'was going to be more careful in the kitchen', 'had never before said that she was sorry'],
+    a: 0, e: '원문은 <i>had quite a temper</i>(꽤나 욱하는 성질이 있었다)예요. ①의 lose one’s cool은 ‘침착함을 잃고 화를 내다’라는 뜻이라 같은 말이에요. 평소 쉽게 화를 내던 딸이 친절한 말을 쓰겠다고 했으니 부모님이 고마워한 거예요. ② 원래 상냥했다면 특별히 고마워할 까닭이 없어요. ③·④ 원문 낱말을 썼지만, Dorothy는 불이 아닌 다른 이야기를 했어요. ⑤ 사과에 관한 내용은 글에 없어요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true,
+    q: 'Dorothy’s quick thinking <u>  (A)  </u> a greater disaster, and her parents’ <u>  (B)  </u> response inspired her to change the way she speaks.',
+    o: ['caused — calm', 'prevented — harsh', 'remembered — strange', 'caused — irresponsible', 'prevented — calm'],
+    a: 4, e: '(A) 물 대신 뚜껑을 덮어 폭발을 막았으므로 <b>prevented</b>(막았다), (B) 부모님은 고함치지 않고 안아 주고 미소로 답했으므로 <b>calm</b>(차분한)이에요. ② harsh(가혹한)한 반응이었다면 부모님을 닮고 싶어 하지 않았을 거예요. ③ remembered·strange와 ④ caused·irresponsible은 원문 낱말로 만든 함정이에요. 요약문: Dorothy의 빠른 판단이 더 큰 재난을 (A)막았고, 부모님의 (B)차분한 반응은 Dorothy가 말하는 방식을 바꾸도록 이끌었다.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'While chatting away on the phone, Dorothy noticed ①<u>an odd</u> light shining from the kitchen, and then she remembered about the pot of oil on the stove! … She ②<u>grabbed</u> the pot’s lid and covered the pot with it to put out the flames. In the process she ③<u>hurt</u> her hands. … A couple of minutes later, her parents came ④<u>hurrying</u> into the house. Samantha had ⑤<u>doubted</u> that something might be wrong after Dorothy dropped the phone just like that, and she had phoned Dorothy’s parents.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4, e: '⑤ doubted → <b>suspected</b>. 우리말로는 둘 다 ‘의심하다’이지만, doubt that ~은 ‘~이 아닐 것이라고 생각하다’이고 suspect that ~은 ‘~인 것 같다고 생각하다’예요. Samantha는 뭔가 잘못된 것 같다고 생각했기 때문에 부모님께 전화한 것이므로 suspected여야 해요. ① an odd(=a strange), ② grabbed(=picked up), ③ hurt(=burned), ④ hurrying(=rushing)은 비슷한 뜻으로 바꾼 말이에요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'She picked up the pot’s lid and ⓐ<u>covered</u> the pot with it to put out the flames. In the process she burned her hands. Dorothy felt ⓑ<u>dizzily</u> and sat down at the kitchen table. … Dorothy told her, ⓒ<u>sobbing</u> and sniffing. … A while later, after the wound had been treated, the family sat around the kitchen table and ⓓ<u>talking</u>. “I learned a big lesson today,” Dorothy said. Her parents expected her ⓔ<u>saying</u> something about the fire.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2, h: '동사 뒤에 어떤 꼴이 와야 하는지, and가 무엇과 무엇을 이어 주는지 차례로 확인하세요.',
+    e: '틀린 것은 ⓑ, ⓓ, ⓔ 세 개예요. ⓑ felt의 보어 자리이므로 형용사 <b>dizzy</b>여야 해요. ⓓ and가 동사 sat과 나란히 이어 주므로 <b>talked</b>여야 해요(병렬). ⓔ expect는 ‘목적어 + to부정사’로 쓰므로 <b>to say</b>여야 해요. ⓐ picked up과 나란히 이어진 과거 동사, ⓒ ‘흐느껴 울면서’라는 뜻의 능동 분사는 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'She picked up the pot’s lid and covered the pot with it to put out the flames. ① In the process she burned her hands. ② Dorothy felt dizzy and sat down at the kitchen table. ③ The table had been a gift from her grandparents when the family first moved into the house. ④ A couple of minutes later, her parents came rushing into the house. ⑤ Samantha had suspected that something might be wrong after Dorothy dropped the phone just like that, and she had phoned Dorothy’s parents. Dorothy started to cry.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2, e: '③은 지어낸 문장이에요. 앞의 kitchen table과 뒤의 parents, house를 이어 주는 것처럼 보이지만, 식탁이 어디서 났는지는 불을 끄고 부모님이 달려오는 이야기와 관계가 없어요. ③을 빼면 식탁에 앉은 Dorothy에게 몇 분 뒤 부모님이 온 일로 바로 이어져요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은? (일부 표현을 바꾸었음)',
+    q: '<span class="box">Her parents took this lesson to be something about the fire.</span>A while later, after the wound had been treated, the family sat around the kitchen table and talked. ( ① ) “I learned a big lesson today,” Dorothy said. ( ② ) What she had in mind, though, was something quite different. ( ③ ) “I have decided to use kind words more just like you,” she went on. ( ④ ) Her parents were very grateful for this decision. ( ⑤ ) They knew all too well that Dorothy had quite a temper.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1, e: '주어진 문장은 원문 <i>Her parents expected her to say something about the fire.</i>를 바꿔 쓴 것이에요. this lesson은 바로 앞에서 Dorothy가 말한 <i>a big lesson</i>을 받고, 뒤의 something quite different(전혀 다른 것)는 부모님의 짐작과 다르다는 뜻이므로 ②가 알맞아요. ①에 넣으면 this lesson이 가리킬 말이 아직 없고, ③에 넣으면 though가 무엇과 다르다는 것인지 알 수 없고, ④에 넣으면 이미 친절한 말 이야기를 들은 뒤라 불 이야기를 할 것이라는 짐작이 맞지 않아요.' },
+  { type: '함축 의미 · 변형', p: '윗글 전체의 내용으로 보아, 밑줄 친 부분이 의미하는 바로 가장 적절한 것은?', en: true,
+    q: '“Aren’t you going to yell at me?” she asked them through the tears. Her father answered with a smile, “I also put my lid on to keep me from exploding.” … “I learned <u>a big lesson</u> today,” Dorothy said. Her parents expected her to say something about the fire. But she talked about something different.',
+    o: ['Even in heated moments, gentle words are the better choice.', 'Burning oil should be covered, not splashed with water.', 'Cooking and phone calls should never be mixed.', 'A true friend can tell when something is wrong.', 'Parents should be told at once when an accident happens.'],
+    a: 0, h: '교훈이 무엇에 관한 것이 ‘아닌지’부터 지워 보세요.',
+    e: 'Dorothy가 말한 교훈은 불에 관한 것이 아니라 <i>something different</i>였고, 이어서 <i>I have decided to use kind words more just like you</i>라고 했어요. 화를 터뜨리지 않고 따뜻하게 대해 준 부모님에게서 배운 것이므로 ①이 정답이에요. ②·③은 부모님이 예상했을 법한 불에 관한 교훈이라 함정이에요. ④는 Samantha의 행동에서 끌어온 말이고, ⑤는 Samantha가 부모님께 전화한 일에서 떠올릴 수 있지만 Dorothy가 말한 교훈이 아니에요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 부모님이 집에 계신 동안 Dorothy는 부엌에서 냄비를 스토브에 올렸다.<br>(b) Samantha는 Dorothy가 갑자기 전화기를 떨어뜨리자 무슨 일이 생긴 것이 아닌지 의심했다.<br>(c) 어머니는 상처를 보고 Dorothy에게 고함을 질렀다.<br>(d) 아버지는 웃으며 답했지만 앞으로 조심하라는 말도 했다.<br>(e) Dorothy는 평소에 좀처럼 화를 내지 않는 성격이었다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1, e: '일치하는 것은 (b), (d) 두 개예요. (b) <i>Samantha had suspected that something might be wrong</i>, (d) <i>be careful not to be so irresponsible again</i>과 같아요. (a) 그때 Dorothy는 <i>home alone</i>이었어요. (c) 어머니는 꼭 껴안고 무슨 일이 있었는지 물었어요. (e) <i>Dorothy had quite a temper</i>라고 했으니 반대예요.' },
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?',
+    o: ['지윤: Samantha는 통화하면서 부엌에 불이 났다는 말을 듣고 부모님께 알린 거구나.', '서준: Dorothy는 물을 끼얹어 불을 끄려다가 손을 데고 말았네.', '하은: 아버지는 웃으며 답했으니 이번 일이 Dorothy의 잘못은 아니라고 본 거야.', '도윤: 아버지의 뚜껑 이야기는 Dorothy가 불을 끈 방법을 알고 한 말이겠네.', '민준: 부모님은 Dorothy가 불 이야기를 하지 않아서 서운했겠다.'],
+    a: 3, e: '아버지는 “<i>I also put my lid on</i>”이라고 했어요. also(나도)는 Dorothy가 냄비에 뚜껑을 덮은 일에 빗댄 말이고, 그 앞에서 Dorothy가 있었던 일을 이야기했으니 도윤의 추론이 맞아요. 지윤: 말을 들은 것이 아니라 전화기를 떨어뜨린 일로 의심했어요. 서준: 물이 아니라 뚜껑으로 껐어요. 하은: <i>so irresponsible</i>이라며 다시는 그러지 말라고 했어요. 민준: 부모님은 <i>very grateful</i>이었어요.' }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "peel": "/assets/say/peel.mp3",
+  "slice": "/assets/say/slice.mp3",
+  "chat away": "/assets/say/chat-away.mp3",
+  "notice": "/assets/say/notice.mp3",
+  "rush": "/assets/say/rush.mp3",
+  "on fire": "/assets/say/on-fire.mp3",
+  "chill": "/assets/say/chill.mp3",
+  "put out": "/assets/say/put-out.mp3",
+  "cause": "/assets/say/cause.mp3",
+  "explosion": "/assets/say/explosion.mp3",
+  "lid": "/assets/say/lid.mp3",
+  "flame": "/assets/say/flame.mp3",
+  "burn": "/assets/say/burn.mp3",
+  "dizzy": "/assets/say/dizzy.mp3",
+  "suspect": "/assets/say/suspect.mp3",
+  "tightly": "/assets/say/tightly.mp3",
+  "wound": "/assets/say/wound.mp3",
+  "sob": "/assets/say/sob.mp3",
+  "yell at": "/assets/say/yell-at.mp3",
+  "explode": "/assets/say/explode.mp3",
+  "relieved": "/assets/say/relieved.mp3",
+  "irresponsible": "/assets/say/irresponsible.mp3",
+  "treat": "/assets/say/treat.mp3",
+  "expect": "/assets/say/expect.mp3",
+  "grateful": "/assets/say/grateful.mp3",
+  "temper": "/assets/say/temper.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3",
+  "s7.mp3",
+  "s8.mp3",
+  "s9.mp3",
+  "s10.mp3",
+  "s11.mp3",
+  "s12.mp3",
+  "s13.mp3",
+  "s14.mp3",
+  "s15.mp3",
+  "s16.mp3",
+  "s17.mp3",
+  "s18.mp3",
+  "s19.mp3",
+  "s20.mp3",
+  "s21.mp3",
+  "s22.mp3",
+  "s23.mp3",
+  "s24.mp3",
+  "s25.mp3",
+  "s26.mp3",
+  "s27.mp3",
+  "s28.mp3",
+  "s29.mp3",
+  "s30.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>
