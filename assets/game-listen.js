@@ -12,7 +12,8 @@
   var D = window.DATA || {};
   var SAY = D.say != null ? D.say : '../../assets/say/';
   var synth = ('speechSynthesis' in window) ? window.speechSynthesis : null;
-  function slug(w) { return String(w).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+  // 품사에 따라 발음 파일이 다른 단어는 페이지의 COCOS_SAYX에 적는다(예 resume → resume-n)
+  function slug(w) { var x = window.COCOS_SAYX; if (x && x.hasOwnProperty(w)) return x[w]; return String(w).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 
   var css = document.createElement('style');
   css.textContent =

@@ -46,6 +46,7 @@ PRON.update({'can impact': 'kæn ɪmpˈækt', 'issue present arguments': 'ˈɪʃ
 PRON.update({'Deng Xiaoping': 'dˈʌŋ ʃˌaʊpˈɪŋ', 'innately': 'ɪnˈeɪtli', 'actually decrease': 'ˈæktʃuːəli dᵻkɹˈiːs', 'record it as an audio note': 'ɹᵻkˈɔːɹd ɪɾ æz ɐn ˈɔːdɪˌoʊ nˈoʊt', 'overestimate': 'ˌoʊvɚɹˈɛstᵻmˌeɪt', 'trivets': 'tɹˈɪvɪts', 'occasionally conduct': 'əkˈeɪʒənəli kəndˈʌkt'})  # 2018 9월 고1(2018-09-g1)
 PRON.update({'Rukh': 'ɹˈʊk', 'UNESCO': 'juːnˈɛskoʊ', "UNESCO's": 'juːnˈɛskoʊz', 'Pyramide': 'pˌɪɹəmˈiːd', 'Marc-Antoine': 'mˌɑːɹk ɑːntwˈɑːn', 'Fardin': 'fɑːɹdˈæn', 'attractiveness increases or decreases': 'ɐtɹˈæktɪvnəs ɪnkɹˈiːsᵻz ɔːɹ diːkɹˈiːsᵻz', "Gutenberg's": 'ɡˈuːtənbˌɜːɡz', 'music uses': 'mjˈuːzɪk jˈuːzᵻz', 'gamelan': 'ɡˈæməlˌæn', 'transfer the sound': 'tɹænsfˈɜː ðə sˈaʊnd'})  # 2018 9월 고2(2018-09-g2)
 PRON.update({'disclosure increases': 'dɪsklˈoʊʒɚɹ ɪŋkɹˈiːsᵻz', 'adaptation increases': 'ˌædæptˈeɪʃən ɪŋkɹˈiːsᵻz', 'technology increases': 'tɛknˈɑːlədʒi ɪŋkɹˈiːsᵻz', 'produce and distribute': 'pɹədˈuːs ænd dɪstɹˈɪbjuːt', 'Mugabe': 'muːɡˈɑːbi', 'McKinsey': 'məkˈɪnzi', 'Académie Julian': 'ˌækədəmˈiː ʒˌuːliˈɑːn', 'Rongemo': 'ɹˈɔːŋɡəmoʊ', 'Malmö': 'mˈælmoʊ'})  # 2018 3월 고2(2018-03-g2)
+PRON.update({'doctorate': 'dˈɑːktəɹət', 'record amounts': 'ɹᵻkˈɔːɹd ɐmˈaʊnts', 'Uruk': 'ˈʊɹʊk', 'Halet': 'hˌɑːlˈɛt', 'Cambel': 'tʃɑːmbˈɛl', 'Ceyhan': 'dʒeɪhˈɑːn', 'Karatepe': 'kˌɑːɹɑːtˈɛpeɪ', 'red A at': 'ɹˈɛd ˈeɪ æt', "husband's resume": 'hˈʌsbəndz ɹˈɛzəmˌeɪ', 'woman read the': 'wˈʊmən ɹˈɛd ðə'})  # 2018 6월 고2(2018-06-g2)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -89,6 +90,7 @@ TEXTFIX[:0] = [(r'€8\.00\b', 'eight euros'), (r'€7\.99\b', 'seven euros nine
 PRON.update({'trainee': 'tɹeɪnˈiː', 'Palestrina': 'pˌælᵻstɹˈiːnə', 'Avila': 'ˈɑːvᵻlə', 'Luis': 'luːˈiːs', 'Wilhemina': 'wˌɪləmˈiːnə', 'Tanzania': 'tˌænzənˈiːə', 'Birdseye': 'bˈɜːdzaɪ', 'also use': 'ˈɔːlsoʊ jˈuːz'})  # 2018 6월 고1(2018-06-g1)
 TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven two five'), (r'\$500,000', 'five hundred thousand dollars'), (r'\bJohn D\. Rock', 'John D Rock')]  # 2018 6월 고1
 TEXTFIX[:0] = [(r'\b9:00 A\.M\. one day', 'nine a.m. one day')]  # 2018 9월 고1 31번
+TEXTFIX[:0] = [(r'\bMay 3, 2018\b', 'May third, 2018'), (r"\b70's\b", 'seventies'), (r"\b60's\b", 'sixties'), (r'\b2000s\b', 'two thousands')]  # 2018 6월 고2
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2
