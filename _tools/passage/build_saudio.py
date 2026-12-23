@@ -20,6 +20,7 @@ PRON.update({'Hwang': 'hwˈɑːŋ', "Hwang's": 'hwˈɑːŋz', 'Yun-seok': 'jˈu�
 PRON.update({'Seyfarth': 'sˈaɪfɑːɹθ', 'Braque': 'bɹˈɑːk', 'Gris': 'ɡɹˈiːs', 'mopane': 'moʊpˈɑːni', 'esports': 'ˈiːspɔːɹts', 'terracentric': 'tˌɛɹəsˈɛntɹɪk', 'biomass': 'bˈaɪoʊmæs', 'preloaded': 'pɹˌiːlˈoʊdᵻd', 'fresh produce': 'fɹˈɛʃ pɹˈɑːduːs', 'line lives on': 'lˈaɪn lˈɪvz ˈɔn'})  # 2027학년도 수능(suneung-2026-11)
 PRON.update({'Virchow': 'fˈɪɹkoʊ', 'record students': 'ɹᵻkˈɔːɹd stˈuːdənts', 'how we live': 'hˌaʊ wiː lˈɪv'})  # 2021 6월 고1(2021-06-g1)
 PRON.update({'never read?': 'nˈɛvɚ ɹˈɛd?', 'increase their effective': 'ɪnkɹˈiːs ðɛɹ ɪfˈɛktɪv'})  # 2021년 3월 고1(24·34번)
+PRON.update({'Zeigarnik': 'zaɪɡˈɑːɹnɪk', 'Mazur': 'məzˈʊɹ', 'sign that read': 'sˈaɪn ðæt ɹˈɛd'})  # 2021 9월 고1(2021-09-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -40,6 +41,7 @@ TEXTFIX = [(r'\b12345678\b', 'one two three four five six seven eight'), (r'\b12
 TEXTFIX.insert(0, (r'\b(\d{1,2}):(\d\d)(?=\s*[ap]\.m\.)', lambda m: two(int(m.group(1))) + ('' if m.group(2) == '00' else ' ' + (('oh ' + ONES[int(m.group(2))]) if int(m.group(2)) < 10 else two(int(m.group(2)))))))  # 시각 9:00 a.m. → nine a.m., 12:30 p.m. → twelve thirty p.m.(ce2kim 2과 7번)
 TEXTFIX[:0] = [(r'\b660m\b', '660 meters'), (r'\bhim/herself\b', 'him or herself'), (r'A \$50 billion plan', 'A fifty billion dollar plan'), (r'\b80 - 90 percent', '80 to 90 percent')]  # 2021 6월 고1
 TEXTFIX[0:0] = [(r'\$10\.8 billion AUD', 'ten point eight billion Australian dollars'), (r'\$9\.99 billion USD', 'nine point nine nine billion U S dollars'), (r'\$1,250 AUD', 'twelve hundred and fifty Australian dollars'), (r'\$1,156 USD', 'eleven hundred and fifty-six U S dollars'), (r'541-567-1234', 'five four one, five six seven, one two three four'), (r'H₂O', 'H two O'), (r'28 \+ 14 = 42', 'twenty-eight plus fourteen equals forty-two')]  # 2021년 3월 고1(18·24·37번)
+TEXTFIX[:0] = [(r'\b3:23\b', 'three twenty-three'), (r'\b60 mg\b', '60 milligrams')]  # 2021 9월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
