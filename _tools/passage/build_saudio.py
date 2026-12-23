@@ -40,6 +40,7 @@ PRON.update({'striking mismatch': 'stɹˈaɪkɪŋ mˈɪsmætʃ', 'approaches the
 PRON.update({'show and increase the chances': 'ʃˈoʊ ænd ɪnkɹˈiːs ðə tʃˈænsᵻz', 'and insert': 'ænd ɪnsˈɜːt', 'doctors use to keep': 'dˈɑːktɚz jˈuːz tə kˈiːp', 'or separate them': 'ɔːɹ sˈɛpɚɹˌeɪt ðˌɛm', 'Schachter': 'ʃˈæktɚ', 'Sivers': 'sˈɪvɚz', 'Hakan': 'hˈɑːkɑːn', 'Ozcelik': 'ˈoʊztʃəlˌɪk', 'significantly decrease': 'sɪɡnˈɪfɪkəntli dᵻkɹˈiːs', 'kinesthetic': 'kˌɪnəsθˈɛɾɪk', 'transfers': 'tɹænsfˈɜːz', 'Bach': 'bˈɑːk', 'Chopin': 'ʃˈoʊpæn', 'Krejci': 'kɹˈeɪtʃi'})  # 2019 6월 고2(2019-06-g2)
 PRON.update({'innate': 'ɪnˈeɪt', 'Jan': 'jˈɑːn', 'Kubelik': 'kˈuːbəlˌɪk', 'Hurok': 'hjˈʊɹɑːk', 'Mischa': 'mˈiːʃə'})  # 2019 3월 고2(2019-03-g2)
 PRON.update({'Candide': 'kɑːndˈiːd', 'Amory': 'ˈeɪmɚɹi', 'Fermat': 'fɛɹmˈɑː', "Fermat's": 'fɛɹmˈɑːz', 'that use external': 'ðæt jˈuːz ɛkstˈɜːnəl', 'Many firms use': 'mˈɛni fˈɜːmz jˈuːz'})  # 2019 9월 고2(2019-09-g2)
+PRON.update({'Madeleine uses': 'mˈædəlɪn jˈuːzᵻz', 'Alexandra uses': 'ˌælɪɡzˈændɹə jˈuːzᵻz', 'Laserstein': 'lˈɑːzɚʃtˌaɪn', 'Lotte': 'lˈɔːtə', 'Vaish': 'vˈeɪʃ', 'predetermination': 'pɹˌiːdɪtˌɜːmᵻnˈeɪʃən', 'anticipate, excuse': 'æntˈɪsᵻpˌeɪt, ɛkskjˈuːz', "can't recall it": 'kˈænt ɹᵻkˈɔːl ɪt', 'instantly recall': 'ˈɪnstəntli ɹᵻkˈɔːl'})  # 2019 11월 고2(2019-11-g2)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
