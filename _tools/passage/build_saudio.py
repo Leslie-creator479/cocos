@@ -43,6 +43,7 @@ PRON.update({'Candide': 'kɑːndˈiːd', 'Amory': 'ˈeɪmɚɹi', 'Fermat': 'fɛ�
 PRON.update({'Madeleine uses': 'mˈædəlɪn jˈuːzᵻz', 'Alexandra uses': 'ˌælɪɡzˈændɹə jˈuːzᵻz', 'Laserstein': 'lˈɑːzɚʃtˌaɪn', 'Lotte': 'lˈɔːtə', 'Vaish': 'vˈeɪʃ', 'predetermination': 'pɹˌiːdɪtˌɜːmᵻnˈeɪʃən', 'anticipate, excuse': 'æntˈɪsᵻpˌeɪt, ɛkskjˈuːz', "can't recall it": 'kˈænt ɹᵻkˈɔːl ɪt', 'instantly recall': 'ˈɪnstəntli ɹᵻkˈɔːl'})  # 2019 11월 고2(2019-11-g2)
 PRON.update({'Mae': 'mˈeɪ', 'Use it to your': 'jˈuːz ɪt tə jʊɹ', 'greatly increase your': 'ɡɹˈeɪtli ɪnkɹˈiːs jʊɹ', 'often use the back': 'ˈɔfən jˈuːz ðə bˈæk', 'use them often': 'jˈuːz ðˌɛm ˈɔfən', 'live happily ever': 'lˈɪv hˈæpɪli ˈɛvɚ', 'Storytellers present': 'stˈɔːɹitˌɛlɚz pɹɪzˈɛnt'})  # 2018 3월 고1(2018-03-g1)
 PRON.update({'can impact': 'kæn ɪmpˈækt', 'issue present arguments': 'ˈɪʃuː pɹᵻzˈɛnt ˈɑːɹɡjuːmənts', 'advocates for': 'ˈædvəkəts fɔːɹ', 'heterogeneity': 'hˌɛɾɚɹoʊdʒənˈiːəɾi', 'Rutte': 'ɹˈʊtə', 'Rangan': 'ɹˈɑːŋɡən', "Rangan's": 'ɹˈɑːŋɡənz', 'Clara': 'klˈæɹə', 'doctorate': 'dˈɑːktəɹət'})  # 2018 11월 고1(2018-11-g1)
+PRON.update({'Deng Xiaoping': 'dˈʌŋ ʃˌaʊpˈɪŋ', 'innately': 'ɪnˈeɪtli', 'actually decrease': 'ˈæktʃuːəli dᵻkɹˈiːs', 'record it as an audio note': 'ɹᵻkˈɔːɹd ɪɾ æz ɐn ˈɔːdɪˌoʊ nˈoʊt', 'overestimate': 'ˌoʊvɚɹˈɛstᵻmˌeɪt', 'trivets': 'tɹˈɪvɪts', 'occasionally conduct': 'əkˈeɪʒənəli kəndˈʌkt'})  # 2018 9월 고1(2018-09-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -83,6 +84,7 @@ TEXTFIX[:0] = [(r'\bMarch 15, 2018', 'March fifteenth, 2018'), (r'\bresearch/rep
 TEXTFIX[:0] = [(r'€8\.00\b', 'eight euros'), (r'€7\.99\b', 'seven euros ninety-nine')]  # 2018 11월 고1 22번
 PRON.update({'trainee': 'tɹeɪnˈiː', 'Palestrina': 'pˌælᵻstɹˈiːnə', 'Avila': 'ˈɑːvᵻlə', 'Luis': 'luːˈiːs', 'Wilhemina': 'wˌɪləmˈiːnə', 'Tanzania': 'tˌænzənˈiːə', 'Birdseye': 'bˈɜːdzaɪ', 'also use': 'ˈɔːlsoʊ jˈuːz'})  # 2018 6월 고1(2018-06-g1)
 TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven two five'), (r'\$500,000', 'five hundred thousand dollars'), (r'\bJohn D\. Rock', 'John D Rock')]  # 2018 6월 고1
+TEXTFIX[:0] = [(r'\b9:00 A\.M\. one day', 'nine a.m. one day')]  # 2018 9월 고1 31번
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
