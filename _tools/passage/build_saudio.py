@@ -60,6 +60,8 @@ TEXTFIX[:0] = [(r'\bH-h-hello\b', 'Huh, huh, hello'), (r'\b14-18 months', '14 to
 TEXTFIX[:0] = [(r'\bSt\. Louis\b', 'Saint Louis')]  # 2020 11월 고1
 TEXTFIX[:0] = [(r'\bFischer-Byrne\b', 'Fischer Byrne'), (r"\bHuygens' wide", 'Huygens wide'), (r'\b1-5 million\b', 'one to five million')]  # 2020 3월 고2
 TEXTFIX[:0] = [(r'(?<=[,;]) / ', ' '), (r'\bLuther King Jr\. ', 'Luther King Junior '), (r'\b100-200\b', 'one hundred to two hundred'), (r'\b24/7\b', 'twenty-four seven'), (r'\$4\.30\b', 'four dollars and thirty cents'), (r'\$300\b', 'three hundred dollars')]  # 2020 6월 고2
+PRON.update({'use anger': 'jˈuːz ˈæŋɡɚ', 'use the later': 'jˈuːz ðə lˈeɪɾɚ', 'neurochemicals': 'nˌʊɹoʊkˈɛmɪkəlz'})  # 2020 9월 고2(2020-09-g2)
+TEXTFIX[:0] = [(r'\b2\.5-hour\b', 'two and a half hour'), (r'\be\.g\.,', 'for example,'), (r'\btrip-hammer\b', 'trip hammer'), (r' \. \. \. ', ', ')]  # 2020 9월 고2
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
