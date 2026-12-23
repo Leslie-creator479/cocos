@@ -19,10 +19,14 @@ title, eid, first_tag, toc_url = sys.argv[2], sys.argv[3], sys.argv[4], sys.argv
 page = sys.argv[6] if len(sys.argv) > 6 else None
 assert re.fullmatch(r'[a-z0-9]+', eid), '회차 id는 영문 소문자·숫자만'
 exam = all(it['n'] in TYPE for it in items)          # 학평·모평이면 번호로 유형을 붙이고 18~26 / 29~45로 묶는다
+nums = {it['n'] for it in items}
+P28 = exam and '28번' in nums and '26번' not in nums   # 26·27번이 안내문이고 28번이 인물 글인 회차(2021년 3월 고2 등)
+if P28: TYPE['28번'] = '내용 불일치'
+FIRST = '18~28번' if P28 else '18~26번'
 groups = []
 for it in items:
     if exam:
-        g = '18~26번' if int(it['n'].split('~')[0].rstrip('번')) <= 26 else '29~45번'
+        g = FIRST if int(it['n'].split('~')[0].rstrip('번')) <= 28 else '29~45번'
         label = f"{it['n']} {TYPE[it['n']]}"
     else:
         g, label = it['g'], f"{it['g']} {it['n']}"
