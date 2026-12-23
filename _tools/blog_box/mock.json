@@ -4,6 +4,23 @@
  "url": "https://claude.ai/artifact/AFZgcjEjoci8PvRGbuGDgx",
  "posts": [
   {
+   "page": "tools/blog/study-2021-11-g2/index.html",
+   "name": "2021년 11월 고2 · 온라인 학습지",
+   "imgdir": "/home/claude/w/img"
+  },
+  {
+   "page": "tools/syn-blog/2021-11-g2/index.html",
+   "name": "2021년 11월 고2 · 동의어·반의어",
+   "imgdir": "/home/claude/w/img",
+   "thumb": "2021_11월_고2_동의어반의어_대표이미지.png"
+  },
+  {
+   "page": "tools/game-blog/2021-11-g2/index.html",
+   "name": "2021년 11월 고2 · 단어게임",
+   "imgdir": "/home/claude/w/img",
+   "thumb": "2021-11월-고2-단어게임-대표이미지.png"
+  },
+  {
    "page": "tools/blog/study-2021-09-g2/index.html",
    "name": "2021년 9월 고2 · 온라인 학습지"
   },

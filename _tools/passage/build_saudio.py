@@ -25,6 +25,7 @@ PRON.update({'experts estimate': 'ˈɛkspɜːts ˈɛstᵻmˌeɪt', 'people use a
 PRON.update({'Diderot': 'dˈiːdəɹoʊ'})  # 2021 6월 고2(2021-06-g2) 31번
 PRON.update({'inhabitants live together': 'ɪnhˈæbɪtənts lˈɪv təɡˈɛðɚ', 'Tchaikovsky': 'tʃaɪkˈɔːfski', 'Berlioz': 'bˈɛɹliˌoʊz', 'compound the stress': 'kəmpˈaʊnd ðə stɹˈɛs'})  # 2021 3월 고2(2021-03-g2)
 PRON.update({'Inuit': 'ˈɪnjuːɪt', 'ethos': 'ˈiːθɑːs'})  # 2021 9월 고2(2021-09-g2) 36번
+PRON.update({'Ariely': 'ˌɑːɹiˈɛli', 'uplift': 'ˈʌplɪft', 'Montesquieu': 'mˌɑːntəskjˈuː'})  # 2021 11월 고2(2021-11-g2)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -48,6 +49,7 @@ TEXTFIX[0:0] = [(r'\$10\.8 billion AUD', 'ten point eight billion Australian dol
 TEXTFIX[:0] = [(r'\b3:23\b', 'three twenty-three'), (r'\b60 mg\b', '60 milligrams')]  # 2021 9월 고1
 TEXTFIX[:0] = [(r'\bwww\.protectanimal\.org', 'w w w dot protect animal dot org'), (r'\b10kg box', 'ten kilogram box')]  # 2021 6월 고2(18·43-45번)
 TEXTFIX[:0] = [(r'\band/or\b', 'and or')]  # 2021 3월 고2(29번)
+TEXTFIX[:0] = [(r'\bvs\.', 'versus'), (r'\(Na\)', 'N A'), (r'\b145 bus\b', 'one forty-five bus')]  # 2021 11월 고2
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
