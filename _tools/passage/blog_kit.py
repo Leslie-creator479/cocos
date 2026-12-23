@@ -21,7 +21,9 @@ assert re.fullmatch(r'[a-z0-9]+', eid), '회차 id는 영문 소문자·숫자�
 exam = all(it['n'] in TYPE for it in items)          # 학평·모평이면 번호로 유형을 붙이고 18~26 / 29~45로 묶는다
 nums = {it['n'] for it in items}
 P28 = exam and '28번' in nums and '26번' not in nums   # 26·27번이 안내문이고 28번이 인물 글인 회차(2021년 3월 고2 등)
-if P28: TYPE['28번'] = '내용 불일치'
+P25 = exam and '25번' in nums and '26번' not in nums      # 24번이 도표, 25번이 인물 글, 26·27번이 안내문인 회차(2019년 3월 고1 등)
+if P28 and not P25: TYPE['28번'] = '내용 불일치'
+TYPE.update({it['n']: it['y'] for it in items if it.get('y')})   # toc.json에 "y"(실제 문항 유형)가 있으면 그것을 쓴다
 FIRST = '18~28번' if P28 else '18~26번'
 groups = []
 for it in items:

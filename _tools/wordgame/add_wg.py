@@ -53,7 +53,7 @@ for g in G:
                tocNote="단어게임 주소를 복사했어요. 본문의 ‘단어게임 바로가기’ 자리에 붙여 넣으세요.", groups=groups)
     E = [e for e in E if e['id'] != eid] + [ent]
     print('추가:', ent['title'], n, '지문')
-s = s[:m.start(1)] + json.dumps(E, ensure_ascii=False) + s[m.end(1):]
+s = s[:m.start(1)] + '[\n' + ',\n'.join(json.dumps(e, ensure_ascii=False) for e in E) + '\n]' + s[m.end(1):]  # 한 줄에 회차 하나(blog_kit.py가 이 꼴을 읽음)
 open(out, 'w', encoding='utf8').write(s)
 open(out + '.js', 'w', encoding='utf8').write('\n'.join(re.findall(r'<script>(.*?)</script>', s, re.S)))
 print('ok', len(s))

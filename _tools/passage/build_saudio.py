@@ -33,6 +33,7 @@ PRON.update({'Saint Louis': 'sˈeɪnt lˈuːɪs', 'Medici': 'mˈɛdɪtʃi', 'sho
 PRON.update({'had to use': 'hædtə jˈuːz', 'Bridgend': 'bɹɪdʒˈɛnd', 'Dainin': 'dˈaɪnɪn', 'Katagiri': 'kˌɑːtɑːɡˈɪɹi', 'Christiaan': 'kɹˈɪstʃən', 'Huygens': 'hˈaɪɡənz', 'Byrne': 'bˈɜːn', 'Hediger': 'hˈɛdɪɡɚ'})  # 2020 3월 고2(2020-03-g2)
 PRON.update({'plant uses': 'plˈænt jˈuːzᵻz', 'distributing': 'dɪstɹˈɪbjuːɾɪŋ', 'recency': 'ɹˈiːsənsi', 'Rokeach': 'ɹoʊkˈiːtʃ', 'Uluru': 'ˌuːləɹˈuː', 'Ayers': 'ˈɛɹz', 'combat it': 'kəmbˈæt ɪt'})  # 2020 6월 고2(2020-06-g2)
 PRON.update({'turn lead into': 'tˈɜːn lˈɛd ˌɪntʊ', 'from lead to gold': 'fɹʌm lˈɛd tə ɡˈoʊld', 'many alternate paths': 'mˈɛni ˈɔːltɚnət pˈæθs', 'Noah': 'nˈoʊə', 'Harari': 'hɑːɹˈɑːɹi', 'Byrd': 'bˈɜːd', 'Granovetter': 'ɡɹˈænəvˌɛɾɚ', 'Christakis': 'kɹɪstˈɑːkɪs', 'sapiens': 'sˈeɪpiənz', 'Ariane': 'ˌɑːɹiˈæn', 'recreation of a similar': 'ɹˌiːkɹiːˈeɪʃən əvə sˈɪmɪlɚ'})  # 2020 11월 고2(2020-11-g2)
+PRON.update({'Chisholm': 'tʃˈɪzəm', 'the close of the speech': 'ðə klˈoʊz ʌvðə spˈiːtʃ', 'Pavia': 'pəvˈiːə'})  # 2019 3월 고1(2019-03-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -63,6 +64,7 @@ TEXTFIX[:0] = [(r'\bFischer-Byrne\b', 'Fischer Byrne'), (r"\bHuygens' wide", 'Hu
 TEXTFIX[:0] = [(r'(?<=[,;]) / ', ' '), (r'\bLuther King Jr\. ', 'Luther King Junior '), (r'\b100-200\b', 'one hundred to two hundred'), (r'\b24/7\b', 'twenty-four seven'), (r'\$4\.30\b', 'four dollars and thirty cents'), (r'\$300\b', 'three hundred dollars')]  # 2020 6월 고2
 PRON.update({'use anger': 'jˈuːz ˈæŋɡɚ', 'use the later': 'jˈuːz ðə lˈeɪɾɚ', 'neurochemicals': 'nˌʊɹoʊkˈɛmɪkəlz'})  # 2020 9월 고2(2020-09-g2)
 TEXTFIX[:0] = [(r'\b2\.5-hour\b', 'two and a half hour'), (r'\be\.g\.,', 'for example,'), (r'\btrip-hammer\b', 'trip hammer'), (r' \. \. \. ', ', ')]  # 2020 9월 고2
+TEXTFIX[:0] = [(r'\bSt\. (?=Roma|Benno)', 'Saint '), (r'\bMs\. ', 'Miz ')]  # 2019 3월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
