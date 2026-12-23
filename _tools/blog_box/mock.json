@@ -4,37 +4,48 @@
  "url": "https://claude.ai/artifact/AFZgcjEjoci8PvRGbuGDgx",
  "posts": [
   {
-   "page": "tools/blog/study-2019-09-g1/index.html",
-   "name": "2019년 9월 고1 · 온라인 학습지",
+   "page": "tools/blog/study-2019-06-g2/index.html",
+   "name": "2019년 6월 고2 · 온라인 학습지",
    "imgdir": "/home/claude/imgs"
+  },
+  {
+   "page": "tools/syn-blog/2019-06-g2/index.html",
+   "name": "2019년 6월 고2 · 동의어·반의어",
+   "imgdir": "/home/claude/imgs",
+   "thumb": "2019_06월_고2_동의어반의어_대표이미지.png"
+  },
+  {
+   "page": "tools/game-blog/2019-06-g2/index.html",
+   "name": "2019년 6월 고2 · 단어게임",
+   "imgdir": "/home/claude/imgs",
+   "thumb": "2019-6월-고2-단어게임-대표이미지.png"
+  },
+  {
+   "page": "tools/blog/study-2019-09-g1/index.html",
+   "name": "2019년 9월 고1 · 온라인 학습지"
   },
   {
    "page": "tools/syn-blog/2019-09-g1/index.html",
    "name": "2019년 9월 고1 · 동의어·반의어",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2019_09월_고1_동의어반의어_대표이미지.png"
   },
   {
    "page": "tools/game-blog/2019-09-g1/index.html",
    "name": "2019년 9월 고1 · 단어게임",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2019-9월-고1-단어게임-대표이미지.png"
   },
   {
    "page": "tools/blog/study-2019-11-g1/index.html",
-   "name": "2019년 11월 고1 · 온라인 학습지",
-   "imgdir": "/home/claude/imgs"
+   "name": "2019년 11월 고1 · 온라인 학습지"
   },
   {
    "page": "tools/syn-blog/2019-11-g1/index.html",
    "name": "2019년 11월 고1 · 동의어·반의어",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2019_11월_고1_동의어반의어_대표이미지.png"
   },
   {
    "page": "tools/game-blog/2019-11-g1/index.html",
    "name": "2019년 11월 고1 · 단어게임",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2019-11월-고1-단어게임-대표이미지.png"
   },
   {
