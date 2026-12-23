@@ -36,6 +36,7 @@ PRON.update({'turn lead into': 'tˈɜːn lˈɛd ˌɪntʊ', 'from lead to gold': 
 PRON.update({'Chisholm': 'tʃˈɪzəm', 'the close of the speech': 'ðə klˈoʊz ʌvðə spˈiːtʃ', 'Pavia': 'pəvˈiːə'})  # 2019 3월 고1(2019-03-g1)
 PRON.update({'Bolívar': 'bəlˈiːvɑːɹ', 'Simón': 'siːmˈoʊn', 'Phoetus': 'fˈiːɾəs'})  # 2019 6월 고1(2019-06-g1) 26·36번
 PRON.update({"D'Adamo": 'dəˈɑːdəmoʊ', 'learn and live': 'lˈɜːn ænd lˈɪv', 'will naturally increase': 'wɪl nˈætʃɚɹəli ɪŋkɹˈiːs'})  # 2019 11월 고1(2019-11-g1)
+PRON.update({'striking mismatch': 'stɹˈaɪkɪŋ mˈɪsmætʃ', 'approaches the day impacts': 'ɐpɹˈoʊtʃᵻz ðə dˈeɪ ɪmpˈækts', 'not only impacts': 'nˌɑːt ˈoʊnli ɪmpˈækts', 'can shoot video, record': 'kæn ʃˈuːt vˈɪdɪoʊ, ɹᵻkˈɔːɹd', 'only increases': 'ˈoʊnli ɪŋkɹˈiːsᵻz', 'us live our': 'ˌʌs lˈɪv ˌaʊɚ', 'breathe and live on Earth': 'bɹˈiːð ænd lˈɪv ˌɔn ˈɜːθ', 'Cassatt': 'kəsˈæt', 'Degas': 'dᵻɡˈɑː'})  # 2019 9월 고1(2019-09-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -69,6 +70,7 @@ TEXTFIX[:0] = [(r'\b2\.5-hour\b', 'two and a half hour'), (r'\be\.g\.,', 'for ex
 TEXTFIX[:0] = [(r'\bSt\. (?=Roma|Benno)', 'Saint '), (r'\bMs\. ', 'Miz ')]  # 2019 3월 고1
 TEXTFIX[:0] = [(r'\b2010s\b', 'twenty tens')]  # 2019 6월 고1 31번
 TEXTFIX += [(r'\b1/3\b', 'one third'), (r'\b1/25\b', 'one twenty-fifth'), (r'\$(\d+)(?![\d.,]*\d)', r'\1 dollars')]  # 2019 11월 고1(40번)
+TEXTFIX[:0] = [(r'\bFactCheck\.org\b', 'fact check dot org')]  # 2019 9월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
