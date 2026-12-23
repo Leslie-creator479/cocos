@@ -1,0 +1,1028 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2018 6월 고1 21번 · 신제품과 대비</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2018 6월 학력평가 · 고1', '21번 · 요지'],
+  h1: '신제품과 대비: 새 제품은 왜 ‘무엇이 아닌지’로 소개해야 할까?',
+  enTitle: 'Say What It Is Not: Introducing the New Through the Old',
+  gist: '소비자는 예전 것과 연결되지 않은 새것에는 관심을 주지 않으므로, 신제품은 무엇인지보다 무엇이 아닌지를 말해 기존 제품과 대비하는 것이 효과적이다.',
+  footer: '지문 출처: 2018년 6월 부산광역시 교육청 학력평가 21번',
+  brief: {
+    one: '새 제품을 알릴 때 “이건 이런 거예요!”라고만 하면 사람들이 잘 듣지 않아요. <b>이미 아는 것과 견주어서</b> “이건 그것과 <b>이런 점이 달라요</b>” 하고 말해야 귀를 기울여요.',
+    flow: [
+      { s: [1, 2], t: '회사들의 흔한 실수', d: '많은 회사가 경쟁 제품은 없는 척하고 자기 것만 광고해. 그러고는 사람들이 몰라주면 실망하지.' },
+      { s: [3, 4], t: '왜 안 통할까', d: '사람들은 예전 것과 이어지지 않는 새것에는 관심이 별로 없거든. 그래서 옛것과 견주지 않으면 새 종류를 알리기가 어려워.' },
+      { s: [5], turn: '그래서', t: '무엇이 아닌지 말해 봐', d: '정말 새로운 제품이라면 뭔지 설명하기보다 뭐가 아닌지 말하는 게 더 나을 때가 많아. 이 글의 주장이야.' },
+      { s: [6], t: '예시 · 최초의 자동차', d: '처음 나온 자동차는 ‘말이 없는 마차’라고 불렸어. 마차를 알던 사람들은 이 이름만 듣고도 어떤 건지 알 수 있었지.' }
+    ],
+    keys: [['contrast', '대조하다, 대비하다'], ['related to the old', '예전 것과 연결된'], ['what the product is not', '그 제품이 무엇이 아닌지']],
+    tips: [
+      ['1번', '<i>as if their competitors did not exist</i> → ‘마치 경쟁자들이 없는 것처럼’. 실제로는 경쟁자가 있어요.'],
+      ['2번', '<i>in a vacuum</i> → 여기서는 ‘진공’이 아니라 견줄 대상이 없는 상황을 말해요.'],
+      ['4번', '<i>do not ~ unless ~</i> → ‘~하지 않으면 …하지 않는다’, 곧 예전 것과 이어질 때만 관심을 준다는 뜻이에요. 요지를 받쳐 주는 핵심 문장이에요.'],
+      ['6번', '<i>a name which allowed ~</i> → 앞의 <i>a “horseless” carriage</i>를 다시 설명하는 말이에요. <i>against</i>는 ‘반대하여’가 아니라 ‘~과 견주어’예요.']
+    ],
+    ask: [
+      ['많은 회사의 신제품 광고가 통하지 않는 까닭은 무엇일까?', '경쟁자가 없는 것처럼 자기 제품만 말하기 때문이에요. 소비자는 예전 것과 연결되지 않은 새것에는 대체로 관심을 주지 않아요. (1~4번)'],
+      ['‘말이 없는 마차’라는 이름은 왜 좋은 이름이었을까?', '사람들이 이미 알던 마차와 견주어서 자동차라는 새 개념을 이해할 수 있게 해 주었기 때문이에요. (6번)']
+    ]
+  },
+  sentences: [
+    { en: 'Too many companies advertise their new products as if their competitors did not exist.', ko: '너무도 많은 회사들이 마치 경쟁자들이 존재하지 않는 것처럼 신제품들을 광고한다.' },
+    { en: 'They advertise their products in a vacuum and are disappointed when their messages fail to get through.', ko: '그들은 (비교 대상이 없는) 공백의 상황에서 제품을 광고하고 나서 자신들의 메시지가 도달하지 못할 때 실망한다.' },
+    { en: 'Introducing a new product category is difficult, especially if the new category is not contrasted against the old one.', ko: '새로운 제품 범주를 도입하는 것은 어려운데, 특히 새로운 범주가 이전 것과 대조되지 않는다면 그러하다.' },
+    { en: 'Consumers do not usually pay attention to what’s new and different unless it’s related to the old.', ko: '새롭고 다른 것이 예전의 것과 연결되지 않는다면 소비자들은 일반적으로 그것에 관심을 주지 않는다.' },
+    { en: 'That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is.', ko: '그래서 당신에게 정말로 새로운 제품이 있다면, 그 제품이 무엇인지보다는 무엇이 아닌지를 말하는 것이 대체로 더 좋다.' },
+    { en: 'For example, the first automobile was called a “horseless” carriage, a name which allowed the public to understand the concept against the existing mode of transportation.', ko: '예를 들어, 최초의 자동차는 ‘말이 없는’ 마차라고 불렸으며, 이 명칭은 대중이 기존의 수송 방식과 대조하여 그 개념을 이해하도록 해 주었다.' }
+  ],
+  gloss: [['in a vacuum', '(견줄 대상이 없는) 공백 속에서'], ['get through', '(뜻이) 전달되다, 도달하다'], ['horseless carriage', '말 없는 마차(초기 자동차를 부르던 이름)'], ['mode of transportation', '교통수단, 수송 방식']],
+  vocab: [
+    { w: 'advertise', p: '동', m: '광고하다' },
+    { w: 'as if', p: '숙', m: '마치 ~인 것처럼' },
+    { w: 'competitor', p: '명', m: '경쟁자, 경쟁사' },
+    { w: 'exist', p: '동', m: '존재하다' },
+    { w: 'vacuum', p: '명', m: '진공, 공백' },
+    { w: 'disappointed', p: '형', m: '실망한' },
+    { w: 'get through', p: '숙', m: '전달되다, 도달하다' },
+    { w: 'introduce', p: '동', m: '도입하다, 소개하다' },
+    { w: 'category', p: '명', m: '범주, 종류' },
+    { w: 'contrast', p: '동', m: '대조하다, 대비하다' },
+    { w: 'consumer', p: '명', m: '소비자' },
+    { w: 'pay attention to', p: '숙', m: '~에 관심을 주다, 주의를 기울이다' },
+    { w: 'related to', p: '숙', m: '~과 연결된, 관련된' },
+    { w: 'truly', p: '부', m: '정말로, 진정으로' },
+    { w: 'rather than', p: '숙', m: '~보다는, ~ 대신에' },
+    { w: 'automobile', p: '명', m: '자동차' },
+    { w: 'carriage', p: '명', m: '마차' },
+    { w: 'the public', p: '명', m: '대중, 일반 사람들' },
+    { w: 'concept', p: '명', m: '개념' },
+    { w: 'existing', p: '형', m: '기존의, 이미 있는' },
+    { w: 'mode', p: '명', m: '방식, 양식' },
+    { w: 'transportation', p: '명', m: '수송, 교통' }
+  ],
+  map: {
+    sub: '글의 구조: 잘못된 광고 → 까닭 → 주장 → 예시',
+    core: { t: '무엇이 아닌지 말하기', k: 'say what the product is not', s: [5], note: '<b>무엇이 아닌지 말하기</b> — 정말로 새로운 제품이라면 무엇인지보다 무엇이 아닌지를 말하는 것이 대체로 더 좋다는 것이 이 글의 주장이에요.' },
+    left: [
+      { t: '잘못된 광고', sub: '경쟁자가 없는 것처럼', k: 'in a vacuum', s: [1, 2], note: '<b>잘못된 광고</b> — 많은 회사가 경쟁자가 없는 것처럼 신제품을 광고하고, 메시지가 도달하지 못하면 실망해요.' },
+      { t: '통하지 않는 까닭', sub: '예전 것과 연결이 없음', k: 'unless it’s related to the old', s: [3, 4], note: '<b>통하지 않는 까닭</b> — 소비자는 예전 것과 연결되지 않은 새것에는 대체로 관심을 주지 않아요. 그래서 이전 것과 대조되지 않는 새 범주는 들여오기 어려워요.' }
+    ],
+    right: [
+      { t: '예시 1 · 최초의 자동차', sub: '‘말이 없는’ 마차', k: 'a “horseless” carriage', s: [6], note: '<b>예시 1 · 최초의 자동차</b> — <i>“horseless” carriage</i>라는 이름은 ‘말이 없다’, 곧 무엇이 아닌지를 말해 줘요. 대중은 이미 알던 마차와 견주어 새 개념을 이해했어요.' }
+    ],
+    end: { t: '결론 (요지)', sub: '기존 제품과 대비해 알리기', k: 'what the product is not', s: [4, 5], note: '<b>결론(요지)</b> — 소비자는 예전 것과 연결되지 않은 새것에는 관심을 주지 않으므로, 신제품은 무엇인지보다 무엇이 아닌지를 말해 기존 제품과 대비하는 것이 효과적이다.' }
+  },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true,
+      o: ['the history of the first automobile companies', 'reasons consumers love old products', 'the high cost of advertising new products', 'a helpful way to introduce a new product', 'how companies can work with their competitors'],
+      a: 3, h: '회사들의 문제 → 까닭 → 더 좋은 방법으로 이어지는 흐름을 떠올려 보세요.', e: '새 제품을 알릴 때 <i>it’s often better to say what the product is not</i>라고 하며 더 좋은 소개 방법을 알려 주는 글이에요. ①은 예시로 나온 자동차, ⑤는 경쟁자라는 낱말만 가져온 오답이고, ②와 ③은 글에 없는 내용이에요.' },
+    { type: '요지', p: '윗글의 요지로 가장 적절한 것은?',
+      o: ['광고는 짧고 재미있어야 사람들의 기억에 오래 남는다.', '새 제품은 무엇이 아닌지를 말해 예전 것과 견주는 편이 좋다.', '소비자의 관심을 끌려면 제품을 완전히 새롭게 바꾸어야 한다.', '경쟁 회사의 제품을 광고에서 언급하는 것은 피해야 한다.', '제품의 이름은 누구나 쉽게 부를 수 있게 지어야 한다.'],
+      a: 1, e: '소비자는 <i>unless it’s related to the old</i>, 곧 예전 것과 연결되지 않으면 관심을 주지 않으므로, 무엇이 아닌지를 말하는 것이 더 좋다고 했어요. ③은 새로움만으로는 관심을 얻기 어렵다는 내용과 맞지 않아요.' },
+    { type: '내용 이해', p: '윗글에서 “horseless” carriage라는 이름의 예시가 보여 주는 것으로 가장 적절한 것은?',
+      o: ['제품의 이름은 짧을수록 사람들이 좋아한다.', '초기의 자동차는 마차보다 훨씬 느렸다.', '대중은 새로운 교통수단을 처음에는 두려워했다.', '새 제품이 나오면 예전 제품은 곧 사라진다.', '이미 아는 것과 견주면 새로운 개념을 이해하기 쉽다.'],
+      a: 4, e: '<i>allowed the public to understand the concept against the existing mode of transportation</i>이라고 했어요. 사람들이 이미 알던 마차와 견주어 자동차라는 새 개념을 이해했다는 뜻이에요. 나머지는 글에 없는 내용이에요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?',
+      o: ['많은 회사가 경쟁자가 없는 것처럼 신제품을 광고한다.', '회사들은 자신들의 메시지가 도달하지 못하면 실망한다.', '소비자는 예전 것과 관련이 없는 새것일수록 더 관심을 보인다.', '정말로 새로운 제품은 무엇이 아닌지를 말하는 것이 대체로 더 좋다.', '최초의 자동차는 ‘말이 없는’ 마차라고 불렸다.'],
+      a: 2, e: '<i>Consumers do not usually pay attention to what’s new and different unless it’s related to the old.</i>이므로 예전 것과 관련이 없으면 관심을 주지 않아요. ③은 글과 반대예요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+      q: 'Because people tend to <u>  (A)  </u> new things that seem to have no link to the old, a new product is best explained by showing how it <u>  (B)  </u> from what already exists.',
+      en: true,
+      o: ['ignore — differs', 'ignore — suffers', 'welcome — differs', 'welcome — benefits', 'remember — suffers'],
+      a: 0, e: '(A) 소비자는 예전 것과 연결되지 않은 새것에 <i>do not usually pay attention</i> 하므로 무시하는(<b>ignore</b>) 경향이 있어요. (B) <i>contrasted against the old one</i>, <i>what the product is not</i>은 이미 있는 것과 어떻게 다른지(<b>differs</b>)를 보여 주는 것이에요. ③은 (B)만 맞고, 관심을 주지 않는다는 말과 welcome(반기다)은 반대예요. 요약문: 사람들은 예전 것과 연결이 없어 보이는 새것을 (A)무시하는 경향이 있으므로, 새 제품은 이미 있는 것과 어떻게 (B)다른지를 보여 주는 것이 가장 좋은 설명이다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Introducing a new product category is difficult, especially if the new category is not ______________. Consumers do not usually pay attention to what’s new and different unless it’s related to the old.',
+      en: true,
+      o: ['sold at a low price', 'made by a large company', 'contrasted against the old one', 'tested by many consumers', 'kept secret for a long time'],
+      a: 2, h: '바로 다음 문장에서 소비자의 관심을 얻으려면 무엇과 이어져야 한다고 했는지 보세요.', e: '다음 문장에서 <i>unless it’s related to the old</i>, 곧 예전 것과 연결되어야 관심을 준다고 했으므로 <b>contrasted against the old one</b>(이전 것과 대조되는)이 알맞아요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'That’s why if you have a truly new product, it’s often better to say ______________, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which allowed the public to understand the concept against the existing mode of transportation.',
+      en: true,
+      o: ['how much the product costs', 'who made the product', 'when the product will be sold', 'what the product is not', 'why the product is popular'],
+      a: 3, h: '예시로 나온 이름에서 -less가 어떤 뜻을 더하는지 생각해 보세요.', e: '<i>“horseless” carriage</i>는 ‘말이 없는’ 마차, 곧 말이 끄는 마차가 <b>아니라는</b> 점을 말하는 이름이에요. <i>rather than what it is</i>(무엇인지보다는)와 짝이 되는 말도 <b>what the product is not</b>이에요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Too many companies advertise their new products as if their competitors did not exist. They advertise their products in a vacuum and are disappointed when their messages fail to get through. Introducing a new product category is difficult, especially if the new category is not contrasted against the old one. Consumers do not usually pay attention to what’s new and different unless ______________. That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which allowed the public to understand the concept against the existing mode of transportation.',
+      en: true,
+      o: ['it is cheaper than anything else', 'they can link it to something they know', 'it is shown to them by a famous person', 'they have never seen anything like it', 'the old one has completely disappeared'],
+      a: 1, h: '정답은 원문과 다른 말로 쓰여 있어요. 사람들이 자동차를 무엇에 견주어 이해했는지 떠올려 보세요.', e: '원문은 <i>it’s related to the old</i>(그것이 예전 것과 연결된다)예요. ②는 이것을 ‘이미 아는 것과 이을 수 있다’로 바꿔 쓴 말이에요. ④는 처음 보는 것이어야 관심을 준다는 뜻이 되어 글과 반대예요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은? (일부 표현을 바꾸었음)',
+      q: '<span class="box">Too many companies advertise their new products as if their competitors did not exist. They advertise their products in a vacuum and are disappointed when their messages fail to get through.</span>(A) The first automobile shows why this is often the better choice. It was called a “horseless” carriage, a name which allowed the public to understand the concept against the existing mode of transportation.<br><br>(B) Consumers do not usually pay attention to what’s new and different unless it’s related to the old through such a contrast. That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is.<br><br>(C) Introducing a new product category is difficult, especially if the new category is not contrasted against the old one.',
+      o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+      a: 4, h: '(A)의 this와 (B)의 such a contrast가 각각 앞의 무엇을 가리키는지 찾아보세요.', e: '회사들의 실망 → (C) 이전 것과 대조되지 않으면 새 범주를 들여오기 어려움 → (B) such a contrast(그런 대조)로 옛것과 이어져야 관심을 얻으므로 무엇이 아닌지를 말하는 편이 좋음 → (A) this(그 방법)의 예. (B)의 such a contrast는 (C)의 <i>contrasted against the old one</i>을, (A)의 the better choice는 (B)의 <i>it’s often better to say what the product is not</i>을 받아요. 원문의 4번 문장에 through such a contrast를 넣고, For example을 다른 문장으로 바꾸었어요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은? (일부 표현을 바꾸었음)',
+      q: '<span class="box">Such ads appear in a vacuum, and the companies are disappointed when their messages fail to get through.</span>Too many companies advertise their new products as if their competitors did not exist. ( ① ) Introducing a new product category is difficult, especially if the new category is not contrasted against the old one. ( ② ) Consumers do not usually pay attention to what’s new and different unless it’s related to the old. ( ③ ) That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is. ( ④ ) For example, the first automobile was called a “horseless” carriage. ( ⑤ )',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 0, e: 'Such ads(그런 광고)는 첫 문장의 <i>as if their competitors did not exist</i>처럼 경쟁자가 없는 듯이 하는 광고를 가리켜요. 그래서 첫 문장 바로 뒤인 ①이 맞아요. ②에 넣으면 바로 앞이 새 범주를 들여오는 어려움에 관한 말이라 Such ads가 가리킬 광고가 없어요. 원문의 They advertise their products를 Such ads appear로 바꾸었어요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?',
+      q: 'They advertise their products in a vacuum and are (A) [ satisfied / disappointed ] when their messages fail to get through. Introducing a new product category is (B) [ easy / difficult ], especially if the new category is not contrasted against the old one. … For example, the first automobile was called a “horseless” carriage, a name which allowed the public to understand the concept against the (C) [ existing / missing ] mode of transportation.',
+      en: true,
+      o: ['satisfied — easy — existing', 'satisfied — difficult — missing', 'disappointed — difficult — existing', 'disappointed — difficult — missing', 'disappointed — easy — existing'],
+      a: 2, e: '(A) 메시지가 도달하지 못했으므로 <b>disappointed</b>(실망한). (B) 이전 것과 대조되지 않으면 소비자가 관심을 주지 않으니 더 <b>difficult</b>(어려운) 일이에요. (C) 대중이 이미 알던 마차를 가리키므로 <b>existing</b>(기존의)이 맞아요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Too many companies advertise their new products as if their ①<u>competitors</u> did not exist. They advertise their products in a vacuum and are disappointed when their messages ②<u>manage</u> to get through. Introducing a new product category is difficult, especially if the new category is not contrasted against the old one. Consumers do not usually pay attention to what’s new and different unless it’s ③<u>related</u> to the old. That’s why if you have a ④<u>truly</u> new product, it’s often better to say what the product is not, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which allowed the public to ⑤<u>understand</u> the concept against the existing mode of transportation.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 1, e: '② manage(해내다) → <b>fail</b>(~하지 못하다). 실망하는 것은 메시지가 도달했을 때가 아니라 도달하지 못했을 때예요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Too many companies ①<u>promote</u> their new products as if their competitors did not exist. They advertise their products in a vacuum and are disappointed when their messages fail to get through. ②<u>Launching</u> a new product category is difficult, especially if the new category is not ③<u>compared with</u> the old one. Consumers do not usually ④<u>ignore</u> what’s new and different unless it’s related to the old. That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which ⑤<u>enabled</u> the public to understand the concept against the existing mode of transportation.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3, h: '밑줄 친 말은 모두 원문을 바꿔 쓴 것이에요. 하나씩 넣어 읽으며 앞뒤 문장과 뜻이 이어지는지 살펴보세요.', e: '④ ignore(무시하다) → <b>pay attention to</b>(~에 관심을 주다). 예전 것과 연결되지 않으면 관심을 주지 않는다는 뜻이어야 해요. 나머지는 원문의 advertise, Introducing, contrasted against, allowed를 비슷한 뜻의 말로 바꾼 것이라 모두 알맞아요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
+      q: 'Introducing a new product category (A) [ is / are ] difficult, especially if the new category is not contrasted against the old one. Consumers do not usually pay attention to (B) [ what’s / that’s ] new and different unless it’s related to the old. … For example, the first automobile (C) [ was called / called ] a “horseless” carriage, a name which allowed the public to understand the concept against the existing mode of transportation.',
+      en: true,
+      o: ['is — what’s — was called', 'is — what’s — called', 'is — that’s — was called', 'are — that’s — called', 'are — what’s — was called'],
+      a: 0, h: '(A)는 문장의 주어가 어디서 시작하는지부터 찾아보세요.', e: '(A) 주어는 동명사구 <i>Introducing a new product category</i>이고 동명사 주어는 단수로 보므로 <b>is</b>. (B) 전치사 to의 목적어 자리에서 ‘새롭고 다른 것’이라는 뜻을 만들어야 하므로 관계대명사 what을 쓴 <b>what’s</b>. (C) 자동차가 그런 이름으로 ‘불린’ 것이므로 수동태 <b>was called</b>예요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?',
+      q: 'Too many companies advertise their new products ①<u>as if</u> their competitors did not exist. They advertise their products in a vacuum and are disappointed when their messages ②<u>fail</u> to get through. Introducing a new product category is difficult, especially if the new category is not ③<u>contrasted</u> against the old one. … That’s why if you have a ④<u>truly</u> new product, it’s often better to say what the product is not, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which allowed the public ⑤<u>understanding</u> the concept against the existing mode of transportation.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 4, e: '⑤ understanding → <b>to understand</b>. allow는 ‘allow+목적어+to부정사’로 써서 ‘~가 …하게 해 주다’라는 뜻을 나타내요. ① ‘마치 ~인 것처럼’이라는 접속사, ② 복수 주어 their messages의 동사, ③ 범주가 ‘대조되는’ 것이므로 수동태를 만드는 과거분사, ④ 형용사 new를 꾸미는 부사로 모두 맞아요.' }
+  ],
+  order: [
+    { s: 1, c: ['Too many companies', 'advertise', 'their new products', 'as if their competitors', 'did not exist.'] },
+    { s: 2, c: ['They advertise', 'their products', 'in a vacuum', 'and are disappointed', 'when their messages', 'fail to get through.'] },
+    { s: 3, c: ['Introducing a new product category', 'is difficult,', 'especially if', 'the new category', 'is not contrasted', 'against the old one.'] },
+    { s: 4, c: ['Consumers', 'do not usually pay attention', 'to what’s new and different', 'unless it’s', 'related to', 'the old.'] },
+    { s: 5, c: ['That’s why', 'if you have', 'a truly new product,', 'it’s often better', 'to say', 'what the product is not,', 'rather than', 'what it is.'] },
+    { s: 6, c: ['For example,', 'the first automobile', 'was called', 'a “horseless” carriage,', 'a name', 'which allowed the public', 'to understand the concept', 'against the existing mode', 'of transportation.'] }
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true,
+    o: ['Forget Your Rivals and Talk Only About Yourself', 'Why Shoppers Always Fall for the Newest Thing', 'From Horses to Engines: How the Car Was Invented', 'To Sell Tomorrow’s Product, Point to Yesterday’s', 'Old Is Gold: Bringing Back Products People Miss'],
+    a: 3, h: '글쓴이가 새 제품을 알릴 때 무엇을 이용하라고 하는지 생각해 보세요.', e: '내일의 제품(새 제품)을 팔려면 어제의 제품(예전 제품)을 가리키라는 ④는 새것을 예전 것과 견주어 알리라는 주장을 바꿔 쓴 제목이에요. ①은 글쓴이가 문제라고 본 광고 방식이고, ②는 예전 것과 연결되지 않으면 관심을 주지 않는다는 내용과 반대예요. ③은 예시로 나온 자동차만, ⑤는 예전 것이라는 말만 가져왔어요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+    q: 'Too many companies advertise their new products as if ______________. They advertise their products in a vacuum and are disappointed when their messages fail to get through. Introducing a new product category is difficult, especially if the new category is not contrasted against the old one.', en: true,
+    o: ['they had the whole market to themselves', 'their products were the same as the old ones', 'their messages were difficult to understand', 'their competitors were watching every move', 'consumers already owned the new products'],
+    a: 0, e: '원문은 <i>their competitors did not exist</i>(경쟁자들이 존재하지 않는 것처럼)예요. ①은 이것을 ‘시장을 혼자 다 차지한 것처럼’으로 바꿔 쓴 말이고, 뒤의 <i>in a vacuum</i>과도 이어져요. ④는 원문의 competitors를 썼지만 경쟁자를 크게 의식한다는 뜻이라 반대예요. ②처럼 예전 제품과 이어서 말했다면 뒤에서 대조가 없는 것을 문제로 들 까닭이 없어요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+    q: 'Ads that <u>  (A)  </u> older products and speak only of the new one’s own <u>  (B)  </u> usually leave shoppers cold, so telling them what the new one lacks can work better.', en: true,
+    o: ['praise — faults', 'praise — features', 'overlook — features', 'overlook — faults', 'mention — history'],
+    a: 2, e: '(A) 글쓴이는 새것을 이전 것과 대조하지 않는 광고, 곧 예전 제품을 빠뜨리는(<b>overlook</b>) 광고를 문제로 봐요. (B) <i>what it is</i>만 말하는 것은 새 제품 자체의 특징(<b>features</b>)만 이야기하는 것이에요. ④의 faults(결점)만 말한다는 내용은 없고, ⑤처럼 예전 제품을 언급하는 것은 오히려 글쓴이가 권하는 쪽이에요. 요약문: 예전 제품을 (A)빠뜨리고 새 제품 자체의 (B)특징만 이야기하는 광고는 대개 소비자의 마음을 움직이지 못하므로, 새 제품에 무엇이 없는지를 말하는 것이 더 효과적일 수 있다.' },
+  { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은? (일부 표현을 바꾸었음)',
+    q: 'When a company brings out a new kind of product, showing how it is ①<u>unlike</u> the older kind makes the job easier. Shoppers ②<u>rarely</u> care about something new when they see no ③<u>link</u> between it and the old. So instead of explaining what a product is, it is often ④<u>wiser</u> to explain what it is not. Take the first car, which people called a “horseless” carriage. The name ⑤<u>hid</u> the fact that no horse was needed, and this helped people understand the new idea.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 4, e: '⑤ hid(숨겼다) → <b>showed</b>(보여 주었다). <i>“horseless”</i>는 ‘말이 없는’이라는 뜻이므로 말이 필요 없다는 사실을 드러내는 이름이에요. ① 이전 것과 대조하는 것, ② 원문의 do not usually, ③ related, ④ better를 바꾼 말이라 모두 알맞아요.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: '… They advertise their products in a vacuum and are ⓐ<u>disappointed</u> when ⓑ<u>its</u> messages fail to get through. … That’s ⓒ<u>why</u> if you have a truly new product, it’s often better ⓓ<u>to say</u> what the product is not, rather than what it is. For example, the first automobile was called a “horseless” carriage, a name which allowed the public to understand the concept against the ⓔ<u>existed</u> mode of transportation.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1, e: '틀린 것은 ⓑ, ⓔ 두 개예요. ⓑ 메시지를 보내는 쪽은 주어 <i>They</i>(회사들)이므로 복수형 <b>their</b>를 써야 해요. ⓔ exist는 ‘존재하다’라는 뜻의 자동사라 명사를 꾸밀 때 과거분사가 아니라 현재분사 <b>existing</b>을 써요. ⓐ 회사들이 실망을 ‘느끼는’ 것이므로 과거분사, ⓒ 뒤에 결과가 이어지는 That’s why, ⓓ 가주어 it의 진주어인 to부정사로 모두 맞아요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은? (일부 표현을 바꾸었음)',
+    q: 'Introducing a new product category is difficult, especially if the new category is not contrasted against the old one. ① Consumers do not usually pay attention to what’s new and different unless it’s related to the old. ② That’s why if you have a truly new product, it’s often better to say what the product is not, rather than what it is. ③ For example, the first automobile was called a “horseless” carriage. ④ A carriage pulled by several horses could carry heavier loads than one pulled by a single horse. ⑤ The name “horseless” allowed the public to understand the concept against the existing mode of transportation.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3, e: '④는 지어낸 문장이에요. 앞 문장의 <i>carriage</i>와 말을 이어받은 것처럼 보이지만 <b>마차가 나를 수 있는 짐의 무게</b>에 관한 이야기라, 새 제품을 예전 것과 견주어 알린다는 흐름에서 벗어나요. ④를 빼면 ③의 이름이 어떤 도움이 되었는지를 ⑤가 바로 설명해요. 원문의 마지막 문장은 ③과 ⑤로 나누었어요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은? (일부 표현을 바꾸었음)',
+    q: '<span class="box">Consumers do not usually pay attention to what’s new and different unless it’s related to the old.</span>Companies often advertise their products in a vacuum. ( ① ) They are disappointed when their messages fail to get through. Introducing a new product category is difficult, especially if the new category is not contrasted against the old one. ( ② ) Because of this lack of interest, it’s often better to say what a truly new product is not, rather than what it is. ( ③ ) For example, the first automobile was called a “horseless” carriage. ( ④ ) The name allowed the public to understand the concept against the existing mode of transportation. ( ⑤ )',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 1, e: '② 뒤의 this lack of interest(이런 관심 부족)는 주어진 문장의 <i>do not usually pay attention</i>을 받아요. 그래서 바로 앞인 ②에 들어가야 해요. ①에 넣으면 다음 문장의 They가 광고하는 회사들이 아니라 소비자들을 가리키게 되고, ③에 넣으면 무엇이 아닌지를 말하라는 문장과 그 예가 끊어져요. 원문의 That’s why를 Because of this lack of interest로 바꾸고, 첫 문장과 자동차 문장은 둘로 나누었어요.' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은? (일부 표현을 바꾸었음)',
+    q: 'Companies often advertise their new products as if they had no competitors. Then they are disappointed when <u>their words roll off the crowd like rain off an umbrella</u>.', en: true,
+    o: ['What they want to say does not reach consumers.', 'Consumers compare their products with those of rivals.', 'Consumers complain that what the ads say is not true.', 'Their products do not work well in bad weather.', 'People remember the ads but forget the product’s name.'],
+    a: 0, h: '우산에 떨어진 빗방울이 우산 속으로 스며드는지 떠올려 보세요.', e: '빗방울이 우산에 스며들지 못하고 흘러내리듯 회사의 말이 사람들에게 가닿지 못한다는 뜻이에요. 원문의 <i>their messages fail to get through</i>를 비유로 바꾼 것이므로 ①이 맞아요. ②는 글쓴이가 권하는 대조와 비슷해 보이지만 회사들이 실망하는 까닭이 아니에요. ③과 ⑤는 글에 없는 내용이고, ④는 비를 글자 그대로 읽은 것이에요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 많은 회사는 신제품을 광고할 때 경쟁 제품과 꼼꼼히 견준다.<br>(b) 회사들은 자기 메시지가 사람들에게 닿지 않으면 실망한다.<br>(c) 새로운 제품 범주는 이전 것과 대조될 때 들여오기가 더 어려워진다.<br>(d) 소비자는 대체로 새롭다는 이유만으로 제품에 관심을 주지는 않는다.<br>(e) 최초의 자동차를 부르던 이름에는 마차라는 말이 들어 있었다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2, e: '일치하는 것은 (b), (d), (e) 세 개예요. (b) <i>disappointed when their messages fail to get through</i>, (d) 예전 것과 연결되지 않으면 관심을 주지 않는다는 내용, (e) <i>a “horseless” carriage</i>와 같아요. (a) 경쟁자가 없는 것처럼 광고한다고 했으므로 반대예요. (c) 대조되지 않을 때 특히 어렵다고 했으므로 조건을 뒤집은 것이에요.' },
+  { type: '추론 · 고난도', p: '다음 질문에 대한 답으로 가장 적절한 것은?', en: true,
+    q: 'Q: Which of these ads for a new product best follows the writer’s advice?',
+    o: ['“Built with 1,200 brand-new parts by our top engineers.”', '“The smartest watch in the world. Nothing else matters.”', '“Buy one today and get the second one for half the price.”', '“Something totally new is coming. Can you guess what it is?”', '“It cleans like your old vacuum cleaner, but there is no cord.”'],
+    a: 4, h: '“horseless” carriage가 사람들에게 어떤 점을 알려 주는 이름이었는지 떠올려 보세요.', e: '글쓴이의 조언은 새 제품을 예전 것과 이어서 <i>what the product is not</i>을 말하라는 것이에요. ⑤는 사람들이 쓰던 청소기와 견주면서 ‘줄이 없다’고 말하므로 <i>“horseless” carriage</i>와 같은 방식이에요. ①은 제품이 무엇인지만 말하고, ②는 다른 제품은 없는 것처럼 광고해요. ④는 새롭다는 점만 내세워 예전 것과 연결되지 않고, ③은 값에 관한 말뿐이에요.' }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "advertise": "/assets/say/advertise.mp3",
+  "as if": "/assets/say/as-if.mp3",
+  "competitor": "/assets/say/competitor.mp3",
+  "exist": "/assets/say/exist.mp3",
+  "vacuum": "/assets/say/vacuum.mp3",
+  "disappointed": "/assets/say/disappointed.mp3",
+  "get through": "/assets/say/get-through.mp3",
+  "introduce": "/assets/say/introduce.mp3",
+  "category": "/assets/say/category.mp3",
+  "contrast": "/assets/say/contrast-v.mp3",
+  "consumer": "/assets/say/consumer.mp3",
+  "pay attention to": "/assets/say/pay-attention-to.mp3",
+  "related to": "/assets/say/related-to.mp3",
+  "truly": "/assets/say/truly.mp3",
+  "rather than": "/assets/say/rather-than.mp3",
+  "automobile": "/assets/say/automobile.mp3",
+  "carriage": "/assets/say/carriage.mp3",
+  "the public": "/assets/say/the-public.mp3",
+  "concept": "/assets/say/concept.mp3",
+  "existing": "/assets/say/existing.mp3",
+  "mode": "/assets/say/mode.mp3",
+  "transportation": "/assets/say/transportation.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

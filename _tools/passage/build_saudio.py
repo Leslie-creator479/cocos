@@ -81,6 +81,8 @@ TEXTFIX[:0] = [(r'having someone read to you', 'having someone reed to you'), (r
 TEXTFIX[:0] = [(r'A \$1 million prize', 'A one million dollar prize'), (r'damien@st_andrews\.ac\.uk', 'damien at S T underscore andrews dot A C dot U K'), (r'\bSt\. Andrew', 'Saint Andrew')]  # 2019 9월 고2
 TEXTFIX[:0] = [(r'\bMarch 15, 2018', 'March fifteenth, 2018'), (r'\bresearch/report\b', 'research report')]  # 2018 3월 고1
 TEXTFIX[:0] = [(r'€8\.00\b', 'eight euros'), (r'€7\.99\b', 'seven euros ninety-nine')]  # 2018 11월 고1 22번
+PRON.update({'trainee': 'tɹeɪnˈiː', 'Palestrina': 'pˌælᵻstɹˈiːnə', 'Avila': 'ˈɑːvᵻlə', 'Luis': 'luːˈiːs', 'Wilhemina': 'wˌɪləmˈiːnə', 'Tanzania': 'tˌænzənˈiːə', 'Birdseye': 'bˈɜːdzaɪ', 'also use': 'ˈɔːlsoʊ jˈuːz'})  # 2018 6월 고1(2018-06-g1)
+TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven two five'), (r'\$500,000', 'five hundred thousand dollars'), (r'\bJohn D\. Rock', 'John D Rock')]  # 2018 6월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
