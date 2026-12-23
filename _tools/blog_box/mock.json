@@ -4,6 +4,23 @@
  "url": "https://claude.ai/artifact/AFZgcjEjoci8PvRGbuGDgx",
  "posts": [
   {
+   "page": "tools/blog/study-2020-06-g2/index.html",
+   "name": "2020년 6월 고2 · 온라인 학습지",
+   "imgdir": "/home/claude/imgs"
+  },
+  {
+   "page": "tools/syn-blog/2020-06-g2/index.html",
+   "name": "2020년 6월 고2 · 동의어·반의어",
+   "imgdir": "/home/claude/imgs",
+   "thumb": "2020_06월_고2_동의어반의어_대표이미지.png"
+  },
+  {
+   "page": "tools/game-blog/2020-06-g2/index.html",
+   "name": "2020년 6월 고2 · 단어게임",
+   "imgdir": "/home/claude/imgs",
+   "thumb": "2020-6월-고2-단어게임-대표이미지.png"
+  },
+  {
    "page": "tools/blog/study-2020-03-g2/index.html",
    "name": "2020년 3월 고2 · 온라인 학습지",
    "imgdir": "/home/claude/imgs"
