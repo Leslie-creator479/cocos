@@ -41,6 +41,7 @@ PRON.update({'show and increase the chances': 'ʃˈoʊ ænd ɪnkɹˈiːs ðə t�
 PRON.update({'innate': 'ɪnˈeɪt', 'Jan': 'jˈɑːn', 'Kubelik': 'kˈuːbəlˌɪk', 'Hurok': 'hjˈʊɹɑːk', 'Mischa': 'mˈiːʃə'})  # 2019 3월 고2(2019-03-g2)
 PRON.update({'Candide': 'kɑːndˈiːd', 'Amory': 'ˈeɪmɚɹi', 'Fermat': 'fɛɹmˈɑː', "Fermat's": 'fɛɹmˈɑːz', 'that use external': 'ðæt jˈuːz ɛkstˈɜːnəl', 'Many firms use': 'mˈɛni fˈɜːmz jˈuːz'})  # 2019 9월 고2(2019-09-g2)
 PRON.update({'Madeleine uses': 'mˈædəlɪn jˈuːzᵻz', 'Alexandra uses': 'ˌælɪɡzˈændɹə jˈuːzᵻz', 'Laserstein': 'lˈɑːzɚʃtˌaɪn', 'Lotte': 'lˈɔːtə', 'Vaish': 'vˈeɪʃ', 'predetermination': 'pɹˌiːdɪtˌɜːmᵻnˈeɪʃən', 'anticipate, excuse': 'æntˈɪsᵻpˌeɪt, ɛkskjˈuːz', "can't recall it": 'kˈænt ɹᵻkˈɔːl ɪt', 'instantly recall': 'ˈɪnstəntli ɹᵻkˈɔːl'})  # 2019 11월 고2(2019-11-g2)
+PRON.update({'Mae': 'mˈeɪ', 'Use it to your': 'jˈuːz ɪt tə jʊɹ', 'greatly increase your': 'ɡɹˈeɪtli ɪnkɹˈiːs jʊɹ', 'often use the back': 'ˈɔfən jˈuːz ðə bˈæk', 'use them often': 'jˈuːz ðˌɛm ˈɔfən', 'live happily ever': 'lˈɪv hˈæpɪli ˈɛvɚ', 'Storytellers present': 'stˈɔːɹitˌɛlɚz pɹɪzˈɛnt'})  # 2018 3월 고1(2018-03-g1)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -77,6 +78,7 @@ TEXTFIX += [(r'\b1/3\b', 'one third'), (r'\b1/25\b', 'one twenty-fifth'), (r'\$(
 TEXTFIX[:0] = [(r'\bFactCheck\.org\b', 'fact check dot org')]  # 2019 9월 고1
 TEXTFIX[:0] = [(r'having someone read to you', 'having someone reed to you'), (r'\bA\. Y\.(?=\))', 'A Y'), (r'\bA\. Y\.', 'A Y')]  # 2019 3월 고2 25번
 TEXTFIX[:0] = [(r'A \$1 million prize', 'A one million dollar prize'), (r'damien@st_andrews\.ac\.uk', 'damien at S T underscore andrews dot A C dot U K'), (r'\bSt\. Andrew', 'Saint Andrew')]  # 2019 9월 고2
+TEXTFIX[:0] = [(r'\bMarch 15, 2018', 'March fifteenth, 2018'), (r'\bresearch/report\b', 'research report')]  # 2018 3월 고1
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
