@@ -49,6 +49,8 @@ PRON.update({'disclosure increases': 'dɪsklˈoʊʒɚɹ ɪŋkɹˈiːsᵻz', 'ada
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
+PRON.update({'Kahneman': 'kˈɑːnəmən', 'Beebe': 'bˈiːbi', 'Kabat-Zinn': 'kəbˈæt zˈɪn', 'Murray': 'mˈɜːɹi', 'Gell-Mann': 'ɡˈɛl mˈæn', 'Hygge': 'hˈuːɡə', 'hygge': 'hˈuːɡə', 'Iyengar': 'ˌiːjɛŋɡˈɑːɹ', 'nonrepudiable': 'nˌɑːnɹᵻpjˈuːdiəbəl', 'pseudonymously': 'suːdˈɑːnəməsli', 'pseudonymous': 'suːdˈɑːnəməs', 'Tanzania': 'tˌænzənˈiːə', 'humans actually live': 'hjˈuːmənz ˈæktʃuːəli lˈɪv', 'will live and die': 'wɪl lˈɪv ænd dˈaɪ', 'to live in': 'tə lˈɪv ɪn'})  # 2018 11월 고2(2018-11-g2)
+
 def two(n):
     if n < 20: return ONES[n]
     return TENS[n // 10] + ('-' + ONES[n % 10] if n % 10 else '')
@@ -88,6 +90,8 @@ PRON.update({'trainee': 'tɹeɪnˈiː', 'Palestrina': 'pˌælᵻstɹˈiːnə', '
 TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven two five'), (r'\$500,000', 'five hundred thousand dollars'), (r'\bJohn D\. Rock', 'John D Rock')]  # 2018 6월 고1
 TEXTFIX[:0] = [(r'\b9:00 A\.M\. one day', 'nine a.m. one day')]  # 2018 9월 고1 31번
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
+
+TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
