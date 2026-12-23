@@ -30,6 +30,7 @@ PRON.update({'record everything': 'ɹᵻkˈɔːɹd ˈɛvɹɪθˌɪŋ', 'interrup
 PRON.update({'brain uses': 'bɹˈeɪn jˈuːzᵻz', 'muscles use even': 'mˈʌsəlz jˈuːz ˈiːvən', 'She read a lot': 'ʃiː ɹˈɛd ɐ lˈɑːt', 'items like produce': 'ˈaɪɾəmz lˈaɪk pɹˈoʊduːs', 'If produce': 'ɪf pɹˈoʊduːs', 'Undset': 'ˈʊnsɛt'})  # 2020 6월 고1(2020-06-g1)
 PRON.update({'may no longer use': 'mˈeɪ nˌoʊ lˈɑːŋɡɚ jˈuːz', 'clubs use': 'klˈʌbz jˈuːz', 'cheaply use': 'tʃˈiːpli jˈuːz', 'currently use': 'kˈɜːɹəntli jˈuːz', 'decreased': 'dᵻkɹˈiːst', 'decreasing': 'dᵻkɹˈiːsɪŋ', 'Bordeaux': 'bɔːɹdˈoʊ', 'distributed': 'dɪstɹˈɪbjuːɾᵻd', 'a learned': 'ɐ lˈɜːnd', 'to conflict': 'tə kˈɑːnflɪkt', 'impacted': 'ɪmpˈæktᵻd', 'Reciprocity': 'ɹˌɛsᵻpɹˈɑːsᵻɾi', 'reciprocity': 'ɹˌɛsᵻpɹˈɑːsᵻɾi'})  # 2020 9월 고1(2020-09-g1)
 PRON.update({'Saint Louis': 'sˈeɪnt lˈuːɪs', 'Medici': 'mˈɛdɪtʃi', 'shoe size increases': 'ʃˈuː sˈaɪz ɪnkɹˈiːsᵻz', 'also use other': 'ˈɔːlsoʊ jˈuːz ˈʌðɚ', 'zeitgeber': 'zˈaɪtɡˌeɪbɚ', 'in-group': 'ˈɪnɡɹˌuːp'})  # 2020 11월 고1(2020-11-g1)
+PRON.update({'had to use': 'hædtə jˈuːz', 'Bridgend': 'bɹɪdʒˈɛnd', 'Dainin': 'dˈaɪnɪn', 'Katagiri': 'kˌɑːtɑːɡˈɪɹi', 'Christiaan': 'kɹˈɪstʃən', 'Huygens': 'hˈaɪɡənz', 'Byrne': 'bˈɜːn', 'Hediger': 'hˈɛdɪɡɚ'})  # 2020 3월 고2(2020-03-g2)
 # 읽기 전에 글자를 바꿔 줄 것: 로마 숫자(세계대전), 철자 읽기, 약어, 천 단위 쉼표, 연도(1100~1999)
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
@@ -56,6 +57,7 @@ TEXTFIX[:0] = [(r'\band/or\b', 'and or')]  # 2021 3월 고2(29번)
 TEXTFIX[:0] = [(r'\bvs\.', 'versus'), (r'\(Na\)', 'N A'), (r'\b145 bus\b', 'one forty-five bus')]  # 2021 11월 고2
 TEXTFIX[:0] = [(r'\bH-h-hello\b', 'Huh, huh, hello'), (r'\b14-18 months', '14 to 18 months'), (r'\b9/11\b', 'nine eleven'), (r'\bApril 30, 1961', 'April thirtieth, 1961'), (r'18\.3°C', 'eighteen point three degrees Celsius')]  # 2020 9월 고1
 TEXTFIX[:0] = [(r'\bSt\. Louis\b', 'Saint Louis')]  # 2020 11월 고1
+TEXTFIX[:0] = [(r'\bFischer-Byrne\b', 'Fischer Byrne'), (r"\bHuygens' wide", 'Huygens wide'), (r'\b1-5 million\b', 'one to five million')]  # 2020 3월 고2
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 def clean(t):
