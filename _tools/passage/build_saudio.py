@@ -107,6 +107,9 @@ PRON.update({'and use the fact': 'ænd jˈuːz ðə fˈækt', 'or use a particul
 PRON.update({'Balzac': 'bˈɔːlzæk', "Balzac's": 'bˈɔːlzæks', 'Seinfeld': 'sˈaɪnfɛld', 'picture transports': 'pˈɪktʃɚ tɹænspˈɔːɹts', 'information conflicts': 'ˌɪnfɚmˈeɪʃən kənflˈɪkts', 'Maloney': 'məlˈoʊni', "Maloney's": 'məlˈoʊniz'})  # 2027학년도 9월 모의평가(2026-09-g3)
 TEXTFIX[:0] = [(r'\bUC Berkeley', 'U C Berkeley'), (r'\b400˚C', '400 degrees Celsius'), (r'\bWile E\. ', 'Wile E '), (r"'60s\b", 'sixties')]  # 2026 6월·9월 고3
 
+PRON.update({'Theia': 'θˈiːə', 'Octavio Paz': 'oʊktˈɑːvioʊ pˈɑːz', 'Paz served': 'pˈɑːz sˈɜːvd', 'Paz won': 'pˈɑːz wˈʌn', 'Habermas': 'hˈɑːbɚmˌɑːs', "Habermas's": 'hˈɑːbɚmˌɑːsᵻz', 'Xuanzang': 'ʃwˌɑːndzˈɑːŋ', 'signaller': 'sˈɪɡnəlɚ', 'signalling': 'sˈɪɡnəlɪŋ', 'Diurnal': 'daɪˈɜːnəl', 'He Jiankui': 'hˈʌ dʒjˌɑːnkwˈeɪ', 'Würzburg': 'vˈʊɹtsbɜːɡ', 'advocates of': 'ˈædvəkəts ʌv', 'same advocates': 'sˈeɪm ˈædvəkəts'})  # 2025 5월 고3(2025-05-g3)
+TEXTFIX[:0] = [(r'\bday/night\b', 'day night'), (r'\blight/dark\b', 'light dark')]  # 2025 5월 고3 35번
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)
