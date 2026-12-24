@@ -148,6 +148,9 @@ PRON.update({'György': 'dʒˈɜːdʒ', 'Kepes': 'kˈɛpɛʃ', 'Selyp': 'ʃˈeɪ
 TEXTFIX[:0] = [(r'a \$20 coupon', 'a twenty dollar coupon'), (r'\bROC25\b', 'R O C twenty-five'), (r'1940s and 2000s', 'nineteen forties and two thousands')]  # 2025학년도 9월 모의평가 18·24번
 PRON.update({'Lefebvre': 'ləfˈɛvɹə', 'Henri': 'ɑːnɹˈiː', 'less-severe': 'lˈɛs sᵻvˈɪɹ', 'that use controlling': 'ðæt jˈuːz kəntɹˈoʊlɪŋ', 'and use a minimum': 'ænd jˈuːz ɐ mˈɪnɪməm'})  # 2024 6월 고3(2024-06-g3)
 
+PRON.update({'overemphasis': 'ˌoʊvɚɹˈɛmfəsɪs', 'Georgy': 'ɡiˈɔːɹɡi', 'Gause': 'ɡˈaʊzə', "Gause's": 'ɡˈaʊzəz', 'Hofstadter': 'hˈɑːfstˌæɾɚ', "Hofstadter's": 'hˈɑːfstˌæɾɚz', 'experience affect': 'ɛkspˈiəɹɪəns ˈæfɛkt', 'to treat affect': 'tə tɹˈiːt ˈæfɛkt', 'experiencing as affect': 'ɛkspˈiəɹɪənsɪŋ æz ˈæfɛkt', 'affect does convey': 'ˈæfɛkt dˈʌz kənvˈeɪ', 'eudaimoniā': 'jˌuːdaɪmˈoʊniə', 'combining eu': 'kəmbˈaɪnɪŋ jˈuː', 'daimon': 'dˈaɪmoʊn', 'to tear the bag': 'tə tˈɛɹ ðə bˈæɡ', 'in the San': 'ɪn ðə sˈæn'})  # 2023 3월 고3(2023-03-g3)
+TEXTFIX[:0] = [(r'\b800 - 1,200\b', 'eight hundred to twelve hundred'), (r'\b200m\b', '200 meters'), (r'stationary/exercise', 'stationary or exercise')]  # 2023 3월 고3 18·19·24번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
