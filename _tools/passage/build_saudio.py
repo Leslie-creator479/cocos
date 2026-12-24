@@ -172,6 +172,9 @@ TEXTFIX[:0] = [(r'\(1894(?:—|–|-|, )\s*1979\)', '(eighteen ninety-four to ni
 PRON.update({'mining of lead': 'mˈaɪnɪŋ ʌv lˈɛd', 'San use': 'sˈæn jˈuːz', 'Copernicus': 'kəpˈɜːnɪkəs', 'Eadweard': 'ˈɛdwɚd', 'coordinate our perceptual': 'koʊˈɔːɹdᵻnˌeɪt ˌaʊɚ pɚsˈɛptʃuːəl', 'intellect and affect': 'ˈɪntəlˌɛkt ænd ˈæfɛkt', 'Damasio': 'dəmˈɑːsioʊ', 'Feynman': 'fˈaɪnmən', "Feynman's": 'fˈaɪnmənz', 'biggest advocates': 'bˈɪɡɪst ˈædvəkəts'})  # 2022 10월 고3(2022-10-g3)
 TEXTFIX[:0] = [(r'nodisaster@smail\.com', 'no disaster at S mail dot com'), (r'\bJuly 9, 1828', 'July ninth, 1828'), (r'\bU\.S\. one-dollar', 'U S one-dollar'), (r'\bLewis-Williams', 'Lewis Williams')]  # 2022 10월 고3 18·26번
 
+PRON.update({'scientific abstracts': 'saɪəntˈɪfɪk ˈæbstɹækts', 'statist': 'stˈeɪɾɪst', 'Sibelius': 'sᵻbˈeɪliəs', 'Jean Sibelius': 'ʒˈɑːn sᵻbˈeɪliəs', 'colobus': 'kˈɑːləbəs', 'Pangea': 'pændʒˈiːə', 'Galilei': 'ɡˌælɪlˈeɪi', 'Descartes': 'deɪkˈɑːɹt', 'levels live together': 'lˈɛvəlz lˈɪv təɡˈɛðɚ', 'live a full life': 'lˈɪv ɐ fˈʊl lˈaɪf', 'can exploit': 'kæn ɛksplˈɔɪt', 'Grunwald': 'ɡɹˈuːnwɔːld', 'Protestant Reformation': 'pɹˈɑːɾɪstənt ɹˌɛfɚmˈeɪʃən', 'Karim': 'kəɹˈiːm', 'groups increase each': 'ɡɹˈuːps ɪnkɹˈiːs ˈiːtʃ', 'often use crony': 'ˈɔfən jˈuːz kɹˈoʊni', 'gradually increase the': 'ɡɹˈædʒuːəli ɪnkɹˈiːs ðə', 'population decreases': 'pˌɑːpjʊlˈeɪʃən dᵻkɹˈiːsᵻz'})  # 2022 4월 고3(2022-04-g3)
+TEXTFIX[:0] = [(r'\bMr\. Gradgrind', 'Mister Gradgrind')]  # 2022 4월 고3 33번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
