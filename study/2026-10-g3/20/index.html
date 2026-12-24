@@ -1,0 +1,1016 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2026 10월 고3 20번 · 편향을 넘는 질문</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2026 10월 학력평가 · 고3', '20번 · 주장'],
+  h1: '편향을 넘는 질문: 나는 정말 알고 있는 걸까?',
+  enTitle: 'Do I Really Know? Overcoming Bias by Asking Hard Questions',
+  gist: '선입견과 편향은 세상을 보는 우리의 눈을 물들인다. 그러니 자신의 편향을 먼저 인정하고, 자기 생각과 남의 주장에 어려운 질문을 던지며 맹점을 발견하면 생각을 바꿀 줄 알아야 한다.',
+  footer: '지문 출처: 2026년 10월 전국연합학력평가 고3 20번',
+  brief: {
+    one: '우리가 세상을 보는 눈은 <b>선입견과 편향으로 물들어</b> 있어요. 그러니 먼저 그것을 인정하고, <b>내 생각에도 남의 주장에도 어려운 질문</b>을 던져야 해요.',
+    flow: [
+      { s: [1, 2], t: '뜻밖의 사실', d: '그림자가 하늘의 색이라는 뜻밖의 사실로 글을 열어. 우리의 선입견과 편향이 세상을 보는 눈을 물들인다는 걸 떠올리게 해.' },
+      { s: [3, 4], turn: '그래서', t: '생각하는 사람의 습관', d: '깊이 생각하는 사람은 자기 편향을 먼저 인정하고 일부러 극복해. 이때 어려운 질문이 도움이 돼.' },
+      { s: [5, 6], t: '내 입장에 묻기', d: '반대편에 서서 논쟁해 보고, 내 입장을 흔드는 질문을 던져. 기대한 것 말고 실제로 있는 것을 솔직하게 봐.' },
+      { s: [7, 8, 9], t: '모든 주장에 묻기', d: '정말 아는지 스스로 묻고, 남의 주장도 무턱대고 받아들이지 마. 상대가 선생님이어도 위축되지 말고 물어봐.' },
+      { s: [10], turn: '결국', t: '묻고 바꿀 용기', d: '내가 무엇을 모르는지는 내가 가장 잘 알아. 필요한 질문을 하고, 맹점을 알아내면 용감하게 생각을 바꿔.' }
+    ],
+    keys: [['acknowledge their biases', '자신의 편향을 인정하다'], ['challenge your original stance', '원래 입장에 이의를 제기하다'], ['a blind spot', '맹점']],
+    tips: [
+      ['2번', '<i>preconceived notions, bias, and prejudice color our view of the world</i> → color가 ‘물들이다’라는 동사예요. 앞의 세 가지가 모두 주어예요. 1번 문장의 the color는 ‘색’이라는 명사라 서로 달라요.'],
+      ['3번', '<i>is to first acknowledge their biases and then intentionally overcome them</i> → is to ~는 ‘~하는 것이다’예요. acknowledge와 overcome이 나란히 이어지고, them은 biases를 가리켜요.'],
+      ['6번', '<i>what’s actually there rather than what’s expected</i> → rather than을 사이에 두고 ‘실제로 있는 것’과 ‘예상되는 것’이 맞서요. what은 ‘~하는 것’이라는 뜻이에요.'],
+      ['10번', '<i>You are the best authority on what you don’t understand</i> → 내가 무엇을 이해하지 못하는지는 나 자신이 가장 잘 안다는 뜻이에요. 많이 안다는 뜻이 아니에요.']
+    ],
+    ask: [
+      ['생각하는 사람은 자신의 편향을 어떻게 다룰까?', '먼저 편향을 인정하고, 그다음에 의도적으로 극복해요. (3번)'],
+      ['맹점을 알아냈을 때 글쓴이는 어떻게 하라고 할까?', '자기 생각을 바꿀 만큼 용감해지라고 해요. (10번)']
+    ]
+  },
+  sentences: [
+    { en: 'Did you know that shadows are the color of the sky?', ko: '그림자가 하늘의 색이라는 것을 알았는가?' },
+    { en: 'That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world.', ko: '그 반직관적인 현실은 미리 형성된 개념, 편향, 그리고 편견이 세상에 대한 우리의 관점을 물들인다는 점을 우리에게 상기시킨다.' },
+    { en: 'One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them.', ko: '사고하는 사람의 한 가지 심오한 습관은 먼저 자신의 편향들을 인정하고 이후에 그것들을 의도적으로 극복한다는 것이다.' },
+    { en: 'Asking challenging questions can help.', ko: '도전적인 질문을 하는 것이 도움이 될 수 있다.' },
+    { en: 'Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance.', ko: '어떤 문제에 대해 반대 관점에서 열정적으로 논쟁하고, 여러분의 원래 입장에 이의를 제기하는, 속을 캐 보는 그리고 어려운 질문을 하라.' },
+    { en: 'Be brutally honest and see what’s actually there rather than what’s expected.', ko: '잔인하다 싶을 정도로 솔직하라, 그리고 예상되는 것보다는 거기에 실제로 무엇이 있는지 보라.' },
+    { en: 'Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly.', ko: '“내가 정말 ‘아는가’?”라고 묻는 습관을 들이고, 주장을 맹목적으로 받아들이기를 거부하라.' },
+    { en: 'Challenge everything and everyone — including your teachers.', ko: '모든 것 그리고 여러분의 선생님을 포함한 모든 사람에게 이의를 제기하라.' },
+    { en: 'Don’t be intimidated.', ko: '위축되지 마라.' },
+    { en: 'You are the best authority on what you don’t understand — trust yourself: don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.', ko: '여러분은 자신이 이해하지 못하는 것에 대한 최고의 권위자이며, 자신을 믿어라. 여러분이 해야 하는 질문을 하기를 두려워하지 말고, 여러분이 맹점을 알아냈을 때 자기 생각을 바꿀 만큼 용감하라.' }
+  ],
+  gloss: [['counterintuitive', '반(反)직관적인'], ['probing', '속을 캐 보는'], ['stance', '입장'], ['preconceived notion', '선입견, 미리 형성된 생각'], ['blind spot', '맹점(스스로 보지 못하는 부분)']],
+  vocab: [
+    { w: 'counterintuitive', p: '형', m: '반직관적인, 직관에 어긋나는' },
+    { w: 'remind', p: '동', m: '상기시키다, 떠올리게 하다' },
+    { w: 'preconceived notion', p: '명', m: '선입견, 미리 형성된 개념' },
+    { w: 'bias', p: '명', m: '편향, 치우친 생각' },
+    { w: 'prejudice', p: '명', m: '편견' },
+    { w: 'color', p: '동', m: '물들이다, (생각에) 영향을 주다' },
+    { w: 'profound', p: '형', m: '심오한, 깊은' },
+    { w: 'acknowledge', p: '동', m: '인정하다' },
+    { w: 'intentionally', p: '부', m: '의도적으로, 일부러' },
+    { w: 'overcome', p: '동', m: '극복하다' },
+    { w: 'passionately', p: '부', m: '열정적으로' },
+    { w: 'opposite', p: '형', m: '반대의' },
+    { w: 'point of view', p: '명', m: '관점' },
+    { w: 'probing', p: '형', m: '속을 캐 보는, 깊이 파고드는' },
+    { w: 'stance', p: '명', m: '입장, 태도' },
+    { w: 'brutally', p: '부', m: '잔인할 정도로, 가차 없이' },
+    { w: 'rather than', p: '숙', m: '~보다는, ~ 대신에' },
+    { w: 'refuse', p: '동', m: '거부하다, 거절하다' },
+    { w: 'assertion', p: '명', m: '주장, 단언' },
+    { w: 'blindly', p: '부', m: '맹목적으로, 무턱대고' },
+    { w: 'intimidated', p: '형', m: '위축된, 겁을 먹은' },
+    { w: 'authority', p: '명', m: '권위자, 권위' },
+    { w: 'uncover', p: '동', m: '알아내다, 밝혀내다' },
+    { w: 'blind spot', p: '명', m: '맹점' }
+  ],
+  map: {
+    sub: '글의 구조: 뜻밖의 사실 → 편향의 영향 → 사고하는 사람의 습관 → 질문하는 방법 → 결론',
+    core: { t: '편향을 넘는 질문', k: 'Asking challenging questions', s: [3, 4], note: '<b>편향을 넘는 질문</b> — 자신의 편향을 <i>acknowledge</i>(인정)하고 <i>intentionally overcome</i>(의도적으로 극복)하는 데 <i>Asking challenging questions</i>가 도움이 된다는 것이 글의 중심이에요.' },
+    left: [
+      { t: '뜻밖의 사실', sub: '그림자는 하늘의 색', k: 'the color of the sky', s: [1], note: '<b>뜻밖의 사실</b> — <i>shadows are the color of the sky</i>. 당연하다고 여긴 것이 사실과 다를 수 있음을 보여 주며 글을 열어요.' },
+      { t: '편향의 영향', sub: '세상을 보는 눈을 물들임', k: 'color our view of the world', s: [2], note: '<b>편향의 영향</b> — <i>preconceived notions, bias, and prejudice</i>가 세상을 보는 관점을 물들여요. 여기서 color는 ‘물들이다’라는 동사예요.' }
+    ],
+    right: [
+      { t: '나에게 묻기', sub: '반대편에 서 보기', k: 'the opposite point of view', s: [5, 6], note: '<b>나에게 묻기</b> — 반대 관점에서 논쟁해 보고, <i>challenge your original stance</i>하는 어려운 질문을 던지며, 있는 그대로 솔직하게 봐요.' },
+      { t: '모든 주장에 묻기', sub: '선생님의 말도 예외 없이', k: 'Challenge everything', s: [7, 8, 9], note: '<b>모든 주장에 묻기</b> — <i>refuse to accept assertions blindly</i>. 선생님을 포함한 모든 사람의 말에 물음을 던지고 위축되지 말라고 해요.' }
+    ],
+    end: { t: '결론 (요지)', sub: '묻고, 생각을 바꿀 용기', k: 'change your thinking', s: [10], note: '<b>결론(요지)</b> — 편향을 인정하고 어려운 질문을 두려워하지 말며, 맹점을 알아냈을 때는 <i>brave enough to change your thinking</i>, 곧 생각을 바꿀 만큼 용감해야 해요.' }
+  },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true,
+      o: ['why shadows take on the color of the sky', 'the role of teachers in correcting students’ biases', 'how to win an argument against people with prejudice', 'the danger of asking too many difficult questions', 'the need to question one’s own views to overcome bias'],
+      a: 4, h: '첫 문장은 이야기를 여는 예예요. 3~4번 문장이 무엇을 하라고 하는지 보세요.', e: '자신의 편향을 인정하고 극복하는 데 <i>Asking challenging questions can help</i>라고 하고, 그 방법을 이어서 말해요. ①은 글을 여는 예일 뿐이고, ③은 논쟁에서 이기는 법이 아니라 자기 입장을 시험하는 법이라 맞지 않아요. ④는 글과 반대예요.' },
+    { type: '요지', p: '윗글의 요지로 가장 적절한 것은?',
+      o: ['직관에 어긋나는 사실은 일단 의심하고 받아들이지 않는 것이 좋다.', '자신의 편향을 인정하고 자기 생각과 남의 주장에 거듭 물음을 던져야 한다.', '어려운 문제일수록 그 분야의 권위자에게 의견을 물어야 한다.', '토론할 때는 상대의 감정을 상하게 하는 질문을 삼가야 한다.', '한번 정한 입장은 반대 의견이 있어도 지켜 나가야 한다.'],
+      a: 1, h: '글쓴이가 명령문으로 권하는 행동들의 공통점을 찾아보세요.', e: '3번 문장에서 편향을 인정하고 극복하라고 하고, 5~8번에서 자기 입장과 모든 주장에 물음을 던지라고 해요. ⑤는 <i>brave enough to change your thinking</i>과 반대이고, ③은 남의 주장을 맹목적으로 받아들이지 말라는 말과 맞지 않아요.' },
+    { type: '내용 이해', p: '윗글에서 그림자의 색에 관한 이야기를 꺼낸 까닭으로 가장 적절한 것은?',
+      o: ['색을 구별하는 능력이 사람마다 다름을 설명하려고', '자연 현상을 꾸준히 관찰하는 습관을 권하려고', '과학 지식이 부족하면 편견이 생긴다고 비판하려고', '미리 가진 생각이 관점을 물들인다는 점을 떠올리게 하려고', '하늘의 색이 시간에 따라 달라지는 원리를 알리려고'],
+      a: 3, e: '2번 문장이 <i>That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world</i>라고 해서, 그림자 이야기가 편향의 영향을 떠올리게 한다고 밝혀요. ②③은 그럴듯하지만 글에 없는 말이에요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?',
+      o: ['다른 사람의 주장은 되도록 믿고 받아들이는 것이 좋다.', '사고하는 사람은 자신의 편향을 인정하는 습관이 있다.', '어떤 문제에 대해 반대 관점에서 논쟁해 보는 것이 좋다.', '선생님에게도 이의를 제기할 수 있어야 한다.', '맹점을 알아냈을 때는 생각을 바꿀 용기가 필요하다.'],
+      a: 0, h: '글쓴이가 하라고 한 일과 하지 말라고 한 일을 나누어 보세요.', e: '7번 문장에서 <i>refuse to accept assertions blindly</i>(주장을 맹목적으로 받아들이기를 거부하라)라고 했으므로 ①이 일치하지 않아요. ②는 3번, ③은 5번, ④는 8번, ⑤는 10번 문장과 일치해요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+      q: 'Because the way we see the world is <u>  (A)  </u> by ideas we already hold, we should keep <u>  (B)  </u> our own beliefs as well as what others tell us.',
+      en: true,
+      o: ['influenced — defending', 'influenced — questioning', 'improved — questioning', 'improved — hiding', 'unaffected — defending'],
+      a: 1, h: '(A)는 2번 문장의 동사 <i>color</i>의 뜻을, (B)는 5~8번 문장의 공통된 행동을 생각해 보세요.', e: '(A) 선입견과 편향이 세상에 대한 관점을 <i>color</i>(물들인다)고 했으므로 <b>influenced</b>(영향을 받는)예요. (B) 자기 입장과 남의 주장에 물음을 던지라고 했으므로 <b>questioning</b>이에요. ③ 편향이 관점을 더 좋게 만든다는 말은 없어요. 요약문: 우리가 세상을 보는 방식은 이미 가진 생각에 (A)영향을 받으므로, 우리는 남이 하는 말뿐 아니라 자신의 믿음에도 계속 (B)물음을 던져야 한다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world. One profound habit of thinking individuals is to first ______________ and then intentionally overcome them.',
+      en: true,
+      o: ['collect other people’s mistakes', 'state their strongest opinions', 'forget their difficult questions', 'praise their teachers', 'acknowledge their biases'],
+      a: 4, h: '빈칸에 들어갈 것은 뒤의 them이 가리키는 극복할 대상을 품고 있어야 해요.', e: '앞에서 편향과 편견이 관점을 물들인다고 했고, 뒤에서 그것들을 의도적으로 극복한다(<i>overcome them</i>)고 했으므로, 먼저 할 일은 <b>acknowledge their biases</b>(자신의 편향들을 인정하는 것)예요. 나머지는 ‘극복할’ 대상과 어울리지 않거나 편향 이야기와 이어지지 않아요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and refuse to ______________. Challenge everything and everyone — including your teachers.',
+      en: true,
+      o: ['accept assertions blindly', 'admit what you don’t know', 'listen to opposite views', 'ask questions in class', 'think for yourself'],
+      a: 0, e: '바로 뒤에서 모든 것과 모든 사람에게 이의를 제기하라고 했으므로, 거부해야 할 일은 <b>accept assertions blindly</b>(주장을 맹목적으로 받아들이는 것)예요. ②③④⑤는 글쓴이가 권하는 행동이라 ‘거부하라’와 어울리지 않아요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Did you know that shadows are the color of the sky? That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world. One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. Asking challenging questions can help. Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly. Challenge everything and everyone — including your teachers. Don’t be intimidated. You are the best authority on what you don’t understand — trust yourself: don’t be afraid to ask the questions you need to ask, and be brave enough to ______________ when you uncover a blind spot.',
+      en: true,
+      o: ['blame the person who misled you', 'hold on to your first opinion', 'let go of what you used to believe', 'stop asking any more questions', 'keep it secret from your teachers'],
+      a: 2, h: '스스로 보지 못하던 부분을 알아냈을 때 용기가 필요한 일이 무엇인지 생각해 보세요. 정답은 원문과 다른 말로 쓰여 있어요.', e: '원문은 <i>change your thinking</i>(자기 생각을 바꾸다)이에요. ③은 이것을 ‘예전에 믿던 것을 놓아주다’로 바꿔 쓴 표현이에요. ②는 처음 의견을 지킨다는 말이라 반대이고, ④는 질문을 두려워하지 말라는 말과 어긋나요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+      q: '<span class="box">Did you know that shadows are the color of the sky?</span>(A) One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. Asking challenging questions can help.<br><br>(B) Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly. Challenge everything and everyone — including your teachers. Don’t be intimidated. You are the best authority on what you don’t understand — trust yourself: don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.<br><br>(C) That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world.',
+      o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+      a: 3, h: '(A)의 마지막 문장은 다음에 올 내용을 미리 알려 주고 있어요.', e: '그림자가 하늘의 색이라는 뜻밖의 사실을 (C)의 <i>That counterintuitive reality</i>가 받아 편향 이야기로 넘어가요. (A)는 그 편향을 인정하고 극복하는 습관을 말하고, <i>Asking challenging questions can help</i>로 방법을 꺼내요. (B)는 그 질문을 어떻게 하는지 자세히 풀어요. ⑤ (B)에서 질문하는 방법을 다 말한 뒤에 (A)에서 질문이 도움이 된다고 처음 꺼내면 어색해요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+      q: '<span class="box">One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them.</span>Did you know that shadows are the color of the sky? ( ① ) That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world. ( ② ) Asking challenging questions can help. Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. ( ③ ) Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly. ( ④ ) Challenge everything and everyone — including your teachers. ( ⑤ ) Don’t be intimidated.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 1, h: 'can help라고 했는데, 무엇을 하는 데 도움이 된다는 말인지 찾아보세요.', e: '<i>Asking challenging questions can help.</i>는 무엇을 하는 데 도움이 되는지가 앞에 있어야 해요. 편향을 인정하고 극복한다는 주어진 문장이 그 앞 ②에 와야 ‘편향을 극복하는 데 질문이 도움이 된다’로 이어져요. 앞 문장의 bias도 their biases로 이어받아요. ①에 넣으면 첫 문장의 사실과 그것을 받는 <i>That counterintuitive reality</i>가 끊어져요. ③④⑤는 질문하는 방법을 이미 풀어 놓은 뒤라 극복해야 한다는 말을 처음 꺼내기에 늦고, ② 자리의 can help도 무엇을 돕는지 알 수 없게 돼요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?',
+      q: 'One profound habit of thinking individuals is to first acknowledge their biases and then intentionally (A) [ overcome / strengthen ] them. … Be brutally honest and see what’s (B) [ actually / supposedly ] there rather than what’s expected. … don’t be afraid to ask the questions you need to ask, and be (C) [ brave / timid ] enough to change your thinking when you uncover a blind spot.',
+      en: true,
+      o: ['overcome — actually — brave', 'overcome — supposedly — brave', 'overcome — actually — timid', 'strengthen — supposedly — timid', 'strengthen — actually — brave'],
+      a: 0, e: '(A) 편향은 관점을 물들이는 것이므로 <b>overcome</b>(극복하다)해야 해요. (B) ‘예상되는 것’과 맞서는 말이므로 <b>actually</b>(실제로)예요. supposedly는 ‘아마 그럴 것이라고 여겨지는’이라는 뜻이에요. (C) 두려워하지 말라는 말과 나란하므로 <b>brave</b>(용감한)예요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Did you know that shadows are the color of the sky? That counterintuitive reality ①<u>reminds</u> us that preconceived notions, bias, and prejudice ②<u>color</u> our view of the world. One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. Asking challenging questions can help. Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that ③<u>support</u> your original stance. Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and ④<u>refuse</u> to accept assertions blindly. Challenge everything and everyone — including your teachers. Don’t be intimidated. You are the best authority on what you don’t understand — ⑤<u>trust</u> yourself: don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 2, h: '글쓴이가 권하는 태도와 맞지 않는 말이 있는지 문장마다 확인하세요.', e: '③ <i>support</i>(지지하다) → <b>challenge</b>(이의를 제기하다). 반대 관점에서 논쟁해 보라고 했으므로, 던져야 할 질문은 원래 입장을 지지하는 것이 아니라 그것에 도전하는 것이에요. ② color는 ‘물들이다’라는 뜻의 동사로 맞게 쓰였어요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Did you know that shadows are the color of the sky? That counterintuitive reality reminds us that preconceived notions, bias, and prejudice color our view of the world. One profound habit of thinking individuals is to first acknowledge their biases and then ①<u>deliberately</u> overcome them. Asking challenging questions can help. Passionately argue an issue from the opposite point of view, and ask probing and ②<u>tough</u> questions that challenge your ③<u>initial</u> stance. Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly. Challenge everything and everyone — including your teachers. Don’t be intimidated. You are the best authority on what you don’t understand — trust yourself: don’t be ④<u>willing</u> to ask the questions you need to ask, and be brave enough to change your thinking when you ⑤<u>discover</u> a blind spot.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3, h: '밑줄 친 말은 원문의 낱말을 바꿔 쓴 것이에요. 낱말만 보지 말고 문장 전체의 뜻이 글쓴이의 조언과 맞는지 확인하세요.', e: '④ <i>willing</i>(기꺼이 ~하는) → <b>afraid</b>(두려워하는). 앞에 don’t가 있으므로 ‘기꺼이 묻지 말라’가 되어 글의 뜻과 반대예요. ①②③⑤는 원문의 intentionally, difficult, original, uncover를 비슷한 뜻의 말로 바꾼 것이라 적절해요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
+      q: 'Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that (A) [ challenge / challenges ] your original stance. Be brutally honest and see (B) [ that / what ]’s actually there rather than what’s expected. … Don’t be (C) [ intimidating / intimidated ].',
+      en: true,
+      o: ['challenge — that — intimidated', 'challenges — what — intimidated', 'challenge — what — intimidating', 'challenges — that — intimidating', 'challenge — what — intimidated'],
+      a: 4, e: '(A) 관계대명사 that의 선행사가 복수 <i>questions</i>이므로 <b>challenge</b>. (B) see의 목적어이면서 뒤에 주어가 빠져 있으므로 ‘~하는 것’을 뜻하는 <b>what</b>. 뒤의 what’s expected와도 짝을 이뤄요. (C) 듣는 사람이 겁을 ‘주는’ 것이 아니라 겁을 ‘먹는’ 쪽이므로 <b>intimidated</b>예요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?',
+      q: 'That counterintuitive reality reminds us that preconceived notions, bias, and prejudice ①<u>color</u> our view of the world. One profound habit of thinking individuals ②<u>is</u> to first acknowledge their biases and then intentionally overcome them. ③<u>Ask</u> challenging questions can help. … Get in the habit of asking, “Do I really know?” and refuse to accept assertions ④<u>blindly</u>. … You are the best authority on what you don’t understand — trust yourself: don’t be afraid to ask the questions you need to ask, and be brave enough ⑤<u>to change</u> your thinking when you uncover a blind spot.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 2, h: '각 문장에서 주어와 동사가 어디인지 표시해 보세요.', e: '③ <i>Ask</i> → <b>Asking</b>. 문장의 동사는 can help이므로 그 앞은 주어 자리예요. 동사원형은 주어가 될 수 없어 동명사로 써야 해요. ① that절의 복수 주어(notions, bias, and prejudice)의 동사, ② 단수 주어 One profound habit의 동사, ④ accept를 꾸미는 부사, ⑤ ‘형용사 + enough + to부정사’라 맞아요.' }
+  ],
+  order: [
+    { s: 1, c: ['Did you know', 'that shadows are', 'the color', 'of the sky?'] },
+    { s: 2, c: ['That counterintuitive reality', 'reminds us', 'that preconceived notions,', 'bias, and prejudice', 'color', 'our view of the world.'] },
+    { s: 3, c: ['One profound habit', 'of thinking individuals', 'is to first acknowledge', 'their biases', 'and then intentionally', 'overcome them.'] },
+    { s: 4, c: ['Asking', 'challenging questions', 'can', 'help.'] },
+    { s: 5, c: ['Passionately argue', 'an issue', 'from the opposite point of view,', 'and ask', 'probing and difficult questions', 'that challenge', 'your original stance.'] },
+    { s: 6, c: ['Be brutally honest', 'and see', 'what’s actually there', 'rather than', 'what’s expected.'] },
+    { s: 7, c: ['Get in the habit', 'of asking,', '“Do I really know?”', 'and refuse', 'to accept assertions', 'blindly.'] },
+    { s: 8, c: ['Challenge', 'everything and everyone —', 'including', 'your teachers.'] },
+    { s: 10, c: ['You are the best authority', 'on what you don’t understand —', 'trust yourself:', 'don’t be afraid', 'to ask the questions', 'you need to ask,', 'and be brave enough', 'to change your thinking', 'when you uncover', 'a blind spot.'] }
+  ],
+  challenge: [
+  {"type":"제목 · 고난도","p":"윗글의 제목으로 가장 적절한 것은?","en":true,"o":["Seeing Is Believing: Trust What Your Eyes Tell You","Bias in the Classroom: What Teachers Fail to Notice","How to Ask Questions That Win Any Argument","Follow Your First Thought: The Power of Intuition","Are You Sure? Put Your Own Certainty to the Test"],"a":4,"e":"글은 편향을 인정하고 <i>Do I really know?</i>라고 물으며 자기 생각을 시험하라고 해요. 이를 ‘확실해? 너 자신의 확신을 시험해 보라’로 바꿔 쓴 ⑤가 정답이에요. ① 우리의 관점은 이미 편향으로 물들어 있다고 했으므로 보이는 대로 믿으라는 말은 반대예요. ② 선생님은 이의를 제기할 대상의 한 예일 뿐이에요. ③ 논쟁은 이기기 위한 것이 아니라 내 입장을 시험하기 위한 것이에요. ④ 첫 생각을 따르라는 것은 글의 논지와 반대예요."},
+  {"type":"빈칸 · 변형","p":"빈칸에 들어갈 말로 가장 적절한 것은?","en":true,"q":"One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. Asking challenging questions can help. Passionately argue an issue ______________, and ask probing and difficult questions that challenge your original stance. Be brutally honest and see what’s actually there rather than what’s expected.","o":["as though you belonged to the other side","until your original stance is accepted by all","with people who share the same biases as you","only after you have become an expert on it","without raising questions about your own view"],"a":0,"e":"원문은 <i>from the opposite point of view</i>(반대 관점에서)예요. ①은 이것을 ‘마치 상대편에 속한 것처럼’으로 바꿔 쓴 표현이에요. ② original stance라는 원문 낱말을 썼지만, 내 입장을 관철하라는 말이라 그것에 도전하라는 뒷부분과 반대예요. ③ biases도 원문 낱말이지만, 같은 편향을 가진 사람끼리 말하면 편향을 극복하는 데 도움이 되지 않아요. ④ 전문가가 되어야 한다는 조건은 없어요. ⑤ 뒤에서 자기 입장에 질문을 던지라고 했으므로 반대예요."},
+  {"type":"요약문 · 변형","p":"윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?","en":true,"q":"Our picture of the world is shaped by <u>  (A)  </u> that we formed in advance, so we need the <u>  (B)  </u> to doubt what we and others claim to know, no matter who makes the claim.","o":["assumptions — prejudice","evidence — courage","notions — permission","assumptions — courage","questions — authority"],"a":3,"e":"(A) <i>preconceived notions, bias, and prejudice color our view of the world</i>이므로 미리 품은 ‘가정’ <b>assumptions</b>, (B) <i>Don’t be intimidated</i>, <i>don’t be afraid to ask</i>라고 했으므로 ‘용기’ <b>courage</b>가 알맞아요. 둘 다 원문에 없는 낱말이에요. ① prejudice는 원문 낱말이지만 극복할 대상이지 필요한 것이 아니에요. ② 우리의 관점을 물들이는 것은 증거가 아니에요. ③ notions는 맞지만, 허락을 받아야 한다는 말은 없어요. ⑤ questions는 미리 만들어진 것이 아니라 앞으로 던져야 할 것이에요."},
+  {"type":"어휘 · 변형","p":"다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?","q":"That ①<u>surprising</u> reality reminds us that preconceived notions, bias, and prejudice color our view of the world. One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. Asking ②<u>demanding</u> questions can help. Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. Be brutally honest and see what’s actually there rather than what’s ③<u>observed</u>. Get in the habit of asking, “Do I really know?” and refuse to accept ④<u>claims</u> blindly. Challenge everything and everyone — including your teachers. Don’t be ⑤<u>frightened</u>.","o":["①","②","③","④","⑤"],"a":2,"h":"바꿔 쓴 낱말을 넣은 문장마다 글쓴이의 조언과 맞는지 따져 보세요.","e":"③ <b>observed</b>(관찰되는)는 맞지 않아요. rather than을 사이에 두고 ‘실제로 있는 것’과 맞서는 말이 와야 하는데, 관찰되는 것은 실제로 있는 것과 같은 쪽이에요. 원문은 <i>expected</i>(예상되는)예요. 나머지는 원문을 비슷한 뜻으로 바꾼 말이에요. ① surprising = counterintuitive, ② demanding = challenging, ④ claims = assertions, ⑤ frightened = intimidated."},
+  {"type":"어법 · 개수","p":"밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?","q":"ⓐ<u>Passionate</u> argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. Be brutally honest and see what’s actually there rather than what’s expected. Get in the habit of ⓑ<u>asking</u>, “Do I really know?” and refuse ⓒ<u>accepting</u> assertions blindly. Challenge everything and everyone — ⓓ<u>including</u> your teachers. Don’t be intimidated. You are the best authority on what you don’t understand — trust ⓔ<u>yourself</u>: don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.","o":["1개","2개","3개","4개","5개"],"a":1,"e":"틀린 것은 ⓐ, ⓒ 2개예요. ⓐ 명령문의 동사 argue를 꾸미는 자리이므로 부사 <b>Passionately</b>가 맞아요. ⓒ refuse는 to부정사를 목적어로 쓰는 동사이므로 <b>to accept</b>가 맞아요. 맞는 것: ⓑ 전치사 of 뒤의 동명사예요. ⓓ ‘~을 포함하여’라는 뜻의 전치사예요. ⓔ 명령문의 주어 you와 목적어가 같은 사람이므로 재귀대명사가 맞아요."},
+  {"type":"무관한 문장 · 변형","p":"다음 글에서 전체 흐름과 관계 없는 문장은?","q":"One profound habit of thinking individuals is to first acknowledge their biases and then intentionally overcome them. ① Asking challenging questions can help. ② Teachers often use such questions in class to check how well their students have understood the lesson. ③ Passionately argue an issue from the opposite point of view, and ask probing and difficult questions that challenge your original stance. ④ Be brutally honest and see what’s actually there rather than what’s expected. ⑤ Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly.","o":["①","②","③","④","⑤"],"a":1,"e":"②는 글에 없는 문장이에요. such questions, teachers라는 같은 소재를 이어받지만, 수업 내용을 얼마나 이해했는지 확인하려고 선생님이 쓰는 질문이라 스스로 물음을 던져 자신의 편향을 극복한다는 논지에서 벗어나요. ②를 빼면 질문이 도움이 된다는 ①에서, 어떤 질문을 할지 말하는 ③으로 바로 이어져요."},
+  {"type":"문장 삽입 · 변형","p":"글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?","q":"<span class=\"box\">Nor should the fact that they teach you make you feel small.</span>Argue an issue from the opposite point of view, and ask difficult questions that challenge your original stance. ( ① ) Be brutally honest and see what’s actually there rather than what’s expected. ( ② ) Do not accept assertions blindly, but get in the habit of asking, “Do I really know?” ( ③ ) Challenge everything and everyone, and do not make an exception of your teachers. ( ④ ) You are the best authority on what you don’t understand, so trust yourself. ( ⑤ ) Don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.","o":["①","②","③","④","⑤"],"a":3,"e":"주어진 문장의 Nor는 앞의 부정문을 이어받고, they teach you의 they는 가르치는 사람들, 곧 teachers를 가리켜요. 둘 다 갖춘 곳은 선생님을 예외로 두지 말라는 문장 바로 뒤 ④예요. 뒤의 ‘너 자신이 최고의 권위자’라는 말과도 이어져요. ③ 앞에도 부정문이 있지만 they가 가리킬 사람이 아직 나오지 않았어요. ⑤ 앞은 자신을 믿으라는 긍정문이라 Nor가 이어받을 말이 없어요. 원문에서는 <i>Don’t be intimidated.</i>예요."},
+  {"type":"함축 의미 · 변형","p":"밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?","en":true,"q":"Get in the habit of asking, “Do I really know?” and refuse to accept assertions blindly. Challenge everything and everyone — including your teachers. Don’t be intimidated. <u>You are the best authority on what you don’t understand</u> — trust yourself: don’t be afraid to ask the questions you need to ask, and be brave enough to change your thinking when you uncover a blind spot.","o":["No one can tell better than you where your understanding falls short.","You already know more than your teachers do about most issues.","Things you cannot understand should be left to those who are experts.","Once you learn something difficult, you are free to teach it to others.","What you fail to understand is probably not worth asking about."],"a":0,"e":"authority는 ‘가장 잘 아는 사람’이에요. 무엇을 모르는지는 나 자신이 가장 잘 안다는 뜻이고, 그래서 <i>ask the questions you need to ask</i>, 곧 내게 필요한 질문을 하라는 말로 이어지므로 ①이 정답이에요. ② authority를 지식이 많다는 뜻으로 넓힌 것이에요. ③ 남에게 맡기라는 말은 <i>trust yourself</i>와 반대예요. ④ 남을 가르치는 이야기는 없어요. ⑤ 모르는 것은 오히려 물어야 해요."},
+  {"type":"내용 일치 · 개수","p":"윗글의 내용과 일치하는 것의 개수는?","q":"(a) 미리 품고 있던 생각은 세상을 보는 방식에 영향을 준다.<br>(b) 깊이 생각하는 사람은 편향이 없기 때문에 그것을 극복할 필요가 없다.<br>(c) 어려운 질문을 던지는 것은 편향을 넘어서는 데 도움이 될 수 있다.<br>(d) 자신이 제대로 알고 있는지 스스로 묻는 것을 습관으로 삼는 것이 좋다.<br>(e) 자신이 처음에 가졌던 입장만은 질문의 대상으로 삼지 않아야 한다.","o":["1개","2개","3개","4개","5개"],"a":2,"e":"일치하는 것은 (a)(c)(d) 3개예요. (a) <i>preconceived notions, bias, and prejudice color our view of the world</i>. (c) <i>Asking challenging questions can help.</i> (d) <i>Get in the habit of asking, “Do I really know?”</i> (b) 생각하는 사람도 <i>acknowledge their biases</i>, 곧 편향이 있음을 인정하고 극복해요. (e) <i>questions that challenge your original stance</i>라고 했으므로 자신의 원래 입장에도 물음을 던져야 해요."},
+  {"type":"추론 · 고난도","p":"다음 질문에 대한 답으로 가장 적절한 것은?","en":true,"q":"Q: According to the passage, who is following the writer’s advice best?","o":["Juno, who rejects whatever his teacher says without listening to the reasons","Mina, who reads only the articles that agree with what she already thinks","Hana, who keeps quiet in class when she does not follow the explanation","Leo, who asks others hard questions but never turns them on himself","Sora, who asks for the reasons behind a claim that everyone around her accepts"],"a":4,"h":"‘이의를 제기하는 것’과 ‘무조건 거부하는 것’이 같은지 따져 보세요.","e":"글쓴이는 <i>refuse to accept assertions blindly</i>, <i>Challenge everything and everyone</i>이라고 해요. 모두가 받아들이는 주장이라도 근거를 물어보는 Sora가 이 조언에 맞아요. Juno: 이유도 듣지 않고 거부하는 것은 있는 그대로 솔직하게 보라는 말과 맞지 않아요. Mina: 자기 생각과 반대되는 관점에 서 보라는 말과 반대예요. Hana: <i>don’t be afraid to ask the questions you need to ask</i>와 반대예요. Leo: 질문은 <i>your original stance</i>에도 던져야 해요."}
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "counterintuitive": "/assets/say/counterintuitive.mp3",
+  "remind": "/assets/say/remind.mp3",
+  "preconceived notion": "/assets/say/preconceived-notion.mp3",
+  "bias": "/assets/say/bias.mp3",
+  "prejudice": "/assets/say/prejudice.mp3",
+  "color": "/assets/say/color.mp3",
+  "profound": "/assets/say/profound.mp3",
+  "acknowledge": "/assets/say/acknowledge.mp3",
+  "intentionally": "/assets/say/intentionally.mp3",
+  "overcome": "/assets/say/overcome.mp3",
+  "passionately": "/assets/say/passionately.mp3",
+  "opposite": "/assets/say/opposite.mp3",
+  "point of view": "/assets/say/point-of-view.mp3",
+  "probing": "/assets/say/probing.mp3",
+  "stance": "/assets/say/stance.mp3",
+  "brutally": "/assets/say/brutally.mp3",
+  "rather than": "/assets/say/rather-than.mp3",
+  "refuse": "/assets/say/refuse.mp3",
+  "assertion": "/assets/say/assertion.mp3",
+  "blindly": "/assets/say/blindly.mp3",
+  "intimidated": "/assets/say/intimidated.mp3",
+  "authority": "/assets/say/authority.mp3",
+  "uncover": "/assets/say/uncover.mp3",
+  "blind spot": "/assets/say/blind-spot.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3",
+  "s7.mp3",
+  "s8.mp3",
+  "s9.mp3",
+  "s10.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

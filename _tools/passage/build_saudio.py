@@ -91,6 +91,7 @@ PRON.update({'trainee': 'tɹeɪnˈiː', 'Palestrina': 'pˌælᵻstɹˈiːnə', '
 TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven two five'), (r'\$500,000', 'five hundred thousand dollars'), (r'\bJohn D\. Rock', 'John D Rock')]  # 2018 6월 고1
 TEXTFIX[:0] = [(r'\b9:00 A\.M\. one day', 'nine a.m. one day')]  # 2018 9월 고1 31번
 TEXTFIX[:0] = [(r'\bMay 3, 2018\b', 'May third, 2018'), (r"\b70's\b", 'seventies'), (r"\b60's\b", 'sixties'), (r'\b2000s\b', 'two thousands')]  # 2018 6월 고2
+PRON.update({'Merleau-Ponty': 'mɛɹlˌoʊ pɔːntˈiː', "Merleau-Ponty's": 'mɛɹlˌoʊ pɔːntˈiːz', 'Bebchuk': 'bˈɛbtʃʌk', 'distal': 'dˈɪstəl', 'data rich': 'dˈeɪɾə ɹˈɪtʃ', 'and increase social': 'ænd ɪŋkɹˈiːs sˈoʊʃəl'})  # 2026 10월 고3(2026-10-g3)
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2
