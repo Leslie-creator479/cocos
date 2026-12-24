@@ -169,6 +169,9 @@ TEXTFIX[:0] = [(r'\bNecho II\b', 'Necho the Second'), (r'\b15 September (?=1976)
 PRON.update({'Jean Renoir': 'ʒˈɑːn ɹᵻnwˈɑːɹ', 'Pierre-Auguste': 'pjˈɛɹ ɔːɡˈuːst', 'La Grande Illusion': 'lɑː ɡɹˈɑːnd ˌiːluːzjˈoʊn', 'grows more elaborate': 'ɡɹˈoʊz mˈɔːɹ ᵻlˈæbɚɹət', 'bears live successfully': 'bˈɛɹz lˈɪv səksˈɛsfəli', 'Vianen': 'viːˈɑːnən', 'percepts': 'pˈɜːsɛpts'})  # 2024학년도 6월 모의평가(2023-06-g3)
 TEXTFIX[:0] = [(r'\(1894(?:—|–|-|, )\s*1979\)', '(eighteen ninety-four to nineteen seventy-nine)'), (r'\$70,000', 'seventy thousand dollars'), (r'\bi\.e\.,', 'that is,')]  # 2024학년도 6월 모의평가 20·26·41-42번
 
+PRON.update({'mining of lead': 'mˈaɪnɪŋ ʌv lˈɛd', 'San use': 'sˈæn jˈuːz', 'Copernicus': 'kəpˈɜːnɪkəs', 'Eadweard': 'ˈɛdwɚd', 'coordinate our perceptual': 'koʊˈɔːɹdᵻnˌeɪt ˌaʊɚ pɚsˈɛptʃuːəl', 'intellect and affect': 'ˈɪntəlˌɛkt ænd ˈæfɛkt', 'Damasio': 'dəmˈɑːsioʊ', 'Feynman': 'fˈaɪnmən', "Feynman's": 'fˈaɪnmənz', 'biggest advocates': 'bˈɪɡɪst ˈædvəkəts'})  # 2022 10월 고3(2022-10-g3)
+TEXTFIX[:0] = [(r'nodisaster@smail\.com', 'no disaster at S mail dot com'), (r'\bJuly 9, 1828', 'July ninth, 1828'), (r'\bU\.S\. one-dollar', 'U S one-dollar'), (r'\bLewis-Williams', 'Lewis Williams')]  # 2022 10월 고3 18·26번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
