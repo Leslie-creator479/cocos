@@ -111,6 +111,8 @@ PRON.update({'Theia': 'θˈiːə', 'Octavio Paz': 'oʊktˈɑːvioʊ pˈɑːz', '
 TEXTFIX[:0] = [(r'\bday/night\b', 'day night'), (r'\blight/dark\b', 'light dark')]  # 2025 5월 고3 35번
 PRON.update({'mouth coordinate': 'mˈaʊθ koʊˈɔːɹdᵻnˌeɪt', 'Horowitz': 'hˈɔːɹəwˌɪts', 'Mahoney': 'məhˈoʊni', 'often use the word': 'ˈɔfən jˈuːz ðə wˈɜːd', "l'obligation d'information": 'lˌɔːbliɡɑːsjˈoʊn dˌænfɔːɹmɑːsjˈoʊn', 'Milonga': 'mɪlˈɔːŋɡə', 'suppress affects': 'səpɹˈɛs ˈæfɛkts', 'our affects': 'ˌaʊɚɹ ˈæfɛkts'})  # 2025 10월 고3
 TEXTFIX[:0] = [(r'\bNACGN\b', 'N A C G N')]  # 2025 10월 고3 26번
+PRON.update({'recognize that contests': 'ɹˈɛkəɡnˌaɪz ðæt kˈɑːntɛsts', 'insects use alarm': 'ˈɪnsɛkts jˈuːz ɐlˈɑːɹm', 'cantharidin': 'kænθˈæɹɪdɪn', 'aposematic': 'ˌæpəsəmˈæɾɪk', 'ecotourists': 'ˈiːkoʊtˌʊɹɹɪsts', 'has been read': 'hˈæzbiːn ɹˈɛd', 'He read their tags': 'hiː ɹˈɛd ðɛɹ tˈæɡz'})  # 2025 7월 고3(2025-07-g3)
+TEXTFIX[:0] = [(r'\$14\.80', 'fourteen dollars and eighty cents'), (r'\$133\.20', 'one hundred thirty-three dollars and twenty cents'), (r'\$119\.88', 'one hundred nineteen dollars and eighty-eight cents'), (r"'on read'", 'on red')]  # 2025 7월 고3 20·41-42번
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
