@@ -118,6 +118,8 @@ TEXTFIX[:0] = [(r'\$14\.80', 'fourteen dollars and eighty cents'), (r'\$133\.20'
 PRON.update({'Brillat-Savarin': 'bɹiːjˈɑː sˌævəɹˈæn', "Brillat-Savarin's": 'bɹiːjˈɑː sˌævəɹˈænz', "Peindre non la chose, mais l'effet qu'elle produit": 'pˈændɹə nˈoʊn lɑː ʃˈoʊz, mˈeɪ leɪfˈeɪ kˈɛl pɹoʊdwˈiː', "Broch's": 'bɹˈɔːks', 'Adrianne': 'ˌeɪdɹiˈæn', 'expand or contract': 'ɛkspˈænd ɔːɹ kəntɹˈækt', 'live a satisfying life': 'lˈɪv ɐ sˈæɾɪsfˌaɪɪŋ lˈaɪf'})  # 2025 6월 고3(2025-06-g3)
 TEXTFIX[:0] = [(r'\[t\]ell me', 'tell me')]  # 2025 6월 고3 24번
 PRON.update({'Epictetus': 'ˌɛpɪktˈiːɾəs', 'Ilya': 'ˈɪljə', 'Prigogine': 'pɹɪɡˈoʊʒiːn', 'ao': 'ˈɑːoʊ', 'shingoo': 'ʃˈɪŋɡoʊ', 'aka': 'ˈɑːkə', 'kiiro': 'kˈiːɹoʊ', 'reworking': 'ɹiːwˈɜːkɪŋ'})  # 2024 3월 고3
+PRON.update({'Ignace': 'iːnjˈɑːs', 'Paderewski': 'pˌædəɹˈɛfski', 'Milica': 'mˈiːlɪtsə', 'Milosavljevic': 'mˌiːloʊsˈɑːvljəvɪtʃ', 'Mayr': 'mˈaɪɚ', 'Wong': 'wˈɔːŋ', "Wong's": 'wˈɔːŋz', 'claim to progress': 'klˈeɪm tə pɹˈɑːɡɹɛs'})  # 2023 7월 고3(2023-07-g3)
+TEXTFIX[:0] = [(r'scale of 1(?:–|, )15', 'scale of one to fifteen'), (r'\bsleep/wake\b', 'sleep wake')]  # 2023 7월 고3 38·40번
 TEXTFIX[:0] = [(r'\bLewis Ltd\. every\b', 'Lewis Limited every'), (r'\bLewis Ltd\.', 'Lewis Limited.'), (r'\bE = mc²', 'E equals M C squared'), (r'\bSD > PD\b', 'S D is greater than P D'), (r'\burban/suburban\b', 'urban and suburban')]  # 2024 3월 고3 18·23·37번
 
 def clean(t):
