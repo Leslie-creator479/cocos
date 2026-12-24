@@ -18,6 +18,7 @@ WPRON.update({'ecotourist': 'ˈiːkoʊtˌʊɹɹɪst', 'addressee': 'ˌædɹɛsˈ
 WPRON.update({'neuropathway': 'nˈʊɹoʊpˌæθweɪ', 'similitude': 'sᵻmˈɪlɪtˌuːd'})  # 2024 10월 고3
 WPRON.update({'overemphasis': 'ˌoʊvɚɹˈɛmfəsɪs'})  # 2023 3월 고3
 WPRON.update({'perfumer': 'pɚfjˈuːmɚ'})  # 2023 10월 고3
+WPRON.update({'pedagogy': 'pˈɛdəɡˌoʊdʒi', 'primer': 'pɹˈɪmɚ'})  # 2022 3월 고3
 
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)

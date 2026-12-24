@@ -164,6 +164,9 @@ TEXTFIX[:0] = [(r'from 8:00 to 8:30 a\.m\. and from 4:30 to 5:00 p\.m\.', 'from 
 PRON.update({'which students use': 'wˌɪtʃ stˈuːdənts jˈuːz', 'compare and contrast': 'kəmpˈɛɹ ænd kəntɹˈæst', 'heart rates increase': 'hˈɑːɹt ɹˈeɪts ɪnkɹˈiːs', 'Kleitman': 'klˈaɪtmən', "Bach's": 'bˈɑːks'})  # 2022 7월 고3(2022-07-g3)
 TEXTFIX[:0] = [(r'\$150\b', 'one hundred and fifty dollars'), (r'\bnearly 360°', 'nearly three hundred and sixty degrees'), (r'\bin B Minor\b', 'in B minor'), (r'\bBill Martin Jr\. ', 'Bill Martin Junior ')]  # 2022 7월 고3 20·24·26번
 
+PRON.update({'Ricci': 'ɹˈiːtʃi', 'I read about your business': 'aɪ ɹˈɛd ɐbˌaʊt jʊɹ bˈɪznəs', 'pedagogy': 'pˈɛdəɡˌoʊdʒi', 'primer': 'pɹˈɪmɚ', 'used to carry inside': 'jˈuːst tə kˈæɹi ɪnsˈaɪd', 'bhāvanā': 'bˈɑːvənˌɑː', 'to deliberate change': 'tə dᵻlˈɪbɚɹət tʃˈeɪndʒ', 'Necho': 'nˈiːkoʊ', 'Phoenician': 'fᵻnˈiːʃən', 'Phoenicians': 'fᵻnˈiːʃənz', 'used to seeing': 'jˈuːst tə sˈiːɪŋ', 'history records': 'hˈɪstɚɹi ɹᵻkˈɔːɹdz', 'Erich': 'ˈɛɹɪk', 'separate the motion': 'sˈɛpɚɹˌeɪt ðə mˈoʊʃən', 'use logic': 'jˈuːz lˈɑːdʒɪk', 'elaborate or': 'ᵻlˈæbɚɹət ɔːɹ', 'elaborate displays': 'ᵻlˈæbɚɹət dɪsplˈeɪz', 'elaborate as': 'ᵻlˈæbɚɹət æz', 'religions increase': 'ɹᵻlˈɪdʒənz ɪnkɹˈiːs', 'Chamovitz': 'tʃˈæməvˌɪts', 'Stefano': 'stˈɛfɑːnoʊ', 'Mancuso': 'mæŋkˈuːzoʊ', 'plants use to control': 'plˈænts jˈuːz tə kəntɹˈoʊl', 'and use that information': 'ænd jˈuːz ðæt ˌɪnfɚmˈeɪʃən', 'Amit': 'ˈɑːmɪt', "Amit's": 'ˈɑːmɪts'})  # 2022 3월 고3(2022-03-g3)
+TEXTFIX[:0] = [(r'\bNecho II\b', 'Necho the Second'), (r'\b15 September (?=1976)', 'the fifteenth of September, ')]  # 2022 3월 고3 26·32번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
