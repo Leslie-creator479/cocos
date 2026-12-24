@@ -1,0 +1,1197 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2026 5월 고3 41~42번 · 디저트 배</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2026 5월 학력평가 · 고3', '41~42번 · 제목·어휘'],
+  h1: '디저트 배: 왜 배가 불러도 단것은 또 먹고 싶을까?',
+  enTitle: 'The Dessert Stomach: Why We Still Want Sweets When We Are Full',
+  gist: '배가 불러도 당과 지방이 많은 음식을 원하는 성향은 다음 끼니를 보장할 수 없던 시절에 생존을 도운 진화의 흔적이지만, 먹을 것이 늘 넘치는 오늘날에는 많은 사람에게 해가 되고 있다.',
+  footer: '지문 출처: 2026년 5월 고3 전국연합학력평가 41~42번',
+  brief: {
+    one: '밥을 배부르게 먹고도 디저트가 또 먹고 싶은 건 <b>먹을 게 귀하던 시절에 살아남으려던 본능</b>이 남아서예요. 그런데 음식이 늘 넘치는 지금은 그 본능이 <b>오히려 몸에 해가 돼요</b>.',
+    flow: [
+      { s: [1, 2, 3], t: '상상해 보기 · 사냥한 날', d: '5만 년 전에 영양을 잡느라 2천 칼로리를 썼다고 해 봐. 적어도 그만큼은 먹어서 채워야겠지?' },
+      { s: [4, 5], turn: '하지만', t: '딱 그만큼만 먹으면 안 돼', d: '다음 사냥이 성공한다는 보장이 없잖아. 그래서 뇌의 쾌락 부위가 켜지면서 더 먹으라고 밀어붙여.' },
+      { s: [6, 7, 8, 9], turn: '그런데', t: '배가 꽉 찼는데 어떻게?', d: '뇌가 까다로워져서 적은 양으로도 열량이 높은 음식을 찾아. 당과 지방이 많은 것, 바로 디저트야.' },
+      { s: [10], t: '디저트 배의 정체', d: '언제 또 먹을지 모르니까 끼니마다 최대한 많이 채우게 하려던 옛날의 흔적이야.' },
+      { s: [11], turn: '그런데', t: '지금은 문제', d: '굶는 때가 있던 시절엔 목숨을 지켜 줬지만, 늘 배부른 요즘엔 독이 된 거지.' }
+    ],
+    keys: [
+      ['dessert stomach', '배불러도 디저트는 들어가는 마음'],
+      ['evolutionary leftover', '진화 과정에서 남은 흔적'],
+      ['feast-famine cycle', '실컷 먹는 때와 굶는 때가 번갈아 오는 것']
+    ],
+    tips: [
+      ['2번', '<i>it has cost you … 2,000 calories to stalk</i> → it은 뒤의 to stalk 이하를 가리켜요. ‘~하는 데 2천 칼로리가 들었다’예요.'],
+      ['4번', '<i>so if you ONLY ate to your metabolic need</i> → 대문자 ONLY는 강조예요. 몸이 쓴 만큼‘만’ 먹는다면이라는 뜻이에요.'],
+      ['6번', '<i>get past the mechanical difficulty</i> → 위가 이미 꽉 차서 물리적으로 더 넣기 어렵다는 문제예요. 답은 7번에 나와요.'],
+      ['11번', '<i>feast-famine</i>과 <i>feast-feast</i>의 대비가 핵심이에요. 제목 문제라면 이 문장과 10번을 합쳐서 생각해 보세요.']
+    ],
+    ask: [
+      ['옛날 사람은 왜 쓴 칼로리만큼만 먹으면 안 됐을까?', '다음 사냥에서 또 먹을 것을 구한다는 보장이 없어서, 먹을 수 있을 때 더 먹어 두어야 했기 때문이에요. (4~5번)'],
+      ['배가 꽉 찼을 때 뇌는 어떤 방법을 쓸까?', '더 까다로워져서, 열량이 높고 몸이 쓰기 쉬운 당과 지방이 많은 음식(디저트)을 원하게 해요. (6~9번)']
+    ]
+  },
+  sentences: [
+    { en: 'Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village.', ko: '5만 년 전 세렝게티로 되돌아가 보면, 여러분은 영양 한 마리를 끌고 마을로 돌아가고 있다.' },
+    { en: 'Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and bring down the antelope.', ko: '신진대사의 측면에서 말하자면, 그 영양에게 몰래 접근하고, 쫓고, 쓰러뜨리는 것이 여러분에게 2천 칼로리를 소모하게 했다고 해 보자.' },
+    { en: 'When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure.', ko: '여러분이 마을로 다시 돌아왔을 때, 여러분의 소비량을 만회하기 위해 여러분은 분명히 적어도 2천 칼로리를 섭취해야 할 것이다.' },
+    {
+      en: 'But there is no guarantee that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long.',
+      ko: '그러나 다음번에 나갈 때 여러분이 영양을 성공적으로 잡을 것이라는 보장이 없으므로, 만약 여러분이 ‘오직’ 신진대사상의 필요량만큼만 먹는다면, 여러분은 그다지 오래 살아남지는 못할 것이다.'
+    },
+    { en: 'That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more.', ko: '그때가 바로 보상의 감정을 지배하는 뇌의 쾌락과 관련된 부위가 작동하기 시작해서, 여러분이 더 많이 먹도록 만드는 때이다.' },
+    { en: 'But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat?', ko: '그러나 2천 칼로리의 고기로 가득 채워진 위의 물리적인 어려움을 여러분은 어떻게 처리할 것인가?' },
+    {
+      en: 'Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat.',
+      ko: '여러분의 뇌는 더욱 까다로워져서, 칼로리적으로 더 밀도가 있고 칼로리로 더 이용 가능한 음식을 원하기 시작하는데, 그것들은 유리당과 지방이 풍부한 음식들이 될 것이다.'
+    },
+    { en: 'What foods are high in free sugars and fat?', ko: '어떤 음식이 유리당과 지방이 풍부할까?' },
+    { en: 'Desserts.', ko: '디저트이다.' },
+    {
+      en: 'Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive.',
+      ko: '여러분의 디저트에 대한 식욕은 여러분이 세렝게티에서 보냈던 날들의 진화적 흔적이며, 배가 부를 때조차도, 여러분이 끼니마다 여러분의 칼로리 섭취를 최대화할 수 있게 하는 바로 그 유형의 음식들을 여전히 반드시 원하도록 만들기 위한 것이었는데, 왜냐하면 언제 다음 식사 시간이 올지에 대한 보장이 전혀 없었기 때문이다.'
+    },
+    { en: 'It kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.', ko: '그것은 되풀이되는 포식-굶주림 주기에서는 우리를 살아 있게 했지만, 오늘날의 포식-포식 환경에서는 우리들 중 많은 사람들에게 독이 되었다.' }
+  ],
+  gloss: [
+    ['antelope', '영양'],
+    ['hedonic', '쾌락과 관련된'],
+    ['famine', '굶주림'],
+    ['kick in', '작동하기 시작하다'],
+    ['dessert stomach', '배가 불러도 디저트는 먹고 싶어지는 마음(디저트 배)']
+  ],
+  vocab: [
+    { w: 'flashback', p: '명', m: '과거로 돌아가 보기, 회상' },
+    { w: 'drag', p: '동', m: '끌다, 끌고 가다' },
+    { w: 'antelope', p: '명', m: '영양(사슴처럼 생긴 동물)' },
+    { w: 'metabolically', p: '부', m: '신진대사 면에서' },
+    { w: 'stalk', p: '동', m: '몰래 접근하다' },
+    { w: 'chase', p: '동', m: '뒤쫓다' },
+    { w: 'bring down', p: '숙', m: '쓰러뜨리다' },
+    { w: 'consume', p: '동', m: '섭취하다, 소비하다' },
+    { w: 'recover', p: '동', m: '만회하다, 되찾다' },
+    { w: 'expenditure', p: '명', m: '소비(량), 지출' },
+    { w: 'guarantee', p: '명', m: '보장' },
+    { w: 'survive', p: '동', m: '살아남다' },
+    { w: 'hedonic', p: '형', m: '쾌락과 관련된' },
+    { w: 'govern', p: '동', m: '지배하다, 다스리다' },
+    { w: 'reward', p: '명', m: '보상' },
+    { w: 'kick in', p: '숙', m: '작동하기 시작하다' },
+    { w: 'get past', p: '숙', m: '(어려움을) 넘기다, 극복하다' },
+    { w: 'mechanical', p: '형', m: '물리적인, 기계적인' },
+    { w: 'picky', p: '형', m: '까다로운, 가리는' },
+    { w: 'desire', p: '동', m: '원하다, 바라다' },
+    { w: 'dense', p: '형', m: '밀도가 높은' },
+    { w: 'available', p: '형', m: '이용 가능한' },
+    { w: 'evolutionary', p: '형', m: '진화의, 진화적인' },
+    { w: 'leftover', p: '명', m: '남은 것, 흔적' },
+    { w: 'maximize', p: '동', m: '최대화하다' },
+    { w: 'intake', p: '명', m: '섭취(량)' },
+    { w: 'feast', p: '명', m: '포식, 잔치' },
+    { w: 'famine', p: '명', m: '굶주림, 기근' },
+    { w: 'toxic', p: '형', m: '독이 되는, 유독한' }
+  ],
+  map: {
+    sub: '글의 구조: 옛날 상황 가정 → 뇌의 해결책 → 디저트 배의 정체 → 오늘날의 문제',
+    core: { t: '디저트 배', k: 'dessert stomach', s: [10], note: '<b>디저트 배</b> — 배가 불러도 단것과 기름진 것은 더 먹고 싶어지는 성향이에요. 이 글은 이것을 사냥하던 시절이 남긴 진화의 흔적으로 설명해요.' },
+    left: [
+      { t: '원인 · 불확실한 끼니', sub: '다음 사냥은 보장이 없다', k: 'there is no guarantee', s: [3, 4], note: '<b>원인 · 불확실한 끼니</b> — 쓴 만큼만 먹어서는 사냥에 실패했을 때 버틸 수 없었어요. 그래서 먹을 수 있을 때 더 먹어야 했어요.' },
+      { t: '뇌의 해결책', sub: '보상 부위 작동 + 까다로워짐', k: 'your brain becomes more picky', s: [5, 6, 7], note: '<b>뇌의 해결책</b> — 쾌락을 맡은 부위가 켜져 더 먹게 하고, 위가 꽉 찼을 때는 열량이 높고 쓰기 쉬운 음식을 골라 원하게 해요.' }
+    ],
+    right: [
+      { t: '예시 1 · 영양 사냥', sub: '2천 칼로리를 쓰고 돌아온 날', k: 'dragging an antelope back', s: [1, 2], note: '<b>예시 1 · 영양 사냥</b> — 5만 년 전 세렝게티에서 영양을 잡아 돌아오는 상황을 상상하게 해요. 쓴 열량은 2천 칼로리라고 가정해요.' },
+      { t: '예시 2 · 디저트', sub: '유리당과 지방이 많은 음식', k: 'high in free sugars and fat', s: [8, 9], note: '<b>예시 2 · 디저트</b> — 뇌가 원하는 조건(유리당과 지방이 많음)에 딱 맞는 음식이 바로 디저트예요.' }
+    ],
+    end: { t: '결론 (요지)', sub: '옛날엔 생존, 지금은 독', k: 'toxic in the feast-feast environment', s: [11], note: '<b>결론(요지)</b> — 배가 불러도 당과 지방을 원하는 성향은 끼니가 불확실하던 시절에는 생존을 도왔지만, 먹을 것이 늘 넘치는 오늘날에는 많은 사람에게 해가 된다.' }
+  },
+  quiz: [
+    {
+      type: '주제',
+      p: '윗글의 주제로 가장 적절한 것은?',
+      en: true,
+      o: ['the best ways to store energy before a long hunt', 'the effect of a meat-based diet on early human brains', 'why the brain makes us want rich foods on a full stomach', 'the reasons why desserts became popular around the world', 'the need to recover lost calories soon after hard exercise'],
+      a: 2,
+      h: '앞부분의 사냥 이야기가 결국 무엇을 설명하려고 나왔는지 생각해 보세요.',
+      e: '글은 위가 꽉 찼는데도 뇌가 왜 <i>foods high in free sugars and fat</i>을 원하게 하는지를, 다음 끼니를 보장할 수 없던 시절의 생존과 이어서 설명해요. 그래서 ③이 주제예요. ①⑤ 사냥과 칼로리는 이 설명을 끌어내기 위한 상황일 뿐이에요. ② 고기 위주의 식사가 뇌에 준 영향은 다루지 않아요.'
+    },
+    {
+      type: '요지',
+      p: '윗글의 요지로 가장 적절한 것은?',
+      o: ['생존을 도왔던 디저트에 대한 식욕이 먹을 것이 넘치는 지금은 해가 되고 있다.', '건강을 지키려면 활동에 쓴 만큼의 칼로리만 정확히 섭취해야 한다.', '당과 지방이 많은 음식은 옛날이나 지금이나 인간의 생존에 필수적이다.', '배가 부를 때 음식을 그만 먹는 것은 진화가 인간에게 남긴 능력이다.', '디저트를 끊으려면 음식에서 얻는 보상의 느낌을 다른 활동에서 찾아야 한다.'],
+      a: 0,
+      e: '마지막 문장 <i>It kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.</i>가 글의 결론이에요. ②⑤ 글쓴이는 식사 방법을 조언하지 않아요. ③ 오늘날에는 해가 된다고 했어요. ④ 진화가 남긴 것은 배가 불러도 더 먹고 싶어 하는 쪽이에요.'
+    },
+    {
+      type: '내용 이해',
+      p: '윗글에서 dessert stomach이 뜻하는 바로 가장 적절한 것은?',
+      o: ['단 음식을 먹으면 금세 배가 부르다고 느끼는 반응', '디저트를 소화하기 위해 따로 마련된 위의 한 부분', '사냥을 마친 뒤 고기보다 디저트를 먼저 먹던 습관', '당과 지방을 많이 먹어 건강이 나빠진 몸의 상태', '배가 불러도 당과 지방이 많은 음식을 원하는 성향'],
+      a: 4,
+      e: 'dessert stomach은 <i>even when full, you were still desiring the right types of foods</i>, 곧 배가 불러도 고열량 음식을 계속 원하게 하는 성향을 가리켜요. ② 실제로 위에 그런 부분이 따로 있다는 말이 아니라 비유예요. ④ 건강이 나빠진 상태가 아니라 음식을 원하는 마음을 가리켜요.'
+    },
+    {
+      type: '내용 불일치',
+      p: '윗글의 내용과 일치하지 않는 것은?',
+      o: ['글쓴이는 영양을 잡는 데 2천 칼로리가 들었다고 가정한다.', '뇌의 쾌락 관련 부위는 배가 차면 음식을 그만 먹게 만든다.', '위가 가득 차면 뇌는 원하는 음식을 더 까다롭게 고른다.', '디저트는 유리당과 지방이 많이 들어 있는 음식이다.', '과거에는 다음 식사를 언제 하게 될지 보장이 없었다.'],
+      a: 1,
+      e: '쾌락과 관련된 부위는 <i>driving you to eat more</i>, 곧 더 먹게 만든다고 했으므로 ②가 글과 반대예요. ③은 <i>Your brain becomes more picky</i>, ⑤는 <i>there was never a guarantee of when the next meal would arrive</i>와 같아요.'
+    },
+    {
+      type: '요약문 완성',
+      p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+      q: 'The desire to eat rich foods even on a full stomach was once <u>  (A)  </u> for people who could not be sure of their next meal, but it has turned <u>  (B)  </u> now that food is always within reach.',
+      en: true,
+      o: ['useful — temporary', 'costly — harmful', 'useful — harmful', 'costly — helpful', 'unusual — temporary'],
+      a: 2,
+      h: '마지막 문장의 but 앞과 뒤를 각각 한 낱말로 바꿔 보세요.',
+      e: '(A) 이 성향은 옛날에 <i>kept us alive</i>했으므로 <b>useful</b>(유용한). (B) 오늘날에는 <i>toxic for many of us</i>이므로 <b>harmful</b>(해로운). ①⑤ 일시적이라는 말은 없어요. ②④ costly는 생존을 도왔다는 내용과 반대예요. 요약문: 배가 부른데도 열량이 높은 음식을 먹고 싶어 하는 마음은 다음 끼니를 확신할 수 없던 사람들에게 한때 (A)유용했지만, 음식이 늘 손 닿는 곳에 있는 지금은 (B)해로워졌다.'
+    },
+    {
+      type: '빈칸',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. What foods are high in free sugars and fat? Desserts. Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were ______________ to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive.',
+      en: true,
+      o: ['still desiring the right types of foods', 'saving the extra food for the village', 'resting to use up as little as possible', 'slowly losing interest in your meal', 'already planning the next long hunt'],
+      a: 0,
+      h: '빈칸 뒤 to ensure 이하의 목적을 이루려면 배가 부를 때 어떻게 해야 했을지 생각해 보세요.',
+      e: '끼니마다 칼로리 섭취를 최대로 늘리려면 배가 불러도 고열량 음식을 <b>계속 원해야</b> 해요. 앞의 <i>it begins to desire foods that are more calorically dense</i>와도 이어져요. ④는 그 목적과 반대이고, ②③⑤는 끼니마다 많이 먹는 것과 관계가 없어요.'
+    },
+    {
+      type: '빈칸',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us alive in regular feast-famine cycles, but ______________ in the feast-feast environment of today.',
+      en: true,
+      o: ['is slowly fading from our brains', 'helps us to enjoy healthier meals', 'has protected us from overeating', 'is no longer felt by most people', 'has become toxic for many of us'],
+      a: 4,
+      e: '굶주림이 되풀이되던 때에는 우리를 살아 있게 했다는 말이 but으로 뒤집히므로, 먹을 것이 넘치는 오늘날에는 <b>많은 사람에게 독이 되었다</b>가 들어가야 해요. ②③은 but 앞과 같은 긍정적인 내용이에요. ①④ 이 식욕이 사라졌다는 말은 글에 없어요.'
+    },
+    {
+      type: '빈칸 · 변형',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      q: 'Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village. Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and bring down the antelope. When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. But ______________, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more. But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat? Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. What foods are high in free sugars and fat? Desserts. Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+      en: true,
+      o: ['the meat you brought back has to be shared', 'your next hunt may well leave you with nothing', 'antelopes contain fewer calories than you need', 'your body burns fewer calories in the village', 'you may be too full to go hunting again soon'],
+      a: 1,
+      h: '빈칸 뒤 so 이하, 곧 쓴 만큼만 먹으면 안 되는 이유가 되어야 해요. 정답은 원문과 다른 말로 쓰여 있어요.',
+      e: '원문은 <i>there is no guarantee that you would successfully get an antelope the next time out</i>(다음번에 영양을 잡는다는 보장이 없다)예요. ②는 이것을 ‘다음 사냥에서 빈손으로 돌아올 수도 있다’로 바꿔 쓴 표현이에요. ① 고기를 나눈다는 말이나 ③ 영양의 열량이 모자란다는 말은 글에 없어요.'
+    },
+    {
+      type: '순서',
+      p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+      q: '<span class="box">Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village. Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and bring down the antelope.</span>(A) When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. But there is no guarantee that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long.<br><br>(B) Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. What foods are high in free sugars and fat? Desserts.<br><br>(C) That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more. But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat?',
+      o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+      a: 0,
+      h: '<i>That is when</i>의 That과, <i>how do you get past</i>라는 물음의 답을 찾으세요.',
+      e: '주어진 글(사냥에 2천 칼로리 소모) → (A) 쓴 만큼은 먹어야 하지만 그것만으로는 오래 못 버팀 → (C) <i>That is when</i>으로 뇌의 쾌락 부위가 켜진다고 하고, 꽉 찬 위는 어떻게 할지 물음 → (B) 그 답으로 뇌가 까다로워져 디저트를 원하게 된다고 설명해요.'
+    },
+    {
+      type: '문장 삽입',
+      p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+      q: '<span class="box">But there is no guarantee that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long.</span>Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village. Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and bring down the antelope. ( ① ) When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. ( ② ) That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more. ( ③ ) But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat? ( ④ ) Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. ( ⑤ ) What foods are high in free sugars and fat? Desserts.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 1,
+      e: '주어진 문장의 But은 ‘쓴 2천 칼로리를 채워야 한다’는 앞 내용에 ‘그만큼만 먹으면 오래 살아남지 못한다’를 맞세워요. 그리고 뒤의 <i>That is when</i>이 바로 이 상황을 가리키므로 ②가 알맞아요. ① 자리에서는 필요한 양을 먹는다는 이야기가 아직 나오지 않았어요.'
+    },
+    {
+      type: '어휘 · (A)(B)(C)',
+      p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?',
+      q: 'That is when the hedonic part of the brain, which governs the feeling of (A) [ reward / regret ] kicks in, driving you to eat more. But how do you get past the mechanical (B) [ difficulty / advantage ] of a stomach packed full with 2,000 calories of meat? Your brain becomes more (C) [ picky / generous ], it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat.',
+      en: true,
+      o: ['reward — advantage — picky', 'reward — difficulty — generous', 'reward — difficulty — picky', 'regret — difficulty — picky', 'regret — advantage — generous'],
+      a: 2,
+      e: '(A) 더 먹게 만드는 것은 만족을 주는 <b>reward</b>(보상)의 느낌이에요. (B) 위가 이미 고기로 꽉 찬 것은 더 먹는 데 걸림돌이므로 <b>difficulty</b>(어려움). (C) 특정한 음식만 골라 원하게 되므로 <b>picky</b>(까다로운)가 맞아요.'
+    },
+    {
+      type: '어휘 · 밑줄',
+      p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village. Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and bring down the antelope. When you get back to the village, you would clearly have to consume at least 2,000 calories to ①<u>recover</u> your expenditure. But there is no ②<u>guarantee</u> that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more. But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat? Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically ③<u>available</u>, which are going to be foods high in free sugars and fat. What foods are high in free sugars and fat? Desserts. Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when ④<u>hungry</u>, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us ⑤<u>alive</u> in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3,
+      h: '밑줄마다 반대말도 넣어 보고, 글 전체의 설명과 어느 쪽이 맞는지 견주어 보세요.',
+      e: '④ <i>hungry</i> → <b>full</b>. 배고플 때 음식을 원하는 것은 당연해서 even(~조차도)과 어울리지 않아요. 디저트 배는 위가 꽉 찼는데도 음식을 원하게 하는 성향이에요.'
+    },
+    {
+      type: '어휘 · 변형',
+      p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope back to the village. Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, ①<u>pursue</u> and bring down the antelope. When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. But there is no guarantee that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. That is when the hedonic part of the brain, which ②<u>controls</u> the feeling of reward kicks in, driving you to eat more. But how do you get past the mechanical difficulty of a stomach ③<u>crammed</u> full with 2,000 calories of meat? Your brain becomes more picky, it begins to ④<u>avoid</u> foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. What foods are high in free sugars and fat? Desserts. Your dessert stomach is an evolutionary ⑤<u>remnant</u> from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3,
+      h: '밑줄 친 단어들은 원문 단어를 바꿔 쓴 것이에요. 바꾼 말을 넣어도 글 전체의 설명이 그대로인지 확인하세요.',
+      e: '④ <i>avoid</i>(피하다) → <b>desire</b>(원하다), crave. 위가 꽉 차도 더 먹게 하려고 뇌가 열량이 높은 음식을 골라 원하게 되는 흐름이에요. 나머지는 원문의 chase, governs, packed, leftover를 같은 뜻의 말로 바꾼 것이라 적절해요.'
+    },
+    {
+      type: '어법 · (A)(B)(C)',
+      p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
+      q: 'But there is no guarantee (A) [ that / which ] you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. … But how do you get past the mechanical difficulty of a stomach (B) [ packed / packing ] full with 2,000 calories of meat? Your brain becomes more picky, it begins to desire foods that are more (C) [ calorically / caloric ] dense and more calorically available, which are going to be foods high in free sugars and fat.',
+      en: true,
+      o: ['which — packed — caloric', 'which — packing — calorically', 'that — packing — caloric', 'that — packed — caloric', 'that — packed — calorically'],
+      a: 4,
+      e: '(A) 뒤에 주어 you, 동사 get, 목적어 an antelope를 갖춘 완전한 절이 와서 guarantee의 내용을 설명하므로 동격 접속사 <b>that</b>. (B) 위가 고기로 ‘채워진’ 것이므로 과거분사 <b>packed</b>. (C) 형용사 dense를 꾸미므로 부사 <b>calorically</b>가 맞아요.'
+    },
+    {
+      type: '어법 · 밑줄',
+      p: '밑줄 친 부분 중, 어법상 틀린 것은?',
+      q: 'That is when the hedonic part of the brain, which ①<u>governs</u> the feeling of reward kicks in, driving you to eat more. … Your brain becomes more picky, it begins to desire foods ②<u>that</u> are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat. … Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able ③<u>to</u> maximize your caloric intake at every meal, ④<u>because of</u> there was never a guarantee of when the next meal would arrive. It kept us alive in regular feast-famine cycles, but ⑤<u>has become</u> toxic for many of us in the feast-feast environment of today.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3,
+      h: '밑줄마다 바로 앞뒤에 어떤 말이 이어지는지 살펴보세요.',
+      e: '④ <i>because of</i> → <b>because</b>. 뒤에 there was never a guarantee라는 주어와 동사를 갖춘 절이 오므로 전치사구가 아니라 접속사가 필요해요. ① 선행사가 단수인 the hedonic part of the brain, ② foods를 꾸미는 주격 관계대명사, ③ be able to, ⑤ 주어 It에 맞춘 동사로 모두 맞아요.'
+    }
+  ],
+  order: [
+    { s: 1, c: ['Flashback to 50,000 years ago', 'on the Serengeti,', 'and you are dragging', 'an antelope', 'back to the village.'] },
+    { s: 2, c: ['Let us just say', 'it has cost you,', 'metabolically speaking,', '2,000 calories', 'to stalk, chase', 'and bring down', 'the antelope.'] },
+    { s: 3, c: ['When you get back', 'to the village,', 'you would clearly have to', 'consume', 'at least 2,000 calories', 'to recover', 'your expenditure.'] },
+    { s: 4, c: ['But there is no guarantee', 'that you would successfully get', 'an antelope', 'the next time out,', 'so if you ONLY ate', 'to your metabolic need,', 'you wouldn’t survive', 'very long.'] },
+    { s: 5, c: ['That is when', 'the hedonic part', 'of the brain,', 'which governs', 'the feeling of reward', 'kicks in,', 'driving you', 'to eat more.'] },
+    { s: 6, c: ['But how do you', 'get past', 'the mechanical difficulty', 'of a stomach', 'packed full', 'with 2,000 calories of meat?'] },
+    { s: 7, c: ['Your brain becomes more picky,', 'it begins to desire', 'foods that are', 'more calorically dense', 'and more calorically available,', 'which are going to be', 'foods high in', 'free sugars and fat.'] },
+    { s: 8, c: ['What foods', 'are high in', 'free sugars', 'and fat?'] },
+    {
+      s: 10,
+      c: ['Your dessert stomach', 'is an evolutionary leftover', 'from your days in the Serengeti,', 'to make sure that', 'even when full,', 'you were still desiring', 'the right types of foods', 'to ensure you were able to maximize', 'your caloric intake at every meal,', 'because there was never a guarantee', 'of when the next meal would arrive.']
+    },
+    { s: 11, c: ['It kept us alive', 'in regular feast-famine cycles,', 'but has become toxic', 'for many of us', 'in the feast-feast environment', 'of today.'] }
+  ],
+  challenge: [
+  {
+    type: '제목 · 고난도',
+    p: '윗글의 제목으로 가장 적절한 것은?',
+    en: true,
+    o: ['Hunters’ Math: Why Chasing Antelopes Rarely Paid Off', 'Picky Eaters Live Longer: A Lesson from the Serengeti', 'How Sugar Slowly Rewired the Brains of Our Ancestors', 'From Plenty to Hunger: Why Modern Meals Never Satisfy', 'Yesterday’s Lifesaver, Today’s Trouble: An Outdated Urge'],
+    a: 4,
+    e: '배가 불러도 디저트를 원하는 마음이 옛날에는 <i>kept us alive</i>했지만 오늘날에는 <i>toxic</i>해졌다는 글이므로, ‘어제의 생명줄, 오늘의 골칫거리: 때가 지난 충동’이라는 ⑤가 정답이에요. ① 사냥이 손해였다는 말은 없어요. ② 뇌가 <i>picky</i>해진다는 것은 고열량 음식을 고른다는 뜻이지 편식이 오래 살게 한다는 뜻이 아니에요. ③ 당이 뇌를 바꾼 것이 아니라 뇌가 당을 원한 거예요. ④ 옛날과 오늘날의 상황을 뒤집었어요.'
+  },
+  {
+    type: '빈칸 · 변형',
+    p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+    q: 'Your dessert stomach is ______________, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+    en: true,
+    o: ['a trait handed down from a time when food was uncertain', 'a reward for the hard work you put into every hunt', 'a sign that your body has used up all its calories', 'a taste you develop by eating sweets from childhood', 'a warning that keeps you from eating more than you need'],
+    a: 0,
+    e: '원문은 <i>an evolutionary leftover from your days in the Serengeti</i>(세렝게티에서 보냈던 날들의 진화적 흔적)예요. 뒤의 <i>there was never a guarantee of when the next meal would arrive</i>와 이어지도록 ‘음식이 불확실하던 때로부터 물려받은 특성’으로 바꿔 쓴 ①이 맞아요. ② reward는 원문 낱말이지만 디저트 배가 사냥에 대한 상이라는 말은 없어요. ③ 배가 부를 때도 나타나므로 칼로리를 다 쓴 신호가 아니에요. ④ 자라면서 얻은 입맛이 아니라 진화의 결과예요. ⑤ 덜 먹게 하는 것이 아니라 더 먹게 해요.'
+  },
+  {
+    type: '요약문 · 변형',
+    p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+    q: 'To prepare us for days without food, the brain learned to <u>  (A)  </u> the feeling of a full stomach by making sugary and fatty foods seem especially <u>  (B)  </u>.',
+    en: true,
+    o: ['recover — dense', 'overrule — tempting', 'overrule — toxic', 'respect — tempting', 'respect — scarce'],
+    a: 1,
+    h: '6번 문장의 물음과 7번 문장의 답을 이어서 생각해 보세요.',
+    e: '(A) 위가 꽉 차도 더 먹게 하려고 뇌가 배부른 느낌을 ‘눌러 이기는’ 것이므로 <b>overrule</b>, (B) 그 방법은 당과 지방이 많은 음식을 원하게(<i>begins to desire</i>) 만드는 것이므로 ‘마음을 끄는’이라는 뜻의 <b>tempting</b>이 맞아요. 둘 다 원문에 없는 낱말이에요. ① recover와 dense는 원문 낱말이지만, 배부른 느낌을 되찾게 하는 것은 반대 방향이에요. ③ <i>toxic</i>은 오늘날의 결과이지 뇌가 음식을 그렇게 보이게 한 것이 아니에요. ④⑤ 배부른 느낌을 존중했다면 그만 먹었을 거예요.'
+  },
+  {
+    type: '어휘 · 변형',
+    p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'When you get back to the village, you would clearly have to consume at least 2,000 calories to ①<u>offset</u> your expenditure. But there is no ②<u>assurance</u> that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. That is when the hedonic part of the brain, which governs the feeling of reward ③<u>shuts down</u>, driving you to eat more. But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat? Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically ④<u>accessible</u>, which are going to be foods high in free sugars and fat. … It kept us alive in ⑤<u>recurring</u> feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ <b>shuts down</b>(작동을 멈추다)은 틀려요. 원문은 <i>kicks in</i>(작동하기 시작하다)이에요. 바로 뒤에 <i>driving you to eat more</i>라고 했으니, 보상의 느낌을 맡은 부위가 켜져야 더 먹게 돼요. 나머지는 같은 뜻으로 바꾼 말이에요. ① offset(메우다) = <i>recover</i>, ② assurance = <i>guarantee</i>, ④ accessible = <i>available</i>, ⑤ recurring(되풀이되는) = <i>regular</i>.'
+  },
+  {
+    type: '어법 · 개수',
+    p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Let us just say it has cost you, metabolically speaking, 2,000 calories to stalk, chase and ⓐ<u>bringing</u> down the antelope. When you get back to the village, you would clearly have to consume at least 2,000 calories ⓑ<u>to recover</u> your expenditure. … That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you ⓒ<u>eating</u> more. … Your dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still ⓓ<u>desiring</u> the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive. It kept us ⓔ<u>alive</u> in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    h: '밑줄마다 문장 안에서 어떤 말과 짝을 이루는지 먼저 찾아보세요.',
+    e: '틀린 것은 ⓐ·ⓒ 2개예요. ⓐ to stalk, chase와 and로 나란히 이어지는 병렬이므로 <b>bring</b>이 맞아요(원문 <i>to stalk, chase and bring down the antelope</i>). ⓒ drive는 목적어 뒤에 to부정사를 써서 ‘~가 …하게 만들다’를 나타내므로 <b>to eat</b>이 맞아요(원문 <i>driving you to eat more</i>). 맞는 것: ⓑ ‘만회하기 위해’라는 목적의 to부정사예요. ⓓ 음식을 ‘원하고 있었던’ 것이므로 능동의 과거진행형이에요. ⓔ keep의 목적격 보어로 쓰인 형용사예요.'
+  },
+  {
+    type: '무관한 문장 · 변형',
+    p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. ① But there is no guarantee that you would successfully get an antelope the next time out, so if you ONLY ate to your metabolic need, you wouldn’t survive very long. ② That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more. ③ Meat that is dried or smoked soon after a hunt lasts much longer than meat that is left fresh. ④ But how do you get past the mechanical difficulty of a stomach packed full with 2,000 calories of meat? ⑤ Your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장이에요. 사냥과 고기라는 같은 소재를 쓰고 앞날에 대비하는 이야기처럼 보이지만, 고기를 오래 보관하는 방법일 뿐 뇌가 더 먹게 만드는 과정과는 관계가 없어요. ②에서 뇌가 더 먹게 한다고 했으니, 꽉 찬 위는 어떻게 할지 묻는 ④가 바로 이어져야 해요.'
+  },
+  {
+    type: '순서 · 변형',
+    p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+    q: '<span class="box">That is when the hedonic part of the brain, which governs the feeling of reward kicks in, driving you to eat more.</span>(A) Desserts match this description perfectly. Your so-called dessert stomach is an evolutionary leftover from your days in the Serengeti, to make sure that even when full, you were still desiring the right types of foods to ensure you were able to maximize your caloric intake at every meal, because there was never a guarantee of when the next meal would arrive.<br><br>(B) Such a leftover kept us alive in regular feast-famine cycles, but has become toxic for many of us in the feast-feast environment of today.<br><br>(C) Yet your stomach is already packed full with 2,000 calories of meat. To get past this difficulty, your brain becomes more picky, it begins to desire foods that are more calorically dense and more calorically available, which are going to be foods high in free sugars and fat.',
+    o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+    a: 3,
+    h: '지시어가 들어 있는 말이 가리키는 내용을 앞에서 하나씩 찾아보세요.',
+    e: '주어진 글의 ‘더 먹게 만든다’에 (C)가 Yet으로 위가 이미 꽉 찼다는 문제를 제시하고, 뇌가 그 답으로 당과 지방이 많은 음식을 원하게 된다고 해요. (A)의 this description은 (C)의 <i>foods high in free sugars and fat</i>을, (B)의 Such a leftover는 (A)의 <i>an evolutionary leftover</i>를 가리켜요. 그래서 (C) — (A) — (B)예요. (A)가 (C)보다 앞이면 디저트에 딱 맞는 설명이 아직 없고, (B)가 (A)보다 앞이면 어떤 흔적인지 알 수 없어요. 원문의 물음과 답은 Yet, To get past this difficulty 같은 말로 바꿨어요.'
+  },
+  {
+    type: '함축 의미 · 변형',
+    p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?',
+    q: 'When you get back to the village, you would clearly have to consume at least 2,000 calories to recover your expenditure. But there is no guarantee that you would successfully get an antelope the next time out, so if you <u>only balanced the books</u>, you wouldn’t survive very long.',
+    en: true,
+    o: ['ate just enough to make up for the energy you had used', 'kept a careful record of everything you had caught', 'shared your meat equally with everyone in the village', 'spent more energy on hunting than the meat gave you', 'stored part of your meat instead of eating it at once'],
+    a: 0,
+    e: '원문은 <i>if you ONLY ate to your metabolic need</i>(오직 신진대사상의 필요량만큼만 먹는다면)예요. balance the books는 ‘들어온 것과 나간 것을 맞추다’라는 뜻이므로, 쓴 만큼만 먹어 채운다는 ①이 맞아요. ② 장부(books)를 글자 그대로 읽은 함정이에요. ③ 나눈다는 말은 글에 없어요. ④ 쓴 것이 더 많다면 균형이 맞지 않아요. ⑤ 남겨 두었다면 오히려 다음 사냥 실패에 대비한 셈이에요.'
+  },
+  {
+    type: '내용 일치 · 개수',
+    p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 글쓴이는 읽는 사람을 5만 년 전의 사냥꾼으로 상상하게 하며 이야기를 시작한다.<br>(b) 보상의 느낌은 뇌에서 쾌락과 관련된 부위가 다스린다.<br>(c) 디저트 배는 먹을 것이 넘쳐 나는 오늘날의 환경에 맞추어 새롭게 생겨난 것이다.<br>(d) 위가 고기로 가득 찬 상태는 더 먹는 데 물리적인 걸림돌이 된다.<br>(e) 배불리 먹는 때와 굶주리는 때가 되풀이되던 시절에 디저트 배는 생존에 도움이 되었다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 3,
+    e: '일치하는 것은 (a)(b)(d)(e) 4개예요. (a) <i>Flashback to 50,000 years ago on the Serengeti, and you are dragging an antelope</i>, (b) <i>the hedonic part of the brain, which governs the feeling of reward</i>, (d) <i>the mechanical difficulty of a stomach packed full</i>, (e) <i>It kept us alive in regular feast-famine cycles</i>. (c) 오늘날 새로 생긴 것이 아니라 <i>an evolutionary leftover from your days in the Serengeti</i>, 곧 옛날의 흔적이에요.'
+  },
+  {
+    type: '추론 · 고난도',
+    p: '다음 질문에 대한 답으로 가장 적절한 것은?',
+    q: 'Q: Suppose people on the Serengeti had been certain of catching an antelope on every hunt. According to the passage, what would have been needed far less?',
+    en: true,
+    o: ['eating again after coming back from a tiring hunt', 'the energy used to follow and bring down an animal', 'the ability of the stomach to hold a large meal', 'the calories that replaced what had just been spent', 'the drive to go on eating beyond what had been spent'],
+    a: 4,
+    e: '쓴 것보다 더 먹어야 했던 까닭은 <i>there is no guarantee that you would successfully get an antelope the next time out</i>이었어요. 사냥이 늘 성공한다면 쓴 만큼만 먹어도 되므로, 쓴 것보다 더 먹게 하는 충동은 훨씬 덜 필요했을 거예요. ①④ 사냥에 쓴 열량은 사냥이 늘 성공해도 채워야 해요. ② 사냥에 드는 힘은 그대로예요. ③ 위의 크기가 필요 없어진다는 근거는 글에 없어요.'
+  }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "flashback": "/assets/say/flashback.mp3",
+  "drag": "/assets/say/drag.mp3",
+  "antelope": "/assets/say/antelope.mp3",
+  "metabolically": "/assets/say/metabolically.mp3",
+  "stalk": "/assets/say/stalk.mp3",
+  "chase": "/assets/say/chase.mp3",
+  "bring down": "/assets/say/bring-down.mp3",
+  "consume": "/assets/say/consume.mp3",
+  "recover": "/assets/say/recover.mp3",
+  "expenditure": "/assets/say/expenditure.mp3",
+  "guarantee": "/assets/say/guarantee.mp3",
+  "survive": "/assets/say/survive.mp3",
+  "hedonic": "/assets/say/hedonic.mp3",
+  "govern": "/assets/say/govern.mp3",
+  "reward": "/assets/say/reward.mp3",
+  "kick in": "/assets/say/kick-in.mp3",
+  "get past": "/assets/say/get-past.mp3",
+  "mechanical": "/assets/say/mechanical.mp3",
+  "picky": "/assets/say/picky.mp3",
+  "desire": "/assets/say/desire.mp3",
+  "dense": "/assets/say/dense.mp3",
+  "available": "/assets/say/available.mp3",
+  "evolutionary": "/assets/say/evolutionary.mp3",
+  "leftover": "/assets/say/leftover.mp3",
+  "maximize": "/assets/say/maximize.mp3",
+  "intake": "/assets/say/intake.mp3",
+  "feast": "/assets/say/feast.mp3",
+  "famine": "/assets/say/famine.mp3",
+  "toxic": "/assets/say/toxic.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3",
+  "s7.mp3",
+  "s8.mp3",
+  "s9.mp3",
+  "s10.mp3",
+  "s11.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

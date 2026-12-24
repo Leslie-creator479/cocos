@@ -96,6 +96,9 @@ BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2
 
+PRON.update({'often use distinct': 'ˈɔfən jˈuːz dɪstˈɪŋkt', 'Use my spare': 'jˈuːz maɪ spˈɛɹ', 'Croix de Guerre': 'kɹwˈɑː də ɡˈɛɹ', 'Bourdieu': 'bʊɹdjˈuː', 'La distinction': 'lɑː dˌɪstæŋksjˈoʊn', 'Sitala': 'sˈiːtələ', 'ershí': 'ˌɑːɹʃˈɜː', 'let live': 'lˈɛt lˈɪv'})  # 2026 5월 고3(2026-05-g3)
+TEXTFIX[:0] = [(r'his/her', 'his or her'), (r's/he', 'she or he')]  # 2026 5월 고3 34번
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)
