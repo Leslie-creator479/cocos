@@ -182,6 +182,36 @@
     return '카카오톡·네이버 앱 안에서는 PDF 저장이 안 될 수 있어요. ' + (x ? '아래 버튼을 누르면 바로 열려요. 열린 화면에서 PDF 버튼을 다시 눌러 주세요.' : '화면 오른쪽 위(또는 아래) 메뉴에서 <b>‘다른 브라우저로 열기’</b>를 누른 뒤 다시 눌러 주세요.') +
       (x ? '<br><a class="cocos-ext" href="' + x + '">' + name + ' ↗</a>' : '');
   }
+  /* 인쇄 창이 뜨지 않는 곳(다른 앱 안에서 연 화면 등) 대비: 누른 뒤 1.5초 안에 인쇄가 시작되지 않으면
+     '반응이 없다'로 끝나지 않게 다른 브라우저로 여는 방법을 보여 준다 (2026-12-24 원장님 제보) */
+  function doPrint(after) {
+    var ok = false;
+    function yes() { ok = true; var t = document.getElementById('cocos-pdf-tip'); if (t && t.getAttribute('data-late')) t.remove(); }
+    window.addEventListener('beforeprint', yes);
+    try { window.print(); } catch (e) {}
+    setTimeout(function () {
+      if (ok || document.hidden || document.getElementById('cocos-pdf-tip')) return;
+      var ua = navigator.userAgent || '', x = extUrl(), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), locked = false;
+      try { locked = !!localStorage.getItem('cocos-lock-v1') && !!document.querySelector('meta[name="robots"][content*="noindex"]'); } catch (e) {}
+      var tip = document.createElement('p'); tip.id = 'cocos-pdf-tip'; tip.setAttribute('data-late', '1'); tip.setAttribute('role', 'status');
+      tip.innerHTML = '<b>인쇄 창이 뜨지 않았나요?</b> 지금 연 화면(다른 앱 안에서 열린 화면)에서는 PDF 저장이 막혀 있을 수 있어요. ' +
+        (x ? '<b>크롬으로 열기</b>를 누른 뒤 PDF 버튼을 다시 눌러 주세요.' : '주소를 복사해 <b>' + (ios ? '사파리' : '크롬이나 엣지') + '</b>에 붙여 넣어 열고 PDF 버튼을 다시 눌러 주세요.') +
+        (locked ? ' 처음 한 번은 비밀번호를 다시 넣어야 할 수 있어요.' : '') + '<br>' +
+        (x ? '<a class="cocos-ext" href="' + x + '">크롬으로 열기 ↗</a> ' : '') + '<a class="cocos-ext" href="#" data-copy="1">주소 복사</a>';
+      after.parentNode.insertBefore(tip, after.nextSibling);
+      tip.querySelector('[data-copy]').addEventListener('click', function (e) {
+        e.preventDefault(); var a = this, u = location.href.split('#')[0];
+        function done() { a.textContent = '복사했어요 ✓'; }
+        function old() {
+          var i = document.createElement('textarea'); i.value = u; i.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(i); i.select(); i.setSelectionRange(0, 9999);
+          var y = false; try { y = document.execCommand('copy'); } catch (er) {} i.remove();
+          if (y) done(); else window.prompt('이 주소를 복사해 주세요', u);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(done, old); else old();
+      });
+      try { tip.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+    }, 1500);
+  }
   function start() {
     var st = document.createElement('style'); st.id = 'cocos-print-css'; st.textContent = CSS; document.head.appendChild(st);
     var anchor = document.querySelector('header #links') || document.querySelector('header .gist') || document.querySelector('header h1');
@@ -216,7 +246,7 @@
       if (!opt.list && !opt.mean && !opt.spell) { opt.list = true; document.getElementById('cp-o-list').checked = true; }
       showTip();
       build(opt);
-      try { window.print(); } catch (err) {}
+      doPrint(this);
     });
     window.addEventListener('beforeprint', function () { if (!document.getElementById('cocos-print')) build({ list: true, mean: true, spell: true }); });
   }
