@@ -12,17 +12,24 @@
 //   COCOS_LOCK_PW=비밀번호 node _tools/lock.mjs lock [파일…]     잠글 대상 중 아직 안 잠근 페이지를 모두(또는 준 파일만) 잠근다(여러 번 돌려도 같다)
 //   COCOS_LOCK_PW=비밀번호 node _tools/lock.mjs unlock <파일…>  고치려고 잠긴 파일을 원래 HTML로 되돌린다(고친 뒤 다시 lock)
 //   COCOS_LOCK_PW=비밀번호 [COCOS_LOCK_NEWPW=새 비밀번호] node _tools/lock.mjs relock   안내 화면을 고쳤거나 비밀번호를 바꿀 때 전체 다시 잠금
+//   COCOS_LOCK_PW=비밀번호 node _tools/lock.mjs pack [파일…]     옛 방식(v1)으로 잠긴 페이지를 압축 방식(v2)으로 다시 잠근다(파일을 안 주면 전부)
+//   COCOS_LOCK_PW=비밀번호 node _tools/lock.mjs unpack <파일…>  압축 방식으로 잠긴 페이지를 옛 방식(v1)으로 되돌린다
 //   node _tools/lock.mjs status                                 잠글 대상·잠긴 수만 보기
+// 압축(2026-12-24, 용량 줄이기 ①): v2는 잠그기 전에 gzip으로 줄인다. 여는 쪽은 브라우저의 DecompressionStream으로 풀고,
+//       없는 브라우저(iOS 16.4 미만, 오래된 안드로이드)는 assets/gunzip.js(fflate, MIT)를 불러 푼다. 그 파일을 지우지 않는다.
+//       v1·v2 모두 열리고 unlock·relock·status도 둘 다 알아본다. 비밀번호와 기기 기억은 그대로다.
 // 순서: 페이지를 넣거나 고친 뒤 brand_links.py → seo.py → lock.mjs lock → 올리기.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SALT = 'cocos-lock-v1';
 const ITER = 150000;
 const MARK = 'id="cocos-lock"';
+const GZIP_NEW = false;  // 새로 잠그는 페이지도 압축할지. 휴대폰 확인이 끝나 전체 적용할 때 true로 바꾼다(2026-12-24)
 const MOCK = /^(\d{4}-\d{2}-g\d|suneung-\d{4}-\d{2}|(?:reading|grammar)-m\d-\d{2})$/;  // 모의고사 회차와 수능(공개 자료, 2026-10-23), 학원 자체 제작 중등 독해·문법(reading|grammar-m<학년>-<회>, 2026-11-04: 중등 교과서·학교 시험 자료는 비공개, 학원 자체 제작 자료는 공개)
 const PUBLIC_GAME = /^edu-voca-[a-z0-9-]+$/;  // 교육과정 기본 어휘 단어게임(교육부 고시 어휘라 공개, 2026-11-04)
 const ACAD = '학원명 코코스학원 · 등록번호 제4760호 · 교습과목 중·고등 영어 · 교습비 중등부 300,000원, 고등부 360,000원 · 추가 경비 없음';
@@ -68,11 +75,11 @@ function restrictWording(html) {
 const WCS = '<!-- naver-analytics -->\n<script src="https://wcs.pstatic.net/wcslog.js"></script>\n<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>\n<!-- /naver-analytics -->\n';
 const stripWcs = h => h.replace(/<!-- naver-analytics -->[\s\S]*?<!-- \/naver-analytics -->\n?/g, '');
 
-function shell(page, html, k) {
+function shell(page, html, k, gz = GZIP_NEW) {
   html = stripWcs(html);
   const iv = crypto.randomBytes(12);
   const c = crypto.createCipheriv('aes-256-gcm', k, iv);
-  const ct = Buffer.concat([c.update(Buffer.from(html, 'utf8')), c.final(), c.getAuthTag()]);
+  const ct = Buffer.concat([c.update(gz ? zlib.gzipSync(Buffer.from(html, 'utf8'), { level: 9 }) : Buffer.from(html, 'utf8')), c.final(), c.getAuthTag()]);
   const title = ((html.match(/<title>([^<]*)<\/title>/) || [])[1] || '코코스학원 온라인 학습지').replace(/^\[코코스학원\]\s*/, '');
   const logo = (html.match(/background:url\((data:image\/png;base64,[A-Za-z0-9+/=]+)\)/) || [])[1] || '';
   const home = path.posix.relative(page, '') || '.';
@@ -130,7 +137,7 @@ button:disabled{opacity:.6}
   <p class="notice">${NOTICE}</p>
   <p class="acad">${ACAD}</p>
 </main>
-<script ${MARK} type="application/json">{"v":1,"iv":"${iv.toString('base64')}","ct":"${ct.toString('base64')}"}</script>
+<script ${MARK} type="application/json">{"v":${gz ? 2 : 1},"iv":"${iv.toString('base64')}","ct":"${ct.toString('base64')}"}</script>
 <script>
 (function(){
   var D=JSON.parse(document.getElementById('cocos-lock').textContent), K='cocos-lock-v1', enc=new TextEncoder();
@@ -139,14 +146,20 @@ button:disabled{opacity:.6}
   function saved(){try{var v=localStorage.getItem(K);return v?b64(v):null;}catch(e){return null;}}
   function forget(){try{localStorage.removeItem(K);}catch(e){}}
   function derive(pw){return crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveBits']).then(function(b){return crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(K),iterations:${ITER},hash:'SHA-256'},b,256)}).then(function(x){return new Uint8Array(x)});}
-  function open(raw){return crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']).then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:b64(D.iv)},k,b64(D.ct))}).then(function(pt){var h=new TextDecoder().decode(pt);document.open();document.write(h);document.close();});}
+  function bad(m){var e=new Error(m);e.late=true;return e;}
+  function lib(u8){return new Promise(function(ok,no){if(window.cocosGunzip)return ok(window.cocosGunzip(u8));var t=document.createElement('script');t.src='${H}assets/gunzip.js';t.onload=function(){try{ok(window.cocosGunzip(u8))}catch(e){no(e)}};t.onerror=function(){no(new Error('gunzip.js'))};document.head.appendChild(t);});}
+  function unzip(pt){var u8=new Uint8Array(pt);if(D.v!==2)return Promise.resolve(u8);
+    var p;try{p=new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer().then(function(x){return new Uint8Array(x)});}catch(e){return lib(u8);}
+    return p.catch(function(){return lib(u8)});}
+  function open(raw,keep){return crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']).then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:b64(D.iv)},k,b64(D.ct))}).then(function(pt){if(keep)store(raw);return unzip(pt).catch(function(){throw bad('unzip')});}).then(function(u){var h=new TextDecoder().decode(u);document.open();document.write(h);document.close();});}
   var f=document.getElementById('f'),pw=document.getElementById('pw'),go=document.getElementById('go'),err=document.getElementById('err');
   function show(){document.documentElement.className='';}
+  function late(){err.textContent='자료를 펼치지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.';go.disabled=false;go.textContent='열기';}
   if(!window.crypto||!crypto.subtle){show();err.textContent='이 브라우저에서는 열 수 없어요. 크롬이나 사파리로 열어 주세요.';go.disabled=true;return;}
-  function auto(){var s=saved(); if(s){open(s).catch(function(){forget();show();pw.focus();});} else show();}
+  function auto(){var s=saved(); if(s){open(s).catch(function(e){show();if(e&&e.late){late();return;}forget();pw.focus();});} else show();}
   if(document.readyState==='complete') auto(); else window.addEventListener('load',auto);
   f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';go.disabled=true;go.textContent='여는 중…';
-    derive(pw.value.trim()).then(function(raw){return open(raw).then(function(){store(raw)})}).catch(function(){err.textContent='비밀번호가 맞지 않아요. 다시 확인해 주세요.';go.disabled=false;go.textContent='열기';pw.select();});
+    derive(pw.value.trim()).then(function(raw){return open(raw,true)}).catch(function(e){if(e&&e.late){late();return;}err.textContent='비밀번호가 맞지 않아요. 다시 확인해 주세요.';go.disabled=false;go.textContent='열기';pw.select();});
   });
 })();
 </script>
@@ -161,20 +174,22 @@ function unshell(html, k) {
   const buf = Buffer.from(d.ct, 'base64');
   const dc = crypto.createDecipheriv('aes-256-gcm', k, Buffer.from(d.iv, 'base64'));
   dc.setAuthTag(buf.subarray(buf.length - 16));
-  return Buffer.concat([dc.update(buf.subarray(0, buf.length - 16)), dc.final()]).toString('utf8');
+  const pt = Buffer.concat([dc.update(buf.subarray(0, buf.length - 16)), dc.final()]);
+  return (d.v === 2 ? zlib.gunzipSync(pt) : pt).toString('utf8');
 }
+const isGz = html => html.includes(MARK + ' type="application/json">{"v":2,');
 
 const [cmd, ...files] = process.argv.slice(2);
 const pw = process.env.COCOS_LOCK_PW;
 if (cmd === 'status') {
-  let want = 0, done = 0;
-  for (const [page, f] of pages()) if (shouldLock(page)) { want++; if (fs.readFileSync(f, 'utf8').includes(MARK)) done++; }
-  console.log(`잠글 대상 ${want}쪽 · 잠김 ${done}쪽 · 안 잠김 ${want - done}쪽`);
+  let want = 0, done = 0, gz = 0;
+  for (const [page, f] of pages()) if (shouldLock(page)) { want++; const s = fs.readFileSync(f, 'utf8'); if (s.includes(MARK)) { done++; if (isGz(s)) gz++; } }
+  console.log(`잠글 대상 ${want}쪽 · 잠김 ${done}쪽 · 안 잠김 ${want - done}쪽 · 압축 ${gz}쪽`);
   // 공개로 바뀐 자료(모의고사만 묶은 학교별 동의어 등)가 아직 잠겨 있으면 알린다: unlock 후 seo.py
   const stale = [];
   for (const [page, f] of pages()) if (!shouldLock(page) && ['syn', 'game'].includes(page.split('/')[0]) && fs.readFileSync(f, 'utf8').includes(MARK)) stale.push(page);
   if (stale.length) console.log(`공개 자료인데 잠긴 쪽 ${stale.length}쪽(unlock → seo.py): ${stale.join(', ')}`);
-} else if (cmd === 'lock' || cmd === 'unlock' || cmd === 'relock') {
+} else if (cmd === 'lock' || cmd === 'unlock' || cmd === 'relock' || cmd === 'pack' || cmd === 'unpack') {
   if (!pw) { console.error('COCOS_LOCK_PW 환경 변수로 비밀번호를 주세요(스킬에 적혀 있음).'); process.exit(1); }
   const k = key(pw);
   if (cmd === 'lock') {
@@ -188,6 +203,20 @@ if (cmd === 'status') {
       fs.writeFileSync(f, shell(page, restrictWording(s), k)); n++;
     }
     console.log(`잠금: 이번에 ${n}쪽 잠금, 이미 잠긴 ${skip}쪽`);
+  } else if (cmd === 'pack' || cmd === 'unpack') {
+    const to = cmd === 'pack';
+    if (!to && !files.length) { console.error('unpack은 파일을 지정해 주세요.'); process.exit(1); }
+    const only = new Set(files.map(f => path.resolve(f)));
+    let n = 0, a = 0, b = 0;
+    for (const [page, f] of pages()) {
+      if (only.size && !only.has(path.resolve(f))) continue;
+      const s = fs.readFileSync(f, 'utf8');
+      if (!s.includes(MARK) || isGz(s) === to) continue;
+      const html = unshell(s, k), out = shell(page, html, k, to);
+      if (unshell(out, k) !== stripWcs(html)) throw new Error(page + ': 다시 잠근 내용이 원래와 다름');
+      fs.writeFileSync(f, out); n++; a += Buffer.byteLength(s); b += Buffer.byteLength(out);
+    }
+    console.log(`${to ? '압축해 다시 잠금' : '옛 방식으로 되돌림'}: ${n}쪽 · ${(a / 1e6).toFixed(1)}MB → ${(b / 1e6).toFixed(1)}MB`);
   } else if (cmd === 'relock') {
     // 안내 화면을 고쳤거나(학원 표시 등) 비밀번호를 바꿀 때: 잠긴 페이지를 풀어서 새 화면·새 비밀번호로 다시 잠근다
     const nk = process.env.COCOS_LOCK_NEWPW ? key(process.env.COCOS_LOCK_NEWPW) : k;
@@ -195,7 +224,7 @@ if (cmd === 'status') {
     for (const [page, f] of pages()) {
       const s = fs.readFileSync(f, 'utf8');
       if (!s.includes(MARK)) continue;
-      fs.writeFileSync(f, shell(page, unshell(s, k), nk)); n++;
+      fs.writeFileSync(f, shell(page, unshell(s, k), nk, GZIP_NEW || isGz(s))); n++;
     }
     console.log(`다시 잠금: ${n}쪽` + (process.env.COCOS_LOCK_NEWPW ? ' (새 비밀번호)' : ''));
   } else {
@@ -206,5 +235,5 @@ if (cmd === 'status') {
     }
   }
 } else {
-  console.log('사용법: node _tools/lock.mjs status | lock | unlock <파일…>  (lock·unlock은 COCOS_LOCK_PW 필요)');
+  console.log('사용법: node _tools/lock.mjs status | lock | unlock <파일…> | pack [파일…] | unpack <파일…>  (status 말고는 COCOS_LOCK_PW 필요)');
 }
