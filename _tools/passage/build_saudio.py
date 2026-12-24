@@ -114,6 +114,9 @@ TEXTFIX[:0] = [(r'\bNACGN\b', 'N A C G N')]  # 2025 10월 고3 26번
 PRON.update({'recognize that contests': 'ɹˈɛkəɡnˌaɪz ðæt kˈɑːntɛsts', 'insects use alarm': 'ˈɪnsɛkts jˈuːz ɐlˈɑːɹm', 'cantharidin': 'kænθˈæɹɪdɪn', 'aposematic': 'ˌæpəsəmˈæɾɪk', 'ecotourists': 'ˈiːkoʊtˌʊɹɹɪsts', 'has been read': 'hˈæzbiːn ɹˈɛd', 'He read their tags': 'hiː ɹˈɛd ðɛɹ tˈæɡz'})  # 2025 7월 고3(2025-07-g3)
 TEXTFIX[:0] = [(r'\$14\.80', 'fourteen dollars and eighty cents'), (r'\$133\.20', 'one hundred thirty-three dollars and twenty cents'), (r'\$119\.88', 'one hundred nineteen dollars and eighty-eight cents'), (r"'on read'", 'on red')]  # 2025 7월 고3 20·41-42번
 
+PRON.update({'Brillat-Savarin': 'bɹiːjˈɑː sˌævəɹˈæn', "Brillat-Savarin's": 'bɹiːjˈɑː sˌævəɹˈænz', "Peindre non la chose, mais l'effet qu'elle produit": 'pˈændɹə nˈoʊn lɑː ʃˈoʊz, mˈeɪ leɪfˈeɪ kˈɛl pɹoʊdwˈiː', "Broch's": 'bɹˈɔːks', 'Adrianne': 'ˌeɪdɹiˈæn', 'expand or contract': 'ɛkspˈænd ɔːɹ kəntɹˈækt', 'live a satisfying life': 'lˈɪv ɐ sˈæɾɪsfˌaɪɪŋ lˈaɪf'})  # 2025 6월 고3(2025-06-g3)
+TEXTFIX[:0] = [(r'\[t\]ell me', 'tell me')]  # 2025 6월 고3 24번
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)
