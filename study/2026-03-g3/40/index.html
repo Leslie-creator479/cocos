@@ -1,0 +1,951 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2026 3월 고3 40번 · 노년기의 목표와 동기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2026 3월 학력평가 · 고3', '40번 · 요약문'],
+  h1: '노년기의 목표와 동기: 나이가 들면 의욕은 줄어들기만 할까?',
+  enTitle: 'Choosing What Matters: How Goals and Self-View Sustain Motivation in Later Life',
+  gist: '개인의 목표는 나이가 들면서 강화되고 성숙해진다. 삶의 우선순위에 맞게 정렬된 목표와 긍정적인 자아 인식은 인생 후반의 동기 부여와 안녕을 높인다.',
+  footer: '지문 출처: 2026년 3월 고3 전국연합학력평가 40번',
+  brief: {
+    one: '나이가 들면 의욕이 사라질 것 같지만 꼭 그렇지는 않아요. <b>내게 중요한 것에 맞춰 목표를 정리</b>하고 <b>나 자신을 좋게 바라보면</b>, 나이가 들어서도 의욕 넘치고 잘 지낼 수 있어요.',
+    flow: [
+    { s: [1, 2], t: '두 학자의 이론', d: '목표는 평생에 걸쳐 자라는 거야. 중요한 순서에 맞게 목표를 잘 정리하면 의욕이 노년에 가장 높아질 수도 있대.' },
+    { s: [3], t: '최근 연구가 더한 것', d: '앞의 이론을 바탕으로 한 걸음 더 나아갔어. 나를 가치 있게 여기고 균형 있게 바라보는 마음이 중요하다는 거야.' },
+    { s: [4], turn: '종합하면', t: '결론은 두 가지', d: '정리된 목표와 긍정적인 자기 인식, 이 두 가지가 다 있어야 노년에 의욕도 높고 잘 지낼 수 있어.' },
+    { s: [5, 6, 7], turn: '실제로', t: '나이 든 사람들의 모습', d: '아무 목표나 좇지 않고 더 가려서 골라. 그리고 자기 삶에 맞게 여러 동기를 섞어서 ‘자기만의 방식’으로 해내.' }
+  ],
+    keys: [['goal alignment', '중요한 것에 맞춰 목표를 정리함'], ['self-perception', '나를 바라보는 눈'], ['selectivity', '가려서 고르는 성향']],
+    tips: [['2번', '<i>subject to</i> → 여기서는 ‘~에 달려 있는’이에요. 목표를 균형 있게 잘 조직해야 의욕이 최고 수준에 이를 수 있다는 <b>조건</b>이에요.'], ['3번', '<i>Building on this foundation</i> → this foundation은 앞의 두 이론이에요. 앞의 이론을 반박하는 것이 아니라 <b>더 넓힌다</b>는 신호예요.'], ['4번', '<i>Together, these studies suggest</i> → 연구들을 묶어 정리하는 문장이에요. 요약문 문제에서는 이런 문장이 핵심이에요.'], ['7번', '<i>winning</i> → ‘이기는’이 아니라 ‘성공적인, 잘 통하는’이에요. <i>They do it their way</i>의 their에는 ‘남과 다른 그들만의’라는 힘이 들어 있어요.']],
+    ask: [['노년의 의욕과 안녕에 중요한 두 가지는?', '삶의 우선순위에 맞춘 목표의 정렬과 긍정적인 자아 인식이에요. (4번)'], ['제3 연령기 학습자는 목표를 정할 때 어떤 점이 다를까?', '어떤 목표를 추구하고 자원을 어디에 쓸지를 더 가려서 골라요. 선택성이 더 높은 거예요. (5번)']]
+  },
+  sentences: [
+    { en: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing.', ko: 'Carstensen(1995)의 사회 정서적 선택성 이론은 개인의 목표를 노화가 진행됨에 따라 강화되고 성숙해지는 평생의 과정으로 본다.' },
+    { en: 'In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities.', ko: 'Higgins(2014)는 자신의 동기 부여의 개념적 틀과 관련하여, 동기 부여는 삶의 우선순위와 관련한 개인 목표의 균형과 조직화 여부에 따라, 심지어 인생의 후반부에 가장 높은 수준에 도달할 수도 있다는 점을 제안한다.' },
+    { en: 'Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions.', ko: '이러한 토대를 기반으로, 더 최근의 연구는 성인기 후반부의 안녕에 영향을 미치는 추가적인 요인들을 철저하게 조사하며, 특히 자아 존중감의 역할과 생애 과정 전환기에 균형이 잡힌 자기관을 발달시키는 것의 전반적인 긍정적 영향을 강조한다.' },
+    { en: 'Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life.', ko: '종합해서, 이러한 연구들은 목표의 정렬과 긍정적인 자아 인식 모두 인생 후반에 동기 부여와 전반적인 안녕을 증진하는 데 결정적이라는 점을 시사한다.' },
+    { en: 'In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities.', ko: '실제로 제3 연령기 학습자들은 어떤 목표를 추구할지, 그리고 그러한 특정 우선순위들에 자신의 자원을 어떻게 할당할 것인지를 결정하는 데 있어 더 높은 정도의 선택성을 보인다.' },
+    { en: 'Older adults demonstrate a stronger sense of life purpose and self-fulfilment.', ko: '노인들은 더 강한 삶의 목적의식과 자기 충족감을 보인다.' },
+    { en: 'They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', ko: '그들은 ‘그들의’ 방식대로 그것을 해내며, ‘그들의’ 방식은 그들의 삶의 맥락에 따라 서로 다른 정도로 모든 동기를 효과적으로 결부시키는 데 있어 성공적이고 맞춤화된 조합들의 축적이다.' }
+  ],
+  gloss: [['alignment', '정렬'], ['third-age', '제3 연령기의(은퇴 전후 이후의 시기)'], ['subject to', '~에 따라, ~에 달려 있는'], ['self-worthiness', '자아 존중감']],
+  vocab: [
+    { w: 'socioemotional', p: '형', m: '사회 정서적인' },
+    { w: 'selectivity', p: '명', m: '선택성, 가려서 고름' },
+    { w: 'lifelong', p: '형', m: '평생의' },
+    { w: 'strengthen', p: '동', m: '강화되다, 강화하다' },
+    { w: 'mature', p: '동', m: '성숙해지다' },
+    { w: 'in relation to', p: '숙', m: '~와 관련하여' },
+    { w: 'motivational', p: '형', m: '동기 부여의' },
+    { w: 'conceptual framework', p: '명', m: '개념적 틀' },
+    { w: 'attain', p: '동', m: '도달하다, 이르다' },
+    { w: 'subject to', p: '숙', m: '~에 따라, ~에 달려 있는' },
+    { w: 'priority', p: '명', m: '우선순위' },
+    { w: 'build on', p: '숙', m: '~을 기반으로 하다' },
+    { w: 'factor', p: '명', m: '요인' },
+    { w: 'well-being', p: '명', m: '안녕, 행복' },
+    { w: 'adulthood', p: '명', m: '성인기' },
+    { w: 'self-worthiness', p: '명', m: '자아 존중감' },
+    { w: 'well-rounded', p: '형', m: '균형이 잡힌' },
+    { w: 'transition', p: '명', m: '전환, 전환기' },
+    { w: 'alignment', p: '명', m: '정렬, 맞춤' },
+    { w: 'self-perception', p: '명', m: '자아 인식' },
+    { w: 'crucial', p: '형', m: '결정적인, 매우 중요한' },
+    { w: 'enhance', p: '동', m: '증진하다, 높이다' },
+    { w: 'exhibit', p: '동', m: '보이다, 드러내다' },
+    { w: 'when it comes to', p: '숙', m: '~에 관한 한' },
+    { w: 'allocate', p: '동', m: '할당하다, 배분하다' },
+    { w: 'accumulation', p: '명', m: '축적' }
+  ],
+  map: { sub: '글의 구조: 이론 두 가지 → 최근 연구 → 종합 → 노년기의 모습', core: { t: '노년기의 목표와 동기', k: 'goals and motivation in later life', s: [1, 2], note: '<b>노년기의 목표와 동기</b> — 목표는 나이와 함께 강화되고 성숙해지며, 동기 부여는 인생 후반부에 가장 높은 수준에 이를 수도 있어요.' }, left: [
+    { t: '목표의 정렬', sub: '우선순위에 맞춘 목표', k: 'goal alignment', s: [2, 4], note: '<b>목표의 정렬</b> — Higgins는 삶의 우선순위와 관련한 <i>the balance and organisation of one’s goals</i>가 동기 부여를 좌우한다고 봐요.' },
+    { t: '긍정적인 자아 인식', sub: '자신을 가치 있게 보기', k: 'a positive self-perception', s: [3, 4], note: '<b>긍정적인 자아 인식</b> — 최근 연구는 <i>self-worthiness</i>(자아 존중감)와 균형 잡힌 자기관의 긍정적인 영향을 강조해요.' }
+  ], right: [
+    { t: '근거 1 · 두 이론', sub: 'Carstensen, Higgins', s: [1, 2], note: '<b>근거 1 · 두 이론</b> — 목표는 <i>a lifelong process</i>(평생의 과정)이고, 동기 부여는 노년에 최고 수준에 이를 수도 있다고 해요.' },
+    { t: '근거 2 · 제3 연령기 학습자', sub: '더 가려서 고르는 목표', k: 'a higher degree of selectivity', s: [5], note: '<b>근거 2 · 제3 연령기 학습자</b> — 어떤 목표를 추구하고 자원을 어디에 쓸지를 더 까다롭게 정해요.' },
+    { t: '근거 3 · 노인들의 방식', sub: '삶에 맞춘 동기의 조합', k: 'their way', s: [6, 7], note: '<b>근거 3 · 노인들의 방식</b> — 목적의식과 자기 충족감이 더 강하고, 삶의 맥락에 맞춰 여러 동기를 자기만의 방식으로 묶어요.' }
+  ], end: { t: '결론 (요지)', sub: '정렬된 목표 + 긍정적 자아 인식', k: 'crucial for enhancing motivation', s: [4], note: '<b>결론(요지)</b> — 삶의 우선순위에 맞게 정렬된 목표와 긍정적인 자아 인식은 인생 후반의 동기 부여와 안녕을 높인다.' } },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true, o: ['the role of aligned goals and a positive self-view in later-life motivation', 'how motivation naturally fades as people grow older', 'differences between young and old learners in how they acquire skills', 'the need to set as many new goals as possible after retirement', 'why recent studies reject earlier theories of human motivation'], a: 0, h: '여러 연구를 한데 묶어 정리하는 문장을 찾으세요.', e: '연구들을 종합한 문장 <i>both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life</i>가 글의 중심 내용이에요. ②는 글의 방향과 반대이고, ⑤ 최근 연구는 앞선 이론을 <i>Building on this foundation</i>, 즉 토대로 삼았어요.' },
+    { type: '요지', p: '윗글의 요지로 가장 적절한 것은?', o: ['삶의 우선순위에 맞춘 목표와 긍정적인 자아 인식은 인생 후반의 동기 부여와 안녕을 높인다.', '노년기의 학습 의욕은 주변 사람들의 격려와 지원에 달려 있다.', '노년기의 안녕은 젊은 시절에 세운 목표를 얼마나 이루었는지에 따라 결정된다.', '나이가 들수록 새로운 목표를 되도록 많이 세워야 의욕을 유지할 수 있다.', '동기 부여를 연구할 때는 연령보다 개인의 성격 차이에 더 주목해야 한다.'], a: 0, e: '목표의 정렬(<i>goal alignment</i>)과 긍정적인 자아 인식(<i>a positive self-perception</i>)이 인생 후반의 동기 부여와 안녕에 결정적이라는 것이 요지예요. ④는 목표를 더 가려서 고른다는 내용과 맞지 않아요.' },
+    { type: '내용 이해', p: '윗글에서 제3 연령기 학습자에 관한 설명이 보여 주는 것으로 가장 적절한 것은?', o: ['무엇을 추구하고 자원을 어디에 쓸지를 더 가려서 정한다.', '목표를 줄이는 대신 자원을 모든 일에 고르게 나눈다.', '자신의 목표를 다른 사람들의 기준에 맞춰 조정한다.', '새로운 목표보다 이미 익숙한 목표만을 되풀이해 고른다.', '목표를 정하기 전에 먼저 더 많은 자원을 모으려 한다.'], a: 0, e: '제3 연령기 학습자는 <i>which goals to pursue and how to allocate their resources</i>를 정할 때 <i>a higher degree of selectivity</i>(더 높은 정도의 선택성)를 보여요. ② 자원은 고르게가 아니라 특정 우선순위에 할당해요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['Carstensen의 이론은 개인의 목표를 평생에 걸친 과정으로 본다.', '노인들이 여러 동기를 관련짓는 정도는 삶의 맥락과 관계없이 모두 같다.', '최근 연구는 삶의 전환기에 균형 잡힌 자기관을 기르는 것이 긍정적인 영향을 준다고 본다.', '노인들은 삶의 목적의식을 더 강하게 보인다.', '최근 연구는 성인기 후반의 안녕에 영향을 미치는 요인을 더 살펴본다.'], a: 1, e: '원문은 <i>at different degrees according to their life contexts</i>(삶의 맥락에 따라 서로 다른 정도로)라고 했으므로 ②는 글과 반대예요. ④는 <i>a stronger sense of life purpose</i>와 같아요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'Far from <u>  (A)  </u> with age, motivation can reach new heights when older adults pursue carefully <u>  (B)  </u> goals and think well of themselves.', en: true, o: ['growing — imposed', 'growing — chosen', 'fading — chosen', 'fading — imposed', 'maturing — chosen'], a: 2, h: '맨 앞의 <i>Far from</i>이 ‘결코 ~이 아닌’이라는 뜻임을 잊지 마세요.', e: '(A) 동기 부여는 <i>may even attain its highest levels in the later stages of life</i>이므로 나이와 함께 <b>fading</b>(희미해지는) 것과는 거리가 멀어요. (B) 노인들은 추구할 목표를 정할 때 <i>a higher degree of selectivity</i>를 보이므로 신중하게 <b>chosen</b>(고른) 목표예요. ②⑤ Far from 뒤라서 뜻이 반대가 돼요. ④ imposed(강요된)는 자기 방식대로 해낸다는 내용과 맞지 않아요. 요약문: 동기 부여는 나이가 들면서 (A)희미해지기는커녕, 노인들이 신중하게 (B)고른 목표를 추구하고 자신을 긍정적으로 볼 때 새로운 정점에 이를 수 있다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. Together, these studies suggest that both ______________ are crucial for enhancing motivation and overall well-being in later life.', en: true, o: ['youthful energy and a competitive spirit', 'goal alignment and a positive self-perception', 'past achievements and the approval of others', 'financial security and regular physical exercise', 'a flexible schedule and a wide range of interests'], a: 1, h: '앞의 두 연구가 각각 무엇을 중요하게 보았는지 하나씩 찾아 짝지어 보세요.', e: '<i>Together, these studies</i>가 앞의 연구를 묶어요. Higgins는 우선순위와 관련한 목표의 균형과 조직화를, 최근 연구는 자아 존중감과 균형 잡힌 자기관을 말했으므로 <b>목표의 정렬과 긍정적인 자아 인식</b>이 알맞아요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as ______________. In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities.', en: true, o: ['a temporary reaction to changes in one’s surroundings', 'a youthful drive that slowly weakens after middle age', 'a fixed trait that is decided in early childhood', 'a lifelong process that strengthens and matures with ageing', 'a social duty that others place on the individual'], a: 3, e: '바로 뒤에서 Higgins도 동기 부여가 인생 후반부에 <b>심지어</b>(<i>even</i>) 가장 높은 수준에 이를 수 있다고 하므로, 목표를 나이와 함께 <b>강화되고 성숙해지는 평생의 과정</b>으로 보는 말이 알맞아요. ②는 글의 방향과 반대예요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing. In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is an accumulation of ______________ in effectively relating motives all together at different degrees according to their life contexts.', en: true, o: ['strict rules shared by every generation', 'successful mixes tailored to each individual', 'random attempts made without a clear purpose', 'borrowed methods copied from younger adults', 'repeated compromises forced by limited resources'], a: 1, h: '빈칸이 있는 문장에서 두 번 나오는 <i>their way</i>에 주목하세요. 정답은 원문과 다른 말로 쓰여 있어요.', e: '원문은 <i>winning and personalized combinations</i>(성공적이고 맞춤화된 조합들)예요. ②는 이것을 ‘각 개인에게 맞춘 성공적인 조합’으로 바꿔 쓴 표현이에요. ‘그들의 방식’과 ‘삶의 맥락에 따라’가 단서예요. ①은 모두에게 같은 규칙이라 반대이고, ⑤는 글에 없는 내용이에요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing.</span>(A) They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.<br><br>(B) In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions.<br><br>(C) Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment.', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 2, h: '(A)의 <i>They</i>와 (C)의 <i>these studies</i>가 각각 가리킬 말이 앞에 나와 있는지 확인하세요.', e: '주어진 글에는 Carstensen의 이론 하나만 나와요. (C)의 <i>Together, these studies</i>(이 연구들을 종합하면)는 연구가 여럿 나온 뒤라야 쓸 수 있으므로, Higgins와 최근 연구를 소개하는 (B)가 먼저 와요. (A)의 <i>They do it their way</i>에서 <i>They</i>는 (C) 끝의 <i>Older adults</i>를 가리키므로 (A)가 마지막이에요. (B) 바로 뒤에 (A)를 놓으면 They가 가리킬 사람들이 없어요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life.</span>Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing. ( ① ) In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. ( ② ) Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. ( ③ ) In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities. ( ④ ) Older adults demonstrate a stronger sense of life purpose and self-fulfilment. ( ⑤ ) They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 2, e: '주어진 문장은 <i>these studies</i>로 앞의 연구들을 묶으면서 목표의 정렬(Higgins)과 긍정적인 자아 인식(최근 연구) 두 가지를 모두 말해요. 두 연구가 다 나온 뒤인 ③에 들어가야 하고, 이어지는 <i>In fact</i>가 이 결론을 뒷받침해요. ②에는 아직 자기관 이야기가 나오지 않았어요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?', q: '… more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall (A) [ positive / negative ] impact of developing a well-rounded self-view in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception are (B) [ crucial / trivial ] for enhancing motivation and overall well-being in later life. … Older adults demonstrate a (C) [ stronger / weaker ] sense of life purpose and self-fulfilment.', en: true, o: ['negative — crucial — weaker', 'positive — crucial — weaker', 'positive — trivial — weaker', 'negative — trivial — stronger', 'positive — crucial — stronger'], a: 4, e: '(A) 균형 잡힌 자기관을 기르는 것은 안녕에 <b>positive</b>(긍정적인) 영향을 줘요. (B) 두 요소는 동기와 안녕을 증진하는 데 <b>crucial</b>(결정적인)해요. (C) 앞에서 더 높은 선택성을 말했고 자기 방식대로 해낸다고 이어지므로 목적의식이 <b>stronger</b>(더 강한).' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and ①<u>matures</u> with ageing. In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even ②<u>attain</u> its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a ③<u>well-rounded</u> self-view in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception are crucial for ④<u>reducing</u> motivation and overall well-being in later life. In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those ⑤<u>specific</u> priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④ ‘reducing’ → <b>enhancing</b>. 목표의 정렬과 긍정적인 자아 인식은 동기 부여와 안녕을 ‘줄이는’ 것이 아니라 ‘증진하는’ 데 결정적이에요. 앞 문장의 <i>the overall positive impact</i>와도 이어져요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing. In relation to his motivational conceptual framework, Higgins (2014) ①<u>argues</u> that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors ②<u>affecting</u> well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. In fact, third-age learners ③<u>display</u> a higher degree of selectivity when it comes to determining which goals to ④<u>abandon</u> and how to allocate their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is an accumulation of winning and personalized combinations in ⑤<u>successfully</u> relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 3, h: '밑줄 친 낱말이 든 문장을 끝까지 읽고, 문장 안의 내용이 서로 맞는지 확인하세요.', e: '④ ‘abandon’(버리다) → <b>pursue</b>(추구하다). 뒤의 <i>those specific priorities</i>는 자원을 쏟을 목표를 가리키므로, 앞에서 정하는 것은 ‘추구할’ 목표예요. 나머지는 원문의 proposes, influencing, exhibit, effectively를 같은 뜻의 말로 바꾼 것이에요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?', q: 'In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain (A) [ its / their ] highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors (B) [ influencing / influenced ] well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception (C) [ are / is ] crucial for enhancing motivation and overall well-being in later life.', en: true, o: ['its — influenced — is', 'their — influenced — is', 'its — influencing — is', 'their — influencing — are', 'its — influencing — are'], a: 4, e: '(A) 가리키는 말이 단수 <i>motivation</i>이므로 <b>its</b>. (B) 요인이 안녕에 ‘영향을 미치는’ 능동 관계이고 뒤에 목적어 <i>well-being</i>이 있으므로 <b>influencing</b>. (C) 주어가 <i>both</i> A and B(목표의 정렬과 긍정적인 자아 인식)로 복수이므로 <b>are</b>.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?', q: 'Carstensen’s (1995) socioemotional selectivity theory ①<u>looks</u> at individuals’ goals as a lifelong process that strengthens and matures with ageing. In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of ②<u>one’s</u> goals in relation to life priorities. Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, ③<u>particularly</u> emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. … In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining ④<u>which</u> goals to pursue and how to allocate their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is an accumulation of winning and personalized combinations in effectively ⑤<u>relate</u> motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 4, h: '밑줄 친 말이 문장에서 어떤 자리(동사, 목적어, 수식어)에 있는지 따져 보세요.', e: '⑤ ‘relate’ → <b>relating</b>. 전치사 <i>in</i>의 목적어 자리이므로 동명사가 와야 해요. 사이에 부사 <i>effectively</i>가 끼어 있어도 마찬가지예요. ① 단수 주어 <i>theory</i>의 동사, ② 명사 앞에서 소유를 나타내는 one’s, ③ emphasising을 꾸미는 부사, ④ 뒤의 명사 goals를 꾸미는 의문형용사 which예요.' }
+  ],
+  order: [
+    { s: 1, c: ['Carstensen’s (1995) socioemotional selectivity theory', 'looks at individuals’ goals', 'as a lifelong process', 'that strengthens and matures', 'with ageing.'], keep: true },
+    { s: 2, c: ['In relation to', 'his motivational conceptual framework,', 'Higgins (2014) proposes', 'that motivation may even attain', 'its highest levels', 'in the later stages of life,', 'subject to', 'the balance and organisation', 'of one’s goals', 'in relation to life priorities.'] },
+    { s: 3, c: ['Building on this foundation,', 'more recent research', 'looks deeply into', 'additional factors influencing well-being', 'in later adulthood,', 'particularly emphasising', 'the role of self-worthiness,', 'and the overall positive impact', 'of developing a well-rounded self-view', 'in life course transitions.'] },
+    { s: 4, c: ['Together, these studies suggest', 'that both goal alignment', 'and a positive self-perception', 'are crucial', 'for enhancing motivation', 'and overall well-being', 'in later life.'] },
+    { s: 5, c: ['In fact, third-age learners', 'exhibit a higher degree', 'of selectivity', 'when it comes to determining', 'which goals to pursue', 'and how to allocate', 'their resources', 'towards those specific priorities.'] },
+    { s: 6, c: ['Older adults', 'demonstrate', 'a stronger sense', 'of life purpose and self-fulfilment.'] },
+    { s: 7, c: ['They do it their way,', 'and their way is', 'an accumulation of', 'winning and personalized combinations', 'in effectively relating motives', 'all together at different degrees', 'according to their life contexts.'] }
+  ],
+  challenge: [
+    { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true, o: ['Set More Goals, Live Longer: Advice for the Elderly', 'The Quiet Years: Why Ambition Burns Out After Middle Age', 'From Priorities to Self-Worth: How Goals Create a Positive Self-View', 'Back to School: How Classrooms Can Welcome Third-Age Learners', 'Older, Choosier, and Still Driven: The Hidden Strength of Later Life'], a: 4, e: '노년에는 목표를 더 가려서 고르고(<i>a higher degree of selectivity</i>) 동기 부여가 가장 높은 수준에 이를 수도 있다는 내용을 ‘더 까다롭게 고르고, 여전히 의욕 넘치는’으로 바꾼 ⑤가 정답이에요. ①은 목표의 ‘개수’와 ‘장수’라는 글에 없는 말이고, ②는 반대예요. ④는 <i>third-age learners</i>라는 소재만 가져왔어요. ③ 글은 목표와 자아 인식이 <b>둘 다</b> 동기와 안녕에 중요하다고 했지, 목표가 자아 인식을 만든다고 하지 않았어요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of ______________ in life course transitions. Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life.', en: true, o: ['holding on to the roles of one’s earlier life', 'setting a well-rounded list of life goals', 'forming a balanced sense of who one is', 'seeing oneself through the eyes of others', 'keeping close to the people one trusts'], a: 2, e: '원문은 <i>developing a well-rounded self-view</i>(균형 잡힌 자기관을 발달시키는 것)예요. ③은 이것을 ‘자신이 누구인지에 대한 균형 잡힌 감각을 기르는 것’으로 바꿔 쓴 말이에요. 앞의 <i>self-worthiness</i>와 뒤의 <i>a positive self-perception</i>이 단서예요. ② well-rounded라는 원문 낱말을 썼지만 ‘목표 목록’이라 뜻이 달라요. ④ 남의 눈으로 자신을 보는 것은 글에 없어요.' },
+    { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'Supported by well-ordered goals and a healthy view of themselves, older adults stay motivated, being more <u>  (A)  </u> about where their effort goes and weaving their motives together in ways <u>  (B)  </u> to their own circumstances.', en: true, o: ['discerning — suited', 'discerning — crucial', 'generous — suited', 'generous — unrelated', 'hesitant — crucial'], a: 0, h: '두 빈칸은 글의 뒷부분, 곧 나이 든 사람들의 실제 모습을 말하는 문장들과 짝이 돼요.', e: '(A) 어떤 목표를 추구하고 자원을 어디에 쓸지 정할 때 <i>a higher degree of selectivity</i>를 보이므로 ‘가려서 고르는, 안목 있는’ <b>discerning</b>. (B) 여러 동기를 <i>according to their life contexts</i>(삶의 맥락에 따라) 묶으므로 자기 상황에 ‘맞는’ <b>suited</b>. ③④ generous(아낌없는)는 가려서 쓴다는 내용과 반대이고, ⑤ hesitant(망설이는)는 선택성과 달라요. ②⑤ crucial은 원문 낱말이지만, 그 방식이 자기 상황에 ‘결정적으로 중요하다’는 말은 글에 없어요. 요약문: 잘 정돈된 목표와 건강한 자기관에 힘입어, 노인들은 노력을 어디에 쓸지 더 (A)가려 고르고 자기 상황에 (B)맞게 여러 동기를 엮으며 의욕을 유지한다.' },
+    { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its ①<u>greatest</u> levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. ②<u>Discarding</u> this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course ③<u>changes</u>. Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to ④<u>assign</u> their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is a ⑤<u>collection</u> of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 1, h: '앞뒤 문장을 이어 읽으며 내용이 서로 어긋나는 곳을 찾으세요.', e: '② ‘Discarding’(버리면서)은 틀려요. 원문은 <i>Building on</i>(~을 토대로)이에요. 최근 연구는 ‘추가적인’ 요인을 더 살펴보고, 뒤에서 <i>Together, these studies suggest</i>라며 앞의 연구와 함께 묶이므로 토대를 버린 것이 아니에요. 나머지는 ① greatest = <i>highest</i>, ③ changes = <i>transitions</i>, ④ assign = <i>allocate</i>, ⑤ collection = <i>accumulation</i>으로 같은 뜻이에요.' },
+    { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process ⓐ<u>what</u> strengthens and matures with ageing. In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even ⓑ<u>attain</u> its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. … Together, these studies suggest that both goal alignment and a positive self-perception are ⓒ<u>crucially</u> for enhancing motivation and overall well-being in later life. In fact, third-age learners ⓓ<u>exhibit</u> a higher degree of selectivity when it comes to determining which goals to pursue and ⓔ<u>how</u> to allocate their resources towards those specific priorities.', o: ['1개', '2개', '3개', '4개', '5개'], a: 1, e: '틀린 것은 ⓐ·ⓒ 2개예요. ⓐ 앞에 선행사 <i>a lifelong process</i>가 있으므로 선행사를 품은 what이 아니라 관계대명사 <b>that</b>(또는 which). ⓒ be동사의 보어 자리이므로 부사가 아니라 형용사 <b>crucial</b>. 맞는 것: ⓑ 조동사 may 뒤의 동사원형, ⓓ 복수 주어 <i>third-age learners</i>의 동사, ⓔ ‘어떻게 할당할지’를 나타내는 how + to부정사예요.' },
+    { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?', q: 'Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing. ① In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. ② Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. ③ Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. ④ In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities. ⑤ Many of these learners also find that such goals are easier to reach in small classes with a relaxed schedule. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 4, e: '⑤는 글에 없는 문장이에요. 제3 연령기 학습자와 목표라는 같은 말을 쓰지만 ‘어떤 수업 방식을 좋아하는가’로 빠져, 목표를 가려 고르고 자기 방식대로 동기를 묶는다는 흐름에서 벗어나요. ⑤를 빼면 <i>a higher degree of selectivity</i>를 보이는 학습자 → 더 강한 목적의식 → 자기만의 방식으로 자연스럽게 이어져요.' },
+    { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">In line with this joint conclusion, third-age learners are choosier about which aims to chase and where to spend their time and energy.</span>Carstensen’s (1995) socioemotional selectivity theory looks at individuals’ goals as a lifelong process that strengthens and matures with ageing. ( ① ) In relation to his motivational conceptual framework, Higgins (2014) proposes that motivation may even attain its highest levels in the later stages of life, subject to the balance and organisation of one’s goals in relation to life priorities. ( ② ) Building on this foundation, more recent research looks deeply into additional factors influencing well-being in later adulthood, particularly emphasising the role of self-worthiness, and the overall positive impact of developing a well-rounded self-view in life course transitions. ( ③ ) Together, these studies suggest that both goal alignment and a positive self-perception are crucial for enhancing motivation and overall well-being in later life. ( ④ ) Along with such selectiveness, older adults demonstrate a stronger sense of life purpose and self-fulfilment. ( ⑤ ) They do it their way, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', o: ['①', '②', '③', '④', '⑤'], a: 3, h: '‘this joint conclusion’과 ‘such selectiveness’가 각각 무엇을 가리키는지 보세요.', e: '주어진 문장의 ‘this joint conclusion’은 연구들이 함께 내린 결론, 곧 <i>Together, these studies suggest that both goal alignment and a positive self-perception are crucial</i>을 가리켜요. 또 ④ 뒤 문장의 ‘such selectiveness’는 주어진 문장의 ‘까다롭게 고른다’를 받으므로 그 사이인 ④에 들어가야 해요. ③은 아직 결론이 나오기 전이고, ⑤에 넣으면 ‘such selectiveness’가 가리킬 말이 앞에 없어요. 주어진 문장은 원문 <i>In fact, third-age learners exhibit a higher degree of selectivity</i>를 바꿔 쓴 것이에요.' },
+    { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', q: 'In fact, third-age learners exhibit a higher degree of selectivity when it comes to determining which goals to pursue and how to allocate their resources towards those specific priorities. Older adults demonstrate a stronger sense of life purpose and self-fulfilment. <u>They do it their way</u>, and their way is an accumulation of winning and personalized combinations in effectively relating motives all together at different degrees according to their life contexts.', en: true, o: ['They repeat the methods that brought them success in their youth.', 'They refuse to take advice from people younger than themselves.', 'They blend their motives in a manner that suits their own lives.', 'They pursue all of their goals with the same level of intensity.', 'They follow the path that most people of their age have taken.'], a: 2, e: '뒤에서 그들의 방식을 <i>effectively relating motives all together at different degrees according to their life contexts</i>라고 풀어 줘요. 곧 자기 삶에 맞게 여러 동기를 묶는다는 뜻이에요. ② ‘자기 방식대로’를 고집으로 읽은 확대 해석이에요. ① winning은 ‘예전에 통한 방법을 되풀이한다’는 뜻이 아니에요. ④ <i>at different degrees</i>와 반대예요.' },
+    { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?', q: '(a) Carstensen의 이론에서 개인의 목표는 나이가 들면서 더 단단해지고 무르익는다.<br>(b) Higgins에 따르면 인생 후반의 동기 부여가 얼마나 높아질지는 목표를 어떻게 조직하는지와 관련이 있다.<br>(c) 최근 연구가 특히 힘주어 말하는 것 가운데 하나는 자신을 가치 있게 여기는 마음이다.<br>(d) 목표만 잘 정렬되어 있으면 자신을 어떻게 보는지는 노년의 안녕에 별다른 영향을 주지 않는다.<br>(e) 제3 연령기 학습자는 자신이 중요하게 여기는 특정한 일에 자원을 배분한다.', o: ['1개', '2개', '3개', '4개', '5개'], a: 3, e: '일치하는 것은 (a)(b)(c)(e) 4개예요. (a) <i>a lifelong process that strengthens and matures</i>, (b) <i>subject to the balance and organisation of one’s goals</i>, (c) <i>particularly emphasising the role of self-worthiness</i>, (e) <i>towards those specific priorities</i>. (d) 원문은 <i>both goal alignment and a positive self-perception are crucial</i>이므로 자신을 어떻게 보는지도 결정적이에요.' },
+    { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?', o: ['서연: 할머니가 모임을 줄이고 배우고 싶던 그림에 시간을 쏟으시는 건 의욕이 식어서가 아닐 수 있겠어.', '지호: 인생 후반의 의욕은 목표를 어떻게 정리하든 상관없이 저절로 가장 높아지는구나.', '하은: 최근 연구는 앞선 두 이론이 틀렸다는 것을 밝혀내면서 새로운 결론을 얻었어.', '도윤: 노인들이 이미 검증된 한 가지 방법을 다 같이 따르기 때문에 안녕이 유지되는 거야.', '민준: 나이가 들면 이루고 싶은 목표의 개수가 늘어나니까 의욕도 함께 높아진다는 거네.'], a: 0, e: '추구할 목표를 더 가려서 고르고 자원을 특정 우선순위에 쏟는 것이 노년기 학습자의 특징이므로, 활동을 줄여 하고 싶은 일에 집중하는 모습은 의욕이 식은 것이 아니라 선택일 수 있다고 추론한 서연이 맞아요. 민준: 목표의 개수가 늘어난다는 말은 없어요. 지호: <i>subject to the balance and organisation of one’s goals</i>(목표의 균형과 조직화에 따라)라는 조건이 있어요. 하은: 앞선 연구를 토대로 삼았어요. 도윤: <i>personalized combinations</i>, 곧 저마다 다른 조합이에요.' }
+  ]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "socioemotional": "/assets/say/socioemotional.mp3",
+  "selectivity": "/assets/say/selectivity.mp3",
+  "lifelong": "/assets/say/lifelong.mp3",
+  "strengthen": "/assets/say/strengthen.mp3",
+  "mature": "/assets/say/mature.mp3",
+  "in relation to": "/assets/say/in-relation-to.mp3",
+  "motivational": "/assets/say/motivational.mp3",
+  "conceptual framework": "/assets/say/conceptual-framework.mp3",
+  "attain": "/assets/say/attain.mp3",
+  "subject to": "/assets/say/subject-to.mp3",
+  "priority": "/assets/say/priority.mp3",
+  "build on": "/assets/say/build-on.mp3",
+  "factor": "/assets/say/factor.mp3",
+  "well-being": "/assets/say/well-being.mp3",
+  "adulthood": "/assets/say/adulthood.mp3",
+  "self-worthiness": "/assets/say/self-worthiness.mp3",
+  "well-rounded": "/assets/say/well-rounded.mp3",
+  "transition": "/assets/say/transition.mp3",
+  "alignment": "/assets/say/alignment.mp3",
+  "self-perception": "/assets/say/self-perception.mp3",
+  "crucial": "/assets/say/crucial.mp3",
+  "enhance": "/assets/say/enhance.mp3",
+  "exhibit": "/assets/say/exhibit.mp3",
+  "when it comes to": "/assets/say/when-it-comes-to.mp3",
+  "allocate": "/assets/say/allocate.mp3",
+  "accumulation": "/assets/say/accumulation.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "s1.mp3",
+  "s2.mp3",
+  "s3.mp3",
+  "s4.mp3",
+  "s5.mp3",
+  "s6.mp3",
+  "s7.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

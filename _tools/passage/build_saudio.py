@@ -92,6 +92,8 @@ TEXTFIX[:0] = [(r'\b022-807-4725\b', 'zero two two, eight oh seven, four seven t
 TEXTFIX[:0] = [(r'\b9:00 A\.M\. one day', 'nine a.m. one day')]  # 2018 9월 고1 31번
 TEXTFIX[:0] = [(r'\bMay 3, 2018\b', 'May third, 2018'), (r"\b70's\b", 'seventies'), (r"\b60's\b", 'sixties'), (r'\b2000s\b', 'two thousands')]  # 2018 6월 고2
 PRON.update({'Merleau-Ponty': 'mɛɹlˌoʊ pɔːntˈiː', "Merleau-Ponty's": 'mɛɹlˌoʊ pɔːntˈiːz', 'Bebchuk': 'bˈɛbtʃʌk', 'distal': 'dˈɪstəl', 'data rich': 'dˈeɪɾə ɹˈɪtʃ', 'and increase social': 'ænd ɪŋkɹˈiːs sˈoʊʃəl'})  # 2026 10월 고3(2026-10-g3)
+PRON.update({'reproductive overrun': 'ɹᵻpɹədˈʌktɪv ˈoʊvɚɹˌʌn', 'heart transplant': 'hˈɑːɹt tɹˈænsplænt', 'étrange': 'eɪtɹˈɑːnʒ', 'pastiches': 'pæstˈiːʃᵻz', 'affix': 'ˈæfɪks', 'Amos': 'ˈeɪməs', 'Macherey': 'mˌæʃəɹˈeɪ', 'imagistic-categorial': 'ˌɪmɪdʒˈɪstɪk kˌæɾɪɡˈɔːɹiəl', 'and the "imagistic" possibilities': 'ænd ðə "ˌɪmɪdʒˈɪstɪk" pˌɑːsəbˈɪlᵻɾiz', 'consistently update their': 'kənsˈɪstəntli ˌʌpdˈeɪt ðɛɹ', 'the designer lives, uses': 'ðə dɪzˈaɪnɚ lˈɪvz, jˈuːzᵻz', 'to a close': 'tʊ ɐ klˈoʊz', 'and read a friend': 'ænd ɹˈɛd ɐ fɹˈɛnd'})  # 2026 3월 고3(2026-03-g3)
+TEXTFIX[:0] = [(r'\buser/occupant', 'user or occupant')]  # 2026 3월 고3 33번
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2
