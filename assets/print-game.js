@@ -192,10 +192,13 @@
     setTimeout(function () {
       if (ok || document.hidden || document.getElementById('cocos-pdf-tip')) return;
       var ua = navigator.userAgent || '', x = extUrl(), ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), locked = false;
+      /* 크롬 앱 안 창(커스텀 탭): 다른 앱에서 누른 링크가 크롬 모양의 창으로 열린 것. 여기서는 크롬으로 여는 링크를 눌러도
+         같은 창에 그대로 남으므로, 버튼 대신 ⋮ 메뉴로 나가는 길을 알려 준다 (2026-12-24 원장님 안드로이드에서 확인) */
+      var tab = /Android/i.test(ua) && !/; wv\)/.test(ua) && !/KAKAOTALK/i.test(ua); if (tab) x = '';
       try { locked = !!localStorage.getItem('cocos-lock-v1') && !!document.querySelector('meta[name="robots"][content*="noindex"]'); } catch (e) {}
       var tip = document.createElement('p'); tip.id = 'cocos-pdf-tip'; tip.setAttribute('data-late', '1'); tip.setAttribute('role', 'status');
       tip.innerHTML = '<b>인쇄 창이 뜨지 않았나요?</b> 지금 연 화면(다른 앱 안에서 열린 화면)에서는 PDF 저장이 막혀 있을 수 있어요. ' +
-        (x ? '<b>크롬으로 열기</b>를 누른 뒤 PDF 버튼을 다시 눌러 주세요.' : '주소를 복사해 <b>' + (ios ? '사파리' : '크롬이나 엣지') + '</b>에 붙여 넣어 열고 PDF 버튼을 다시 눌러 주세요.') +
+        (tab ? '화면 오른쪽 위 <b>⋮ 메뉴</b>에서 <b>‘Chrome에서 열기’</b>(또는 ‘브라우저에서 열기’)를 누른 뒤 PDF 버튼을 다시 눌러 주세요. 메뉴가 없으면 주소를 복사해 크롬에 붙여 넣어 주세요.' : x ? '<b>크롬으로 열기</b>를 누른 뒤 PDF 버튼을 다시 눌러 주세요.' : '주소를 복사해 <b>' + (ios ? '사파리' : '크롬이나 엣지') + '</b>에 붙여 넣어 열고 PDF 버튼을 다시 눌러 주세요.') +
         (locked ? ' 처음 한 번은 비밀번호를 다시 넣어야 할 수 있어요.' : '') + '<br>' +
         (x ? '<a class="cocos-ext" href="' + x + '">크롬으로 열기 ↗</a> ' : '') + '<a class="cocos-ext" href="#" data-copy="1">주소 복사</a>';
       after.parentNode.insertBefore(tip, after.nextSibling);
