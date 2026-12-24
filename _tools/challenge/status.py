@@ -212,7 +212,7 @@ var D = __DATA__;
       return '<div class="book"><span class="t">'+esc(b.name)+'</span><div class="ls">'+ls+'</div><span class="c">'+d+' / '+n+'</span></div>'}).join('')+'</div>'}).join('');
   var M=D.mock,years={},hasSn={};
   Object.keys(M).forEach(function(k){var v=M[k];(years[v.y]=years[v.y]||{})[v.suneung?'sn':(v.mo+'-'+v.g)]=v});
-  var cols=[[3,1],[3,2],[6,1],[6,2],[9,1],[9,2],[10,1],[10,2],[11,1],[11,2]];
+  var cols=[[3,1],[3,2],[3,3],[6,1],[6,2],[6,3],[9,1],[9,2],[9,3],[10,1],[10,2],[10,3],[11,1],[11,2],[11,3]].filter(function(c){return c[1]<3||Object.keys(M).some(function(k){return !M[k].suneung&&M[k].mo===c[0]&&M[k].g===3})});
   function cell(v){if(!v)return '<span class="na">—</span>';var c=v.done===v.n?' full':(v.done?' part':'');return '<span class="cell'+c+'">'+v.done+'/'+v.n+'</span>'}
   var ys=Object.keys(years).sort(function(a,b){return b-a});
   document.getElementById('mk').innerHTML='<table><thead><tr><th></th>'+cols.map(function(c){return '<th>'+c[0]+'월 고'+c[1]+'</th>'}).join('')+'<th>수능</th></tr></thead><tbody>'+
