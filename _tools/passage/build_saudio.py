@@ -144,6 +144,9 @@ TEXTFIX[:0] = [(r'\bet al\. ', 'et al '), (r'technologies/systems', 'technologie
 PRON.update({'Duluth': 'dəlˈuːθ', 'Magoo': 'məɡˈuː', 'MAGOO': 'məɡˈuː', 'Udall read': 'jˈuːdɔːl ɹˈɛd', 'Herald read': 'hˈɛɹəld ɹˈɛd', 'Use the movies': 'jˈuːz ðə mˈuːvɪz', 'Plants use photosynthesis': 'plˈænts jˈuːz fˌoʊɾoʊsˈɪnθəsˌɪs', 'managers use less': 'mˈænɪdʒɚz jˈuːz lˈɛs', 'consumer use': 'kənsˈuːmɚ jˈuːz', 'greatly impacts': 'ɡɹˈeɪtli ɪmpˈækts', 'certainly increases': 'sˈɜːʔnli ɪnkɹˈiːsᵻz', 'Carew': 'kəɹˈuː', 'improv': 'ˈɪmpɹɑːv', 'erzieherischer Schatten': 'ɛɹtsˈiːəɹɪʃɚ ʃˈɑːtən', 'get used to it': 'ɡɛt jˈuːst tʊ ɪt'})  # 2024 7월 고3(2024-07-g3)
 TEXTFIX[:0] = [(r'streams in 1080', 'streams in ten eighty'), (r'\bMr\. Magoo', 'Mister Magoo'), (r'\bMR\. MAGOO', 'Mister Magoo'), (r'\bA\.L\. Hodgkin and A\.F\. Huxley', 'A L Hodgkin and A F Huxley'), (r'\bU\.S\. (?=Secretary|Senator|Asylum)', 'U S ')]  # 2024 7월 고3
 
+PRON.update({'György': 'dʒˈɜːdʒ', 'Kepes': 'kˈɛpɛʃ', 'Selyp': 'ʃˈeɪp', 'Eger': 'ˈɛɡɛɹ', 'Boas': 'bˈoʊæz', 'Rousseau': 'ɹuːsˈoʊ', 'Ariely': 'ˌæɹiˈɛli', 'gloriosum': 'ɡlˌɔːɹiˈoʊsəm', 'to house his works': 'tə hˈaʊz hɪz wˈɜːks', 'animals use': 'ˈænɪməlz jˈuːz', 'uses a system': 'jˈuːzᵻz ɐ sˈɪstəm', 'posting read': 'pˈoʊstɪŋ ɹˈɛd'})  # 2025학년도 9월 모의평가(2024-09-g3)
+TEXTFIX[:0] = [(r'a \$20 coupon', 'a twenty dollar coupon'), (r'\bROC25\b', 'R O C twenty-five'), (r'1940s and 2000s', 'nineteen forties and two thousands')]  # 2025학년도 9월 모의평가 18·24번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
