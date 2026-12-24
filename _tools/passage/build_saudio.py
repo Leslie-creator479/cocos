@@ -109,6 +109,8 @@ TEXTFIX[:0] = [(r'\bUC Berkeley', 'U C Berkeley'), (r'\b400˚C', '400 degrees Ce
 
 PRON.update({'Theia': 'θˈiːə', 'Octavio Paz': 'oʊktˈɑːvioʊ pˈɑːz', 'Paz served': 'pˈɑːz sˈɜːvd', 'Paz won': 'pˈɑːz wˈʌn', 'Habermas': 'hˈɑːbɚmˌɑːs', "Habermas's": 'hˈɑːbɚmˌɑːsᵻz', 'Xuanzang': 'ʃwˌɑːndzˈɑːŋ', 'signaller': 'sˈɪɡnəlɚ', 'signalling': 'sˈɪɡnəlɪŋ', 'Diurnal': 'daɪˈɜːnəl', 'He Jiankui': 'hˈʌ dʒjˌɑːnkwˈeɪ', 'Würzburg': 'vˈʊɹtsbɜːɡ', 'advocates of': 'ˈædvəkəts ʌv', 'same advocates': 'sˈeɪm ˈædvəkəts'})  # 2025 5월 고3(2025-05-g3)
 TEXTFIX[:0] = [(r'\bday/night\b', 'day night'), (r'\blight/dark\b', 'light dark')]  # 2025 5월 고3 35번
+PRON.update({'mouth coordinate': 'mˈaʊθ koʊˈɔːɹdᵻnˌeɪt', 'Horowitz': 'hˈɔːɹəwˌɪts', 'Mahoney': 'məhˈoʊni', 'often use the word': 'ˈɔfən jˈuːz ðə wˈɜːd', "l'obligation d'information": 'lˌɔːbliɡɑːsjˈoʊn dˌænfɔːɹmɑːsjˈoʊn', 'Milonga': 'mɪlˈɔːŋɡə', 'suppress affects': 'səpɹˈɛs ˈæfɛkts', 'our affects': 'ˌaʊɚɹ ˈæfɛkts'})  # 2025 10월 고3
+TEXTFIX[:0] = [(r'\bNACGN\b', 'N A C G N')]  # 2025 10월 고3 26번
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
