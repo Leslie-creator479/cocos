@@ -44,3 +44,5 @@
 ## 6. 마무리·보고
 - `gram_log.json`에 `{slug, grade, round, grammar, passage, title, published}`를 더하고, `_tools/notes/mid-grammar.md`에 한 줄(문법·짝 지문·검토에서 고친 것, 2026-11-28부터 CLAUDE.md 대신 여기). 커밋·푸시.
 - 보고(SendUserMessage): 편·문법·짝 독해 지문, 질문형 제목, 학습지 주소, 블로그 발행함 주소·제목·태그, 검토에서 고친 것, 고친 발음. 이미지는 발행함에 들어 있으므로 따로 보내지 않는다(발행함에 못 넣었을 때만 SendUserFile). 보류했으면 이유.
+
+- **문장 녹음 옮기기(2026-12-24)**: 학습지를 올릴 때 `seo.py` 다음, 커밋 전에 `python3 _tools/audio_move.py go`를 돌린다(add_repo로 `Leslie-creator479/cocos-audio` push 권한 필요). 권한이 없거나 실패하면 그대로 올려도 소리는 난다. 다음 작업 때 함께 옮겨진다.
