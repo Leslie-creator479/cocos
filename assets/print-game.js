@@ -198,7 +198,7 @@
       try { locked = !!localStorage.getItem('cocos-lock-v1') && !!document.querySelector('meta[name="robots"][content*="noindex"]'); } catch (e) {}
       var tip = document.createElement('p'); tip.id = 'cocos-pdf-tip'; tip.setAttribute('data-late', '1'); tip.setAttribute('role', 'status');
       tip.innerHTML = '<b>인쇄 창이 뜨지 않았나요?</b> 지금 연 화면(다른 앱 안에서 열린 화면)에서는 PDF 저장이 막혀 있을 수 있어요. ' +
-        (tab ? '화면 오른쪽 위 <b>⋮ 메뉴</b>에서 <b>‘Chrome에서 열기’</b>(또는 ‘브라우저에서 열기’)를 누른 뒤 PDF 버튼을 다시 눌러 주세요. 메뉴가 없으면 주소를 복사해 크롬에 붙여 넣어 주세요.' : x ? '<b>크롬으로 열기</b>를 누른 뒤 PDF 버튼을 다시 눌러 주세요.' : '주소를 복사해 <b>' + (ios ? '사파리' : '크롬이나 엣지') + '</b>에 붙여 넣어 열고 PDF 버튼을 다시 눌러 주세요.') +
+        (tab ? '아래 <b>주소 복사</b>를 누르고, <b>크롬 앱을 직접 열어</b> 주소창에 붙여 넣은 뒤 PDF 버튼을 다시 눌러 주세요. (오른쪽 위 ⋮ 메뉴에 ‘Chrome에서 열기’가 보이면 그걸 눌러도 돼요.)' : x ? '<b>크롬으로 열기</b>를 누른 뒤 PDF 버튼을 다시 눌러 주세요.' : '주소를 복사해 <b>' + (ios ? '사파리' : '크롬이나 엣지') + '</b>에 붙여 넣어 열고 PDF 버튼을 다시 눌러 주세요.') +
         (locked ? ' 처음 한 번은 비밀번호를 다시 넣어야 할 수 있어요.' : '') + '<br>' +
         (x ? '<a class="cocos-ext" href="' + x + '">크롬으로 열기 ↗</a> ' : '') + '<a class="cocos-ext" href="#" data-copy="1">주소 복사</a>';
       after.parentNode.insertBefore(tip, after.nextSibling);
