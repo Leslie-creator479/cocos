@@ -129,6 +129,9 @@ def sentences(src):
         out.append(m.group(1).replace("\\'", "'"))
     return out
 
+PRON.update({'biographers use': 'baɪˈɑːɡɹəfɚz jˈuːz', 'Historians use': 'hɪstˈɔːɹiənz jˈuːz', 'Males construct': 'mˈeɪlz kənstɹˈʌkt', 'Endler': 'ˈɛndlɚ', 'biota': 'baɪˈoʊɾə', 'alternatives, a and b': 'ɔːltˈɜːnətˌɪvz, ˈeɪ ænd bˈiː', 'prefers a and': 'pɹɪfˈɜːz ˈeɪ ænd'})  # 2026학년도 9월 모의평가(2025-09-g3)
+TEXTFIX[:0] = [(r'classroom 502', 'classroom five oh two'), (r'classroom 103', 'classroom one oh three'), (r'\b2:1 or 1:2', 'two to one or one to two'), (r'from 3:00 to 3:30', "from three o'clock to three thirty")]  # 2026학년도 9월 모의평가 18·21·41-42번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
