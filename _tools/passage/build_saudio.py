@@ -146,6 +146,7 @@ TEXTFIX[:0] = [(r'streams in 1080', 'streams in ten eighty'), (r'\bMr\. Magoo', 
 
 PRON.update({'György': 'dʒˈɜːdʒ', 'Kepes': 'kˈɛpɛʃ', 'Selyp': 'ʃˈeɪp', 'Eger': 'ˈɛɡɛɹ', 'Boas': 'bˈoʊæz', 'Rousseau': 'ɹuːsˈoʊ', 'Ariely': 'ˌæɹiˈɛli', 'gloriosum': 'ɡlˌɔːɹiˈoʊsəm', 'to house his works': 'tə hˈaʊz hɪz wˈɜːks', 'animals use': 'ˈænɪməlz jˈuːz', 'uses a system': 'jˈuːzᵻz ɐ sˈɪstəm', 'posting read': 'pˈoʊstɪŋ ɹˈɛd'})  # 2025학년도 9월 모의평가(2024-09-g3)
 TEXTFIX[:0] = [(r'a \$20 coupon', 'a twenty dollar coupon'), (r'\bROC25\b', 'R O C twenty-five'), (r'1940s and 2000s', 'nineteen forties and two thousands')]  # 2025학년도 9월 모의평가 18·24번
+PRON.update({'Lefebvre': 'ləfˈɛvɹə', 'Henri': 'ɑːnɹˈiː', 'less-severe': 'lˈɛs sᵻvˈɪɹ', 'that use controlling': 'ðæt jˈuːz kəntɹˈoʊlɪŋ', 'and use a minimum': 'ænd jˈuːz ɐ mˈɪnɪməm'})  # 2024 6월 고3(2024-06-g3)
 
 def main(paths):
     import soundfile as sf
