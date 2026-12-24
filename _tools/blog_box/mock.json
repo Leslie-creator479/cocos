@@ -5,19 +5,16 @@
  "posts": [
   {
    "page": "tools/blog/study-2025-05-g3/index.html",
-   "name": "2025년 5월 고3 · 온라인 학습지",
-   "imgdir": "/home/claude/imgs"
+   "name": "2025년 5월 고3 · 온라인 학습지"
   },
   {
    "page": "tools/syn-blog/2025-05-g3/index.html",
    "name": "2025년 5월 고3 · 동의어·반의어",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2025_05월_고3_동의어반의어_대표이미지.png"
   },
   {
    "page": "tools/game-blog/2025-05-g3/index.html",
    "name": "2025년 5월 고3 · 단어게임",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2025-5월-고3-단어게임-대표이미지.png"
   },
   {
@@ -78,19 +75,16 @@
   },
   {
    "page": "tools/blog/study-2026-03-g3/index.html",
-   "name": "2026년 3월 고3 · 온라인 학습지",
-   "imgdir": "/home/claude/imgs"
+   "name": "2026년 3월 고3 · 온라인 학습지"
   },
   {
    "page": "tools/syn-blog/2026-03-g3/index.html",
    "name": "2026년 3월 고3 · 동의어·반의어",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2026_03월_고3_동의어반의어_대표이미지.png"
   },
   {
    "page": "tools/game-blog/2026-03-g3/index.html",
    "name": "2026년 3월 고3 · 단어게임",
-   "imgdir": "/home/claude/imgs",
    "thumb": "2026-3월-고3-단어게임-대표이미지.png"
   },
   {
