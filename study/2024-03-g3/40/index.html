@@ -1,0 +1,965 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2024 3월 고3 40번 · 멈추지 않는 뇌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2024 3월 학력평가 · 고3', '40번 · 요약문'],
+  h1: '멈추지 않는 뇌: 뇌는 언젠가 완성될까, 평생 다시 만들어질까?',
+  enTitle: 'The Brain as a Growing City: Remolded Again and Again',
+  gist: '‘뇌 가소성’이라는 말은 한 번 만들면 끝이라는 느낌을 주지만, 뇌는 도시처럼 종점 없이 평생 스스로를 다시 만들어 간다. 그러므로 ‘플라스틱’이라는 말도 계속되는 변화를 담도록 넓혀 이해해야 한다.',
+  sentences: [
+    { en: '“Brain plasticity” is a term we use in neuroscience.', ko: '‘뇌 가소성’은 우리가 신경 과학에서 사용하는 용어이다.' },
+    { en: 'Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and keep it that way forever: to shape the plastic toy and never change it again.', ko: '의도적이든 아니든, ‘가소성’은 핵심 개념이 무언가를 한 번 성형하고 그것을 그대로 영원히 유지하는 것, 즉 플라스틱 장난감의 모양을 만들고 다시는 바꾸지 않는 것이라고 시사한다.' },
+    { en: 'But that’s not what the brain does.', ko: '하지만 그것은 뇌가 하는 것이 아니다.' },
+    { en: 'It carries on remolding itself throughout your life.', ko: '뇌는 여러분의 생애 내내 그 자신을 재성형하는 것을 계속한다.' },
+    { en: 'Think of a developing city, and note the way it grows, improves, and responds to the world around it.', ko: '개발 중인 도시를 생각해 보라, 그리고 그것이 성장하고, 진보하고, 주변 세상에 반응하는 방식에 주목하라.' },
+    { en: 'Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems.', ko: '그 도시가 어디에 그것의 트럭 정류장을 짓고, 어떻게 그것의 이민 정책을 공들여 만들고, 어떻게 그것의 교육과 법률 체계를 수정하는지 관찰하라.' },
+    { en: 'A city is always changing.', ko: '도시는 항상 변화하고 있다.' },
+    { en: 'A city is not designed by urban planners and then immobilized like a plastic object.', ko: '도시는 도시 계획자들에 의해 설계된 다음 플라스틱 물건처럼 고정되는 것이 아니다.' },
+    { en: 'It continually develops.', ko: '그것은 끊임없이 발전한다.' },
+    { en: 'Just like cities, brains never reach an end point.', ko: '도시와 마찬가지로, 뇌는 결코 종점에 도달하지 않는다.' },
+    { en: 'We spend our lives blossoming toward something, even as the target moves.', ko: '우리는 목표물이 움직이는 와중에도 무언가를 향해 꽃피우며 삶을 보낸다.' },
+    { en: 'Consider the feeling of encountering a diary that you wrote many years ago.', ko: '여러분이 수년 전에 쓴 일기를 우연히 발견했을 때의 감정을 생각해 보라.' },
+    { en: 'It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable.', ko: '그것은 지금의 여러분과는 약간 다른 누군가의 생각, 의견, 그리고 관점을 나타내며, 그 이전의 사람은 때때로 거의 몰라볼 정도일 수 있다.' },
+    { en: 'Despite having the same name and the same early history, in the years between inscription and interpretation the narrator has altered.', ko: '같은 이름과 같은 초기 역사를 가지고 있음에도 불구하고, 글을 쓴 때와 그것을 해석하는 때 사이의 세월 동안 화자가 달라졌다.' },
+    { en: 'The word “plastic” can be stretched to fit this notion of ongoing change.', ko: '‘플라스틱’이라는 단어는 이러한 진행 중인 변화의 개념에 맞도록 확장될 수 있다.' }
+  ],
+  gloss: [['mold', '성형(成形)하다'], ['inscription', '새겨진 글, 명문(銘文)'], ['carry on', '~을 계속하다'], ['border on', '거의 ~에 가깝다']],
+  vocab: [
+    { w: 'plasticity', p: '명', m: '가소성, 모양이 바뀌는 성질' },
+    { w: 'neuroscience', p: '명', m: '신경 과학' },
+    { w: 'intentionally', p: '부', m: '의도적으로' },
+    { w: 'mold', p: '동', m: '성형하다, 빚다' },
+    { w: 'remold', p: '동', m: '다시 빚다, 재성형하다' },
+    { w: 'note', p: '동', m: '주목하다, 적어 두다' },
+    { w: 'craft', p: '동', m: '공들여 만들다' },
+    { w: 'immigration', p: '명', m: '이민' },
+    { w: 'modify', p: '동', m: '수정하다' },
+    { w: 'legal', p: '형', m: '법률의, 합법적인' },
+    { w: 'immobilize', p: '동', m: '고정하다, 못 움직이게 하다' },
+    { w: 'continually', p: '부', m: '끊임없이' },
+    { w: 'end point', p: '명', m: '종점' },
+    { w: 'blossom', p: '동', m: '꽃피우다, 번성하다' },
+    { w: 'encounter', p: '동', m: '우연히 마주치다' },
+    { w: 'represent', p: '동', m: '나타내다, 대표하다' },
+    { w: 'viewpoint', p: '명', m: '관점' },
+    { w: 'border on', p: '숙', m: '거의 ~에 가깝다' },
+    { w: 'unrecognizable', p: '형', m: '알아볼 수 없는' },
+    { w: 'interpretation', p: '명', m: '해석' },
+    { w: 'narrator', p: '명', m: '화자, 서술자' },
+    { w: 'alter', p: '동', m: '달라지다, 바꾸다' },
+    { w: 'stretch', p: '동', m: '(뜻을) 확장하다, 늘이다' },
+    { w: 'ongoing', p: '형', m: '계속 진행 중인' }
+  ],
+  map: {
+    sub: '글의 구조: 용어의 느낌 → 반박 → 비유와 예시 → 결론',
+    core: { t: '평생 바뀌는 뇌', k: 'It carries on remolding itself', s: [3, 4], note: '<b>평생 바뀌는 뇌</b> — 뇌는 한 번 빚어지고 끝나는 것이 아니라 <i>throughout your life</i> 스스로를 다시 빚어요.' },
+    left: [
+    { t: '용어의 느낌', sub: '한 번 만들면 그대로', k: 'mold something once', s: [1, 2], note: '<b>용어의 느낌</b> — ‘가소성’이라는 말은 <i>keep it that way forever</i>, 곧 플라스틱 장난감처럼 한 번 빚고 다시 바꾸지 않는다는 느낌을 줘요.' },
+    { t: '뇌의 진짜 모습', sub: '종점이 없는 성장', k: 'brains never reach an end point', s: [10, 11], note: '<b>뇌의 진짜 모습</b> — 목표가 움직이는 동안에도 우리는 무언가를 향해 자라요. 뇌에는 끝나는 지점이 없어요.' }
+  ],
+    right: [
+    { t: '비유 1 · 발전하는 도시', sub: '정책과 제도를 계속 고친다', k: 'A city is always changing', s: [5, 6, 7], note: '<b>비유 1 · 발전하는 도시</b> — 도시는 시설을 짓고 정책을 만들고 제도를 고치면서 <i>responds to the world around it</i>해요.' },
+    { t: '비유 2 · 굳지 않는 도시', sub: '설계가 끝이 아니다', k: 'It continually develops', s: [8, 9], note: '<b>비유 2 · 굳지 않는 도시</b> — 도시는 설계된 다음 플라스틱 물건처럼 굳는 것이 아니에요.' },
+    { t: '예시 · 오래된 일기', sub: '글을 쓴 내가 낯설다', k: 'the narrator has altered', s: [12, 13, 14], note: '<b>예시 · 오래된 일기</b> — 이름도 어린 시절도 같지만 일기 속의 나는 지금의 나와 달라요.' }
+  ],
+    end: { t: '결론 (요지)', sub: '‘플라스틱’의 뜻을 넓히자', k: 'this notion of ongoing change', s: [15], note: '<b>결론(요지)</b> — ‘뇌 가소성’이라는 말은 한 번 만들면 끝이라는 느낌을 주지만, 뇌는 도시처럼 종점 없이 평생 스스로를 다시 만들어 간다. 그러므로 ‘플라스틱’이라는 말도 계속되는 변화를 담도록 넓혀 이해해야 한다.' }
+  },
+  footer: '지문 출처: 2024년 3월 전국연합학력평가 고3 40번',
+  brief: { one: '플라스틱 장난감은 한 번 모양을 만들면 그대로지만, <b>뇌는 살아 있는 동안 계속 바뀌어요</b>. 그래서 오래전 일기를 읽으면 <b>글을 쓴 내가 남처럼 낯설</b> 때도 있어요.', flow: [{ s: [1, 2], t: '말이 주는 느낌', d: '뇌 가소성이라는 말에는 플라스틱이 들어 있어. 그래서 한 번 찍어 내면 영원히 그대로일 것처럼 들려.' }, { s: [3, 4], turn: '하지만', t: '실제 뇌는 달라', d: '뇌는 그렇지 않아. 평생 자기 모습을 고쳐 만들어.' }, { s: [5, 6, 7, 8, 9], t: '비유 · 도시', d: '자라는 도시를 떠올려 봐. 길도 정책도 제도도 바뀌고, 설계가 끝났다고 굳어 버리지 않아.' }, { s: [10, 11, 12, 13, 14], t: '우리도 종점이 없다', d: '뇌도 도시처럼 끝나는 지점이 없어. 옛날 일기를 쓴 사람이 지금의 나와 꽤 다른 게 그 증거야.' }, { s: [15], t: '말의 뜻을 넓히자', d: '그러니 플라스틱이라는 말도 계속 바뀐다는 뜻까지 품도록 넓게 쓰면 돼.' }], keys: [['remolding itself', '스스로를 다시 빚는 것'], ['never reach an end point', '끝나는 지점에 닿지 않다'], ['ongoing change', '계속되는 변화']], tips: [['2번', '<i>to shape the plastic toy and never change it again</i> → 콜론 앞의 to mold … forever를 장난감에 빗대어 다시 풀어 쓴 말이에요.'], ['5번', '<i>the way it grows, improves, and responds</i> → the way 뒤에 how 없이 주어와 동사가 바로 와요. ‘그것이 ~하는 방식’으로 읽으세요.'], ['11번', '<i>We spend our lives blossoming</i> → ‘spend + 시간 + ~ing’는 ‘~하면서 시간을 보내다’예요.'], ['13번', '<i>border on the unrecognizable</i> → border on은 ‘거의 ~에 가깝다’, the + 형용사는 ‘~한 것’이에요. 거의 못 알아볼 정도라는 말이에요.']], ask: [['글쓴이는 왜 플라스틱 장난감이 아니라 도시를 뇌와 비교했을까?', '도시는 설계된 뒤에 굳어 버리지 않고 늘 발전하는데, 뇌도 그처럼 종점이 없기 때문이에요. (7~10번)'], ['오래전에 쓴 일기는 무엇을 보여 주는 예일까?', '이름과 어린 시절은 같아도 세월이 흐르는 동안 글을 쓴 내가 달라졌다는 것을 보여 줘요. (13~14번)']] },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true, o: ['ways in which urban planners apply neuroscience to cities', 'the benefits of keeping a diary for a healthy brain', 'the brain’s lifelong reshaping of itself without an end point', 'reasons the brain becomes fixed after early childhood', 'the danger of using everyday words as scientific terms'], a: 2, h: '도시와 일기가 둘 다 무엇을 보여 주려고 나왔는지 생각해 보세요.', e: '<i>It carries on remolding itself throughout your life</i>가 중심 생각이고, 도시의 비유와 일기의 예가 이를 뒷받침해요. 그러니 ③이 주제예요. ①② 도시와 일기는 뇌의 변화를 설명하려고 가져온 소재일 뿐이에요. ④는 글과 반대이고, ⑤ 용어의 뜻을 넓혀 쓰자고 했지 위험하다고 하지는 않았어요.' },
+    { type: '요지', p: '윗글의 요지로 가장 적절한 것은?', o: ['뇌를 건강하게 지키려면 새로운 환경을 자주 접해야 한다.', '도시는 주민의 생각이 달라지는 속도에 맞추어 설계되어야 한다.', '과거의 기록을 꾸준히 읽으면 자신의 정체성을 지킬 수 있다.', '뇌는 어릴 때 한 번 형성되고 나면 그 모습을 평생 유지한다.', '뇌는 완성되는 지점 없이 사는 동안 계속해서 스스로를 바꾸어 간다.'], a: 4, e: '<i>Just like cities, brains never reach an end point</i>라고 했으니 ⑤가 요지예요. ④는 글쓴이가 <i>But that’s not what the brain does</i>라며 물리친 생각이에요. ③ 일기는 정체성을 지키는 방법이 아니라 사람이 달라진다는 예로 나왔어요.' },
+    { type: '내용 이해', p: '윗글에서 글쓴이가 도시를 예로 든 이유로 가장 적절한 것은?', o: ['뇌가 완성된 상태로 굳지 않고 계속 변한다는 점을 보여 주려고', '도시 계획이 주민의 뇌 발달에 영향을 준다는 점을 알리려고', '뇌의 각 부분이 도시의 구역처럼 일을 나누어 맡는다는 점을 설명하려고', '뇌의 변화가 전문가의 설계에 따라 이루어진다는 점을 강조하려고', '플라스틱을 많이 쓰는 도시의 문제를 지적하려고'], a: 0, e: '도시는 <i>immobilized like a plastic object</i>가 아니라 늘 발전한다고 한 다음, <i>Just like cities</i>라며 뇌로 돌아와요. 도시와 뇌의 닮은 점은 끝없이 변한다는 것이므로 ①이 맞아요. ③은 그럴듯하지만 구역이나 역할 분담 이야기는 글에 없고, ④ 설계된 뒤 굳는다는 생각은 오히려 부정했어요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['‘뇌 가소성’은 신경 과학에서 쓰는 용어이다.', '도시는 계획자들의 설계가 끝나면 고정된 모습으로 남는다.', '우리가 향해 가는 목표는 움직이기도 한다.', '오래전 일기에는 지금과 조금 다른 사람의 생각이 담겨 있다.', '‘플라스틱’이라는 말은 계속되는 변화에 맞게 뜻을 넓힐 수 있다.'], a: 1, e: '도시는 <i>not designed by urban planners and then immobilized</i>라고 했어요. 설계된 다음에 고정되는 것이 아니므로 ②가 글과 달라요. ③은 <i>even as the target moves</i>, ⑤는 <i>can be stretched to fit this notion of ongoing change</i>에서 확인할 수 있어요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'The development of the brain, much like that of a city, is <u>  (A)  </u>, and this is why the person who wrote our old diary may share our early history but not our present <u>  (B)  </u>.', en: true, o: ['predictable — name', 'endless — name', 'costly — mindset', 'endless — mindset', 'predictable — mindset'], a: 3, h: '(A)는 도시와 뇌의 닮은 점, (B)는 일기를 쓴 사람과 지금의 내가 서로 다른 점이에요.', e: '(A) <i>brains never reach an end point</i>라고 했으니 발달은 ‘끝이 없는’ <b>endless</b>. (B) 일기에는 <i>the thinking, opinions, and viewpoint of someone who was a bit different from who you are now</i>가 담겨 있으니, 지금과 다른 것은 <b>mindset</b>(사고방식)이에요. ② name은 <i>the same name</i>이라고 했으니 (A)만 맞고, ⑤ predictable(예측할 수 있는)은 목표마저 움직인다는 내용과 맞지 않아요. 요약문: 뇌의 발달은 도시의 발달과 아주 비슷하게 (A)끝이 없으며, 그래서 오래된 일기를 쓴 사람은 우리와 어린 시절은 같아도 지금의 (B)사고방식은 같지 않을 수 있다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person ______________. Despite having the same name and the same early history, in the years between inscription and interpretation the narrator has altered.', en: true, o: ['would agree with you on most matters', 'may know you better than your friends do', 'can sometimes border on the unrecognizable', 'still decides how you see the world today', 'seems wiser than the person you have become'], a: 2, e: '일기를 쓴 사람은 지금과 <i>a bit different</i>했고, 뒤에서는 이름과 어린 시절이 같은데도 <i>the narrator has altered</i>라고 해요. 그러니 이전의 나는 때로 거의 몰라볼 정도라는 ③이 알맞아요. ①④는 예전의 생각이 지금까지 이어진다는 쪽이라 달라졌다는 흐름과 반대예요. ⑤ 어느 쪽이 더 지혜로운지는 비교하지 않았어요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'A city is always changing. A city is not designed by urban planners and then immobilized like a plastic object. It continually develops. Just like cities, brains ______________. We spend our lives blossoming toward something, even as the target moves.', en: true, o: ['need a careful plan before they grow', 'slow down as they become larger', 'never reach an end point', 'depend on the people around them', 'keep a record of their own past'], a: 2, h: 'Just like cities라고 했으니 바로 앞에서 말한 도시의 특징을 정리해 보세요.', e: '도시는 <i>always changing</i>이고 <i>It continually develops</i>라고 했으니, 도시와 마찬가지인 뇌도 종점에 닿지 않는다는 ③이 알맞아요. ① 계획은 원문에 나온 소재이지만 도시가 계획대로 굳는다는 생각은 부정됐어요. ② 느려진다는 말은 없어요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: '“Brain plasticity” is a term we use in neuroscience. Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and keep it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. It carries on remolding itself throughout your life. Think of a developing city, and note the way it grows, improves, and responds to the world around it. Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems. A city is always changing. A city is not designed by urban planners and then ______________ like a plastic object. It continually develops. Just like cities, brains never reach an end point. We spend our lives blossoming toward something, even as the target moves. Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable. Despite having the same name and the same early history, in the years between inscription and interpretation the narrator has altered. The word “plastic” can be stretched to fit this notion of ongoing change.', en: true, o: ['fixed for good in its finished form', 'taken apart and rebuilt many times', 'left to grow in whatever way it likes', 'handed over to the people who live there', 'changed a little with each passing year'], a: 0, e: '원문은 <i>immobilized</i>(고정된)예요. 앞에 not이 있으니 빈칸에는 도시가 ‘그렇지 않은’ 모습, 곧 다 만든 형태로 영영 굳는다는 ①이 와야 해요. 뒤의 <i>It continually develops</i>와도 맞아요. ②③⑤는 계속 바뀐다는 쪽이라, not과 만나면 도시가 변하지 않는다는 반대의 뜻이 돼요. ④ 누가 도시를 맡는지는 글에 없어요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">“Brain plasticity” is a term we use in neuroscience. Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and keep it that way forever: to shape the plastic toy and never change it again.</span>(A) Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable. Despite having the same name and the same early history, in the years between inscription and interpretation the narrator has altered. The word “plastic” can be stretched to fit this notion of ongoing change.<br><br>(B) A city is always changing. A city is not designed by urban planners and then immobilized like a plastic object. It continually develops. Just like cities, brains never reach an end point. We spend our lives blossoming toward something, even as the target moves.<br><br>(C) But that’s not what the brain does. It carries on remolding itself throughout your life. Think of a developing city, and note the way it grows, improves, and responds to the world around it. Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems.', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 4, h: '도시 이야기를 처음 꺼내는 덩어리와 그것을 정리하는 덩어리를 구별해 보세요.', e: '(C)의 <i>But that’s not what the brain does</i>에서 that은 주어진 글의 ‘한 번 빚고 다시 바꾸지 않는 것’이에요. (C)가 도시를 떠올려 보라며 비유를 시작하고, (B)가 도시의 특징을 정리한 뒤 <i>Just like cities</i>로 뇌와 이어요. 끝으로 (A)가 일기의 예를 들고 <i>this notion of ongoing change</i>로 글을 마무리해요. (C) — (A) — (B)로 읽으면 결론 뒤에 도시 비유가 다시 이어져 어색해요.' },
+    { type: '문장 삽입', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">It carries on remolding itself throughout your life.</span>Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and keep it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. ( ① ) Think of a developing city, and note the way it grows, improves, and responds to the world around it. ( ② ) Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems. ( ③ ) A city is always changing. ( ④ ) A city is not designed by urban planners and then immobilized like a plastic object. ( ⑤ ) Just like cities, brains never reach an end point.', o: ['①', '②', '③', '④', '⑤'], a: 0, h: 'It이 무엇을 가리켜야 ‘당신의 일생 내내’라는 말과 어울릴지 생각해 보세요.', e: '주어진 문장의 It은 <i>throughout your life</i>와 어울려야 하므로 사람이 지닌 것, 곧 the brain이에요. <i>that’s not what the brain does</i>로 부정한 다음 ‘그 대신 이렇게 한다’고 밝히는 자리인 ①이 알맞아요. ②~⑤는 앞 문장의 중심이 모두 도시라서 It이 도시를 가리키게 되고, ‘당신의 일생’과 맞지 않아요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?', q: 'Whether intentionally or not, “plasticity” suggests that the key idea is to mold something (A) [ once / repeatedly ] and keep it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. … Just like cities, brains never reach an end point. We spend our lives (B) [ withering / blossoming ] toward something, even as the target moves. Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that (C) [ previous / present ] person can sometimes border on the unrecognizable.', en: true, o: ['repeatedly — blossoming — present', 'repeatedly — withering — previous', 'once — blossoming — present', 'once — blossoming — previous', 'once — withering — previous'], a: 3, e: '(A) 콜론 뒤에서 <i>never change it again</i>이라고 풀어 주므로, 여러 번이 아니라 ‘한 번’ 빚는다는 <b>once</b>. (B) 종점 없이 발전하는 뇌처럼 무언가를 향해 <b>blossoming</b>(꽃피우며) 살아간다는 흐름이에요. withering은 시든다는 뜻이에요. (C) 여러 해 전에 일기를 쓴 사람이므로 <b>previous</b>(이전의)가 맞아요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: '“Brain plasticity” is a term we use in neuroscience. Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and ①<u>keep</u> it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. It carries on remolding itself throughout your life. Think of a developing city, and note the way it grows, improves, and responds to the world around it. Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems. A city is always changing. A city is not designed by urban planners and then immobilized like a plastic object. It ②<u>temporarily</u> develops. Just like cities, brains never reach an end point. We spend our lives blossoming toward something, even as the target moves. Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit ③<u>different</u> from who you are now, and that previous person can sometimes border on the unrecognizable. Despite having the ④<u>same</u> name and the same early history, in the years between inscription and interpretation the narrator has altered. The word “plastic” can be ⑤<u>stretched</u> to fit this notion of ongoing change.', o: ['①', '②', '③', '④', '⑤'], a: 1, e: '② temporarily(일시적으로) → <b>continually</b>(끊임없이). 앞에서 <i>A city is always changing</i>이라고 했고 도시는 굳어 버리지 않는다고 했으니, ‘잠깐만’ 발전한다고 하면 흐름과 어긋나요. ④ 이름은 같은데도 화자가 달라졌다는 말이므로 same이 맞고, ⑤ 플라스틱이라는 말의 뜻을 ‘넓힌다’는 stretched도 맞아요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: '“Brain plasticity” is a term we use in neuroscience. Whether intentionally or not, “plasticity” ①<u>implies</u> that the key idea is to mold something once and keep it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. It carries on remolding itself throughout your life. Think of a developing city, and note the way it grows, ②<u>advances</u>, and responds to the world around it. Observe where the city builds its truck stops, how it crafts its immigration policies, and how it ③<u>adjusts</u> its education and legal systems. A city is always changing. A city is not designed by urban planners and then immobilized like a plastic object. It continually develops. Just like cities, brains never reach ④<u>a final stop</u>. We spend our lives blossoming toward something, even as the target moves. Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable. Despite having the same name and the same early history, in the years between inscription and interpretation the narrator has altered. The word “plastic” can be stretched to fit this notion of ⑤<u>completed</u> change.', o: ['①', '②', '③', '④', '⑤'], a: 4, e: '⑤ completed(완료된) → <b>ongoing</b>(계속 진행 중인). 뇌에는 종점이 없다고 했으니 ‘완료된 변화’가 아니라 ‘계속되는 변화’라야 해요. 나머지는 원문의 suggests, improves, modifies, an end point를 같은 뜻으로 바꾼 말이에요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?', q: 'Think of a developing city, and note the way it grows, improves, and (A) [ responds / responding ] to the world around it. … A city is not designed by urban planners and then (B) [ immobilizing / immobilized ] like a plastic object. … Consider the feeling of encountering a diary (C) [ that / what ] you wrote many years ago.', en: true, o: ['responds — immobilizing — that', 'responds — immobilized — that', 'responding — immobilized — what', 'responds — immobilized — what', 'responding — immobilizing — that'], a: 1, e: '(A) 주어 it에 이어지는 동사 <i>grows, improves</i>와 나란한 자리이므로 <b>responds</b>. (B) is not에 <i>designed</i>와 함께 이어지고, 도시는 ‘고정되는’ 대상이므로 과거분사 <b>immobilized</b>. (C) 앞에 선행사 a diary가 있고 뒤의 wrote에 목적어가 없으므로 관계대명사 <b>that</b>. what은 선행사와 함께 쓰지 않아요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?', q: 'Whether intentionally or not, “plasticity” suggests that the key idea is ①<u>to mold</u> something once and keep it that way forever: to shape the plastic toy and never change it again. But that’s not what the brain does. It carries on remolding ②<u>itself</u> throughout your life. … Observe ③<u>where</u> the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems. … We spend our lives ④<u>to blossom</u> toward something, even as the target moves. Consider the feeling of ⑤<u>encountering</u> a diary that you wrote many years ago.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④ to blossom → <b>blossoming</b>. ‘~하면서 시간을 보내다’는 spend + 시간 + ~ing로 써요. ① be동사 뒤 보어로 쓰인 to부정사, ② 주어 It(뇌)과 목적어가 같으므로 재귀대명사, ③ 뒤에 주어·동사·목적어가 다 갖춰진 간접의문문을 이끄는 where, ⑤ 전치사 of 뒤의 동명사로 모두 맞아요.' }
+  ],
+  order: [
+    { s: 1, keep: true, c: ['“Brain plasticity”', 'is a term', 'we use', 'in neuroscience.'] },
+    { s: 2, c: ['Whether intentionally or not, “plasticity” suggests', 'that the key idea is', 'to mold something once', 'and keep it that way forever:', 'to shape the plastic toy', 'and never change it again.'] },
+    { s: 3, c: ['But that’s', 'not what', 'the brain', 'does.'] },
+    { s: 4, c: ['It carries on', 'remolding', 'itself', 'throughout your life.'] },
+    { s: 5, c: ['Think of', 'a developing city,', 'and note the way', 'it grows, improves,', 'and responds', 'to the world', 'around it.'] },
+    { s: 6, c: ['Observe where the city', 'builds its truck stops,', 'how it crafts', 'its immigration policies,', 'and how it modifies', 'its education and legal systems.'] },
+    { s: 7, c: ['A city', 'is', 'always', 'changing.'] },
+    { s: 8, c: ['A city is', 'not designed', 'by urban planners', 'and then immobilized', 'like a plastic object.'] },
+    { s: 10, c: ['Just like cities,', 'brains', 'never reach', 'an end point.'] },
+    { s: 11, c: ['We spend', 'our lives', 'blossoming', 'toward something,', 'even as the target moves.'] },
+    { s: 12, c: ['Consider', 'the feeling of', 'encountering a diary', 'that you wrote', 'many years ago.'] },
+    { s: 13, c: ['It represents', 'the thinking, opinions, and viewpoint', 'of someone who was', 'a bit different', 'from who you are now,', 'and that previous person', 'can sometimes border on', 'the unrecognizable.'] },
+    { s: 14, c: ['Despite having', 'the same name', 'and the same early history,', 'in the years between inscription and interpretation the narrator', 'has altered.'] },
+    { s: 15, c: ['The word “plastic”', 'can be stretched', 'to fit', 'this notion', 'of ongoing change.'] }
+  ],
+  challenge: [
+    { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true, o: ['Shaped Once, Set for Life: The Making of a Mind', 'Old Diaries: A Safe Place for Our True Selves', 'Forever Under Construction: The City in Your Head', 'How Changing Cities Reshape the People in Them', 'From Toys to Truck Stops: Plastic in Modern Life'], a: 2, h: '도시와 뇌의 관계가 ‘영향’인지 ‘닮음’인지 먼저 정해 보세요.', e: '뇌를 늘 공사 중인 도시에 빗댄 ③이 정답이에요. <i>Just like cities, brains never reach an end point</i>가 근거예요. ①은 글쓴이가 부정한 생각이에요. ② 일기는 예시일 뿐이고, 일기 속의 나는 오히려 낯설다고 했어요. ④ 도시가 사람을 바꾼다는 것이 아니라 도시와 뇌가 닮았다는 글이에요. ⑤ 소재만 모아 놓은 제목이에요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'Consider the feeling of encountering a diary that you wrote many years ago. It represents the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable. Despite having the same name and the same early history, ______________.', en: true, o: ['the reader has come to trust the diary more than memory', 'the past self goes on guiding the choices of the present one', 'the one who wrote and the one who reads have drifted apart', 'the two selves meet again and find that little has changed', 'the writer has kept from the reader what really happened'], a: 2, e: '원문은 <i>in the years between inscription and interpretation the narrator has altered</i>예요. inscription은 일기를 ‘쓴’ 때, interpretation은 그것을 ‘읽는’ 때이므로, 쓴 나와 읽는 나가 서로 멀어졌다는 ③이 같은 뜻이에요. Despite가 ‘이름과 어린 시절은 같은데도’라고 했으니 뒤에는 달라졌다는 말이 와야 해요. ②④는 예전의 내가 그대로 이어진다는 쪽이라 반대예요. ①⑤ 일기를 믿을 수 있는지, 무엇을 숨겼는지는 글에 없어요.' },
+    { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'The writer uses the examples of a city and an old diary to <u>  (A)  </u> the idea that the brain is like a toy shaped only once, and suggests that the meaning of the word “plastic” can be <u>  (B)  </u> so that it describes the brain well.', en: true, o: ['support — narrowed', 'challenge — narrowed', 'support — broadened', 'challenge — broadened', 'support — preserved'], a: 3, e: '(A) 한 번 만들고 다시 바꾸지 않는다는 생각을 <i>But that’s not what the brain does</i>로 물리치고, 도시와 일기로 뇌가 계속 바뀐다는 것을 보여 줘요. 그러니 ‘이의를 제기하다’라는 <b>challenge</b>. (B) 플라스틱이라는 말은 <i>can be stretched to fit this notion of ongoing change</i>, 곧 뜻을 ‘넓힐’ 수 있다고 했으니 <b>broadened</b>예요. ② narrowed(좁혀진)는 반대이고, ③ support(뒷받침하다)는 (A)가 틀려요. ⑤ 원래 뜻을 그대로 지키자는 말도 아니에요.' },
+    { type: '어휘 · 변형', p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Whether intentionally or not, “plasticity” suggests that the key idea is to mold something once and keep it that way ①<u>briefly</u>: to shape the plastic toy and never change it again. But that’s not what the brain does. It carries on remolding itself throughout your life. Think of a developing city, and note the way it grows, improves, and responds to the world around it. Observe where the city builds its truck stops, how it ②<u>works out</u> its immigration policies, and how it modifies its education and legal systems. A city is always ③<u>evolving</u>. A city is not designed by urban planners and then immobilized like a plastic object. … Consider the feeling of ④<u>coming across</u> a diary that you wrote many years ago. It represents the thinking, opinions, and ⑤<u>outlook</u> of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable.', o: ['①', '②', '③', '④', '⑤'], a: 0, e: '① 원문은 <b>forever</b>(영원히)예요. 콜론 뒤에서 <i>never change it again</i>이라고 풀어 주므로 ‘잠깐’(briefly) 그대로 둔다고 하면 앞뒤가 맞지 않아요. 나머지는 같은 뜻으로 바꾼 말이에요. ② works out = <i>crafts</i>, ③ evolving = <i>changing</i>, ④ coming across = <i>encountering</i>, ⑤ outlook = <i>viewpoint</i>.' },
+    { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?', q: 'But that’s not ⓐ<u>what</u> the brain does. It carries on ⓑ<u>remolding</u> itself throughout your life. … A city is not designed by urban planners and then immobilized like a plastic object. It ⓒ<u>continual</u> develops. … Consider the feeling of encountering a diary that you wrote many years ago. It ⓓ<u>represents</u> the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable. Despite ⓔ<u>having</u> the same name and the same early history, in the years between inscription and interpretation the narrator has altered.', o: ['1개', '2개', '3개', '4개', '5개'], a: 0, e: '틀린 것은 ⓒ 1개예요. ⓒ 뒤의 동사 <i>develops</i>를 꾸미는 자리이므로 형용사가 아니라 부사 <b>continually</b>가 맞아요. 맞는 것: ⓐ 앞에 선행사가 없고 does의 목적어가 없으므로 what이에요. ⓑ carry on 뒤의 ~ing예요. ⓓ 단수 주어 It의 동사예요. ⓔ 전치사 Despite 뒤의 동명사예요.' },
+    { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?', q: 'Think of a developing city, and note the way it grows, improves, and responds to the world around it. ① Observe where the city builds its truck stops, how it crafts its immigration policies, and how it modifies its education and legal systems. ② A city is always changing. ③ A city is not designed by urban planners and then immobilized like a plastic object. ④ It continually develops. ⑤ As it develops, a city may find it harder to provide homes that all of its residents can afford. Just like cities, brains never reach an end point.', o: ['①', '②', '③', '④', '⑤'], a: 4, e: '⑤는 글에 없는 문장이에요. develops를 이어받아 자연스러워 보이지만, 집값이라는 도시 문제로 벗어나서 ‘도시는 계속 변하고 뇌도 그렇다’는 흐름을 끊어요. ⑤를 빼면 <i>It continually develops</i>에서 <i>Just like cities, brains never reach an end point</i>로 바로 이어져요.' },
+    { type: '순서 · 변형', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">Just like cities, brains never reach an end point. We spend our lives blossoming toward something, even as the target moves.</span>(A) On its pages you meet the thinking, opinions, and viewpoint of someone who was a bit different from who you are now, and that previous person can sometimes border on the unrecognizable.<br><br>(B) Consider, for example, the feeling of encountering a diary that you wrote many years ago.<br><br>(C) The two of you share the same name and the same early history. Even so, in the years between inscription and interpretation the narrator has altered, and the word “plastic” can be stretched to fit this notion of ongoing change.', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 1, h: '대명사와 The two가 각각 가리킬 대상이 앞에 나와 있어야 해요.', e: '(B)가 일기를 예로 꺼내고, (A)의 its pages가 그 일기를 받아요. (C)의 The two of you는 지금의 나와 (A)에 나온 <i>that previous person</i>이므로 (A) 다음에 와야 해요. (B) — (C) — (A)로 읽으면 The two of you가 가리킬 다른 한 사람이 아직 없고, (A)의 its pages도 일기에서 멀어져요. (원문의 It represents를 On its pages you meet으로, Despite having을 The two of you share … Even so로 바꾼 문항이에요.)' },
+    { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', q: 'A city is always changing. A city is not designed by urban planners and then immobilized like a plastic object. It continually develops. Just like cities, brains never reach an end point. We are <u>gardens in bloom that follow a sun which will not stand still</u>.', en: true, o: ['We need steady support from others in order to grow.', 'We grow best when our surroundings do not change.', 'We lose our way each time a goal of ours is changed.', 'We begin to develop only after we choose a clear goal.', 'We keep growing toward aims that themselves keep shifting.'], a: 4, e: '원문은 <i>We spend our lives blossoming toward something, even as the target moves</i>예요. 피어나는 정원은 계속 자라는 우리를, 가만있지 않는 해는 움직이는 목표를 빗댄 말이므로 ⑤가 정답이에요. ② 가만있지 않는다는 말과 반대예요. ③ 목표가 움직여도 자란다고 했지 길을 잃는다고 하지 않았어요. ④ 목표를 정해야 자란다는 조건은 글에 없어요.' },
+    { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?', q: '(a) ‘가소성’이라는 말은 한 번 만든 모양이 그대로 간다는 인상을 준다.<br>(b) 뇌가 스스로를 고쳐 만드는 일은 평생 이어진다.<br>(c) 도시의 교육 제도와 법률 제도도 바뀌는 것의 예로 나온다.<br>(d) 오래된 일기를 쓴 사람은 지금의 나와 어린 시절이 다르다.<br>(e) 예전의 나는 때로 거의 알아보기 힘들 만큼 달라 보일 수 있다.', o: ['1개', '2개', '3개', '4개', '5개'], a: 3, e: '일치하는 것은 (a)(b)(c)(e) 4개예요. (a) <i>mold something once and keep it that way forever</i>. (b) <i>remolding itself throughout your life</i>. (c) <i>how it modifies its education and legal systems</i>. (e) <i>can sometimes border on the unrecognizable</i>. (d) 이름과 어린 시절은 <i>the same early history</i>라고 했으니 틀려요. 달라진 것은 그 뒤의 세월 동안이에요.' },
+    { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?', o: ['서준: 도시를 잘 설계해 두면 고칠 일이 없듯, 뇌도 처음에 잘 만들어 두는 게 전부겠네.', '하린: 지금 내 생각도 먼 훗날의 내가 읽으면 남의 생각처럼 느껴질 수 있겠구나.', '지호: 이름이 같다면 십 년 전의 나와 지금의 나는 생각하는 방식도 같다고 봐야겠어.', '예은: 뇌를 설명할 때는 ‘플라스틱’이라는 말을 아예 쓰지 말자는 게 글쓴이의 결론이네.', '민재: 삶의 목표를 이루고 나면 뇌도 더는 달라지지 않고 그 모습으로 머물겠구나.'], a: 1, e: '일기를 쓴 과거의 나가 지금의 나에게 낯설다면, 뇌는 종점 없이 바뀌므로 지금의 나도 훗날의 나에게 낯설 수 있어요. 그러니 하린이 맞아요. 서준: 도시는 설계된 뒤 굳는 것이 아니에요. 지호: 이름이 같아도 <i>the narrator has altered</i>라고 했어요. 예은: 말을 버리자는 것이 아니라 <i>can be stretched</i>, 뜻을 넓힐 수 있다고 했어요. 민재: 뇌는 <i>never reach an end point</i>예요.' }
+  ]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "plasticity": "/assets/say/plasticity.mp3",
+  "neuroscience": "/assets/say/neuroscience.mp3",
+  "intentionally": "/assets/say/intentionally.mp3",
+  "mold": "/assets/say/mold.mp3",
+  "remold": "/assets/say/remold.mp3",
+  "note": "/assets/say/note.mp3",
+  "craft": "/assets/say/craft.mp3",
+  "immigration": "/assets/say/immigration.mp3",
+  "modify": "/assets/say/modify.mp3",
+  "legal": "/assets/say/legal.mp3",
+  "immobilize": "/assets/say/immobilize.mp3",
+  "continually": "/assets/say/continually.mp3",
+  "end point": "/assets/say/end-point.mp3",
+  "blossom": "/assets/say/blossom.mp3",
+  "encounter": "/assets/say/encounter.mp3",
+  "represent": "/assets/say/represent.mp3",
+  "viewpoint": "/assets/say/viewpoint.mp3",
+  "border on": "/assets/say/border-on.mp3",
+  "unrecognizable": "/assets/say/unrecognizable.mp3",
+  "interpretation": "/assets/say/interpretation.mp3",
+  "narrator": "/assets/say/narrator.mp3",
+  "alter": "/assets/say/alter.mp3",
+  "stretch": "/assets/say/stretch.mp3",
+  "ongoing": "/assets/say/ongoing.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s1.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s2.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s3.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s4.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s5.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s6.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s7.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s8.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s9.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s10.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s11.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s12.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s13.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s14.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2024-03-g3/40/s15.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>
