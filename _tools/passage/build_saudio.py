@@ -158,6 +158,9 @@ TEXTFIX[:0] = [(r'\b800 - 1,200\b', 'eight hundred to twelve hundred'), (r'\b200
 PRON.update({'Gell-Mann': 'ɡˈɛlmˌɑːn', 'Murray': 'mˈɜːɹi', 'Steger': 'stˈiːɡɚ', 'die brücke': 'dˌiː bɹˈʊkə', 'and use them': 'ænd jˈuːz ðˌɛm', 'uses the past': 'jˈuːzᵻz ðə pˈæst', 'present-ing': 'pɹᵻzˈɛntɪŋ', 'perfumer': 'pɚfjˈuːmɚ'})  # 2023 10월 고3(2023-10-g3)
 TEXTFIX[:0] = [(r'\bSt\. Paul', 'Saint Paul')]  # 2023 10월 고3 26번
 
+PRON.update({'artists exploit': 'ˈɑːɹɾɪsts ɛksplˈɔɪt'})  # 2024학년도 9월 모의평가(2023-09-g3) 39번
+TEXTFIX[:0] = [(r'from 8:00 to 8:30 a\.m\. and from 4:30 to 5:00 p\.m\.', 'from eight to eight thirty a.m. and from four thirty to five p.m.'), (r'info@techville\.edu', 'info at techville dot E D U')]  # 2024학년도 9월 모의평가(2023-09-g3) 18번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
