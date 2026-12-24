@@ -139,6 +139,9 @@ TEXTFIX[:0] = [(r'classroom 502', 'classroom five oh two'), (r'classroom 103', '
 PRON.update({'picturemaking': 'pˈɪktʃɚmˌeɪkɪŋ', 'Artists use images': 'ˈɑːɹɾɪsts jˈuːz ˈɪmɪdʒᵻz', 'Louis Leakey': 'lˈuːɪs lˈiːki', 'africanus': 'ˌæfɹɪkˈɑːnəs', 'Rusinga': 'ɹuːsˈɪŋɡə', 'Zinjanthropus': 'zɪndʒˈænθɹəpəs', 'Paranthropus': 'pɚɹˈænθɹəpəs', 'boisei': 'bˈɔɪziˌaɪ', 'neuropathways': 'nˈʊɹoʊpˌæθweɪz', 'and use these hints': 'ænd jˈuːz ðiːz hˈɪnts', 'Mlodinow': 'məlˈɑːdɪnˌoʊ', 'Koethe': 'kˈeɪɾi', 'similitude': 'sᵻmˈɪlɪtˌuːd', 'take A to be a sign': 'tˈeɪk ˈeɪ təbi ɐ sˈaɪn', 'between A and B, A is a sign': 'bᵻtwˌiːn ˈeɪ ænd bˈiː, ˈeɪ ɪz ɐ sˈaɪn'})  # 2024 10월 고3(2024-10-g3)
 TEXTFIX[:0] = [(r'\bet al\. ', 'et al '), (r'technologies/systems', 'technologies and systems'), (r'\bT\. S\. Eliot', 'T S Eliot'), (r'\bMr\. Snowman', 'Mister Snowman')]  # 2024 10월 고3
 
+PRON.update({'Duluth': 'dəlˈuːθ', 'Magoo': 'məɡˈuː', 'MAGOO': 'məɡˈuː', 'Udall read': 'jˈuːdɔːl ɹˈɛd', 'Herald read': 'hˈɛɹəld ɹˈɛd', 'Use the movies': 'jˈuːz ðə mˈuːvɪz', 'Plants use photosynthesis': 'plˈænts jˈuːz fˌoʊɾoʊsˈɪnθəsˌɪs', 'managers use less': 'mˈænɪdʒɚz jˈuːz lˈɛs', 'consumer use': 'kənsˈuːmɚ jˈuːz', 'greatly impacts': 'ɡɹˈeɪtli ɪmpˈækts', 'certainly increases': 'sˈɜːʔnli ɪnkɹˈiːsᵻz', 'Carew': 'kəɹˈuː', 'improv': 'ˈɪmpɹɑːv', 'erzieherischer Schatten': 'ɛɹtsˈiːəɹɪʃɚ ʃˈɑːtən', 'get used to it': 'ɡɛt jˈuːst tʊ ɪt'})  # 2024 7월 고3(2024-07-g3)
+TEXTFIX[:0] = [(r'streams in 1080', 'streams in ten eighty'), (r'\bMr\. Magoo', 'Mister Magoo'), (r'\bMR\. MAGOO', 'Mister Magoo'), (r'\bA\.L\. Hodgkin and A\.F\. Huxley', 'A L Hodgkin and A F Huxley'), (r'\bU\.S\. (?=Secretary|Senator|Asylum)', 'U S ')]  # 2024 7월 고3
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro

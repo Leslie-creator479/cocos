@@ -4,6 +4,20 @@
  "url": "https://claude.ai/artifact/AFZgcjEjoci8PvRGbuGDgx",
  "posts": [
   {
+   "page": "tools/blog/study-2024-07-g3/index.html",
+   "name": "2024년 7월 고3 · 온라인 학습지"
+  },
+  {
+   "page": "tools/syn-blog/2024-07-g3/index.html",
+   "name": "2024년 7월 고3 · 동의어·반의어",
+   "thumb": "2024_07월_고3_동의어반의어_대표이미지.png"
+  },
+  {
+   "page": "tools/game-blog/2024-07-g3/index.html",
+   "name": "2024년 7월 고3 · 단어게임",
+   "thumb": "2024-7월-고3-단어게임-대표이미지.png"
+  },
+  {
    "page": "tools/blog/study-2024-10-g3/index.html",
    "name": "2024년 10월 고3 · 온라인 학습지"
   },
