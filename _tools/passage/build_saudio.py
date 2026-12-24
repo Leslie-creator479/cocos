@@ -151,6 +151,9 @@ PRON.update({'Lefebvre': 'ləfˈɛvɹə', 'Henri': 'ɑːnɹˈiː', 'less-severe'
 PRON.update({'overemphasis': 'ˌoʊvɚɹˈɛmfəsɪs', 'Georgy': 'ɡiˈɔːɹɡi', 'Gause': 'ɡˈaʊzə', "Gause's": 'ɡˈaʊzəz', 'Hofstadter': 'hˈɑːfstˌæɾɚ', "Hofstadter's": 'hˈɑːfstˌæɾɚz', 'experience affect': 'ɛkspˈiəɹɪəns ˈæfɛkt', 'to treat affect': 'tə tɹˈiːt ˈæfɛkt', 'experiencing as affect': 'ɛkspˈiəɹɪənsɪŋ æz ˈæfɛkt', 'affect does convey': 'ˈæfɛkt dˈʌz kənvˈeɪ', 'eudaimoniā': 'jˌuːdaɪmˈoʊniə', 'combining eu': 'kəmbˈaɪnɪŋ jˈuː', 'daimon': 'dˈaɪmoʊn', 'to tear the bag': 'tə tˈɛɹ ðə bˈæɡ', 'in the San': 'ɪn ðə sˈæn'})  # 2023 3월 고3(2023-03-g3)
 TEXTFIX[:0] = [(r'\b800 - 1,200\b', 'eight hundred to twelve hundred'), (r'\b200m\b', '200 meters'), (r'stationary/exercise', 'stationary or exercise')]  # 2023 3월 고3 18·19·24번
 
+PRON.update({'Gell-Mann': 'ɡˈɛlmˌɑːn', 'Murray': 'mˈɜːɹi', 'Steger': 'stˈiːɡɚ', 'die brücke': 'dˌiː bɹˈʊkə', 'and use them': 'ænd jˈuːz ðˌɛm', 'uses the past': 'jˈuːzᵻz ðə pˈæst', 'present-ing': 'pɹᵻzˈɛntɪŋ', 'perfumer': 'pɚfjˈuːmɚ'})  # 2023 10월 고3(2023-10-g3)
+TEXTFIX[:0] = [(r'\bSt\. Paul', 'Saint Paul')]  # 2023 10월 고3 26번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
