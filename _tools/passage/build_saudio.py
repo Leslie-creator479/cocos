@@ -122,6 +122,8 @@ PRON.update({'Ignace': 'iːnjˈɑːs', 'Paderewski': 'pˌædəɹˈɛfski', 'Mili
 TEXTFIX[:0] = [(r'scale of 1(?:–|, )15', 'scale of one to fifteen'), (r'\bsleep/wake\b', 'sleep wake')]  # 2023 7월 고3 38·40번
 TEXTFIX[:0] = [(r'\bLewis Ltd\. every\b', 'Lewis Limited every'), (r'\bLewis Ltd\.', 'Lewis Limited.'), (r'\bE = mc²', 'E equals M C squared'), (r'\bSD > PD\b', 'S D is greater than P D'), (r'\burban/suburban\b', 'urban and suburban')]  # 2024 3월 고3 18·23·37번
 
+PRON.update({'Mendes': 'mˈɛndɛz', 'Hegel': 'hˈeɪɡəl', "Hegel's": 'hˈeɪɡəlz', 'Molière': 'mˌoʊljˈɛɹ', 'Derrida': 'dˌɛɹɪdˈɑː', 'Josef Frank': 'jˈoʊsəf fɹˈæŋk', "Le Corbusier's": 'lə kɔːɹbˈuːzieɪz', 'objects to impact': 'ˈɑːbdʒɛkts tʊ ɪmpˈækt', 'product can increase or decrease': 'pɹˈɑːdʌkt kæn ɪŋkɹˈiːs ɔːɹ dᵻkɹˈiːs', 'creating elaborate structures': 'kɹiːˈeɪɾɪŋ ᵻlˈæbɚɹət stɹˈʌktʃɚz', 'animot': 'ˌænɪmˈoʊ', 'mot': 'mˈoʊ', 'representor': 'ɹˌɛpɹᵻzˈɛntɚ'})  # 2023 4월 고3(2023-04-g3)
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)
