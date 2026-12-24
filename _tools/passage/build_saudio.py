@@ -136,6 +136,9 @@ def sentences(src):
 PRON.update({'biographers use': 'baɪˈɑːɡɹəfɚz jˈuːz', 'Historians use': 'hɪstˈɔːɹiənz jˈuːz', 'Males construct': 'mˈeɪlz kənstɹˈʌkt', 'Endler': 'ˈɛndlɚ', 'biota': 'baɪˈoʊɾə', 'alternatives, a and b': 'ɔːltˈɜːnətˌɪvz, ˈeɪ ænd bˈiː', 'prefers a and': 'pɹɪfˈɜːz ˈeɪ ænd'})  # 2026학년도 9월 모의평가(2025-09-g3)
 TEXTFIX[:0] = [(r'classroom 502', 'classroom five oh two'), (r'classroom 103', 'classroom one oh three'), (r'\b2:1 or 1:2', 'two to one or one to two'), (r'from 3:00 to 3:30', "from three o'clock to three thirty")]  # 2026학년도 9월 모의평가 18·21·41-42번
 
+PRON.update({'picturemaking': 'pˈɪktʃɚmˌeɪkɪŋ', 'Artists use images': 'ˈɑːɹɾɪsts jˈuːz ˈɪmɪdʒᵻz', 'Louis Leakey': 'lˈuːɪs lˈiːki', 'africanus': 'ˌæfɹɪkˈɑːnəs', 'Rusinga': 'ɹuːsˈɪŋɡə', 'Zinjanthropus': 'zɪndʒˈænθɹəpəs', 'Paranthropus': 'pɚɹˈænθɹəpəs', 'boisei': 'bˈɔɪziˌaɪ', 'neuropathways': 'nˈʊɹoʊpˌæθweɪz', 'and use these hints': 'ænd jˈuːz ðiːz hˈɪnts', 'Mlodinow': 'məlˈɑːdɪnˌoʊ', 'Koethe': 'kˈeɪɾi', 'similitude': 'sᵻmˈɪlɪtˌuːd', 'take A to be a sign': 'tˈeɪk ˈeɪ təbi ɐ sˈaɪn', 'between A and B, A is a sign': 'bᵻtwˌiːn ˈeɪ ænd bˈiː, ˈeɪ ɪz ɐ sˈaɪn'})  # 2024 10월 고3(2024-10-g3)
+TEXTFIX[:0] = [(r'\bet al\. ', 'et al '), (r'technologies/systems', 'technologies and systems'), (r'\bT\. S\. Eliot', 'T S Eliot'), (r'\bMr\. Snowman', 'Mister Snowman')]  # 2024 10월 고3
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
