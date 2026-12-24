@@ -102,6 +102,9 @@ TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', '
 
 PRON.update({'often use distinct': 'ˈɔfən jˈuːz dɪstˈɪŋkt', 'Use my spare': 'jˈuːz maɪ spˈɛɹ', 'Croix de Guerre': 'kɹwˈɑː də ɡˈɛɹ', 'Bourdieu': 'bʊɹdjˈuː', 'La distinction': 'lɑː dˌɪstæŋksjˈoʊn', 'Sitala': 'sˈiːtələ', 'ershí': 'ˌɑːɹʃˈɜː', 'let live': 'lˈɛt lˈɪv'})  # 2026 5월 고3(2026-05-g3)
 TEXTFIX[:0] = [(r'his/her', 'his or her'), (r's/he', 'she or he')]  # 2026 5월 고3 34번
+PRON.update({'and use the fact': 'ænd jˈuːz ðə fˈækt', 'or use a particular': 'ɔːɹ jˈuːz ɐ pɚtˈɪkjʊlɚ', 'more elaborate and': 'mˈɔːɹ ᵻlˈæbɚɹət ænd', 'innocuous': 'ɪnˈɑːkjuːəs', 'compounded': 'kəmpˈaʊndᵻd', 'will impact the ground': 'wɪl ɪmpˈækt ðə ɡɹˈaʊnd', 'coloratus': 'kˌoʊləɹˈɑːtəs', 'colorado': 'kˌoʊləɹˈɑːdoʊ', 'krasnyy': 'kɹˈɑːsni', 'krasivy': 'kɹɑːsˈiːvi', 'Euripides': 'jʊɹˈɪpᵻdˌiːz'})  # 2027학년도 6월 모의평가(2026-06-g3)
+PRON.update({'Balzac': 'bˈɔːlzæk', "Balzac's": 'bˈɔːlzæks', 'Seinfeld': 'sˈaɪnfɛld', 'picture transports': 'pˈɪktʃɚ tɹænspˈɔːɹts', 'information conflicts': 'ˌɪnfɚmˈeɪʃən kənflˈɪkts', 'Maloney': 'məlˈoʊni', "Maloney's": 'məlˈoʊniz'})  # 2027학년도 9월 모의평가(2026-09-g3)
+TEXTFIX[:0] = [(r'\bUC Berkeley', 'U C Berkeley'), (r'\b400˚C', '400 degrees Celsius'), (r'\bWile E\. ', 'Wile E '), (r"'60s\b", 'sixties')]  # 2026 6월·9월 고3
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
