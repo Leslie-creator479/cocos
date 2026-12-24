@@ -29,7 +29,7 @@ const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SALT = 'cocos-lock-v1';
 const ITER = 150000;
 const MARK = 'id="cocos-lock"';
-const GZIP_NEW = false;  // 새로 잠그는 페이지도 압축할지. 휴대폰 확인이 끝나 전체 적용할 때 true로 바꾼다(2026-12-24)
+const GZIP_NEW = true;  // 새로 잠그는 페이지도 압축한다(2026-12-24 원장님·선생님 휴대폰 확인 뒤 전체 적용). 옛 방식으로 되돌리려면 unpack
 const MOCK = /^(\d{4}-\d{2}-g\d|suneung-\d{4}-\d{2}|(?:reading|grammar)-m\d-\d{2})$/;  // 모의고사 회차와 수능(공개 자료, 2026-10-23), 학원 자체 제작 중등 독해·문법(reading|grammar-m<학년>-<회>, 2026-11-04: 중등 교과서·학교 시험 자료는 비공개, 학원 자체 제작 자료는 공개)
 const PUBLIC_GAME = /^edu-voca-[a-z0-9-]+$/;  // 교육과정 기본 어휘 단어게임(교육부 고시 어휘라 공개, 2026-11-04)
 const ACAD = '학원명 코코스학원 · 등록번호 제4760호 · 교습과목 중·고등 영어 · 교습비 중등부 300,000원, 고등부 360,000원 · 추가 경비 없음';
