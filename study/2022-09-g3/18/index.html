@@ -1,0 +1,1192 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2022 9월 고3 18번 · 고향의 응원</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2022 9월 모의평가 · 고3', '18번 · 목적'],
+  h1: '고향의 응원: 시장은 왜 피겨 선수에게 편지를 썼을까',
+  enTitle: 'A Hometown Behind Its Skater',
+  gist: 'Millstown의 시장이 세계 선수권 대회를 앞둔 Natalie Talley에게 온 마을의 응원을 전한다. 지난해의 활약을 자랑스러워하며, 이번에도 온 나라를 감동하게 할 것이라고 믿는다.',
+  footer: '지문 출처: 2023학년도 대학수학능력시험 9월 모의평가(2022년 9월 시행) 영어 18번',
+  brief: {
+    one: 'Millstown의 시장이 <b>세계 대회에 나가는 고향 피겨 선수</b>에게 편지를 써요. 지난해 활약이 정말 자랑스러웠고, <b>온 마을이 이번에도 믿고 응원한다</b>는 마음을 전해요.',
+    flow: [
+      { s: [1, 2, 3], t: '편지를 쓴 까닭', d: '시장이 자기를 소개하고, 다음 달 세계 대회를 앞둔 Natalie에게 온 마을의 응원을 전해.' },
+      { s: [4, 5, 6], t: '우리 마을의 자랑', d: 'Millstown에서 나온 첫 유명 피겨 선수라 다들 팬이래. 지난해 전국 대회 우승도 자랑스러웠고 연기에 감동했어.' },
+      { s: [7, 8, 9, 10], t: '이번에도 믿어', d: '다시 온 나라를 감동하게 할 거라고 믿는대. 빙판에 설 때마다 응원하겠다며 행운을 빌어.' }
+    ],
+    keys: [
+      ['support', '힘내라고 응원하다'],
+      ['proud', '자랑스러운'],
+      ['impress', '마음에 깊은 감동을 주다']
+    ],
+    tips: [
+      ['3번', '<i>on behalf of everyone in Millstown</i> → 시장 혼자가 아니라 마을 사람 모두를 대신해 말한다는 뜻이에요.'],
+      ['4번', '문장 맨 앞의 <i>As</i>는 여기서 ‘~이기 때문에’라는 이유예요.'],
+      ['6번', '<i>moved</i>는 ‘옮겼다’가 아니라 ‘감동하게 했다’예요. 뒤의 <i>us all</i>은 ‘우리 모두를’이에요.'],
+      ['8번', '<i>whenever</i>는 ‘~할 때마다’예요. 이번 한 번만이 아니라 언제나 응원하겠다는 뜻이 담겨 있어요.']
+    ],
+    ask: [
+      ['Millstown 사람들은 지난해에 무엇을 자랑스러워했을까?', 'Natalie가 전국 선수권 대회에서 우승한 것을 자랑스러워했어요. (5번)'],
+      ['시장은 이번 대회를 앞둔 Natalie에게 어떤 기대를 말했을까?', '다시 온 나라를 감동하게 할 것이라고 모두 믿는다고 했어요. (7번)']
+    ]
+  },
+  sentences: [
+    { en: 'Dear Natalie Talley,', ko: 'Natalie Talley 씨께' },
+    { en: 'My name is Olivia Spikes, the mayor of Millstown.', ko: '제 이름은 Olivia Spikes이며, Millstown의 시장입니다.' },
+    { en: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way.', ko: '다음 달 세계 선수권 대회에 출전하기 전에 Millstown의 모든 이를 대신하여 우리가 당신을 항상 응원하고 있음을 알려드리고 싶습니다.' },
+    { en: 'As you are the first famous figure skater from Millstown, we are all big fans of yours.', ko: '당신은 Millstown 최초의 유명한 피겨 스케이팅 선수이기에 우리는 모두 당신의 열렬한 팬입니다.' },
+    { en: 'Our community was so proud of you for winning the national championships last year.', ko: '우리 지역 사회는 당신이 지난해에 전국 선수권 대회에서 우승한 것을 매우 자랑스럽게 생각했습니다.' },
+    { en: 'Your amazing performance really moved us all.', ko: '당신의 놀라운 연기는 우리 모두를 정말 감동하게 했습니다.' },
+    { en: 'We all believe that you are going to impress the entire nation again.', ko: '우리 모두 당신이 다시 온 나라를 감동하게 할 것이라고 믿습니다.' },
+    { en: 'Your hometown supporters will cheer for you whenever you perform on the ice.', ko: '빙판 위에서 연기할 때마다 고향의 서포터들이 당신을 응원할 것입니다.' },
+    { en: 'Good luck!', ko: '행운을 빕니다!' },
+    { en: 'Best wishes, Olivia Spikes', ko: 'Olivia Spikes 드림' }
+  ],
+  gloss: [
+    ['on behalf of', '~을 대신하여, ~을 대표하여'],
+    ['all the way', '끝까지, 언제나 변함없이']
+  ],
+  vocab: [
+    { w: 'mayor', p: '명', m: '시장(市長)' },
+    { w: 'attend', p: '동', m: '참가하다, 출전하다' },
+    { w: 'championship', p: '명', m: '선수권 대회' },
+    { w: 'on behalf of', p: '숙', m: '~을 대신하여, ~을 대표하여' },
+    { w: 'let someone know', p: '숙', m: '~에게 알리다' },
+    { w: 'support', p: '동', m: '응원하다, 지지하다' },
+    { w: 'all the way', p: '숙', m: '끝까지, 언제나 변함없이' },
+    { w: 'famous', p: '형', m: '유명한' },
+    { w: 'figure skater', p: '명', m: '피겨 스케이팅 선수' },
+    { w: 'community', p: '명', m: '지역 사회' },
+    { w: 'be proud of', p: '숙', m: '~을 자랑스러워하다' },
+    { w: 'win', p: '동', m: '우승하다, 이기다' },
+    { w: 'national', p: '형', m: '전국의, 국가의' },
+    { w: 'amazing', p: '형', m: '놀라운' },
+    { w: 'performance', p: '명', m: '연기, 공연' },
+    { w: 'move', p: '동', m: '감동하게 하다' },
+    { w: 'impress', p: '동', m: '감동을 주다, 깊은 인상을 주다' },
+    { w: 'entire', p: '형', m: '전체의, 온' },
+    { w: 'nation', p: '명', m: '나라, 국민' },
+    { w: 'hometown', p: '명', m: '고향' },
+    { w: 'supporter', p: '명', m: '서포터, 응원하는 사람' },
+    { w: 'cheer for', p: '숙', m: '~을 응원하다' },
+    { w: 'perform', p: '동', m: '연기하다, 공연하다' }
+  ],
+  map: {
+    sub: '글의 구조: 편지를 쓴 까닭 → 지난해의 자랑과 감동 → 이번 대회에 거는 믿음 → 응원의 약속',
+    core: {
+      t: '고향의 응원',
+      k: 'supporting you all the way',
+      s: [2, 3],
+      note: '<b>고향의 응원</b> — 시장이 <i>on behalf of everyone in Millstown</i>, 곧 온 마을을 대신해 세계 대회를 앞둔 선수를 응원해요.'
+    },
+    left: [
+      {
+        t: '우리 마을의 스타',
+        sub: '모두가 열렬한 팬',
+        k: 'big fans of yours',
+        s: [4],
+        note: '<b>우리 마을의 스타</b> — Millstown 출신의 <i>first famous figure skater</i>이기에 모두가 팬이에요.'
+      },
+      {
+        t: '지난해의 활약',
+        sub: '자랑스러움과 감동',
+        k: 'so proud of you',
+        s: [5, 6],
+        note: '<b>지난해의 활약</b> — 전국 선수권 대회 우승이 자랑스러웠고, 놀라운 연기가 <i>really moved us all</i>, 모두를 감동하게 했어요.'
+      }
+    ],
+    right: [
+      {
+        t: '이번 대회의 믿음',
+        sub: '다시 온 나라를 감동하게',
+        s: [7],
+        note: '<b>이번 대회의 믿음</b> — <i>We all believe</i>라며 이번에도 온 나라를 감동하게 할 것이라고 믿어요.'
+      },
+      {
+        t: '응원의 약속',
+        sub: '빙판에 설 때마다 응원',
+        s: [8, 9],
+        note: '<b>응원의 약속</b> — 고향의 서포터들이 <i>whenever you perform on the ice</i>, 연기할 때마다 응원하겠다고 해요.'
+      }
+    ],
+    end: {
+      t: '결론 (요지)',
+      sub: '온 마을이 믿고 응원한다',
+      k: 'cheer for you',
+      s: [3, 7, 8],
+      note: '<b>결론(요지)</b> — Millstown 사람들 모두가 세계 대회에 나가는 고향 선수의 활약을 믿고 응원해요.'
+    }
+  },
+  quiz: [
+    {
+      type: '주제',
+      p: '윗글의 주제로 가장 적절한 것은?',
+      en: true,
+      o: ['a town’s plan to host the world championships', 'a skater’s thanks to loyal fans back home', 'a hometown’s faith in its skater before a big event', 'a mayor’s request for a skating show in town', 'a community’s worry about a skater’s health'],
+      a: 2,
+      e: '시장이 세계 선수권 대회를 앞둔 고향 선수에게 <i>We all believe that you are going to impress the entire nation again</i>이라며 온 마을의 믿음을 전하는 편지예요. ②는 선수가 고향 팬들에게 쓴 글이라는 뜻이라 보내는 사람과 받는 사람이 뒤바뀌었어요.'
+    },
+    {
+      type: '요지',
+      p: '윗글의 요지로 가장 적절한 것은?',
+      o: ['전국 대회 우승을 축하하는 마을 행사에 선수가 꼭 참석해 주기를 바란다.', '좋은 성적을 내려면 고향을 떠나 더 큰 도시에서 훈련해야 한다.', '유명한 선수일수록 고향의 어린 선수들을 도와야 할 책임이 있다.', '세계 대회에서는 우승보다 다치지 않고 돌아오는 것이 중요하다.', '지난해 감동을 준 고향 선수가 이번에도 잘해 낼 것이라고 온 마을이 믿는다.'],
+      a: 4,
+      e: '<i>Your amazing performance really moved us all</i>에서 지난해의 감동을, <i>We all believe that you are going to impress the entire nation again</i>에서 이번에도 해낼 것이라는 믿음을 전하고 있어요. ①의 우승은 지난해 일로 언급될 뿐, 행사에 와 달라는 부탁은 없어요.'
+    },
+    {
+      type: '내용 이해',
+      p: '윗글에서 Millstown 사람들이 모두 Natalie의 열렬한 팬이라고 한 까닭으로 가장 적절한 것은?',
+      o: ['Millstown이 낳은 첫 번째 유명 피겨 스케이팅 선수라서', 'Millstown에서 어린 선수들을 오랫동안 가르쳐 와서', 'Millstown에서 열린 대회에 해마다 빠짐없이 나와서', 'Millstown을 널리 알리는 홍보 대사로 활동해 와서', 'Millstown에 새 빙상장을 짓는 데 큰돈을 보태서'],
+      a: 0,
+      h: '이유를 나타내는 <i>As</i>로 시작하는 문장을 찾아보세요.',
+      e: '<i>As you are the first famous figure skater from Millstown</i>이 이유를 나타내는 절이에요. 나머지는 고향과 선수라는 소재로 지어낸 내용이에요.'
+    },
+    {
+      type: '내용 불일치',
+      p: '윗글의 내용과 일치하지 않는 것은?',
+      o: ['Olivia Spikes는 Millstown의 시장이다.', 'Natalie는 다음 달에 세계 선수권 대회에 나갈 예정이다.', 'Olivia Spikes는 마을 사람들을 대표하여 편지를 썼다.', 'Natalie는 지난해에 세계 선수권 대회에서 우승했다.', '고향의 서포터들은 Natalie가 연기할 때마다 응원할 것이다.'],
+      a: 3,
+      e: '지난해에 우승한 대회는 <i>the national championships</i>, 곧 전국 선수권 대회예요. 세계 선수권 대회는 <i>next month</i>에 출전할 대회예요.'
+    },
+    {
+      type: '요약문 완성',
+      p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+      en: true,
+      q: 'Writing for the whole town, the mayor expresses <u>  (A)  </u> in what the skater achieved last year and <u>  (B)  </u> that the skater will shine again.',
+      o: ['pride — doubt', 'pride — confidence', 'regret — confidence', 'regret — doubt', 'disbelief — worry'],
+      a: 1,
+      e: '(A) 지난해 우승을 두고 <i>so proud of you</i>라고 했으므로 <b>pride</b>(자랑스러움), (B) 다시 온 나라를 감동하게 할 것을 <i>We all believe</i>라고 했으므로 <b>confidence</b>(확신)가 맞아요. ①의 doubt는 믿음과 반대예요. 요약문: 온 마을을 대신해 편지를 쓴 시장은 선수가 지난해에 이룬 일에 대한 (A)자랑스러움과 선수가 다시 빛날 것이라는 (B)확신을 표현한다.'
+    },
+    {
+      type: '빈칸',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      en: true,
+      q: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all ______________. Our community was so proud of you for winning the national championships last year. Your amazing performance really moved us all.',
+      o: ['new to figure skating', 'worried about your future', 'big fans of yours', 'waiting for your apology', 'curious about your hometown'],
+      a: 2,
+      e: '앞에서는 늘 응원하고 있다고 했고, 뒤에서는 자랑스러웠고 감동했다고 했어요. 그러니 모두가 <i>big fans of yours</i>, 열렬한 팬이라는 말이 어울려요. ⑤는 고향이 바로 Millstown이라 궁금해할 까닭이 없어요.'
+    },
+    {
+      type: '빈칸',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      en: true,
+      q: 'Our community was so proud of you for winning the national championships last year. Your amazing performance really moved us all. We all believe that you are going to ______________ again. Your hometown supporters will cheer for you whenever you perform on the ice.',
+      o: ['impress the entire nation', 'skate only for Millstown', 'miss the championships', 'take a break from skating', 'surprise us by giving up'],
+      a: 0,
+      h: '<i>again</i>이 있으니, 지난해에 이미 있었던 일이어야 해요.',
+      e: '지난해 전국 대회에서 우승하고 모두를 감동하게 했으니, <i>again</i>과 어울리는 말은 <i>impress the entire nation</i>(온 나라를 감동하게 하다)이에요. ③, ④, ⑤는 지난해에 있었던 일도 아니고 응원하는 편지의 흐름과도 맞지 않아요.'
+    },
+    {
+      type: '빈칸 · 변형',
+      p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+      en: true,
+      q: 'My name is Olivia Spikes, the mayor of Millstown. Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big fans of yours. Our community was so proud of you for ______________. Your amazing performance really moved us all. We all believe that you are going to impress the entire nation again. Your hometown supporters will cheer for you whenever you perform on the ice.',
+      o: ['turning down a chance to compete abroad', 'choosing to train far away from home', 'giving skating lessons to our children', 'becoming a world champion at last', 'taking the country’s top title last year'],
+      a: 4,
+      h: '뒤에 나오는 <i>performance</i>, <i>the entire nation again</i>과 이어지는 일이어야 해요.',
+      e: '원문은 <i>winning the national championships last year</i>(지난해에 전국 선수권 대회에서 우승한 것)예요. ⑤가 이를 ‘지난해 나라의 최고 타이틀을 차지한 것’으로 바꿔 썼어요. ④는 세계 대회가 <i>next month</i>에 열리므로 아직 일어나지 않은 일이에요.'
+    },
+    {
+      type: '순서',
+      p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+      q: '<span class="box">My name is Olivia Spikes, the mayor of Millstown. Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way.</span>(A) Your amazing performance really moved us all. We all believe that you are going to impress the entire nation again.<br><br>(B) As you are the first famous figure skater from Millstown, we are all big fans of yours. Our community was so proud of you for winning the national championships last year.<br><br>(C) Your hometown supporters will cheer for you whenever you perform on the ice. Good luck!',
+      o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+      a: 1,
+      e: '응원한다고 밝힌 뒤 팬인 까닭과 지난해 우승을 말하는 (B)가 먼저예요. (A)의 <i>Your amazing performance</i>는 그 대회에서 보여 준 연기를 받고, <i>again</i>도 우승 이야기가 나온 뒤라야 자연스러워요. 행운을 비는 <i>Good luck!</i>으로 끝나는 (C)가 마지막이에요.'
+    },
+    {
+      type: '문장 삽입',
+      p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+      q: '<span class="box">We all believe that you are going to impress the entire nation again.</span>My name is Olivia Spikes, the mayor of Millstown. ( ① ) Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. ( ② ) As you are the first famous figure skater from Millstown, we are all big fans of yours. ( ③ ) Our community was so proud of you for winning the national championships last year. ( ④ ) Your amazing performance really moved us all. ( ⑤ ) Your hometown supporters will cheer for you whenever you perform on the ice.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 4,
+      h: '지난해 일을 말하는 문장들과 앞으로의 일을 말하는 문장을 나누어 보세요.',
+      e: '주어진 문장의 <i>again</i>은 이미 한 번 큰 감동을 주었다는 말이 나온 뒤에 와야 해요. ④에 넣으면 지난해 우승과 그때의 연기 이야기 사이에 앞으로의 일이 끼어들어 흐름이 끊겨요. 지난해 이야기가 <i>really moved us all</i>로 끝난 ⑤가 알맞아요.'
+    },
+    {
+      type: '어휘 · (A)(B)(C)',
+      p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?',
+      en: true,
+      q: '(A) [ Before / After ] you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. As you are the first (B) [ famous / unknown ] figure skater from Millstown, we are all big fans of yours. Our community was so proud of you for winning the national championships last year. Your amazing performance really moved us all. We all (C) [ believe / doubt ] that you are going to impress the entire nation again. Your hometown supporters will cheer for you whenever you perform on the ice.',
+      o: ['Before — famous — believe', 'Before — unknown — believe', 'After — famous — doubt', 'Before — famous — doubt', 'After — unknown — believe'],
+      a: 0,
+      e: '(A) 대회는 <i>next month</i>에 열리고 편지는 지금 쓰고 있으므로 <b>Before</b>(~하기 전에). (B) 모두가 팬이라고 했고 전국 대회에서 우승한 선수이므로 <b>famous</b>(유명한). (C) 앞으로도 응원하겠다고 했으므로 다시 감동을 줄 것이라고 <b>believe</b>(믿다)해야 해요. doubt는 ‘아닐 것이라고 의심하다’라서 응원의 뜻과 어긋나요.'
+    },
+    {
+      type: '어휘 · 밑줄',
+      p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Before you attend the world championships next month, on behalf of ①<u>everyone</u> in Millstown, I wish to let you know that we are supporting you all the way. As you are the ②<u>first</u> famous figure skater from Millstown, we are all big fans of yours. Our community was so proud of you for ③<u>winning</u> the national championships last year. Your amazing performance really moved us all. We all believe that you are going to impress the entire nation again. Your hometown supporters will ④<u>ignore</u> you whenever you ⑤<u>perform</u> on the ice.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3,
+      e: '④ <i>ignore</i>(무시하다) → <b>encourage</b>(원문은 <i>cheer for</i>, 응원하다). 고향의 <i>supporters</i>, 곧 응원하는 사람들이 할 일이고 편지 첫머리에서도 <i>we are supporting you all the way</i>라고 했으니, 연기할 때마다 응원한다는 말이어야 해요.'
+    },
+    {
+      type: '어휘 · 변형',
+      p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+      q: 'Before you ①<u>participate in</u> the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big fans of yours. Our ②<u>town</u> was so proud of you for winning the national championships last year. Your ③<u>incredible</u> performance really ④<u>bored</u> us all. We all believe that you are going to impress the ⑤<u>whole</u> nation again. Your hometown supporters will cheer for you whenever you perform on the ice.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 3,
+      h: '원문에 없던 낱말이라고 해서 모두 틀린 것은 아니에요. 뜻이 앞뒤와 맞는지만 보세요.',
+      e: '④ <i>bored</i>(지루하게 했다) → <b>touched</b>(원문은 <i>moved</i>, 감동하게 했다). 자랑스러운 우승을 안겨 준 연기가 지루했다고 할 수는 없어요. 나머지는 원문의 attend, community, amazing, entire를 바꿔 쓴 말이에요.'
+    },
+    {
+      type: '어법 · (A)(B)(C)',
+      p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?',
+      en: true,
+      q: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know (A) [ that / what ] we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big fans of yours. Our community was so proud of you for (B) [ winning / being won ] the national championships last year. Your (C) [ amazing / amazed ] performance really moved us all.',
+      o: ['what — winning — amazing', 'that — winning — amazing', 'that — being won — amazed', 'what — being won — amazing', 'that — winning — amazed'],
+      a: 1,
+      e: '(A) 뒤에 <i>we are supporting you</i>라는 빠진 것 없는 절이 오므로 접속사 <b>that</b>이에요. (B) 선수가 대회에서 ‘우승한’ 것이고 뒤에 목적어가 있으므로 능동의 <b>winning</b>이에요. (C) 연기가 사람들을 ‘놀라게 하는’ 것이므로 <b>amazing</b>이에요. amazed는 놀란 사람에게 써요.'
+    },
+    {
+      type: '어법 · 밑줄',
+      p: '밑줄 친 부분 중, 어법상 틀린 것은?',
+      q: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish ①<u>to let</u> you know that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big fans of ②<u>yours</u>. Our community was so ③<u>proudly</u> of you for winning the national championships last year. Your amazing performance really moved us all. We all believe ④<u>that</u> you are going to impress the entire nation again. Your hometown supporters will cheer for you ⑤<u>whenever</u> you perform on the ice.',
+      o: ['①', '②', '③', '④', '⑤'],
+      a: 2,
+      h: '<i>was</i> 뒤에서 주어를 설명하는 자리에 어떤 품사가 와야 할까요?',
+      e: '③ <i>proudly</i> → <b>proud</b>. be동사 <i>was</i> 뒤에서 주어 <i>Our community</i>의 상태를 설명하는 보어 자리이므로 형용사가 와야 해요. ②는 ‘당신의 팬들’을 뜻하는 소유대명사로 맞아요.'
+    }
+  ],
+  order: [
+    { s: 2, c: ['My name', 'is Olivia Spikes,', 'the mayor', 'of Millstown.'] },
+    { s: 3, c: ['Before you attend', 'the world championships', 'next month, on behalf of', 'everyone in Millstown,', 'I wish to let you know', 'that we are supporting you', 'all the way.'] },
+    { s: 4, c: ['As you are', 'the first famous figure skater', 'from Millstown,', 'we are all', 'big fans', 'of yours.'] },
+    { s: 5, c: ['Our community', 'was so proud of you', 'for winning', 'the national championships', 'last year.'] },
+    { s: 6, c: ['Your amazing performance', 'really moved', 'us all.'] },
+    { s: 7, c: ['We all believe', 'that you are going', 'to impress', 'the entire nation', 'again.'] },
+    { s: 8, c: ['Your hometown supporters', 'will cheer for you', 'whenever you perform', 'on the ice.'] }
+  ],
+  challenge: [
+  {
+    type: '제목 · 고난도',
+    p: '윗글의 제목으로 가장 적절한 것은?',
+    en: true,
+    o: ['Welcome Home: A Champion Returns to Millstown', 'How a Small Town Built Its First Ice Rink', 'The Long Road to Your First National Title', 'Please Skate for Your Hometown Once More', 'Wherever You Skate, Home Is Right Behind You'],
+    a: 4,
+    e: '<i>Your hometown supporters will cheer for you whenever you perform on the ice</i>처럼, 고향이 언제나 뒤에서 응원한다는 마음을 전하는 편지예요. 그래서 ⑤가 알맞아요. ①은 돌아온 선수를 맞는 글이라는 뜻인데 선수는 이제 세계 대회에 나가요. ③의 전국 대회 우승은 편지에 잠깐 나온 지난해 일일 뿐이고, ④처럼 고향에서 연기해 달라는 부탁은 없어요.'
+  },
+  {
+    type: '빈칸 · 변형',
+    p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+    en: true,
+    q: 'My name is Olivia Spikes, the mayor of Millstown. Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that ______________. As you are the first famous figure skater from Millstown, we are all big fans of yours.',
+    o: ['the whole town is on your side to the very end', 'the world championships will come to Millstown', 'we are looking for the next famous figure skater', 'our community hopes you will return to the ice', 'I will attend the championships in your place'],
+    a: 0,
+    h: '빈칸에는 마을 사람 <b>모두를 대신해</b> 전하는 말이 들어가요.',
+    e: '원문은 <i>we are supporting you all the way</i>예요. ①이 이를 ‘온 마을이 끝까지 당신 편이다’로 바꿔 썼어요. ②, ③, ⑤는 원문의 낱말을 가져왔지만 뜻이 다르고, ④의 ‘빙판에 돌아오기를’은 쉬고 있던 선수에게 할 말이라 다음 달 대회에 나가는 상황과 어긋나요.'
+  },
+  {
+    type: '요약문 · 변형',
+    p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+    en: true,
+    q: 'Natalie, the first skating star from Millstown, has won the <u>  (A)  </u> of the townspeople, who promise to <u>  (B)  </u> the skater at every performance.',
+    o: ['envy — encourage', 'affection — encourage', 'affection — impress', 'envy — challenge', 'sympathy — move'],
+    a: 1,
+    e: '(A) 모두가 <i>big fans of yours</i>이므로 <b>affection</b>(애정)을 얻은 것이고, (B) 연기할 때마다 <i>cheer for you</i>하겠다고 했으므로 <b>encourage</b>(격려하다)예요. ③의 impress와 ⑤의 move는 원문에 나온 낱말이지만, 감동을 주는 쪽은 마을 사람들이 아니라 선수예요. 요약문: Millstown이 낳은 첫 스케이팅 스타 Natalie는 마을 사람들의 (A)애정을 얻었고, 그들은 선수가 연기할 때마다 (B)격려하겠다고 약속한다.'
+  },
+  {
+    type: '어휘 · 변형',
+    p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'Before you attend the world championships next month, ①<u>in the name of</u> everyone in Millstown, I wish to ②<u>inform</u> you that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big ③<u>admirers</u> of yours. Our community was so proud of you for winning the national championships last year. … Your hometown ④<u>rivals</u> will cheer for you ⑤<u>each time</u> you perform on the ice.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    e: '④ <i>rivals</i>(경쟁자들) → <b>backers</b>(원문은 <i>supporters</i>, 응원하는 사람들). 선수를 응원할 고향 사람들을 말하므로 겨루는 상대라고 하면 맞지 않아요. ①은 on behalf of를 ‘~의 이름으로’, ②는 let … know를 ‘알리다’, ③은 fans를 ‘아주 좋아하는 사람들’, ⑤는 whenever를 바꿔 쓴 말이에요.'
+  },
+  {
+    type: '어법 · 개수',
+    p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you ⓐ<u>know</u> that we are supporting you all the way. ⓑ<u>Because of</u> you are the first famous figure skater from Millstown, we are all big fans of yours. Our community was so proud of you ⓒ<u>for</u> winning the national championships last year. Your amazing performance really ⓓ<u>moving</u> us all. We all believe that you are going ⓔ<u>to impress</u> the entire nation again.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓑ, ⓓ 두 개예요. ⓑ <i>Because of</i> → <b>Because</b>(원문은 <i>As</i>): 뒤에 <i>you are</i>라는 주어와 동사가 오므로 전치사가 아니라 접속사가 필요해요. ⓓ <i>moving</i> → <b>moved</b>: 주어 <i>Your amazing performance</i>에 이어지는 동사가 있어야 문장이 돼요. ⓐ는 let의 목적격 보어로 쓰인 동사원형, ⓒ는 자랑스러운 이유를 이끄는 전치사, ⓔ는 <i>be going to</i>의 일부로 맞아요.'
+  },
+  {
+    type: '무관한 문장 · 변형',
+    p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'Before you attend the world championships next month, on behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. As you are the first famous figure skater from Millstown, we are all big fans of yours. ① Our community was so proud of you for winning the national championships last year. ② Your amazing performance really moved us all. ③ Our community center will open its own ice rink to skaters of all ages this winter. ④ We all believe that you are going to impress the entire nation again. ⑤ Your hometown supporters will cheer for you whenever you perform on the ice.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '세계 대회에 나가는 선수를 자랑스러워하고 응원하는 편지예요. ③은 <i>community</i>, <i>ice</i> 같은 낱말을 이어 쓰지만 <b>마을 시설을 알리는 소식</b>이라 선수를 향한 응원과 관계가 없어요. ③을 빼면 지난해의 감동에서 ‘이번에도 다시’라는 믿음으로 바로 이어져요.'
+  },
+  {
+    type: '문장 삽입 · 변형',
+    p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?',
+    q: '<span class="box">The way you skated at that event truly touched every one of us.</span>My name is Olivia Spikes, the mayor of Millstown. ( ① ) On behalf of everyone in Millstown, I wish to let you know that we are supporting you all the way. ( ② ) As you are the first famous figure skater from Millstown, we are all big fans of yours. ( ③ ) Our community was so proud of you for winning the national championships last year. ( ④ ) Now, with the world championships coming next month, we all believe that you are going to impress the entire nation again. ( ⑤ ) Your hometown supporters will cheer for you whenever you perform on the ice.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 3,
+    h: '주어진 문장의 <i>that event</i>가 이미 치른 어떤 대회를 가리키는지 찾아보세요.',
+    e: '<i>that event</i>에서 연기해 감동을 주었다고 했으니, 이미 끝난 대회가 바로 앞에 나와야 해요. 지난해의 <i>the national championships</i>를 말한 문장 뒤인 ④가 알맞아요. ⑤ 앞의 세계 대회는 다음 달에 열리므로 과거의 일로 말할 수 없어요. 주어진 문장은 원문의 <i>Your amazing performance really moved us all</i>을 바꿔 쓴 것이에요.'
+  },
+  {
+    type: '함축 의미 · 변형',
+    p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?',
+    en: true,
+    q: 'Our community was so proud of you for winning the national championships last year. Your amazing performance really moved us all. We all believe that you are going to impress the entire nation again. <u>You will never step onto the ice alone.</u> Good luck!',
+    o: ['Another skater from Millstown will compete beside you.', 'The mayor will travel with you to every competition.', 'You will be skating against the best in the nation.', 'You owe your success to those who trained with you.', 'People back home will be rooting for you at every event.'],
+    a: 4,
+    e: '원문의 <i>Your hometown supporters will cheer for you whenever you perform on the ice</i>를 비유로 바꿔 쓴 말이에요. 몸은 혼자 빙판에 서도 고향 사람들의 응원이 늘 함께한다는 뜻이니 ⑤가 맞아요. ①과 ②는 ‘혼자가 아니다’를 글자 그대로 받아들인 오답이에요.'
+  },
+  {
+    type: '내용 일치 · 개수',
+    p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) 편지를 쓴 사람은 Millstown의 시정을 맡고 있는 사람이다.<br>(b) Natalie는 세계 선수권 대회를 마치고 돌아온 뒤에 이 편지를 받았다.<br>(c) Natalie의 연기는 Millstown 사람들에게 감동을 주었다.<br>(d) 이 편지에는 시장 한 사람의 마음만 담겨 있고 마을 사람들의 뜻은 담겨 있지 않다.<br>(e) 마을 사람들은 Natalie가 온 나라를 또 한 번 감동하게 할 것이라고 믿는다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 2,
+    e: '맞는 것은 (a), (c), (e) 세 개예요. (b) <i>Before you attend the world championships next month</i>이므로 대회에 나가기 <b>전</b>이에요. (d) <i>on behalf of everyone in Millstown</i>이라고 했으므로 온 마을을 대신해 쓴 편지예요.'
+  },
+  {
+    type: '추론 · 고난도',
+    p: '윗글을 바르게 이해한 사람은?',
+    o: ['서윤: 시장은 지난해의 활약을 이번 대회에 거는 기대의 든든한 근거로 삼고 있어.', '도현: 시장은 Natalie가 세계 대회에서 여러 번 우승한 경험을 높이 사고 있어.', '지아: 마을 사람들은 세계 대회 출전이 정해진 다음에야 Natalie를 좋아하게 됐어.', '태윤: 시장은 부담을 줄까 봐 이번 대회에 대한 기대를 일부러 말하지 않았어.', '하린: 마을 사람들은 Natalie가 세계 대회에서 이겨야만 계속 응원하겠다는 거야.'],
+    a: 0,
+    h: '지난해 일과 앞으로의 일을 이어 주는 낱말 하나를 7번 문장에서 찾아보세요.',
+    e: '지난해의 우승과 감동을 말한 뒤 <i>going to impress the entire nation again</i>이라고 했어요. <i>again</i>은 이미 해낸 일을 바탕으로 한 기대이므로 서윤의 말이 맞아요. 도현의 여러 번 우승은 글에 없고, 지아는 지난해에 이미 자랑스러워하고 감동했다는 말과 어긋나요. 태윤은 7번 문장과 반대이고, 하린은 <i>whenever you perform on the ice</i>라며 조건 없이 응원한 것과 달라요.'
+  }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "mayor": "/assets/say/mayor.mp3",
+  "attend": "/assets/say/attend.mp3",
+  "championship": "/assets/say/championship.mp3",
+  "on behalf of": "/assets/say/on-behalf-of.mp3",
+  "let someone know": "/assets/say/let-someone-know.mp3",
+  "support": "/assets/say/support.mp3",
+  "all the way": "/assets/say/all-the-way.mp3",
+  "famous": "/assets/say/famous.mp3",
+  "figure skater": "/assets/say/figure-skater.mp3",
+  "community": "/assets/say/community.mp3",
+  "be proud of": "/assets/say/be-proud-of.mp3",
+  "win": "/assets/say/win.mp3",
+  "national": "/assets/say/national.mp3",
+  "amazing": "/assets/say/amazing.mp3",
+  "performance": "/assets/say/performance.mp3",
+  "move": "/assets/say/move.mp3",
+  "impress": "/assets/say/impress.mp3",
+  "entire": "/assets/say/entire.mp3",
+  "nation": "/assets/say/nation.mp3",
+  "hometown": "/assets/say/hometown.mp3",
+  "supporter": "/assets/say/supporter.mp3",
+  "cheer for": "/assets/say/cheer-for.mp3",
+  "perform": "/assets/say/perform.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s1.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s2.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s3.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s4.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s5.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s6.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s7.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s8.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s9.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2022-09-g3/18/s10.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

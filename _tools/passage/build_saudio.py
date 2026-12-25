@@ -126,6 +126,8 @@ TEXTFIX[:0] = [(r'\bLewis Ltd\. every\b', 'Lewis Limited every'), (r'\bLewis Ltd
 
 PRON.update({'Mendes': 'mˈɛndɛz', 'Hegel': 'hˈeɪɡəl', "Hegel's": 'hˈeɪɡəlz', 'Molière': 'mˌoʊljˈɛɹ', 'Derrida': 'dˌɛɹɪdˈɑː', 'Josef Frank': 'jˈoʊsəf fɹˈæŋk', "Le Corbusier's": 'lə kɔːɹbˈuːzieɪz', 'objects to impact': 'ˈɑːbdʒɛkts tʊ ɪmpˈækt', 'product can increase or decrease': 'pɹˈɑːdʌkt kæn ɪŋkɹˈiːs ɔːɹ dᵻkɹˈiːs', 'creating elaborate structures': 'kɹiːˈeɪɾɪŋ ᵻlˈæbɚɹət stɹˈʌktʃɚz', 'animot': 'ˌænɪmˈoʊ', 'mot': 'mˈoʊ', 'representor': 'ɹˌɛpɹᵻzˈɛntɚ'})  # 2023 4월 고3(2023-04-g3)
 
+PRON.update({'Festinger': 'fˈɛstɪŋɚ', "Festinger's": 'fˈɛstɪŋɚz', 'functions to separate rooms': 'fˈʌŋkʃənz tə sˈɛpɹət ɹˈuːmz', 'couturier': 'kuːtˈʊɹieɪ', 'resprouting': 'ɹiːspɹˈaʊɾɪŋ', 'reseeding': 'ɹiːsˈiːdɪŋ', 'psychologists use this term': 'saɪkˈɑːlədʒˌɪsts jˈuːz ðɪs tˈɜːm', 'Amitav': 'ˈɑːmɪtˌɑːv', 'Ghosh': 'ɡˈoʊʃ', 'coral reefs, uses': 'kˈɔːɹəl ɹˈiːfs, jˈuːzᵻz'})  # 2023학년도 9월 모의평가(2022-09-g3)
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)

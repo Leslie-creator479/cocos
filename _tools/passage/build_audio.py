@@ -21,6 +21,7 @@ WPRON.update({'perfumer': 'pɚfjˈuːmɚ'})  # 2023 10월 고3
 WPRON.update({'pedagogy': 'pˈɛdəɡˌoʊdʒi', 'primer': 'pɹˈɪmɚ'})  # 2022 3월 고3
 WPRON.update({'percept': 'pˈɜːsɛpt', 'integrative': 'ˈɪntəɡɹˌeɪɾɪv'})  # 2024학년도 6월 모의평가(2023-06-g3)
 WPRON.update({'bow': 'bˈaʊ', 'threaten to': 'θɹˈɛtən tuː', 'Protestant Reformation': 'pɹˈɑːɾɪstənt ɹˌɛfɚmˈeɪʃən'})  # 2022 4월 고3 (bow는 동사 ‘허리 굽혀 인사하다’)
+WPRON.update({'couturier': 'kuːtˈʊɹieɪ', 'resprouting': 'ɹiːspɹˈaʊɾɪŋ', 'reseeding': 'ɹiːsˈiːdɪŋ', 'reseed': 'ɹiːsˈiːd', 'resprout': 'ɹiːspɹˈaʊt'})  # 2022 9월 고3
 
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
