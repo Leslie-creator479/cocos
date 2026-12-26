@@ -1,0 +1,917 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2021 7월 고3 29번 · 선택적 노출</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ["2021 7월 학력평가 · 고3", "29번 · 어법"],
+  h1: "선택적 노출: 뉴스가 많아졌는데 왜 생각은 더 갈라질까?",
+  enTitle: "Selective Exposure: Why More News Choices Can Divide Us",
+  gist: "사람들은 자신의 신념에 맞는 정보를 찾고 반대되는 정보를 피하는데, 뉴스의 종류가 많아진 오늘날에는 이런 선택적 노출이 더 쉬워졌다. 그 결과 자신들만 옳다고 믿는 작은 집단이 많이 생길 수 있다.",
+  footer: '지문 출처: 2021년 7월 전국연합학력평가 고3 29번',
+  brief: {"one": "사람들은 <b>자기 생각에 맞는 뉴스만 골라 보려고</b> 해요. 고를 뉴스가 넘치는 요즘은 그러기가 더 쉬워서, <b>자기만 옳다고 믿는 작은 무리</b>가 많이 생길 수 있어요.", "flow": [{"s": [1], "t": "오래된 생각, 더 커진 의미", "d": "뉴스를 골라 본다는 말은 예전부터 있었어. 그런데 고를 게 엄청 많아진 지금 훨씬 더 중요해졌대."}, {"s": [2], "t": "선택적 노출이란", "d": "내 생각과 맞는 정보는 찾아다니고, 내 생각을 흔드는 정보는 피하는 거야."}, {"s": [3], "t": "과거에는", "d": "뉴스가 몇 개 없었어. 그래서 뉴스를 보면 나와 다른 생각도 만나게 됐고, 싫으면 뉴스를 아예 안 보는 수밖에 없었지."}, {"s": [4], "turn": "그런데", "t": "지금은", "d": "뉴스 종류가 정말 많아서 내 생각에 늘 맞장구쳐 주는 곳을 쉽게 찾을 수 있어."}, {"s": [5], "turn": "결국", "t": "이렇게 될 수 있다", "d": "‘우리만 맞고 나머지는 다 틀렸어’라고 믿는 작은 무리가 잔뜩 생길 수 있어."}], "keys": [["selective exposure", "골라서 접하기"], ["conform to", "~와 맞아떨어지다"], ["small groups", "작게 갈라진 무리"]], "tips": [["1번", "<i>The idea that people selectively expose themselves to news content</i>까지가 긴 주어예요. 진짜 동사는 <i>has been</i>이에요."], ["3번", "줄표 사이의 <i>where they would likely see beliefs expressed counter to their own</i>은 주류 뉴스를 덧붙여 설명하는 말이에요. 잠깐 빼고 <i>either</i>와 <i>or</i>를 먼저 이어 보세요."], ["4번", "<i>with so many types of news constantly available</i>은 ‘~이 이용 가능한 상태에서’라는 뜻의 with 구문이에요."], ["5번", "<i>This</i>는 4번 문장, 곧 자기 신념을 확인해 주는 뉴스를 쉽게 찾는 상황을 가리켜요."]], "ask": [["과거에 자기와 다른 생각을 만나기 싫은 사람은 어떻게 해야 했을까?", "뉴스를 아예 피해야 했어요. 공급처가 적어서 주류 뉴스를 보면 다른 신념을 만나기 쉬웠거든요. (3번)"], ["뉴스가 많아졌는데 왜 사람들이 갈라질 수 있을까?", "자기 신념을 확인해 주는 뉴스만 쉽게 골라 볼 수 있어서, 각자 자기만 옳다고 믿게 될 수 있기 때문이에요. (4~5번)"]]},
+  sentences: [{"en": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices.", "ko": "사람들이 선택적으로 뉴스 콘텐츠에 자신을 노출시킨다는 생각이 오랫동안 있어 왔지만, 구독자의 분열과 선택의 급증으로 그것은 오늘날 훨씬 더 중요하다."}, {"en": "Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs.", "ko": "선택적 노출은 사람들이 자신의 기존 신념 체계에 부합하는 정보를 찾으려 하고 그러한 신념에 도전하는 정보를 피한다는 심리학적 개념이다."}, {"en": "In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether.", "ko": "뉴스의 공급처가 얼마 없었던 과거에는, 사람들이 그들 자신의 신념과 상반되게 표현된 신념을 보게 될 수도 있는 주류 뉴스에 자신을 노출시키거나 뉴스를 전적으로 피할 수 있었다."}, {"en": "Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs.", "ko": "아주 많은 종류의 뉴스들이 매우 다양한 틈새 구독자들에게 끊임없이 이용 가능해지면서 사람들은 자신의 개인적 신념들을 지속적으로 확인해주는 뉴스의 공급처를 쉽게 찾을 수 있다."}, {"en": "This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.", "ko": "이것은 각자가 세상이 어떻게 돌아가는지에 대해 자신들이 옳고 다른 모든 사람들이 틀리다고 강하게 믿는 사람들의 많은 다양한 소집단을 만들 수 있는 가능성으로 이어진다."}],
+  gloss: [["fragmentation", "분열"], ["proliferation", "급증"], ["niche", "틈새"], ["selective exposure", "선택적 노출"], ["counter to", "~와 상반되게"]],
+  vocab: [
+    { w: 'selectively', p: '부', m: '선택적으로' },
+    { w: 'expose', p: '동', m: '노출시키다, 접하게 하다' },
+    { w: 'be around', p: '숙', m: '존재하다, 있어 오다' },
+    { w: 'fragmentation', p: '명', m: '분열, 잘게 나뉨' },
+    { w: 'audience', p: '명', m: '구독자, 시청자' },
+    { w: 'proliferation', p: '명', m: '급증, 확산' },
+    { w: 'exposure', p: '명', m: '노출, 접함' },
+    { w: 'psychological', p: '형', m: '심리학적인, 심리적인' },
+    { w: 'seek out', p: '숙', m: '~을 찾으려 하다, 찾아내다' },
+    { w: 'conform to', p: '숙', m: '~에 부합하다, 따르다' },
+    { w: 'existing', p: '형', m: '기존의, 현재 있는' },
+    { w: 'belief', p: '명', m: '신념, 믿음' },
+    { w: 'challenge', p: '동', m: '도전하다, 이의를 제기하다' },
+    { w: 'source', p: '명', m: '공급처, 출처' },
+    { w: 'mainstream', p: '형', m: '주류의' },
+    { w: 'counter to', p: '숙', m: '~와 상반되게, 반대로' },
+    { w: 'altogether', p: '부', m: '전적으로, 완전히' },
+    { w: 'constantly', p: '부', m: '끊임없이, 계속' },
+    { w: 'available', p: '형', m: '이용 가능한' },
+    { w: 'a full range of', p: '숙', m: '매우 다양한' },
+    { w: 'niche', p: '명', m: '틈새' },
+    { w: 'consistently', p: '부', m: '지속적으로, 일관되게' },
+    { w: 'confirm', p: '동', m: '확인해 주다, 확증하다' },
+    { w: 'lead to', p: '숙', m: '~로 이어지다' }
+  ],
+  map: {"sub": "글의 구조: 개념 → 과거와 현재 비교 → 결과", "core": {"t": "선택적 노출", "sub": "보고 싶은 뉴스만 본다", "k": "selective exposure", "s": [1, 2], "note": "<b>선택적 노출</b> — 신념에 맞는 정보는 찾고, 신념에 도전하는 정보는 피한다는 심리학적 개념이에요."}, "left": [{"t": "개념", "sub": "찾는 정보 vs 피하는 정보", "k": "seek out ↔ avoid", "s": [2], "note": "<b>개념</b> — <i>conforms to their existing belief systems</i>인 정보는 찾고, <i>challenges those beliefs</i>인 정보는 피해요."}, {"t": "더 중요해진 까닭", "sub": "구독자 분열과 선택의 급증", "k": "fragmentation · proliferation", "s": [1], "note": "<b>더 중요해진 까닭</b> — 오래된 생각이지만, 구독자가 나뉘고 고를 뉴스가 급증한 오늘날 훨씬 더 중요해졌어요."}], "right": [{"t": "비교 1 · 과거", "sub": "반대 의견을 만나거나 뉴스를 피하거나", "k": "few sources of news", "s": [3], "note": "<b>비교 1 · 과거</b> — 공급처가 적어서 주류 뉴스를 보면 자기와 다른 신념을 만나기 쉬웠고, 그게 싫으면 뉴스를 아예 피해야 했어요."}, {"t": "비교 2 · 오늘날", "sub": "내 생각에 맞는 뉴스를 쉽게 찾음", "k": "so many types of news", "s": [4], "note": "<b>비교 2 · 오늘날</b> — 뉴스 종류가 많아 자기 신념을 지속적으로 확인해 주는 공급처를 쉽게 찾을 수 있어요."}], "end": {"t": "결과 (요지)", "sub": "자기만 옳다고 믿는 작은 집단들", "k": "many different small groups", "s": [5], "note": "<b>결과(요지)</b> — 각자 자기는 옳고 다른 사람은 틀렸다고 믿는 작은 집단이 많이 생길 수 있어요."}},
+  quiz: [
+    {"type": "주제", "p": "윗글의 주제로 가장 적절한 것은?", "en": true, "o": ["why mainstream news is losing its accuracy", "the way people pick news that suits them and its effects", "the need to teach students how to read the news", "how news companies study the habits of niche audiences", "the role of psychologists in making news reliable"], "a": 1, "h": "개념을 설명하는 2번 문장과 결과를 말하는 5번 문장을 함께 담은 보기를 찾으세요.", "e": "글은 사람들이 <i>information that conforms to their existing belief systems</i>를 찾는다는 선택적 노출을 설명하고, 그 결과 자기만 옳다고 믿는 작은 집단들이 생길 수 있다고 끝나요. 이 두 가지를 모두 담은 것은 ②예요. ①③④⑤는 뉴스라는 소재만 가져온 오답이에요."},
+    {"type": "요지", "p": "윗글의 요지로 가장 적절한 것은?", "o": ["뉴스를 고를 때는 공급처가 믿을 만한지 먼저 확인해야 한다.", "뉴스의 종류가 많아질수록 사람들은 다양한 의견을 고르게 접한다.", "주류 뉴스는 틈새 구독자를 위한 뉴스보다 정확한 정보를 준다.", "사람들은 심리적으로 불안할 때 뉴스를 더 많이 찾는다.", "자기 신념에 맞는 뉴스만 고르기 쉬워져 사람들이 작은 집단으로 나뉠 수 있다."], "a": 4, "e": "2번 문장이 선택적 노출의 뜻을, 4번 문장이 오늘날 그것이 쉬워진 까닭을, 5번 문장이 <i>many different small groups of people</i>이 생길 수 있다는 결과를 말해요. ②는 글과 반대이고, ①③④는 글에 없는 내용이에요."},
+    {"type": "내용 이해", "p": "윗글에서 과거와 오늘날의 뉴스 환경을 비교하여 보여 주는 것으로 가장 적절한 것은?", "o": ["공급처가 늘어 자기 신념에 맞는 뉴스만 골라 보기가 쉬워졌다.", "과거 사람들은 오늘날보다 뉴스에 대한 관심이 훨씬 적었다.", "오늘날에는 주류 뉴스가 사라져 뉴스를 믿기 어려워졌다.", "과거에는 자기 생각과 같은 뉴스를 찾기가 지금보다 쉬웠다.", "뉴스가 많아져 사람들이 뉴스를 완전히 피하게 되었다."], "a": 0, "e": "과거에는 <i>few sources of news</i>뿐이어서 주류 뉴스를 보다가 반대 의견을 만나거나 뉴스를 아예 피해야 했어요. 지금은 <i>people can easily find a source of news</i>, 즉 자기 신념을 확인해 주는 공급처를 쉽게 찾아요."},
+    {"type": "내용 불일치", "p": "윗글의 내용과 일치하지 않는 것은?", "o": ["사람들이 뉴스를 선택적으로 접한다는 생각은 오래전부터 있었다.", "선택적 노출은 심리학적 개념이다.", "오늘날에는 많은 종류의 뉴스를 끊임없이 이용할 수 있다.", "자신들만 옳다고 믿는 작은 집단이 많이 생길 가능성이 있다.", "과거에는 뉴스의 공급처가 많아서 주류 뉴스를 볼 필요가 없었다."], "a": 4, "e": "3번 문장에서 과거는 <i>when there were few sources of news</i>, 즉 공급처가 얼마 없던 때라고 했으므로 ⑤는 글과 반대예요."},
+    {"type": "요약문 완성", "p": "윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?", "q": "As news outlets multiply, people can more easily choose content that <u>  (A)  </u> what they already think, which may <u>  (B)  </u> society into groups that are certain of their own views.", "en": true, "o": ["challenges — unite", "challenges — split", "supports — unite", "supports — split", "ignores — split"], "a": 3, "h": "(A)는 2번 문장에서 사람들이 어떤 정보를 찾는지, (B)는 5번 문장에서 무엇이 생기는지 보세요.", "e": "(A) 사람들이 찾는 것은 <i>conforms to their existing belief systems</i>인 정보이므로 이미 가진 생각을 <b>supports</b>(뒷받침하다)하는 내용이에요. (B) 그 결과 <i>many different small groups of people</i>이 생길 수 있으므로 사회를 <b>split</b>(나누다)할 수 있어요. ①② challenges는 사람들이 피하는 정보이고, ③ unite는 결과가 반대예요. ⑤ ignores는 자기 생각을 무시한다는 뜻이라 맞지 않아요. 요약문: 뉴스 매체가 늘면서 사람들은 이미 생각하는 것을 (A)뒷받침하는 내용을 더 쉽게 고를 수 있고, 이는 사회를 자기 견해를 확신하는 집단들로 (B)나눌 수 있다."},
+    {"type": "빈칸", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "Selective exposure is a psychological concept that says people seek out information that ______________ and avoid information that challenges those beliefs. In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether.", "en": true, "o": ["conforms to their existing belief systems", "casts doubt on their existing belief systems", "has nothing to do with their belief systems", "explains where their belief systems came from", "helps them replace their old belief systems"], "a": 0, "h": "빈칸 뒤의 and avoid와 서로 반대되는 짝을 생각해 보세요.", "e": "뒤의 <i>avoid information that challenges those beliefs</i>와 짝을 이루어, 피하는 것과 반대로 찾는 것은 자기 신념에 <b>부합하는</b> 정보예요. ②는 사람들이 피하는 쪽 정보예요."},
+    {"type": "빈칸", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with ______________. … Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs.", "en": true, "o": ["the falling number of people who read any news", "the fragmentation of audiences and the proliferation of choices", "the return of a few trusted sources of mainstream news", "the stricter control of the media by governments", "the rising price of newspapers and magazines"], "a": 1, "e": "뉴스를 골라 본다는 생각이 오늘날 더 중요해진 까닭은 구독자가 잘게 나뉘고 고를 수 있는 뉴스가 급증했기 때문이에요. 4번 문장의 <i>so many types of news</i>와 <i>niche audiences</i>가 이것을 다시 말해 줘요."},
+    {"type": "빈칸 · 변형", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs. In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. This leads to the possibility of creating many different small groups of people with each ______________ about how the world works.", "en": true, "o": ["curious to hear what the others think", "unsure which source it should trust", "trying to win over larger audiences", "willing to correct its mistaken ideas", "convinced that it alone has the right answer"], "a": 4, "h": "자기 신념을 늘 확인해 주는 뉴스만 보는 사람들이 어떤 태도를 갖게 될지 생각해 보세요. 정답은 원문과 다른 말로 쓰여 있어요.", "e": "원문은 <i>strongly believing they are correct and everyone else is wrong</i>(자신들은 옳고 다른 모든 사람은 틀렸다고 강하게 믿는)이에요. ⑤는 이것을 ‘자기 집단만 옳은 답을 가졌다고 확신하는’으로 바꿔 쓴 표현이에요. ①②④는 자기 신념을 확인해 주는 뉴스만 보는 상황과 맞지 않아요."},
+    {"type": "순서", "p": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?", "q": "<span class=\"box\">The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs.</span>(A) This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.<br><br>(B) In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether.<br><br>(C) Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs.", "o": ["(A) — (C) — (B)", "(B) — (A) — (C)", "(B) — (C) — (A)", "(C) — (A) — (B)", "(C) — (B) — (A)"], "a": 2, "h": "시간을 나타내는 말과 (A)의 This가 가리키는 내용을 찾아보세요.", "e": "주어진 글은 선택적 노출이라는 개념을 소개해요. (B) <i>In the past</i>로 공급처가 적던 때를 먼저 말하고 → (C) <i>Now</i>로 오늘날을 대비한 뒤 → (A) <i>This leads to</i>가 ‘신념을 확인해 주는 뉴스를 쉽게 찾는 것’을 받아 결과로 마무리해요. (A)의 This는 반대 의견을 만나게 되던 과거를 가리킬 수 없어요."},
+    {"type": "문장 삽입", "p": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?", "q": "<span class=\"box\">Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs.</span>The idea that people selectively expose themselves to news content has been around for a long time. ( ① ) It is even more important today with the fragmentation of audiences and the proliferation of choices. ( ② ) Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs. ( ③ ) In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. ( ④ ) This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works. ( ⑤ )", "o": ["①", "②", "③", "④", "⑤"], "a": 3, "e": "주어진 문장의 <i>Now</i>는 바로 앞 문장의 <i>In the past</i>와 짝을 이루고, 뒤 문장의 <i>This leads to</i>가 주어진 문장의 내용을 받으므로 ④가 알맞아요. ④에 넣지 않으면 This가 과거에 뉴스를 피하던 일을 가리키게 되어 어색해요. (원문의 첫 문장을 두 문장으로 나누어 조금 바꾼 지문이에요.)"},
+    {"type": "어휘 · (A)(B)(C)", "p": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?", "q": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the (A) [ fragmentation / integration ] of audiences and the proliferation of choices. … In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed (B) [ counter / close ] to their own — or they could avoid news altogether. Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently (C) [ confirms / questions ] their own personal set of beliefs.", "en": true, "o": ["fragmentation — counter — questions", "fragmentation — counter — confirms", "fragmentation — close — confirms", "integration — counter — questions", "integration — close — confirms"], "a": 1, "e": "(A) 많은 틈새 구독자로 나뉜 상황이므로 <b>fragmentation</b>(분열). (B) 주류 뉴스에서는 자기 신념과 <b>counter</b>(상반되는) 신념을 만날 수 있었기 때문에 그것이 싫으면 뉴스를 피해야 했어요. (C) 자기에게 맞는 뉴스를 찾는 것이므로 신념을 <b>confirms</b>(확인해 주는) 공급처예요."},
+    {"type": "어휘 · 밑줄", "p": "밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?", "q": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more ①<u>important</u> today with the fragmentation of audiences and the proliferation of choices. Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that ②<u>challenges</u> those beliefs. In the past when there were ③<u>numerous</u> sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. Now with so many types of news constantly ④<u>available</u> to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. This leads to the possibility of creating many different small groups of people with each strongly believing they are ⑤<u>correct</u> and everyone else is wrong about how the world works.", "o": ["①", "②", "③", "④", "⑤"], "a": 2, "h": "과거와 오늘날이 어떤 점에서 대비되는지 확인하세요.", "e": "③ <i>numerous</i> → <b>few</b>. 주류 뉴스를 보거나 아예 피하는 두 가지 길밖에 없었고, 다음 문장이 <i>Now with so many types of news</i>로 지금과 대비하므로 과거에는 공급처가 ‘적었다’가 되어야 해요."},
+    {"type": "어휘 · 변형", "p": "밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?", "q": "The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the ①<u>explosion</u> of choices. Selective exposure is a psychological concept that says people ②<u>look for</u> information that conforms to their existing belief systems and avoid information that challenges those beliefs. In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news ③<u>entirely</u>. Now with so many types of news constantly available to a full range of niche audiences, people can ④<u>barely</u> find a source of news that consistently confirms their own personal set of beliefs. This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is ⑤<u>mistaken</u> about how the world works.", "o": ["①", "②", "③", "④", "⑤"], "a": 3, "e": "④ <i>barely</i>(거의 ~ 않다) → <b>easily</b>(쉽게). 많은 종류의 뉴스를 끊임없이 이용할 수 있으므로 자기 신념에 맞는 공급처를 ‘쉽게’ 찾을 수 있어요. ① explosion은 proliferation, ② look for는 seek out, ③ entirely는 altogether, ⑤ mistaken은 wrong을 같은 뜻의 말로 바꾼 것이에요."},
+    {"type": "어법 · (A)(B)(C)", "p": "(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?", "q": "The idea that people selectively expose themselves to news content (A) [ has / have ] been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. … Now with so many types of news constantly (B) [ available / availably ] to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. This leads to the possibility of (C) [ creating / create ] many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.", "en": true, "o": ["has — available — creating", "has — available — create", "has — availably — creating", "have — available — create", "have — availably — creating"], "a": 0, "h": "(A)는 that절을 괄호로 묶고 진짜 주어를 찾으세요.", "e": "(A) 주어는 people이 아니라 문장 맨 앞의 <i>The idea</i>(단수)이므로 <b>has</b>. (B) ‘with + 명사 + 보어’에서 뉴스의 상태를 설명하는 자리이므로 형용사 <b>available</b>. (C) 전치사 of 뒤에서 목적어를 취하므로 동명사 <b>creating</b>."},
+    {"type": "어법 · 밑줄", "p": "밑줄 친 부분 중, 어법상 틀린 것은?", "q": "The idea ①<u>that</u> people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. Selective exposure is a psychological concept that says people ②<u>seek</u> out information that conforms to their existing belief systems and avoid information that challenges those beliefs. In the past when there were few sources of news, people could either expose ③<u>them</u> to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. Now with so many types of news constantly available to a full range of niche audiences, people can ④<u>easily</u> find a source of news that consistently confirms their own personal set of beliefs. This ⑤<u>leads</u> to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.", "o": ["①", "②", "③", "④", "⑤"], "a": 2, "e": "③ <i>them</i> → <b>themselves</b>. 노출시키는 주체와 노출되는 대상이 모두 사람들(<i>people</i>)로 같으므로 재귀대명사를 써야 해요. ① The idea의 내용을 설명하는 동격 접속사, ② people을 주어로 하는 동사, ④ 동사 find를 꾸미는 부사, ⑤ 앞 문장 내용을 받는 This에 맞춘 단수 동사예요."}
+  ],
+  order: [
+    {"s": 1, "c": ["The idea that people", "selectively expose themselves", "to news content", "has been around", "for a long time,", "but it is even more important today", "with the fragmentation of audiences", "and the proliferation of choices."]},
+    {"s": 2, "c": ["Selective exposure is", "a psychological concept", "that says people seek out", "information that conforms to", "their existing belief systems", "and avoid information", "that challenges those beliefs."]},
+    {"s": 3, "c": ["In the past", "when there were few sources of news,", "people could either expose themselves", "to mainstream news", "— where they would likely see", "beliefs expressed counter to their own", "— or they could avoid", "news altogether."]},
+    {"s": 4, "c": ["Now with so many types of news", "constantly available", "to a full range of", "niche audiences,", "people can easily find", "a source of news", "that consistently confirms", "their own personal set of beliefs."]},
+    {"s": 5, "c": ["This leads to the possibility", "of creating many different small groups", "of people", "with each strongly believing", "they are correct", "and everyone else is wrong", "about how the world works."]}
+  ],
+  challenge: [
+  { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true, o: ['Small Groups, Big Demand: How Divided Readers Created More News', 'Skipping the News Altogether: A Habit That Never Dies', 'One Story for All: How Mainstream News Brings Us Together', 'Is It True? Simple Ways to Check Your News Sources', 'More Channels, Less Common Ground: The Price of Picking Our News'], a: 4, e: '신념에 맞는 뉴스를 쉽게 찾게 되면서 <i>many different small groups of people</i>이 생길 수 있다는 글이므로, ‘채널은 많아졌지만 함께 서는 자리는 줄었다’고 표현한 ⑤가 알맞아요. ①은 원인과 결과를 뒤집었고, ②는 과거에 할 수 있었던 한 가지 선택만 다뤄요. ③은 구독자가 나뉜 상황을 반대로 읽은 것이고, ④는 글에 없는 내용이에요.' },
+  { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', q: 'In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that ______________. This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.', en: true, o: ['often presents beliefs counter to their own', 'gives equal space to every side of an issue', 'keeps telling them what they already hold true', 'makes them doubt how the world works', 'reaches the widest range of audiences'], a: 2, h: '빈칸 다음 문장이 어떤 결과를 말하는지 보고 거꾸로 생각해 보세요.', e: '원문은 <i>consistently confirms their own personal set of beliefs</i>(자신의 개인적 신념들을 지속적으로 확인해 주는)예요. ③은 이것을 ‘이미 사실이라고 여기는 것을 계속 들려주는’으로 바꿔 쓴 표현이에요. ①은 <i>counter to their own</i>을 가져왔지만 과거의 주류 뉴스에서 겪던 일이고, ②④⑤는 자기만 옳다고 믿게 된다는 결과로 이어지지 않아요.' },
+  { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', q: 'When the supply of news was <u>  (A)  </u>, it was hard to follow the news without meeting opposing views, but today’s variety allows people to stay <u>  (B)  </u> from them.', en: true, o: ['scarce — insulated', 'scarce — informed', 'plentiful — insulated', 'constant — insulated', 'constant — informed'], a: 0, e: '(A) 과거에는 <i>there were few sources of news</i>였으므로 뉴스 공급이 <b>scarce</b>(부족한)했어요. (B) 오늘날에는 자기 신념에 맞는 공급처를 쉽게 찾으므로 반대 의견과 <b>insulated</b>(차단된) 채로 지낼 수 있어요. ③ plentiful(풍부한)은 오늘날에 해당하는 말이라 반대예요. ④⑤의 constant(끊임없는)는 원문의 constantly를 이용한 함정으로 오늘날에 해당하는 말이고, ②⑤의 informed는 반대 의견을 알게 된다는 뜻이라 틀려요. 요약문: 뉴스 공급이 (A)부족했던 때에는 뉴스를 보면서 반대 의견을 피하기 어려웠지만, 오늘날의 다양성은 사람들이 반대 의견으로부터 (B)차단된 채로 있게 해 준다.' },
+  { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. Selective exposure is a psychological concept that says people seek out information that conforms to their ①<u>prior</u> belief systems and avoid information that challenges those beliefs. In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would ②<u>probably</u> see beliefs expressed counter to their own — or they could avoid news altogether. Now with so many types of news constantly available to a ③<u>wide</u> range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. This ④<u>rules out</u> the possibility of creating many different small groups of people with each ⑤<u>firmly</u> believing they are correct and everyone else is wrong about how the world works.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④ <b>rules out</b>(배제하다) → 원문은 <i>leads to</i>(~로 이어지다)예요. 자기 신념을 확인해 주는 뉴스만 보면 작은 집단들이 생길 가능성이 ‘생기는’ 것이지 없어지는 것이 아니에요. 나머지는 같은 뜻으로 바꾼 말이에요. ① prior = <i>existing</i>, ② probably = <i>likely</i>, ③ wide = <i>full</i>, ⑤ firmly = <i>strongly</i>.' },
+  { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?', q: 'Selective exposure is a psychological concept that ⓐ<u>saying</u> people seek out information that conforms to their existing belief systems and avoid information that challenges ⓑ<u>those</u> beliefs. In the past when there were few sources of news, people could either expose themselves to mainstream news — ⓒ<u>which</u> they would likely see beliefs expressed counter to their own — or they could avoid news altogether. Now with ⓓ<u>so</u> many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else ⓔ<u>is</u> wrong about how the world works.', o: ['1개', '2개', '3개', '4개', '5개'], a: 1, h: '관계사가 나오면 뒤에 이어지는 절에 빠진 것이 있는지 확인하세요.', e: '틀린 것은 ⓐ, ⓒ 2개예요. ⓐ 주격 관계대명사 that 뒤에 동사가 없으므로 <b>says</b>. ⓒ 뒤에 <i>they would likely see beliefs</i>라는 완전한 절이 오고 ‘주류 뉴스에서’라는 뜻이므로 관계부사 <b>where</b>. 맞는 것: ⓑ 앞의 신념 체계를 가리키는 복수 beliefs 앞의 those, ⓓ many를 꾸미는 so, ⓔ 단수 취급하는 everyone else에 맞춘 is예요.' },
+  { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?', q: 'The idea that people selectively expose themselves to news content has been around for a long time, but it is even more important today with the fragmentation of audiences and the proliferation of choices. ① Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs. ② In the past when there were few sources of news, people could either expose themselves to mainstream news — where they would likely see beliefs expressed counter to their own — or they could avoid news altogether. ③ Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. ④ Some sources of news for niche audiences ask readers to pay a monthly fee instead of showing them advertisements. ⑤ This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works.', o: ['①', '②', '③', '④', '⑤'], a: 3, e: '④는 글에 없는 문장이에요. 뉴스 공급처와 틈새 구독자라는 낱말은 같지만 요금 이야기라서, 자기 신념에 맞는 뉴스를 찾게 된다는 흐름에서 벗어나요. ④를 빼면 ⑤의 <i>This</i>가 ③의 내용을 바로 받아 자연스러워요.' },
+  { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">Back when only a handful of outlets existed, avoiding such information was hard unless one gave up on news entirely.</span>The idea that people selectively expose themselves to news content has been around for a long time. ( ① ) It is even more important today with the fragmentation of audiences and the proliferation of choices. ( ② ) Selective exposure is a psychological concept that says people seek out information that conforms to their existing belief systems and avoid information that challenges those beliefs. ( ③ ) Today, by contrast, with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs. ( ④ ) This leads to the possibility of creating many different small groups of people with each strongly believing they are correct and everyone else is wrong about how the world works. ( ⑤ )', o: ['①', '②', '③', '④', '⑤'], a: 2, e: '주어진 문장의 <b>such information</b>은 ③ 앞 문장의 <i>information that challenges those beliefs</i>를 가리켜요. 또 ③ 뒤의 <b>Today, by contrast</b>는 공급처가 적던 때와 대비되므로 그 앞에 과거 이야기가 있어야 해요. ①②에서는 such information이 가리킬 말이 아직 없고, ④에 넣으면 뒤의 <i>This</i>가 가리키는 내용이 끊겨요. (원문 3번 문장을 바꿔 쓰고 첫 문장과 연결어를 조금 바꾼 지문이에요.)' },
+  { type: '함축 의미 · 변형', p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?', q: 'In the past when there were few sources of news, people <u>had only two doors to choose from</u>. Now with so many types of news constantly available to a full range of niche audiences, people can easily find a source of news that consistently confirms their own personal set of beliefs.', en: true, o: ['They could pick whatever news agreed with their beliefs.', 'They had to go out to get the news in person.', 'They were asked to support one of two political sides.', 'They read mainstream news and niche news in turn.', 'They had to risk meeting opposing views or go without news.'], a: 4, h: '원문 3번 문장에서 과거 사람들이 할 수 있었던 두 가지를 정리해 보세요.', e: '‘두 개의 문밖에 없었다’는 원문 3번 문장의 either와 or를 비유로 바꾼 말이에요. 주류 뉴스를 보면서 자기와 다른 신념을 만날 수 있거나, 뉴스를 아예 피하는 두 가지뿐이었다는 뜻이므로 ⑤가 알맞아요. ①은 오늘날의 상황이고, ②는 door를 글자 그대로 읽은 것이며, ③④는 글에 근거가 없어요.' },
+  { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?', q: '(a) 선택적 노출은 사람들이 자기 생각과 맞는 정보를 찾고 그렇지 않은 정보는 멀리한다는 개념이다.<br>(b) 사람들이 뉴스를 골라서 접한다는 생각은 최근에 와서야 등장했다.<br>(c) 과거에 주류 뉴스를 보는 사람은 자기 신념과 어긋나는 신념을 보게 되기 쉬웠다.<br>(d) 오늘날 틈새 구독자가 고를 수 있는 뉴스의 종류는 점점 줄어들고 있다.<br>(e) 뉴스로 갈라진 작은 집단들은 서로 다른 집단도 옳을 수 있다고 생각한다.', o: ['1개', '2개', '3개', '4개', '5개'], a: 1, e: '일치하는 것은 (a)(c) 2개예요. (a) 2번 문장의 정의와 같아요. (c) <i>they would likely see beliefs expressed counter to their own</i>. (b) <i>has been around for a long time</i>이므로 오래된 생각이에요. (d) 선택은 줄어든 것이 아니라 급증(<i>proliferation</i>)했어요. (e) 다른 모든 사람이 틀렸다고 믿는다고 했어요.' },
+  { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?', o: ['유진: 뉴스 공급처가 늘어도 내 생각과 다른 의견을 만날 일은 오히려 줄 수 있겠네.', '하람: 예전에는 뉴스가 적어서 내 신념에 맞는 것만 골라 보기가 더 쉬웠겠구나.', '지안: 뉴스 종류가 늘면 사람들은 저절로 여러 입장을 고르게 접하게 된다는 말이네.', '도현: 선택적 노출은 뉴스 종류가 많아진 뒤에야 처음 나온 생각이구나.', '세아: 작은 집단이 많아질수록 서로의 의견을 더 존중하게 된다는 뜻이야.'], a: 0, h: '과거와 오늘날 가운데 언제 반대 의견을 피하기가 더 쉬운지 따져 보세요.', e: '공급처가 많아지면 자기 신념을 확인해 주는 곳을 <i>easily find</i>할 수 있으므로, 뉴스가 늘어도 반대 의견을 만날 일은 줄어들 수 있어요. ②는 과거와 현재가 바뀌었고, ③은 글의 결과와 반대예요. ④ 이 생각은 오래전부터 있었고, ⑤ 집단들은 서로 틀렸다고 믿는다고 했어요.' }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "selectively": "/assets/say/selectively.mp3",
+  "expose": "/assets/say/expose.mp3",
+  "be around": "/assets/say/be-around.mp3",
+  "fragmentation": "/assets/say/fragmentation.mp3",
+  "audience": "/assets/say/audience.mp3",
+  "proliferation": "/assets/say/proliferation.mp3",
+  "exposure": "/assets/say/exposure.mp3",
+  "psychological": "/assets/say/psychological.mp3",
+  "seek out": "/assets/say/seek-out.mp3",
+  "conform to": "/assets/say/conform-to.mp3",
+  "existing": "/assets/say/existing.mp3",
+  "belief": "/assets/say/belief.mp3",
+  "challenge": "/assets/say/challenge.mp3",
+  "source": "/assets/say/source.mp3",
+  "mainstream": "/assets/say/mainstream.mp3",
+  "counter to": "/assets/say/counter-to.mp3",
+  "altogether": "/assets/say/altogether.mp3",
+  "constantly": "/assets/say/constantly.mp3",
+  "available": "/assets/say/available.mp3",
+  "a full range of": "/assets/say/a-full-range-of.mp3",
+  "niche": "/assets/say/niche.mp3",
+  "consistently": "/assets/say/consistently.mp3",
+  "confirm": "/assets/say/confirm.mp3",
+  "lead to": "/assets/say/lead-to.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/29/s1.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/29/s2.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/29/s3.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/29/s4.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/29/s5.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

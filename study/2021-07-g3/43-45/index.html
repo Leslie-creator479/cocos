@@ -1,0 +1,1031 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2021 7월 고3 43~45번 · 두 러닝백의 우정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ["2021 7월 학력평가 · 고3", "43~45번 · 장문"],
+  h1: "Sayers와 Piccolo: 두 선수는 어떻게 서로의 가장 소중한 친구가 되었을까?",
+  enTitle: "More Than Teammates: The Friendship of Sayers and Piccolo",
+  gist: "인종이 다른 두 러닝백 Sayers와 Piccolo는 룸메이트로 지내며 깊은 친구가 되었다. Piccolo가 암과 싸우는 동안 Sayers는 그의 곁을 지켰고, 자신이 받은 상을 그에게 바쳤다.",
+  footer: '지문 출처: 2021년 7월 전국연합학력평가 고3 43~45번',
+  brief: {"one": "인종이 달랐던 두 미식축구 선수가 룸메이트로 지내며 <b>둘도 없는 친구</b>가 된 이야기예요. Piccolo가 암과 싸우는 동안 Sayers는 곁을 지켰고, 자기가 받은 상을 <b>친구에게 바쳤어요</b>.", "flow": [{"s": [1, 2, 3, 4, 5, 6], "t": "특별한 룸메이트", "d": "Sayers는 흑인, Piccolo는 백인이었어. 같은 팀에서 뛰는 일은 흔했지만, 원정 경기에서 방을 함께 쓴 건 프로 미식축구에서 처음이었어."}, {"s": [7, 8, 9], "t": "금방 친해진 두 사람", "d": "둘 다 다른 인종의 사람과 가깝게 지낸 경험이 거의 없었어. 그런데도 만나자마자 친구가 되고 아주 가까워졌어."}, {"s": [10, 11, 12, 13], "turn": "그런데", "t": "Piccolo의 투병", "d": "1969년에 Piccolo가 암 진단을 받았어. Sayers는 자주 비행기를 타고 가서 친구의 머리맡을 지켰어."}, {"s": [14, 15, 16, 17, 18, 19, 20], "t": "눈물의 수상 소감", "d": "넷이 함께 가기로 한 만찬에 Piccolo는 너무 아파서 못 왔어. Sayers는 울면서 이 상은 나보다 더 용기 있는 Brian을 위해 받겠다고 말했어."}, {"s": [21, 22, 23, 24], "turn": "결국", "t": "영원히 남은 친구", "d": "얼마 뒤 Piccolo는 세상을 떠났어. 하지만 두 사람이 나눈 진실한 애정은 Sayers의 마음에 영원히 남아."}], "keys": [["roommates", "방을 함께 쓰는 사이"], ["courage", "용기"], ["a true and caring love", "진실하고 배려하는 애정"]], "tips": [["6번", "<i>which was a first</i> → which는 앞 내용 전체, 곧 ‘원정 경기에서 방을 함께 쓴 것’을 가리켜요. <i>a first</i>는 ‘처음 있는 일’이라는 뜻이에요."], ["12번", "<i>It was during this time … that</i> → ‘바로 이 시기에 ~했다’라고 때를 강조하는 구문이에요. 중간의 when절은 <i>this time</i>이 어떤 때인지 설명해요."], ["14번", "<i>was to receive</i> → be동사 + to부정사로 ‘~할 예정이었다’라는 뜻이에요. ‘받는 것이었다’로 읽지 않도록 해요."], ["17~22번", "he·his가 누구인지 확인하며 읽어요. 20번의 <i>he</i>와 22번의 <i>His memory</i>는 말하는 Sayers가 아니라 Piccolo를 가리켜요. His memory는 ‘그에 대한 기억’이에요."]], "ask": [["Sayers는 왜 Piccolo를 위해 상을 받겠다고 했을까?", "병과 싸우는 Piccolo가 그 자리에 있는 누구보다도 용기 있는 사람이라고 생각했기 때문이에요. (17~20번)"], ["두 사람이 처음에 특별했던 까닭은 뭘까?", "흑인과 백인 선수가 원정 경기에서 방을 함께 쓴 것이 프로 미식축구에서 처음 있는 일이었기 때문이에요. (5~6번)"]]},
+  sentences: [{"en": "Gayle Sayers was one of the best running backs the Chicago Bears ever had.", "ko": "Gayle Sayers는 Chicago Bears가 보유했던 최고의 러닝백 중 하나였다."}, {"en": "He was black.", "ko": "그는 흑인이었다."}, {"en": "In 1967, Sayers’ teammate in the backfield was another great running back by the name of Brian Piccolo.", "ko": "1967년에 백 필드에서 뛰는 Sayers의 팀 동료는 Brian Piccolo라는 이름의 또 하나의 훌륭한 러닝백이었다."}, {"en": "Piccolo was white.", "ko": "Piccolo는 백인이었다."}, {"en": "Blacks and whites often played on the same professional teams, but these two athletes were different.", "ko": "흑인과 백인은 종종 같은 프로팀에서 뛰긴 했지만, 이 두 선수는 달랐다."}, {"en": "They were roommates on away games, which was a first for race relations in professional football.", "ko": "그들은 원정 경기 때 룸메이트로 지냈는데, 그것은 프로 미식축구에서의 인종 관계에 있어서 처음 있는 일이었다."}, {"en": "Sayers had never had a close relationship with any white man before, except with George Halas, the head coach of the Bears.", "ko": "Sayers는 Bears의 감독이었던 George Halas를 제외하고, 이전에는 어떤 백인과도 친밀한 관계를 형성하지 않았었다."}, {"en": "And Piccolo admitted that he had never really known a black person during his lifetime.", "ko": "그리고 Piccolo는 그의 일생 동안 흑인을 제대로 알았던 적이 없었음을 인정했다."}, {"en": "These two athletes became friends immediately and grew exceptionally close.", "ko": "이 두 선수는 바로 친구가 되었고 매우 친해졌다."}, {"en": "During the 1969 season, Brian Piccolo was diagnosed as having cancer.", "ko": "1969년 시즌 중에 Brian Piccolo는 암 진단을 받았다."}, {"en": "Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field.", "ko": "비록 그가 시즌을 끝까지 뛰려고 노력했지만, Piccolo는 경기장에서보다 병원에서 더 많이 있었다."}, {"en": "It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship.", "ko": "Piccolo가 병마와 싸우면서 매일 깊은 우울증과도 싸우고 있었던 바로 이 시기에 이 두 선수는 매우 특별한 관계를 맺었다."}, {"en": "Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s weakened body tighter and tighter.", "ko": "암이 Piccolo의 약해진 몸을 점점 더 지배함에 따라, 자주 Sayers는 비행기를 타고 가서 그의 친구의 머리맡을 지켰다."}, {"en": "Sayers and Piccolo, and their wives, had made plans to sit together at the annual Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most courageous player in professional football.”", "ko": "Sayers와 Piccolo 그리고 그들의 부인들은 뉴욕에서 열리는 연례 Professional Football Writers’ Banquet에 동석할 계획을 세웠고, 그곳에서 Gayle Sayers는 “프로 미식축구에서 가장 용기 있는 선수”로 George S. Halas 상을 받을 예정이었다."}, {"en": "By the time of the banquet, Piccolo was too sick to attend.", "ko": "그 만찬 무렵, Piccolo는 너무 아파서 참석할 수 없었다."}, {"en": "When Sayers stood to receive his award at the banquet, tears began to flow.", "ko": "Sayers가 만찬에서 그의 상을 받기 위해 일어서자 눈물이 흘러내리기 시작했다."}, {"en": "Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I accept this award not for me, but for Brian Piccolo.", "ko": "Sayers는 눈물에 목이 멘 채 말했다, “여러분은 저에게 이 상을 주심으로써 저를 추켜세워 주시지만, 저는 저를 위해서가 아니라 Brian Piccolo를 위해 이 상을 받겠다고 여러분께 말씀드립니다."}, {"en": "However, Brian cannot be here tonight.", "ko": "하지만 Brian은 오늘 밤 이 자리에 올 수가 없습니다."}, {"en": "He is too ill.", "ko": "그는 너무 아픕니다."}, {"en": "But he is a man who has more courage than any of us here tonight.”", "ko": "하지만 그는 오늘 밤 이곳에 있는 우리 중 그 어떤 누구보다도 더 용기 있는 사람입니다.”"}, {"en": "Shortly after that memorable night, Brian Piccolo died.", "ko": "기억에 남을 그 밤이 지나고 얼마 안 있어, Brian Piccolo는 세상을 떠났다."}, {"en": "His memory will forever be etched in the heart of Gayle Sayers.", "ko": "그에 대한 기억은 Gayle Sayers의 마음에 영원히 새겨질 것이다."}, {"en": "Piccolo and Sayers had cultivated more than a superficial, tough-guy relationship.", "ko": "Piccolo와 Sayers는 피상적이고 거친 사내 간의 관계 이상의 것을 쌓았다."}, {"en": "Although tough and competitive men to the core, a true and caring love had developed between these two strong athletes.", "ko": "비록 뼛속까지 거칠고 경쟁심이 강한 사람들이었지만 진실하고 배려하는 애정이 이 두 강인한 선수들 사이에 생겼다."}],
+  gloss: [["etch", "새기다"], ["running back", "러닝백(공을 들고 달리는 공격수)"], ["play out", "(경기·시즌을) 끝까지 뛰다"], ["to the core", "속속들이, 뼛속까지"]],
+  vocab: [
+    { w: 'teammate', p: '명', m: '팀 동료' },
+    { w: 'by the name of', p: '숙', m: '~라는 이름의' },
+    { w: 'athlete', p: '명', m: '운동선수' },
+    { w: 'race relations', p: '숙', m: '인종 관계' },
+    { w: 'admit', p: '동', m: '인정하다' },
+    { w: 'lifetime', p: '명', m: '일생, 평생' },
+    { w: 'immediately', p: '부', m: '즉시, 바로' },
+    { w: 'exceptionally', p: '부', m: '유난히, 매우' },
+    { w: 'diagnose', p: '동', m: '진단하다' },
+    { w: 'play out', p: '숙', m: '(경기·시즌을) 끝까지 뛰다' },
+    { w: 'battle', p: '동', m: '~와 싸우다' },
+    { w: 'depression', p: '명', m: '우울증' },
+    { w: 'frequently', p: '부', m: '자주, 빈번히' },
+    { w: 'bedside', p: '명', m: '머리맡, 침대 곁' },
+    { w: 'grip', p: '동', m: '꽉 붙잡다, 지배하다' },
+    { w: 'annual', p: '형', m: '연례의, 해마다 열리는' },
+    { w: 'banquet', p: '명', m: '만찬, 연회' },
+    { w: 'courageous', p: '형', m: '용기 있는' },
+    { w: 'choke', p: '동', m: '(목이) 메다' },
+    { w: 'flatter', p: '동', m: '추켜세우다, 아첨하다' },
+    { w: 'memorable', p: '형', m: '기억에 남을' },
+    { w: 'etch', p: '동', m: '새기다' },
+    { w: 'cultivate', p: '동', m: '(관계를) 쌓다, 기르다' },
+    { w: 'superficial', p: '형', m: '피상적인, 겉으로만의' },
+    { w: 'competitive', p: '형', m: '경쟁심이 강한' },
+    { w: 'to the core', p: '숙', m: '속속들이, 뼛속까지' }
+  ],
+  map: {"sub": "글의 흐름: 만남 → 투병 → 만찬의 밤 → 영원한 기억", "core": {"t": "Sayers와 Piccolo의 우정", "k": "a true and caring love", "s": [9, 24], "note": "<b>Sayers와 Piccolo의 우정</b> — 같은 팀의 두 러닝백이 바로 친구가 되어(<i>became friends immediately</i>) 진실하고 배려하는 애정을 쌓아 간 이야기예요."}, "left": [{"t": "만남", "sub": "원정 경기 룸메이트", "k": "roommates on away games", "s": [1, 2, 3, 4, 5, 6], "note": "<b>만남</b> — 흑인 선수 Sayers와 백인 선수 Piccolo가 원정 경기에서 방을 함께 썼어요. 프로 미식축구의 인종 관계에서 <i>a first</i>, 처음 있는 일이었어요."}, {"t": "가까워짐", "sub": "낯설었지만 바로 친구로", "k": "grew exceptionally close", "s": [7, 8, 9], "note": "<b>가까워짐</b> — Sayers는 Halas 코치 말고는 백인과 가까이 지낸 적이 없었고, Piccolo도 흑인을 제대로 알았던 적이 없었어요. 그런데도 두 사람은 바로 친구가 되었어요."}], "right": [{"t": "투병", "sub": "친구의 머리맡을 지킴", "k": "at the bedside of his friend", "s": [10, 11, 12, 13], "note": "<b>투병</b> — 1969년 시즌 중 Piccolo가 암 진단을 받았어요. Sayers는 자주 비행기를 타고 가 <i>at the bedside of his friend</i>, 친구의 머리맡을 지켰어요."}, {"t": "만찬의 밤", "sub": "친구에게 바친 상", "k": "not for me, but for Brian Piccolo", "s": [14, 15, 16, 17, 18, 19, 20], "note": "<b>만찬의 밤</b> — 함께 앉기로 한 자리에 Piccolo는 오지 못했어요. Sayers는 눈물을 흘리며 상을 Piccolo를 위해 받겠다고 말했어요."}], "end": {"t": "영원한 기억", "sub": "마음에 새겨진 친구", "k": "forever be etched in the heart", "s": [21, 22, 23, 24], "note": "<b>영원한 기억</b> — 얼마 뒤 Piccolo는 세상을 떠났지만, 그에 대한 기억은 Sayers의 마음에 영원히 남아요. 겉으로만 친한 사이가 아니라 <i>a true and caring love</i>를 나눈 사이였어요."}},
+  quiz: [
+    {"type": "주제", "p": "윗글의 주제로 가장 적절한 것은?", "en": true, "o": ["the training that two running backs did together", "the history of awards in professional football", "the rivalry of two players seeking one position", "the ways athletes return to the field after illness", "the deep friendship between two football teammates"], "a": 4, "e": "두 러닝백이 바로 친구가 되고, 투병 중에도 <i>a very special relationship</i>을 나누고, <i>a true and caring love</i>를 쌓았다는 이야기예요. ②④는 상과 병이라는 소재만 가져온 오답이고, ③처럼 자리를 두고 다투었다는 내용은 없어요."},
+    {"type": "요지", "p": "윗글의 요지로 가장 적절한 것은?", "o": ["뛰어난 선수가 되려면 부상과 병을 이겨 내는 힘이 필요하다.", "두 선수는 서로 다른 배경을 넘어 진실하고 깊은 우정을 나누었다.", "팀의 성적은 선수들을 이끄는 감독의 지도력에 달려 있다.", "상은 실력보다 동료에게 얻은 인기를 기준으로 주어야 한다.", "운동선수는 힘든 마음을 겉으로 드러내지 않는 편이 좋다."], "a": 1, "h": "마지막 두 문장이 두 사람의 관계를 어떻게 정리하는지 보세요.", "e": "글은 <i>a true and caring love had developed between these two strong athletes</i>로 끝나요. 다른 인종의 사람과 가까이 지낸 경험이 거의 없던 두 사람이 깊은 우정을 쌓았다는 ②가 알맞아요."},
+    {"type": "내용 이해", "p": "윗글에서 이 두 선수가 달랐다(these two athletes were different)고 한 까닭으로 가장 적절한 것은?", "o": ["두 사람이 팀에서 맡은 역할이 서로 달랐기 때문에", "두 사람의 실력이 다른 선수들보다 훨씬 뛰어났기 때문에", "두 사람이 원정 경기에는 거의 참가하지 않았기 때문에", "흑인과 백인 선수가 방을 함께 쓴 것은 처음이었기 때문에", "흑인과 백인 선수가 한 팀에서 뛴 것은 처음이었기 때문에"], "a": 3, "h": "바로 다음 문장이 그 까닭을 설명해요.", "e": "다음 문장에서 <i>They were roommates on away games, which was a first for race relations in professional football</i>이라고 했어요. ⑤는 함정이에요. 흑인과 백인은 이미 <i>often played on the same professional teams</i>라고 했으니 한 팀에서 뛰는 것은 처음이 아니었어요. ① 두 사람은 모두 러닝백이었어요."},
+    {"type": "내용 불일치", "p": "윗글의 내용과 일치하지 않는 것은?", "o": ["Sayers는 Piccolo를 만나기 전에 여러 백인과 가까이 지냈다.", "George Halas는 Chicago Bears의 감독이었다.", "Piccolo는 1969년 시즌 중에 암 진단을 받았다.", "Sayers는 비행기를 타고 가서 Piccolo의 곁을 자주 지켰다.", "Sayers는 상을 받으려고 일어섰을 때 눈물을 흘렸다."], "a": 0, "e": "7번 문장에서 Sayers는 <i>except with George Halas</i>, 곧 Halas 코치를 빼고는 어떤 백인과도 가까이 지낸 적이 없었다고 했으므로 ①은 글과 달라요."},
+    {"type": "요약문 완성", "p": "윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?", "q": "Although neither man had known people of the other race well, Sayers and Piccolo built an unusually <u>  (A)  </u> bond, and Sayers offered his friend constant <u>  (B)  </u> while he was fighting cancer.", "en": true, "o": ["fragile — support", "formal — advice", "strong — support", "strong — criticism", "fragile — criticism"], "a": 2, "h": "(A)는 9번 문장, (B)는 13번 문장에서 Sayers가 한 행동을 보세요.", "e": "(A) 두 사람은 <i>grew exceptionally close</i>, 매우 친해졌으므로 <b>strong</b>(강한). (B) Sayers는 자주 비행기를 타고 가 <i>at the bedside of his friend</i>, 친구의 머리맡을 지켰으므로 <b>support</b>(힘이 되어 줌). ①⑤의 fragile(깨지기 쉬운)은 반대이고, ② formal(형식적인)도 진실한 애정이라는 내용과 어긋나요. 요약문: 두 사람 모두 다른 인종의 사람을 잘 알지 못했지만, Sayers와 Piccolo는 유난히 (A)강한 유대를 쌓았고, Sayers는 친구가 암과 싸우는 동안 한결같이 (B)힘이 되어 주었다."},
+    {"type": "빈칸", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "During the 1969 season, Brian Piccolo was diagnosed as having cancer. Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field. It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes ______________. Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s weakened body tighter and tighter.", "en": true, "o": ["gave up football together for good", "shared a very special relationship", "blamed each other for lost games", "competed for the same award", "stayed in the same hospital room"], "a": 1, "h": "빈칸 뒤 문장에서 Sayers가 친구를 위해 무엇을 했는지 보세요.", "e": "빈칸 뒤에서 Sayers가 자주 비행기를 타고 가 친구의 머리맡을 지켰다고 했으므로, 두 사람이 <b>매우 특별한 관계를 나누었다</b>는 말이 알맞아요. ⑤는 hospital을 가져온 함정인데, Sayers는 입원한 것이 아니라 찾아간 것이에요."},
+    {"type": "빈칸", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "Shortly after that memorable night, Brian Piccolo died. His memory will forever be etched in the heart of Gayle Sayers. Piccolo and Sayers had cultivated ______________. Although tough and competitive men to the core, a true and caring love had developed between these two strong athletes.", "en": true, "o": ["nothing beyond a working partnership", "a rivalry that divided the whole team", "a habit of hiding their pain from others", "a friendship that existed only for the fans", "more than a superficial, tough-guy relationship"], "a": 4, "e": "다음 문장에서 두 사람 사이에 <i>a true and caring love</i>가 생겼다고 했으므로, <b>피상적이고 거친 사내들의 관계 이상</b>을 쌓았다는 ⑤가 알맞아요. ①④는 겉으로만 가까운 사이라는 뜻이라 반대예요."},
+    {"type": "빈칸 · 변형", "p": "빈칸에 들어갈 말로 가장 적절한 것은?", "q": "Blacks and whites often played on the same professional teams, but these two athletes were different. They were roommates on away games, which was a first for race relations in professional football. Sayers had never had a close relationship with any white man before, except with George Halas, the head coach of the Bears. And Piccolo admitted that he had never really known a black person during his lifetime. These two athletes ______________. During the 1969 season, Brian Piccolo was diagnosed as having cancer. Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field. It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship. Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s weakened body tighter and tighter.", "en": true, "o": ["kept a polite distance from each other", "asked the coach for separate rooms", "drifted apart once the season was over", "hit it off at once and formed a rare bond", "fought over who was the better runner"], "a": 3, "h": "뒤에 이어지는 투병 이야기에서 두 사람의 사이가 어땠는지 떠올려 보세요. 정답은 원문과 다른 말로 쓰여 있어요.", "e": "원문은 <i>became friends immediately and grew exceptionally close</i>(바로 친구가 되었고 매우 친해졌다)예요. ④의 hit it off at once는 ‘만나자마자 죽이 맞았다’, a rare bond는 ‘보기 드문 유대’라는 뜻이라 같은 말이에요. ①②③은 뒤에 나오는 <i>a very special relationship</i>과 맞지 않아요."},
+    {"type": "순서", "p": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?", "q": "<span class=\"box\">Sayers and Piccolo, and their wives, had made plans to sit together at the annual Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most courageous player in professional football.” By the time of the banquet, Piccolo was too sick to attend.</span>(A) When Sayers stood to receive his award at the banquet, tears began to flow. Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I accept this award not for me, but for Brian Piccolo.<br><br>(B) Shortly after that memorable night, Brian Piccolo died. His memory will forever be etched in the heart of Gayle Sayers. Piccolo and Sayers had cultivated more than a superficial, tough-guy relationship.<br><br>(C) However, Brian cannot be here tonight. He is too ill. But he is a man who has more courage than any of us here tonight.”", "o": ["(A) — (C) — (B)", "(B) — (A) — (C)", "(B) — (C) — (A)", "(C) — (A) — (B)", "(C) — (B) — (A)"], "a": 0, "h": "(C)의 <i>However</i>가 누구에 대한 말 뒤에 이어지는지, (B)의 <i>that memorable night</i>이 어떤 밤인지 보세요.", "e": "Piccolo가 만찬에 오지 못함 → (A) Sayers가 일어나 눈물을 흘리며 Piccolo를 위해 상을 받겠다고 말을 시작 → (C) <i>However, Brian cannot be here tonight</i>로 말을 이어 감 → (B) <i>Shortly after that memorable night</i>, 그 밤이 지난 뒤의 일이에요."},
+    {"type": "문장 삽입", "p": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?", "q": "<span class=\"box\">By the time of the banquet, Piccolo was too sick to attend.</span>Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field. ( ① ) It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship. ( ② ) Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s weakened body tighter and tighter. ( ③ ) Sayers and Piccolo, and their wives, had made plans to sit together at the annual Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most courageous player in professional football.” ( ④ ) When Sayers stood to receive his award at the banquet, tears began to flow. ( ⑤ ) Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I accept this award not for me, but for Brian Piccolo.”", "o": ["①", "②", "③", "④", "⑤"], "a": 3, "h": "<i>the banquet</i>처럼 the가 붙으려면 그 만찬이 앞에 먼저 나와야 해요.", "e": "주어진 문장의 <i>the banquet</i>은 ④ 앞 문장에서 처음 소개된 뉴욕의 만찬을 받아요. 함께 앉을 계획이었지만 Piccolo가 참석하지 못했고, 그래서 Sayers가 혼자 상을 받으며 눈물을 흘리는 장면으로 이어져요. ⑤는 이미 만찬에서 상을 받는 장면 뒤라 어색해요."},
+    {"type": "어휘 · (A)(B)(C)", "p": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?", "q": "These two athletes became friends immediately and grew exceptionally (A) [ close / distant ]. … Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s (B) [ weakened / strengthened ] body tighter and tighter. … Although tough and competitive men to the core, a true and (C) [ caring / indifferent ] love had developed between these two strong athletes.", "en": true, "o": ["close — weakened — caring", "close — strengthened — caring", "close — weakened — indifferent", "distant — weakened — indifferent", "distant — strengthened — caring"], "a": 0, "e": "(A) 바로 친구가 되었으므로 <b>close</b>(친한). (B) 암이 몸을 점점 더 지배해 가므로 <b>weakened</b>(약해진). (C) <i>true</i>와 나란히 두 사람의 애정을 나타내므로 <b>caring</b>(배려하는)이에요. indifferent는 ‘무관심한’이라는 뜻이에요."},
+    {"type": "어휘 · 밑줄", "p": "밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?", "q": "And Piccolo ①<u>admitted</u> that he had never really known a black person during his lifetime. These two athletes became friends immediately and grew exceptionally close. … It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very ②<u>special</u> relationship. … Sayers and Piccolo, and their wives, had made plans to sit together at the annual Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most ③<u>courageous</u> player in professional football.” By the time of the banquet, Piccolo was too ④<u>sick</u> to attend. … Shortly after that memorable night, Brian Piccolo died. His memory will ⑤<u>barely</u> be etched in the heart of Gayle Sayers.", "o": ["①", "②", "③", "④", "⑤"], "a": 4, "h": "두 사람의 사이가 얼마나 가까웠는지 생각하며 끝까지 읽어 보세요.", "e": "⑤ <i>barely</i>(거의 ~않게) → <b>forever</b>(영원히). 매우 특별한 관계를 나눈 친구가 세상을 떠났으므로, 그에 대한 기억은 Sayers의 마음에 ‘영원히’ 새겨진다고 해야 해요."},
+    {"type": "어휘 · 변형", "p": "밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?", "q": "Blacks and whites often played on the same professional teams, but these two athletes were ①<u>unusual</u>. They were roommates on away games, which was a first for race relations in professional football. … These two athletes became friends ②<u>instantly</u> and grew exceptionally close. During the 1969 season, Brian Piccolo was diagnosed as having cancer. Although he ③<u>refused</u> to play out the season, Piccolo was in the hospital more than he was on the playing field. It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship. Frequently, Sayers flew to be at the bedside of his friend, as the cancer ④<u>seized</u> Piccolo’s weakened body tighter and tighter. … By the time of the banquet, Piccolo was too sick to attend. When Sayers stood to receive his award at the banquet, tears began to ⑤<u>fall</u>.", "o": ["①", "②", "③", "④", "⑤"], "a": 2, "h": "밑줄 친 말을 넣었을 때 한 문장 안의 앞뒤 내용이 자연스럽게 이어지는지 하나씩 확인해 보세요.", "e": "③ <i>refused</i>(거부했다) → <b>fought</b>(애썼다). <i>Although</i>로 이어지므로 ‘시즌을 끝까지 뛰려고 애썼지만, 경기장보다 병원에 더 많이 있었다’가 되어야 해요. ① unusual = different, ② instantly = immediately, ④ seized = gripped, ⑤ fall = flow로 바꾼 말이라 모두 적절해요."},
+    {"type": "어법 · (A)(B)(C)", "p": "(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?", "q": "They were roommates on away games, (A) [ that / which ] was a first for race relations in professional football. … And Piccolo admitted that he had never really known a black person (B) [ during / while ] his lifetime. … During the 1969 season, Brian Piccolo was (C) [ diagnosing / diagnosed ] as having cancer.", "en": true, "o": ["that — during — diagnosed", "which — during — diagnosed", "which — while — diagnosed", "which — during — diagnosing", "that — while — diagnosing"], "a": 1, "e": "(A) 쉼표 뒤에서 앞 절 전체를 받는 계속적 용법이므로 <b>which</b>. that은 이 자리에 쓰지 않아요. (B) 뒤에 명사구 <i>his lifetime</i>만 있으므로 전치사 <b>during</b>. (C) Piccolo가 암이라고 ‘진단받은’ 것이므로 수동태 <b>diagnosed</b>예요."},
+    {"type": "어법 · 밑줄", "p": "밑줄 친 부분 중, 어법상 틀린 것은?", "q": "In 1967, Sayers’ teammate in the backfield was ①<u>another</u> great running back by the name of Brian Piccolo. … These two athletes became friends immediately and grew ②<u>exceptionally</u> close. … Although he fought to play out the season, Piccolo was in the hospital more than he ③<u>did</u> on the playing field. … When Sayers stood ④<u>to receive</u> his award at the banquet, tears began to flow. Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you ⑤<u>that</u> I accept this award not for me, but for Brian Piccolo.”", "o": ["①", "②", "③", "④", "⑤"], "a": 2, "h": "밑줄 친 말이 각각 무엇을 꾸미거나 이어 주거나 대신하는지 찾아보세요.", "e": "③ <i>did</i> → <b>was</b>. 앞의 <i>Piccolo was in the hospital</i>과 견주는 말이라 be동사 <i>was</i>를 되풀이해야 해요. ① ‘또 하나의’라는 뜻으로 단수명사 앞, ② 형용사 <i>close</i>를 꾸미는 부사, ④ ‘받기 위해’라는 목적의 to부정사, ⑤ <i>tell</i>의 목적어절을 이끄는 접속사로 모두 맞아요."}
+  ],
+  order: [
+    {"s": 1, "keep": true, "c": ["Gayle Sayers was", "one of the best running backs", "the Chicago Bears", "ever had."]},
+    {"s": 3, "c": ["In 1967,", "Sayers’ teammate in the backfield", "was another great running back", "by the name of", "Brian Piccolo."]},
+    {"s": 5, "c": ["Blacks and whites", "often played", "on the same professional teams,", "but these two athletes", "were different."]},
+    {"s": 6, "c": ["They were roommates", "on away games,", "which was a first", "for race relations", "in professional football."]},
+    {"s": 7, "keep": true, "c": ["Sayers had never had", "a close relationship", "with any white man before,", "except with George Halas,", "the head coach", "of the Bears."]},
+    {"s": 8, "c": ["And Piccolo admitted", "that he had never really known", "a black person", "during his lifetime."]},
+    {"s": 9, "c": ["These two athletes", "became friends immediately", "and grew", "exceptionally close."]},
+    {"s": 10, "c": ["During the 1969 season,", "Brian Piccolo", "was diagnosed", "as having cancer."]},
+    {"s": 11, "c": ["Although he fought", "to play out the season,", "Piccolo was in the hospital", "more than", "he was", "on the playing field."]},
+    {"s": 12, "c": ["It was during this time", "when Piccolo was battling his illness", "and fighting", "the daily depths of depression,", "that these two athletes", "shared", "a very special relationship."]},
+    {"s": 13, "c": ["Frequently,", "Sayers flew", "to be at the bedside", "of his friend,", "as the cancer gripped", "Piccolo’s weakened body", "tighter and tighter."]},
+    {"s": 14, "keep": true, "c": ["Sayers and Piccolo, and their wives,", "had made plans", "to sit together", "at the annual Professional Football Writers’ Banquet", "in New York,", "where Gayle Sayers was to receive", "the George S. Halas award", "as “the most courageous player", "in professional football.”"]},
+    {"s": 15, "c": ["By the time", "of the banquet,", "Piccolo was", "too sick", "to attend."]},
+    {"s": 16, "c": ["When Sayers stood", "to receive his award", "at the banquet,", "tears", "began to flow."]},
+    {"s": 17, "keep": true, "en": "Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I accept this award not for me, but for Brian Piccolo.”", "ko": "Sayers는 눈물에 목이 멘 채 말했다, “여러분은 저에게 이 상을 주심으로써 저를 추켜세워 주시지만, 저는 저를 위해서가 아니라 Brian Piccolo를 위해 이 상을 받겠다고 여러분께 말씀드립니다.”", "c": ["Sayers,", "choking through his tears,", "said,", "“You flatter me", "by giving me this award,", "but I tell you", "that I accept this award", "not for me,", "but for Brian Piccolo.”"]},
+    {"s": 18, "en": "“However, Brian cannot be here tonight.”", "ko": "“하지만 Brian은 오늘 밤 이 자리에 올 수가 없습니다.”", "c": ["“However,", "Brian", "cannot be here", "tonight.”"]},
+    {"s": 20, "en": "“But he is a man who has more courage than any of us here tonight.”", "ko": "“하지만 그는 오늘 밤 이곳에 있는 우리 중 그 어떤 누구보다도 더 용기 있는 사람입니다.”", "c": ["“But he is a man", "who has", "more courage", "than any of us", "here tonight.”"]},
+    {"s": 21, "c": ["Shortly after", "that memorable night,", "Brian Piccolo", "died."]},
+    {"s": 22, "c": ["His memory", "will forever be etched", "in the heart", "of Gayle Sayers."]},
+    {"s": 23, "keep": true, "c": ["Piccolo and Sayers", "had cultivated", "more than", "a superficial, tough-guy relationship."]},
+    {"s": 24, "c": ["Although tough and competitive men", "to the core,", "a true and caring love", "had developed", "between these two strong athletes."]}
+  ],
+  challenge: [
+  {
+    type: '제목 · 고난도',
+    p: '윗글의 제목으로 가장 적절한 것은?',
+    en: true,
+    o: ['Roommates on the Road, Brothers at Heart', 'An Award That Pulled Two Friends Apart', 'Back on the Field: A Player Beats His Illness', 'The Coach Who Brought His Whole Team Together', 'Two Rivals in the Backfield, One Place to Win'],
+    a: 0,
+    e: '원정 경기의 룸메이트로 시작해 진실한 애정을 나눈 두 사람의 이야기이므로 ‘길 위의 룸메이트, 마음은 형제’라는 ①이 알맞아요. ② 상은 두 사람을 갈라놓은 것이 아니라 Sayers가 친구에게 바친 것이에요. ③ Piccolo는 병을 이기고 돌아온 것이 아니라 <i>Shortly after that memorable night</i> 세상을 떠났어요. ⑤ 같은 러닝백이지만 자리를 두고 다투었다는 내용은 없어요.'
+  },
+  {
+    type: '빈칸 · 변형',
+    p: '빈칸에 들어갈 말로 가장 적절한 것은?',
+    q: 'By the time of the banquet, Piccolo was too sick to attend. When Sayers stood to receive his award at the banquet, tears began to flow. Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I accept this award ______________. However, Brian cannot be here tonight. He is too ill. But he is a man who has more courage than any of us here tonight.”',
+    en: true,
+    o: ['as the most courageous player here tonight', 'in memory of a teammate who has passed away', 'to thank the writers who planned this banquet', 'because my team won more games than any other', 'on behalf of a friend rather than for myself'],
+    a: 4,
+    h: '이 말을 할 때 Piccolo가 어떤 상태였는지 뒤 문장에서 확인하세요.',
+    e: '원문은 <i>not for me, but for Brian Piccolo</i>(저를 위해서가 아니라 Brian Piccolo를 위해)예요. ⑤는 이것을 ‘나 자신보다는 친구를 대신해서’로 바꿔 쓴 표현이에요. ②가 가장 큰 함정인데, <i>He is too ill</i>이라고 했으니 이때 Piccolo는 살아 있었어요. ①은 원문의 낱말을 가져왔지만, Sayers는 자신보다 Piccolo가 더 용기 있다고 말해요.'
+  },
+  {
+    type: '요약문 · 변형',
+    p: '수상 소감 장면을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?',
+    q: 'Sayers turned his award speech into a <u>  (A)  </u> to his absent friend, declaring that nobody in the room could match that friend’s <u>  (B)  </u>.',
+    en: true,
+    o: ['complaint — bravery', 'tribute — sickness', 'farewell — popularity', 'tribute — bravery', 'complaint — sickness'],
+    a: 3,
+    h: 'Sayers가 자신과 친구 가운데 누구를 더 높이고 있는지 생각해 보세요.',
+    e: '(A) 상을 친구를 위해 받겠다고 하며 그를 높였으므로 <b>tribute</b>(경의를 표하는 말). (B) <i>more courage than any of us here tonight</i>이라고 했으므로 <b>bravery</b>(용기). ②의 sickness는 Piccolo가 아프다는 내용에서 가져온 함정이지만, 누구도 견줄 수 없다고 말한 것은 병이 아니라 용기예요. 요약문: Sayers는 수상 소감을 그 자리에 없는 친구에게 바치는 (A)경의의 말로 바꾸어, 그곳의 누구도 그 친구의 (B)용기에는 견줄 수 없다고 말했다.'
+  },
+  {
+    type: '어휘 · 변형',
+    p: '다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?',
+    q: 'It was during this time when Piccolo was ①<u>struggling with</u> his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship. … Sayers and Piccolo, and their wives, had made plans to sit together at the ②<u>yearly</u> Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most courageous player in professional football.” By the time of the banquet, Piccolo was too sick to attend. When Sayers stood to receive his award at the banquet, tears began to flow. Sayers, choking through his tears, said, “You flatter me by giving me this award, but I tell you that I ③<u>decline</u> this award not for me, but for Brian Piccolo. However, Brian cannot be here tonight. He is too ill. But he is a man who has more courage than any of us here tonight.” ④<u>Soon</u> after that memorable night, Brian Piccolo died. His memory will forever be etched in the heart of Gayle Sayers. Piccolo and Sayers had cultivated more than a ⑤<u>shallow</u>, tough-guy relationship.',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③ <b>decline</b>(거절하다) → 원문은 <i>accept</i>(받다)예요. 자신을 위해서가 아니라 친구를 위해 이 상을 ‘받겠다’는 말이어야 이어지는 Brian 칭찬과 통해요. 나머지는 같은 뜻으로 바꾼 말이에요. ① struggling with = <i>battling</i>, ② yearly = <i>annual</i>, ④ Soon = <i>Shortly</i>, ⑤ shallow = <i>superficial</i>.'
+  },
+  {
+    type: '어법 · 개수',
+    p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?',
+    q: 'And Piccolo admitted that he had never ⓐ<u>really</u> known a black person during his lifetime. … Sayers and Piccolo, and their wives, had made plans ⓑ<u>to sit</u> together at the annual Professional Football Writers’ Banquet in New York. … Sayers, choking through his tears, ⓒ<u>saying</u>, “You flatter me by giving me this award, but I tell you that I accept this award not for me, but for Brian Piccolo. However, Brian cannot be here tonight. He is too ill. But he is a man who ⓓ<u>have</u> more courage than any of us here tonight.” … Although tough and competitive men to the core, a true and caring love had developed ⓔ<u>between</u> these two strong athletes.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 1,
+    e: '틀린 것은 ⓒ, ⓓ 2개예요. ⓒ 주어 <i>Sayers</i>의 동사가 없어요. <i>choking through his tears</i>는 사이에 끼어든 분사구문이므로 이 자리에는 준동사가 아니라 동사 <b>said</b>가 와야 해요. ⓓ 관계대명사 who의 선행사가 단수인 <i>a man</i>이므로 <b>has</b>. 맞는 것: ⓐ 동사 <i>known</i>을 꾸미는 부사, ⓑ <i>plans</i>를 꾸미는 to부정사, ⓔ 두 사람 ‘사이에’를 뜻하는 전치사예요.'
+  },
+  {
+    type: '무관한 문장 · 변형',
+    p: '다음 글에서 전체 흐름과 관계 없는 문장은?',
+    q: 'During the 1969 season, Brian Piccolo was diagnosed as having cancer. ① Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field. ② It was during this time when Piccolo was battling his illness and fighting the daily depths of depression, that these two athletes shared a very special relationship. ③ Professional teams at that time usually sent injured players to a hospital near their home stadium. ④ Frequently, Sayers flew to be at the bedside of his friend, as the cancer gripped Piccolo’s weakened body tighter and tighter. ⑤ Sayers and Piccolo, and their wives, had made plans to sit together at the annual Professional Football Writers’ Banquet in New York, where Gayle Sayers was to receive the George S. Halas award as “the most courageous player in professional football.”',
+    o: ['①', '②', '③', '④', '⑤'],
+    a: 2,
+    e: '③은 글에 없는 문장이에요. 선수와 병원이라는 소재는 같지만 다친 선수를 어디로 보내는지에 대한 이야기라, Piccolo의 투병과 두 사람의 우정이라는 흐름에서 벗어나요. ③을 빼면 <i>a very special relationship</i> 다음에 Sayers가 친구의 머리맡을 지켰다는 내용이 바로 이어져요.'
+  },
+  {
+    type: '순서 · 변형',
+    p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?',
+    q: '<span class="box">In 1967, two great running backs, Gayle Sayers and Brian Piccolo, played side by side for the Chicago Bears. Sayers was black, and Piccolo was white.</span>(A) Teams with both black and white players were already common, but these two did something new: they shared a room whenever the team played away from home.<br><br>(B) In spite of this lack of experience, the two men got along from the start, and before long they were the closest of friends.<br><br>(C) Such an arrangement was unfamiliar to both of them. Sayers had been close to only one white man, his head coach, and Piccolo said he had never really known a black person.',
+    o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'],
+    a: 0,
+    h: '(C)의 Such an arrangement와 (B)의 this lack of experience가 각각 앞의 무엇을 받는지 찾아보세요.',
+    e: '원문 1~9번 문장을 바꿔 쓴 지문이에요. (C)의 <b>Such an arrangement</b>(그런 방식)는 (A)의 방을 함께 쓴 일을 받고, (B)의 <b>this lack of experience</b>는 (C)에서 말한 ‘다른 인종의 사람과 가까이 지낸 적이 거의 없었다’를 받아요. 그래서 (A) — (C) — (B)예요.'
+  },
+  {
+    type: '함축 의미 · 변형',
+    p: '밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?',
+    q: 'During the 1969 season, Brian Piccolo was diagnosed as having cancer. Although he fought to play out the season, Piccolo was in the hospital more than he was on the playing field. Frequently, Sayers flew to be at the bedside of his friend, as <u>the cancer gripped Piccolo’s weakened body tighter and tighter</u>.',
+    en: true,
+    o: ['Piccolo held on to his friend’s hand firmly', 'Piccolo was steadily losing ground to his illness', 'Piccolo trained harder to make his body strong', 'Piccolo was kept in bed by his strict doctors', 'Piccolo was slowly regaining his former strength'],
+    a: 1,
+    e: '암이 약해진 몸을 점점 더 세게 움켜쥔다는 것은 <b>병이 갈수록 심해졌다</b>는 뜻이에요. ①은 grip을 글자 그대로 ‘손으로 쥐다’로 읽은 함정이고, ⑤는 반대예요. ③의 훈련이나 ④의 의사 이야기는 글에 없어요.'
+  },
+  {
+    type: '내용 일치 · 개수',
+    p: '윗글의 내용과 일치하는 것의 개수는?',
+    q: '(a) Sayers와 Piccolo는 둘 다 러닝백이었다.<br>(b) 1969년 시즌에 Piccolo가 병원에서 보낸 시간은 경기장에서 보낸 시간보다 적었다.<br>(c) 뉴욕의 만찬에는 두 선수의 아내들도 함께 앉을 계획이었다.<br>(d) Sayers는 수상 소감에서 Piccolo가 아파서 그 자리에 오지 못했다고 말했다.<br>(e) Piccolo가 세상을 떠난 것은 만찬이 있은 지 얼마 지나지 않아서였다.',
+    o: ['1개', '2개', '3개', '4개', '5개'],
+    a: 3,
+    e: '일치하는 것은 (a)(c)(d)(e) 4개예요. (a) Piccolo는 <i>another great running back</i>이에요. (c) <i>Sayers and Piccolo, and their wives, had made plans to sit together</i>. (d) <i>Brian cannot be here tonight</i>, <i>He is too ill</i>. (e) <i>Shortly after that memorable night, Brian Piccolo died</i>. (b) <i>Piccolo was in the hospital more than he was on the playing field</i>이므로 병원에 있던 때가 더 많았어요.'
+  },
+  {
+    type: '추론 · 고난도',
+    p: '윗글을 바르게 이해한 사람은?',
+    o: ['하율: Sayers는 친구가 이미 세상을 떠난 뒤여서 친구의 상을 대신 받으러 간 거구나.', '수아: 두 사람은 처음에는 서로 멀리하다가 Piccolo가 아픈 뒤에야 친구가 된 거네.', '지훈: 그 전까지는 프로 미식축구팀에서 흑인과 백인이 함께 뛴 적이 없었던 거구나.', '예나: Sayers가 눈물을 흘린 건 상을 받을 자격이 없다는 말을 들었기 때문이구나.', '재현: 같이 앉기로 한 친구가 못 왔으니 Sayers에게 그 상은 기쁘기만 한 건 아니었겠네.'],
+    a: 4,
+    e: '함께 앉을 계획을 세웠던 Piccolo가 <i>too sick to attend</i>였고, Sayers는 상을 받으려고 일어서자 눈물을 흘리며 아픈 친구 이야기를 했어요. 그러니 ⑤가 바른 추론이에요. ① 만찬 때 Piccolo는 살아 있었고 상은 Sayers의 것이었어요. ② 두 사람은 <i>became friends immediately</i>였어요. ③ 흑인과 백인은 <i>often played on the same professional teams</i>라고 했어요. ④는 글에 없는 내용이에요.'
+  }
+]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "teammate": "/assets/say/teammate.mp3",
+  "by the name of": "/assets/say/by-the-name-of.mp3",
+  "athlete": "/assets/say/athlete.mp3",
+  "race relations": "/assets/say/race-relations.mp3",
+  "admit": "/assets/say/admit.mp3",
+  "lifetime": "/assets/say/lifetime.mp3",
+  "immediately": "/assets/say/immediately.mp3",
+  "exceptionally": "/assets/say/exceptionally.mp3",
+  "diagnose": "/assets/say/diagnose.mp3",
+  "play out": "/assets/say/play-out.mp3",
+  "battle": "/assets/say/battle.mp3",
+  "depression": "/assets/say/depression.mp3",
+  "frequently": "/assets/say/frequently.mp3",
+  "bedside": "/assets/say/bedside.mp3",
+  "grip": "/assets/say/grip.mp3",
+  "annual": "/assets/say/annual.mp3",
+  "banquet": "/assets/say/banquet.mp3",
+  "courageous": "/assets/say/courageous.mp3",
+  "choke": "/assets/say/choke.mp3",
+  "flatter": "/assets/say/flatter.mp3",
+  "memorable": "/assets/say/memorable.mp3",
+  "etch": "/assets/say/etch.mp3",
+  "cultivate": "/assets/say/cultivate.mp3",
+  "superficial": "/assets/say/superficial.mp3",
+  "competitive": "/assets/say/competitive.mp3",
+  "to the core": "/assets/say/to-the-core.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s1.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s2.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s3.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s4.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s5.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s6.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s7.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s8.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s9.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s10.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s11.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s12.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s13.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s14.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s15.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s16.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s17.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s18.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s19.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s20.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s21.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s22.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s23.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2021-07-g3/43-45/s24.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

@@ -185,6 +185,9 @@ TEXTFIX[:0] = [(r'\bMr\. Gradgrind', 'Mister Gradgrind')]  # 2022 4월 고3 33�
 PRON.update({'Bernarr': 'bɚnˈɑːɹ', 'Physcultopathy': 'fˌɪzkəltˈɑːpəθi', 'Kung': 'kˈʊŋ', 'Dani': 'dˈɑːni', 'taro': 'tˈɑːɹoʊ', 'Trobriand': 'tɹˈoʊbɹiənd', 'stimulate sales and increase': 'stˈɪmjʊlˌeɪt sˈeɪlz ænd ɪnkɹˈiːs', 'Arne': 'ˈɑːɹnə', 'Dietrich': 'dˈiːtɹɪk', 'Burres': 'bˈɜːɹɪs', 'LIFO': 'lˈaɪfoʊ'})  # 2021 3월 고3(2021-03-g3)
 TEXTFIX[:0] = [(r'\bF\. Yates', 'F Yates'), (r"\bSt\. John", 'Saint John'), (r'\bOctober 6, 1895', 'October sixth, 1895'), (r'!Kung\b', 'Kung'), (r'\bthe 100 m wearing', 'the one hundred meters wearing'), (r'\bMr\. Burres', 'Mister Burres'), (r'\bJeffrey A\. Rodgers', 'Jeffrey A Rodgers')]  # 2021 3월 고3
 
+PRON.update({'ignore or discount information': 'ɪɡnˈɔːɹ ɔːɹ dɪskˈaʊnt ˌɪnfɚmˈeɪʃən', 'people use GPS': 'pˈiːpəl jˈuːz dʒˌiːpˌiːˈɛs', 'wide range of uses': 'wˈaɪd ɹˈeɪndʒ ʌv jˈuːsᵻz', 'Bombay': 'bɑːmbˈeɪ', 'Halas': 'hˈæləs', 'Waldemar': 'wˈɔːldəmˌɑːɹ', 'wildlife lives in fields': 'wˈaɪldlaɪf lˈɪvz ɪn fˈiːldz'})  # 2021 7월 고3(2021-07-g3)
+TEXTFIX[:0] = [(r'\$42 billion a year', 'forty-two billion dollars a year'), (r'\bGeorge S\. Halas', 'George S Halas')]  # 2021 7월 고3 23·43-45번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
