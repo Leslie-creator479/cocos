@@ -179,6 +179,9 @@ TEXTFIX[:0] = [(r'nodisaster@smail\.com', 'no disaster at S mail dot com'), (r'\
 PRON.update({'scientific abstracts': 'saɪəntˈɪfɪk ˈæbstɹækts', 'statist': 'stˈeɪɾɪst', 'Sibelius': 'sᵻbˈeɪliəs', 'Jean Sibelius': 'ʒˈɑːn sᵻbˈeɪliəs', 'colobus': 'kˈɑːləbəs', 'Pangea': 'pændʒˈiːə', 'Galilei': 'ɡˌælɪlˈeɪi', 'Descartes': 'deɪkˈɑːɹt', 'levels live together': 'lˈɛvəlz lˈɪv təɡˈɛðɚ', 'live a full life': 'lˈɪv ɐ fˈʊl lˈaɪf', 'can exploit': 'kæn ɛksplˈɔɪt', 'Grunwald': 'ɡɹˈuːnwɔːld', 'Protestant Reformation': 'pɹˈɑːɾɪstənt ɹˌɛfɚmˈeɪʃən', 'Karim': 'kəɹˈiːm', 'groups increase each': 'ɡɹˈuːps ɪnkɹˈiːs ˈiːtʃ', 'often use crony': 'ˈɔfən jˈuːz kɹˈoʊni', 'gradually increase the': 'ɡɹˈædʒuːəli ɪnkɹˈiːs ðə', 'population decreases': 'pˌɑːpjʊlˈeɪʃən dᵻkɹˈiːsᵻz'})  # 2022 4월 고3(2022-04-g3)
 TEXTFIX[:0] = [(r'\bMr\. Gradgrind', 'Mister Gradgrind')]  # 2022 4월 고3 33번
 
+PRON.update({'Bernarr': 'bɚnˈɑːɹ', 'Physcultopathy': 'fˌɪzkəltˈɑːpəθi', 'Kung': 'kˈʊŋ', 'Dani': 'dˈɑːni', 'taro': 'tˈɑːɹoʊ', 'Trobriand': 'tɹˈoʊbɹiənd', 'stimulate sales and increase': 'stˈɪmjʊlˌeɪt sˈeɪlz ænd ɪnkɹˈiːs', 'Arne': 'ˈɑːɹnə', 'Dietrich': 'dˈiːtɹɪk', 'Burres': 'bˈɜːɹɪs', 'LIFO': 'lˈaɪfoʊ'})  # 2021 3월 고3(2021-03-g3)
+TEXTFIX[:0] = [(r'\bF\. Yates', 'F Yates'), (r"\bSt\. John", 'Saint John'), (r'\bOctober 6, 1895', 'October sixth, 1895'), (r'!Kung\b', 'Kung'), (r'\bthe 100 m wearing', 'the one hundred meters wearing'), (r'\bMr\. Burres', 'Mister Burres'), (r'\bJeffrey A\. Rodgers', 'Jeffrey A Rodgers')]  # 2021 3월 고3
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
@@ -198,6 +201,7 @@ def main(paths):
                     old = k.tokenizer.phonemize(w, 'en-us')
                     core = re.escape(old[:-1]) + '[əɚ]' if old.endswith('ə') else re.escape(old)
                     pat = r'(?<![^\s,.;:!?"()—])' + core + r'ɹ?(?![^\s,.;:!?"()—])'
+                    if not re.search(pat, ph) and PRON[w] in ph: continue  # 문맥에서 이미 바르게 읽음
                     assert re.search(pat, ph), (w, old, ph)
                     ph = re.sub(pat, PRON[w], ph)
                 a, sr = k.create(ph, voice=VOICE, speed=SPEED, lang='en-us', is_phonemes=True)
