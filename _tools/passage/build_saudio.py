@@ -127,6 +127,9 @@ TEXTFIX[:0] = [(r'\bLewis Ltd\. every\b', 'Lewis Limited every'), (r'\bLewis Ltd
 PRON.update({'Mendes': 'mˈɛndɛz', 'Hegel': 'hˈeɪɡəl', "Hegel's": 'hˈeɪɡəlz', 'Molière': 'mˌoʊljˈɛɹ', 'Derrida': 'dˌɛɹɪdˈɑː', 'Josef Frank': 'jˈoʊsəf fɹˈæŋk', "Le Corbusier's": 'lə kɔːɹbˈuːzieɪz', 'objects to impact': 'ˈɑːbdʒɛkts tʊ ɪmpˈækt', 'product can increase or decrease': 'pɹˈɑːdʌkt kæn ɪŋkɹˈiːs ɔːɹ dᵻkɹˈiːs', 'creating elaborate structures': 'kɹiːˈeɪɾɪŋ ᵻlˈæbɚɹət stɹˈʌktʃɚz', 'animot': 'ˌænɪmˈoʊ', 'mot': 'mˈoʊ', 'representor': 'ɹˌɛpɹᵻzˈɛntɚ'})  # 2023 4월 고3(2023-04-g3)
 
 PRON.update({'Festinger': 'fˈɛstɪŋɚ', "Festinger's": 'fˈɛstɪŋɚz', 'functions to separate rooms': 'fˈʌŋkʃənz tə sˈɛpɹət ɹˈuːmz', 'couturier': 'kuːtˈʊɹieɪ', 'resprouting': 'ɹiːspɹˈaʊɾɪŋ', 'reseeding': 'ɹiːsˈiːdɪŋ', 'psychologists use this term': 'saɪkˈɑːlədʒˌɪsts jˈuːz ðɪs tˈɜːm', 'Amitav': 'ˈɑːmɪtˌɑːv', 'Ghosh': 'ɡˈoʊʃ', 'coral reefs, uses': 'kˈɔːɹəl ɹˈiːfs, jˈuːzᵻz'})  # 2023학년도 9월 모의평가(2022-09-g3)
+PRON.update({'Uhuru': 'uːhˈʊɹuː', 'Kuleshov': 'kˈuːləʃˌɔːf', 'whether inter': 'wˈɛðɚɹ ˈɪntɚ', 'Meharry': 'məhˈæɹi', 'today exploit': 'tədˈeɪ ɛksplˈɔɪt', 'UNEP': 'jˈuːnɛp', 'UNEP estimates': 'jˈuːnɛp ˈɛstᵻmˌeɪts', 'would decrease': 'wʊd dᵻkɹˈiːs', 'Maskelyne': 'mˈæskəlɪn', 'Las Vegas buffet': 'lˌɑːs vˈeɪɡəs bəfˈeɪ'})  # 2021 10월 고3(2021-10-g3)
+TEXTFIX[:0] = [(r'\s*─\s*', ', '), (r'^Mt\. ', 'Mount '), (r'\binter- or intra-plate', 'inter or intra-plate'), (r'\bRiverside-Meharry', 'Riverside Meharry'), (r'up to \$12,500 worth', 'up to twelve thousand five hundred dollars worth')]  # 2021 10월 고3
+
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
