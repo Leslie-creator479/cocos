@@ -24,6 +24,8 @@ WPRON.update({'bow': 'bˈaʊ', 'threaten to': 'θɹˈɛtən tuː', 'Protestant R
 WPRON.update({'couturier': 'kuːtˈʊɹieɪ', 'resprouting': 'ɹiːspɹˈaʊɾɪŋ', 'reseeding': 'ɹiːsˈiːdɪŋ', 'reseed': 'ɹiːsˈiːd', 'resprout': 'ɹiːspɹˈaʊt'})  # 2022 9월 고3
 WPRON.update({'denature': 'diːnˈeɪtʃɚ', 'replay': 'ɹiːplˈeɪ', 'habituated': 'həbˈɪtʃuːˌeɪɾᵻd'})  # 2021 3월 고3(2021-03-g3)
 
+WPRON.update({'object to': 'əbdʒˈɛkt tuː', 'cuneiform': 'kjˈuːnɪfˌɔːɹm', 'ideographic': 'ˌɪdioʊɡɹˈæfɪk', 'fungi': 'fˈʌŋɡaɪ', 'updraft': 'ˈʌpdɹˌæft', 'present': 'pɹɪzˈɛnt'})  # 2021 4월 고3(2021-04-g3)
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:
