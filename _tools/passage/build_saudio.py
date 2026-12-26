@@ -192,6 +192,7 @@ PRON.update({'ignore or discount information': 'ɪɡnˈɔːɹ ɔːɹ dɪskˈaʊn
 TEXTFIX[:0] = [(r'\$42 billion a year', 'forty-two billion dollars a year'), (r'\bGeorge S\. Halas', 'George S Halas')]  # 2021 7월 고3 23·43-45번
 PRON.update({'present scientists': 'pɹᵻzˈɛnt sˈaɪəntɪsts', 'Zátopek': 'zˈɑːtəpˌɛk', 'Zátopková': 'zˈɑːtəpkˌoʊvɑː', 'an aggregate': 'ɐn ˈæɡɹɪɡət', 'often live close by': 'ˈɔfən lˈɪv klˈoʊs bˈaɪ', 'from A to B': 'fɹʌm ˈeɪ tə bˈiː'})  # 2021 6월 고3(2021-06-g3)
 TEXTFIX[:0] = [(r'\bservice\(s\)', 'services'), (r'\bSt\. Augustine', 'Saint Augustine')]  # 2021 6월 고3 32·39번
+TEXTFIX[:0] = [(r'\(1898, 1986\)', '(eighteen ninety-eight to nineteen eighty-six)'), (r"\bSt\. Matthew", 'Saint Matthew')]  # 2021 9월 고3 26번
 
 def main(paths):
     import soundfile as sf
