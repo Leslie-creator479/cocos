@@ -26,6 +26,8 @@ WPRON.update({'denature': 'diːnˈeɪtʃɚ', 'replay': 'ɹiːplˈeɪ', 'habituat
 
 WPRON.update({'object to': 'əbdʒˈɛkt tuː', 'cuneiform': 'kjˈuːnɪfˌɔːɹm', 'ideographic': 'ˌɪdioʊɡɹˈæfɪk', 'fungi': 'fˈʌŋɡaɪ', 'updraft': 'ˈʌpdɹˌæft', 'present': 'pɹɪzˈɛnt'})  # 2021 4월 고3(2021-04-g3)
 
+WPRON.update({'subsume': 'səbsˈuːm', 'decreased': 'dᵻkɹˈiːst', 'retrain': 'ɹiːtɹˈeɪn', 'conduct': 'kəndˈʌkt', 'construct': 'kənstɹˈʌkt'})  # 2022학년도 수능(suneung-2021-11)
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:

@@ -194,6 +194,9 @@ PRON.update({'present scientists': 'pɹᵻzˈɛnt sˈaɪəntɪsts', 'Zátopek': 
 TEXTFIX[:0] = [(r'\bservice\(s\)', 'services'), (r'\bSt\. Augustine', 'Saint Augustine')]  # 2021 6월 고3 32·39번
 TEXTFIX[:0] = [(r'\(1898, 1986\)', '(eighteen ninety-eight to nineteen eighty-six)'), (r"\bSt\. Matthew", 'Saint Matthew')]  # 2021 9월 고3 26번
 
+PRON.update({'Scientists use paradigms': 'sˈaɪəntɪsts jˈuːz pˈæɹədˌaɪmz', 'and increase production costs': 'ænd ɪnkɹˈiːs pɹədˈʌkʃən kˈɔsts', 'Piero': 'pjˈɛɹoʊ', 'Francesca': 'fɹæntʃˈɛskə', 'Urbino': 'ʊɹbˈiːnoʊ', 'Fermignano': 'fˌɛɹmɪnjˈɑːnoʊ', 'Elinor': 'ˈɛlɪnɔːɹ', 'subsuming': 'səbsˈuːmɪŋ', 'taekwondo': 'tˌaɪkwˈɑːndoʊ'})  # 2022학년도 수능(suneung-2021-11)
+TEXTFIX[:0] = [(r"^Scientists 'use' ", 'Scientists use '), (r'\bPope Julius II\'s', "Pope Julius the Second's"), (r'\bApril 11, 1514', 'April eleventh, 1514'), (r'\bSt\. Peter\b', 'Saint Peter'), (r"'causal/mechanical'", "'causal, mechanical'")]  # 2022학년도 수능 23·26·40번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
