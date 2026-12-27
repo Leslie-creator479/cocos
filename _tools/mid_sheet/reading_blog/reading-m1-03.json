@@ -1,0 +1,118 @@
+{
+  "slug": "reading-m1-03",
+  "theme": "새해 특집 · 세계의 새해 맞이",
+  "title": "중1 영어 독해 지문 무료 학습지 3회 | 새해 특집 · 세계의 새해 맞이 5편 | 3인칭 단수 현재형·과거형·최상급·will/be going to·to부정사·동명사 | 코코스학원",
+  "tags": "중1영어독해 중학영어독해 영어독해지문 중1영어 새해 새해맞이 제야의종 3인칭단수 과거형 최상급 미래표현 to부정사 동명사 무료학습지",
+  "hook": [
+    "이번 주 금요일이면 2027년 새해예요. 그런데 지구에서 새해를 가장 먼저 맞는 곳과, 우리보다 하루 가까이 늦게 맞는 곳이 따로 있다는 사실, 알고 있었나요?",
+    "새해를 앞두고 코코스 중등 독해 중1 3회는 '세계의 새해 맞이'를 골랐어요. 자정에 포도 12알을 먹는 스페인, 33번 울리는 보신각 종, 날짜 변경선의 섬 키리티마티, 친구 집 문 앞에 접시를 깨던 덴마크, 타임스스퀘어의 떨어지는 공까지 '진짜?' 이야기 다섯 편을 영어 지문으로 만들었어요."
+  ],
+  "sources": "지문에 나온 사실은 서울특별시 문화분야 누리집(보신각 파루·인정), 한국민족문화대백과, 내셔널지오그래픽(새해를 가장 먼저·늦게 맞는 곳), 그리니치 왕립박물관(타임볼), 타임스스퀘어 연합(Times Square Alliance)·스미스소니언 매거진(볼 드롭의 역사), 덴마크 관광청(VisitDenmark)·덴마크 백과사전 lex.dk, NPR(스페인 12알 포도)로 확인했어요.",
+  "passages": {
+    "1": {
+      "emoji": "🍇",
+      "name": "포도 12알",
+      "tag": "스페인",
+      "q": "자정에 포도<br>12알을 먹는 나라?",
+      "did": "스페인에서는 자정 종이 한 번 칠 때마다<br>포도를 한 알씩, 모두 12알 먹어요.",
+      "ex": "Each grape <i>stands</i> for one month of the new year.",
+      "rule": "<b>한 사람·한 개 주어 + 동사-s/-es</b> = 지금 늘 그렇다",
+      "story": [
+        "스페인 사람들은 새해가 되는 순간 무엇을 먹을까요? 정답은 포도! 그런데 그냥 먹는 게 아니라 종소리에 맞춰 먹어야 한대요.",
+        "왜 하필 12알일까요? 그리고 종소리가 몇 초 간격이라 쉽지 않다는데, 친구 루시아는 어떤 꾀를 낼까요? 지문에서 확인해 보세요."
+      ],
+      "gram_title": "3인칭 단수 현재형 (-s / -es)",
+      "gram": [
+        "Each person gets twelve grapes. (사람마다 포도를 열두 알씩 받아요.)",
+        "My friend Lucia practices every year. (내 친구 루시아는 해마다 연습해요.)",
+        "주어가 한 사람·한 개(He, She, It, Each person)이면 현재형 동사에 -s를 붙여요. finish처럼 sh·ch·s·x로 끝나면 -es(finishes). 여럿 주어 The bells ring에는 -s가 없어요."
+      ],
+      "words": "midnight(자정), strike(시계가 치다), stand for(~을 나타내다), crowd(군중), fall behind(뒤처지다)",
+      "key": "grapes"
+    },
+    "2": {
+      "emoji": "🔔",
+      "name": "제야의 종",
+      "tag": "33번의 비밀",
+      "q": "보신각 종은<br>왜 33번 칠까?",
+      "did": "조선 시대에는 새벽 4시쯤 종을 33번 쳐서<br>서울의 성문을 열었어요.",
+      "ex": "Minho <i>counted</i> the sounds. The bell <i>rang</i> thirty-three times.",
+      "rule": "<b>동사-ed / 불규칙 과거형</b> = ~했다",
+      "story": [
+        "새해 전야, TV로 제야의 종 행사를 보던 민호는 종소리를 하나하나 셉니다. 딱 서른셋에서 멈추는 종소리, 왜 하필 33번일까요?",
+        "할아버지가 들려준 조선 시대의 아침 종 이야기와 33이라는 수에 담긴 뜻을 지문에서 만나 보세요."
+      ],
+      "gram_title": "과거형 (규칙 -ed · 불규칙)",
+      "gram": [
+        "Grandpa smiled. (할아버지가 웃으셨어요.)",
+        "It rang thirty-three times, and then the city gates opened. (종이 서른세 번 울리면 성문이 열렸단다.)",
+        "smile→smiled, open→opened처럼 -ed(-d)를 붙이는 규칙 과거형이 있고, ring→rang, come→came, make→made처럼 모양이 바뀌는 불규칙 과거형이 있어요. hit은 현재·과거 모양이 같아요."
+      ],
+      "words": "ceremony(행사, 의식), dynasty(왕조), gate(문), heaven(하늘), peaceful(평화로운)",
+      "key": "bell"
+    },
+    "3": {
+      "emoji": "🏝️",
+      "name": "키리티마티",
+      "tag": "가장 먼저 새해",
+      "q": "새해를 가장 먼저<br>맞는 곳은 어디?",
+      "did": "키리티마티섬은 하와이의 거의 남쪽인데<br>날짜는 하와이보다 하루 빨라요.",
+      "ex": "It is one of <i>the largest</i> coral <i>islands</i> in the world.",
+      "rule": "<b>the + -est / the most ~</b> = 가장 ~한",
+      "story": [
+        "새해는 지구 어디에서 가장 먼저 시작될까요? 한국도 일본도 아닌, 태평양 한가운데 있는 섬이랍니다.",
+        "하와이 바로 아래쪽에 있는데 왜 날짜가 하루나 빠를까요? 지도에 그은 선 하나와 1995년에 일어난 일을 지문에서 확인해 보세요."
+      ],
+      "gram_title": "최상급 (-est / most ~)",
+      "gram": [
+        "One of the earliest places is an island in the Pacific Ocean. (가장 이른 곳 중 하나는 태평양의 섬이에요.)",
+        "Kiritimati has one of the most interesting names. (키리티마티는 가장 재미있는 이름 중 하나를 가지고 있어요.)",
+        "짧은 말은 the -est(early→earliest, large→largest), 긴 말은 the most(most interesting). ‘가장 ~한 것 중 하나’는 one of the + 최상급 + 복수 명사예요."
+      ],
+      "words": "calendar(달력), ahead(앞서), share(함께 쓰다, 나누다), local(그 지역의), coral(산호)",
+      "key": "dateline"
+    },
+    "4": {
+      "emoji": "🍽️",
+      "name": "접시 깨기",
+      "tag": "안나의 편지",
+      "q": "친구 집 문 앞에<br>접시를 깬다고?",
+      "did": "덴마크에는 새해 전야에 친구 집 문에<br>낡은 접시를 던져 깨는 오래된 풍습이 있어요.",
+      "ex": "I’m <i>going to break</i> some plates! We <i>will</i> all <i>stand</i> on our chairs.",
+      "rule": "<b>be going to / will + 동사원형</b> = ~할 예정이다 / ~할 것이다",
+      "story": [
+        "덴마크 친구 안나가 새해 계획을 편지로 알려 왔어요. 그런데 '접시를 깰 거야!'라니, 무슨 일일까요?",
+        "깨진 접시 더미가 클수록 좋다는 말은 왜 생겼을까요? 자정에 의자에서 뛰어내리는 풍습까지, 안나의 편지에서 확인해 보세요."
+      ],
+      "gram_title": "미래 표현 will / be going to",
+      "gram": [
+        "This year, my family is going to have a big party with our neighbors. (올해 우리 가족은 이웃들과 큰 파티를 할 거야.)",
+        "When the clock strikes twelve, we will jump off together. (시계가 열두 시를 치면 우리는 함께 뛰어내릴 거야.)",
+        "be going to는 미리 정해 둔 계획, will은 앞으로 할 일이나 약속에 자주 써요. 둘 다 뒤에는 늘 동사원형! will jumps, going to breaking은 틀려요."
+      ],
+      "words": "neighbor(이웃), custom(풍습), throw(던지다), pile(더미), luck(운)",
+      "key": "plates"
+    },
+    "5": {
+      "emoji": "🎆",
+      "name": "볼 드롭",
+      "tag": "타임스스퀘어",
+      "q": "타임스스퀘어의 공은<br>왜 떨어질까?",
+      "did": "1833년 영국에서는 공을 떨어뜨려<br>배의 선장들에게 시간을 알려 줬어요.",
+      "ex": "Ship captains watched it <i>to set</i> their clocks.",
+      "rule": "<b>to + 동사원형</b> = ~하려고 / <b>동사-ing</b> = ~하는 것",
+      "story": [
+        "해마다 12월 31일 밤, 뉴욕 타임스스퀘어에는 수많은 사람이 모여 커다란 공 하나를 바라봐요. 그런데 왜 시계가 아니라 공일까요?",
+        "그 답은 파티보다 훨씬 전, 바다를 오가던 배들에 숨어 있어요. 3회에서 가장 긴 심화 지문으로 공이 떨어지게 된 사연을 읽어 보세요."
+      ],
+      "gram_title": "to부정사 · 동명사",
+      "gram": [
+        "Huge crowds fill Times Square in New York to watch a giant ball. (거대한 공을 보려고 엄청난 사람들이 타임스스퀘어를 가득 메워요.)",
+        "Having the right time was important for finding their way at sea. (정확한 시간을 아는 것은 바다에서 길을 찾는 데 중요했어요.)",
+        "to watch·to set은 ‘~하려고’라는 목적이에요. Having·Dropping·watching처럼 동사에 -ing를 붙이면 ‘~하는 것’이 되어 주어로 쓰이고, for·of 같은 전치사 뒤에도 와요."
+      ],
+      "words": "giant(거대한), observatory(천문대), captain(선장), firework(불꽃놀이), weigh(무게가 ~이다)",
+      "key": "balldrop"
+    }
+  }
+}
