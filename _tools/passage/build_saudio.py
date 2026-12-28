@@ -245,5 +245,8 @@ def main(paths):
         open(path, 'w', encoding='utf8').write(src)
         print(f'{path}: 문장 {len(datas)}개, 페이지 {len(src.encode()) // 1024}KB')
 
+PRON.update({'and the body conflict': 'ænd ðə bˈɑːdi kənflˈɪkt', 'negative affect': 'nˈɛɡətˌɪv ˈæfɛkt', "Wernicke's": 'vˈɛɹnɪkəz', 'studies read familiar': 'stˈʌdiz ɹˈɛd fəmˈɪlɪɹ', 'coordinate movement': 'koʊˈɔːɹdᵻnˌeɪt mˈuːvmənt', 'nomads use cloud': 'nˈoʊmædz jˈuːz klˈaʊd', 'bacterium uses': 'bæktˈɪɹiəm jˈuːzᵻz', 'another records': 'ɐnˈʌðɚ ɹᵻkˈɔːɹdz', 'then decreases': 'ðˈɛn dᵻkɹˈiːsᵻz', 'content increases': 'kˈɑːntɛnt ɪnkɹˈiːsᵻz'})  # 2020 4월 고3(2020-04-g3)
+TEXTFIX[:0] = [(r'\bDaniel H\. Burnham', 'Daniel H Burnham'), (r'\bWilliam L\. Jenney', 'William L Jenney'), (r"'A-B-A'", 'A, B, A'), (r"'I-IV-V-I'", 'one, four, five, one'), (r'form\(ula\)s', 'formulas'), (r'\bretailer/processor\b', 'retailer or processor'), (r'\b10, 20 metres', 'ten to twenty metres'), (r'\b200, 1,000 metres', 'two hundred to one thousand metres')]  # 2020 4월 고3 26·34·38·41-42번
+
 if __name__ == '__main__':
     main(sys.argv[1:])
