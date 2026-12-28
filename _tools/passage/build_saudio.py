@@ -131,6 +131,9 @@ PRON.update({'Uhuru': 'uːhˈʊɹuː', 'Kuleshov': 'kˈuːləʃˌɔːf', 'whethe
 TEXTFIX[:0] = [(r'\s*─\s*', ', '), (r'^Mt\. ', 'Mount '), (r'\binter- or intra-plate', 'inter or intra-plate'), (r'\bRiverside-Meharry', 'Riverside Meharry'), (r'up to \$12,500 worth', 'up to twelve thousand five hundred dollars worth')]  # 2021 10월 고3
 
 
+PRON.update({'Pleistocene': 'plˈaɪstəsˌiːn', 'Zhutwasi': 'ʒuːtwˈɑːsi', 'Apgar': 'ˈæpɡɑːɹ', 'Makaha': 'mˈɑːkəhˌɑː', 'Kalahari': 'kˌæləhˈɑːɹi', 'par excellence': 'pˌɑːɹ ˌɛksəlˈɑːns'})  # 2020 3월 고3(2020-03-g3)
+TEXTFIX[:0] = [(r'watsonorchestra@wco\.org', 'watson orchestra, at, w c o dot org'), (r'\bhe/she\b', 'he or she'), (r'Ju/’hoansi|Ju/\'hoansi', 'Zhutwasi')]  # 2020 3월 고3
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)
