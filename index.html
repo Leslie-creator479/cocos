@@ -123,6 +123,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* 설명회 강조 (설명회 시즌) */
 .notice{display:block;background:var(--foil);color:#1A1205;text-decoration:none;text-align:center;font-size:14px;font-weight:500;letter-spacing:.04em;padding:11px var(--gutter);line-height:1.5}
 .notice b{font-weight:700}
+.notice.kor{background:var(--night-3);color:var(--on-night);border-bottom:1px solid var(--night-line)}
 .notice .arr{display:inline-block;margin-left:10px;transition:transform .3s}
 .notice:hover .arr{transform:translateX(4px)}
 .live{display:inline-flex;align-items:center;gap:8px}
@@ -707,6 +708,7 @@ section[id],#course{scroll-margin-top:80px}
 
 
 <a class="notice" href="#recruit"><span class="dot" aria-hidden="true"></span><b>2027 신학기 신입생 모집</b> <span class="nm">· 중등부·고등부 </span>11월 1차 · 12월 2차 개강 <span class="nm">· 중1 신입생 12월 개강 · 입학 테스트 상담 받는 중</span><span class="arr" aria-hidden="true">→</span></a>
+<a class="notice kor" href="korean/"><b>고등 국어 1월 개강</b> <span class="nm">· 「수능 국어 제대로 감 잡기」 </span>수요일반 1월 6일 · 토요일반 1월 9일 · 일요일반 1월 10일<span class="arr" aria-hidden="true">→</span></a>
 <header class="top">
   <div class="wrap">
     <a href="#home" aria-label="코코스학원 처음으로"><span class="logo" role="img" aria-label="COCOS"></span></a>
@@ -714,6 +716,7 @@ section[id],#course{scroll-margin-top:80px}
       <span class="links" id="main-links">
       <a href="#about">학원 소개</a>
       <a href="#programs">프로그램</a>
+      <a href="korean/">고등 국어</a>
       <a href="#care">학습 관리</a>
       <a href="#admission">입학 절차</a>
       <a href="library/">자료실</a>
@@ -898,6 +901,11 @@ section[id],#course{scroll-margin-top:80px}
           <div><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18c-6-5-14-6-24-5v36c10-1 18 0 24 5 6-5 14-6 24-5V13c-10-1-18 0-24 5z"/><path d="M32 18v36"/><path d="M14 22h10M14 29h10M40 22h10M40 29h10"/></svg><span class="cap">Middle School</span><div class="lv">중등부</div></div>
           <div><h3>레벨별 독해·문법 · 주 3회</h3><p>레벨별 독해·문법 수업과 단어 테스트·듣기, 수요일 Special Lesson(실전 독해 테스트·질의응답)으로 주 3회 수업합니다. 내신 기간에는 학교별 내신반으로 운영합니다.</p></div>
           <div class="fee">월 교습비<b>300,000<small>원</small></b></div>
+        </div>
+        <div class="entry">
+          <div><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h28l10 10v38H14z"/><path d="M42 8v10h10"/><path d="M22 28h22M22 36h22M22 44h14"/></svg><span class="cap">Korean · High School</span><div class="lv">고등 국어</div></div>
+          <div><h3>수능 국어 제대로 감 잡기 · 1월 개강</h3><p>문학, 문법, 독서를 10주 동안 정리하고 학교별 내신과 수능을 함께 준비합니다. 주 2회 수업 3시간과 클리닉 1시간. <a href="korean/" style="color:var(--gold-deep);font-weight:600">자세히 보기 →</a></p></div>
+          <div class="fee">월 교습비<b>280,000<small>원</small></b></div>
         </div>
       </div>
       <p class="ledger-note">교습비 외 추가 경비는 없습니다.</p>
@@ -1489,7 +1497,7 @@ section[id],#course{scroll-margin-top:80px}
   <div class="wrap">
     <span class="logo" role="img" aria-label="COCOS"></span>
     <div class="legal">
-      <p>학원명 코코스학원 · 등록번호 제4760호 · 교습과목 중·고등 영어 · 교습비 중등부 300,000원, 고등부 360,000원 · 추가 경비 없음</p>
+      <p>학원명 코코스학원 · 등록번호 제4760호 · 교습과목 중·고등 영어, 고등 국어 · 교습비 중등부 300,000원, 고등부 360,000원, 고등 국어 280,000원 · 추가 경비 없음</p>
       <p class="sns"><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">네이버 블로그</a> · <a href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener">인스타그램</a> · <a href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener">네이버 플레이스</a></p>
       <p>© <span id="yr">2026</span> 코코스학원. 학습과 컨설팅을 하나로.</p>
     </div>

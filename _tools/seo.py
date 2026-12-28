@@ -31,6 +31,7 @@ OPEN = [re.compile(p) for p in (
     rf'^study/{MOCK}(/[^/]+)?$',
     rf'^syn/{MOCK}$', rf'^game/{MOCK}$',
     r'^game/edu-voca-[a-z0-9-]+$',
+    r'^korean$',  # 고등 국어 안내(학부모용 학원 안내, 공개, 2026-12-28)
     r'^naesin(/[a-z-]+)?$',  # 학교별 영어 내신 가이드(학부모용 안내, 2026-11-06)  # 교육과정 기본 어휘 단어게임(교육부 고시 어휘라 공개, 2026-11-04)
 )]
 SKIP_DIRS = {'.git', '_tools', 'node_modules'}
