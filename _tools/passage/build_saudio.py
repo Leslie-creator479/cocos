@@ -251,5 +251,8 @@ TEXTFIX[:0] = [(r'\bDaniel H\. Burnham', 'Daniel H Burnham'), (r'\bWilliam L\. J
 PRON.update({'Mlabri': 'məlˈɑːbɹi', 'Nagyszentmiklos': 'nˈɑːdʒsɛntmˌɪkloʊʃ', 'Dohnányi': 'dˈoʊnɑːnji', 'Ernö': 'ˈɛɹnoʊ', 'Kodály': 'kˈoʊdaɪ', 'Meijaard': 'mˈeɪjɑːɹd', 'Wittgensteinian': 'vˈɪtɡənʃtˌaɪniən', 'spearthrower': 'spˈɪɹθɹoʊɚ', 'atlatl': 'ˈætlˌætəl', 'clarinetist': 'klˌæɹɪnˈɛtɪst', "abandoner's": 'ɐbˈændənɚz', 'on Sumatra estimate': 'ˌɔn suːmˈɑːtɹə ˈɛstᵻmˌeɪt', 'live on Borneo': 'lˈɪv ˌɔn bˈɔːɹnɪˌoʊ'})  # 2020 7월 고3(2020-07-g3)
 TEXTFIX[:0] = [(r"\bnineteen eighties and '90s|\b1980s and '90s", 'nineteen eighties and nineties'), (r'\bMt\. Hood', 'Mount Hood')]  # 2020 7월 고3 37·43-45번
 
+PRON.update({'bureaucratized': 'bjʊɹˈɑːkɹɐtˌaɪzd', 'prepare and present their': 'pɹɪpˈɛɹ ænd pɹɪzˈɛnt ðɛɹ', 'Jakobson': 'jˈɑːkəbsən', 'Louise': 'luːˈiːz', "Louise's": 'luːˈiːzᵻz'})  # 2020 10월 고3(2020-10-g3)
+TEXTFIX[:0] = [(r'\betc\.,', 'et cetera,'), (r'\b1/1000 of a second', 'one one-thousandth of a second'), (r'\b50-80 children ages 5-8 years', '50 to 80 children ages 5 to 8 years'), (r"\bartist/performer's", "artist or performer's"), (r"'adopting out-of-sync identities'", 'adopting out-of-sync identities')]  # 2020 10월 고3 18·33·35·41-42번
+
 if __name__ == '__main__':
     main(sys.argv[1:])
