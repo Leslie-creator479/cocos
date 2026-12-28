@@ -248,5 +248,8 @@ def main(paths):
 PRON.update({'and the body conflict': 'ænd ðə bˈɑːdi kənflˈɪkt', 'negative affect': 'nˈɛɡətˌɪv ˈæfɛkt', "Wernicke's": 'vˈɛɹnɪkəz', 'studies read familiar': 'stˈʌdiz ɹˈɛd fəmˈɪlɪɹ', 'coordinate movement': 'koʊˈɔːɹdᵻnˌeɪt mˈuːvmənt', 'nomads use cloud': 'nˈoʊmædz jˈuːz klˈaʊd', 'bacterium uses': 'bæktˈɪɹiəm jˈuːzᵻz', 'another records': 'ɐnˈʌðɚ ɹᵻkˈɔːɹdz', 'then decreases': 'ðˈɛn dᵻkɹˈiːsᵻz', 'content increases': 'kˈɑːntɛnt ɪnkɹˈiːsᵻz'})  # 2020 4월 고3(2020-04-g3)
 TEXTFIX[:0] = [(r'\bDaniel H\. Burnham', 'Daniel H Burnham'), (r'\bWilliam L\. Jenney', 'William L Jenney'), (r"'A-B-A'", 'A, B, A'), (r"'I-IV-V-I'", 'one, four, five, one'), (r'form\(ula\)s', 'formulas'), (r'\bretailer/processor\b', 'retailer or processor'), (r'\b10, 20 metres', 'ten to twenty metres'), (r'\b200, 1,000 metres', 'two hundred to one thousand metres')]  # 2020 4월 고3 26·34·38·41-42번
 
+PRON.update({'Mlabri': 'məlˈɑːbɹi', 'Nagyszentmiklos': 'nˈɑːdʒsɛntmˌɪkloʊʃ', 'Dohnányi': 'dˈoʊnɑːnji', 'Ernö': 'ˈɛɹnoʊ', 'Kodály': 'kˈoʊdaɪ', 'Meijaard': 'mˈeɪjɑːɹd', 'Wittgensteinian': 'vˈɪtɡənʃtˌaɪniən', 'spearthrower': 'spˈɪɹθɹoʊɚ', 'atlatl': 'ˈætlˌætəl', 'clarinetist': 'klˌæɹɪnˈɛtɪst', "abandoner's": 'ɐbˈændənɚz', 'on Sumatra estimate': 'ˌɔn suːmˈɑːtɹə ˈɛstᵻmˌeɪt', 'live on Borneo': 'lˈɪv ˌɔn bˈɔːɹnɪˌoʊ'})  # 2020 7월 고3(2020-07-g3)
+TEXTFIX[:0] = [(r"\bnineteen eighties and '90s|\b1980s and '90s", 'nineteen eighties and nineties'), (r'\bMt\. Hood', 'Mount Hood')]  # 2020 7월 고3 37·43-45번
+
 if __name__ == '__main__':
     main(sys.argv[1:])
