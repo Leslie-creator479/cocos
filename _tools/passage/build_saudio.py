@@ -274,5 +274,9 @@ TEXTFIX[:0] = [(r'\bonly 1/50 of', 'only one fiftieth of'), (r'\bup to 1/5 of', 
 PRON.update({'during which you read': 'dˈʊɹɹɪŋ wˌɪtʃ juː ɹˈɛd', 'Vegetarians use': 'vˌɛdʒɪtˈɛɹiənz jˈuːz', 'brain size increases': 'bɹˈeɪn sˈaɪz ɪŋkɹˈiːsᵻz', 'Engstler-Schooler': 'ˈɛŋstlɚ skˈuːlɚ', 'produced refuse': 'pɹədˈuːst ɹˈɛfjuːs', 'Turgenev': 'tʊɹɡˈeɪnjɛf'})
 TEXTFIX[:0] = [(r'\be\.g\.,', 'for example,'), (r'\bSt\. Petersburg', 'Saint Petersburg'), (r'\bD\.C\.,', 'D C,'), (r'\bmid-1850s', 'mid eighteen fifties'), (r'\b1\.5kg', '1.5 kilograms')]
 
+# 2020학년도 수능(suneung-2019-11)
+PRON.update({'Vuenna': 'vuːˈɛnə', 'Alsace': 'ælsˈæs', 'improvisatory': 'ɪmpɹˈɑːvɪzətˌɔːɹi', 'anthropomorphism': 'ˌænθɹəpəmˈɔːɹfɪzəm', 'totemism': 'tˈoʊɾəmˌɪzəm', 'Claude Lévi-Strauss': 'klˈoʊd lˈeɪvi stɹˈaʊs', 'Jean Piaget': 'ʒˈɑːn pjɑːʒˈeɪ', 'Eduard': 'ˈɛdwɑːɹd', 'Hanslick': 'hˈɑːnslɪk', 'shakuhachi': 'ʃˌɑːkuːhˈɑːtʃi', 'sanjo': 'sˈɑːndʒoʊ', 'biodiversity-invasibility': 'bˌaɪoʊdaɪvˈɜːsᵻɾi ɪnvˌeɪzəbˈɪlᵻɾi', 'diversity and invasibility': 'daɪvˈɜːsᵻɾi ænd ɪnvˌeɪzəbˈɪlᵻɾi', 'its advocates': 'ɪts ˈædvəkəts', 'estimate the time': 'ˈɛstᵻmˌeɪt ðə tˈaɪm', 'than present': 'ðɐn pɹɪzˈɛnt', 'to present-day': 'tə pɹˈɛzəntdˈeɪ', 'evolved elaborate': 'ɪvˈɑːlvd ᵻlˈæbɚɹət', 'solely uses': 'sˈoʊlli jˈuːzᵻz'})
+TEXTFIX[:0] = [(r"'(anthropomorphism|totemism|more|versus|through|shakuhachi|sanjo)'", r'\1'), (r'\bmid-1950s', 'mid nineteen fifties')]  # 2020학년도 수능 23·29·33·34·37번
+
 if __name__ == '__main__':
     main(sys.argv[1:])

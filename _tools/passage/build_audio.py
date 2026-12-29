@@ -38,6 +38,7 @@ WPRON.update({'misattribute': 'mˌɪsətɹˈɪbjuːt'})  # 2019 4월 고3(2019-0
 WPRON.update({'appendectomy': 'ˌæpəndˈɛktəmi', 'demonstrable': 'dᵻmˈɑːnstɹəbəl'})  # 2019 3월 고3(2019-03-g3)
 WPRON.update({'attribute': 'ɐtɹˈɪbjuːt', 'relate A to B': 'ɹᵻlˈeɪt ˈeɪ tə bˈiː', 'blame A on B': 'blˈeɪm ˈeɪ ˌɔn bˈiː', 'think of A as B': 'θˈɪŋk ʌv ˈeɪ æz bˈiː'})  # 2019 7월 고3(2019-07-g3)
 WPRON.update({'separate out': 'sˈɛpɚɹˌeɪt ˈaʊt', 'clear A of B': 'klˈɪɹ ˈeɪ ʌv bˈiː'})  # 2019 10월 고3(2019-10-g3)
+WPRON.update({'improvisatory': 'ɪmpɹˈɑːvɪzətˌɔːɹi'})  # 2020학년도 수능(suneung-2019-11)
 
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
