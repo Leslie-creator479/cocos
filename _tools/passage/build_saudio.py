@@ -100,6 +100,7 @@ TEXTFIX[:0] = [(r'\bHouse VI\b', 'House Six')]  # 2026 7월 고3 32번
 PRON.update({'sclera': 'sklˈɛɹə', 'Tomasello': 'tˌɑːməsˈɛloʊ', 'Matisse': 'mætˈiːs', 'Delaunay': 'dəlɔːnˈeɪ', 'Schule für Bildende Kunst': 'ʃˈuːlə fˈʊɹ bˈɪldəndə kˈʊnst', 'Jean-Paul': 'ʒˈɑːn pˈɔːl', 'Sartre': 'sˈɑːɹtɹə', 'Uexküll': 'ˈʊkskʊl', 'Kriszat': 'kɹˈɪsæt', 'subtending': 'səbtˈɛndɪŋ', 'forms permit': 'fˈɔːɹmz pɚmˈɪt', 'Jørgen Leth': 'jˈɜːɹɡən lˈɛt', "Leth's": 'lˈɛts', 'Chauvet': 'ʃoʊvˈeɪ', 'use available evidence': 'jˈuːz ɐvˈeɪləbəl ˈɛvɪdəns', 'science writers use': 'sˈaɪəns ɹˈaɪɾɚz jˈuːz', "Badiou's": 'bˌɑːdjˈuːz'})  # 2025 3월 고3(2025-03-g3)
 PRON.update({'biomes': 'bˈaɪoʊmz', 'cooperate and coordinate with': 'koʊˈɑːpɚɹˌeɪt ænd koʊˈɔːɹdᵻnˌeɪt wɪð', 'coordinated flushing': 'koʊˈɔːɹdᵻnˌeɪɾᵻd flˈʌʃɪŋ', 'Ludwig van': 'lˈuːdvɪɡ væn'})  # 2022년 6월 고3(2022-06-g3)
 TEXTFIX[:0] = [(r'\bda-da-da-DUM\b', 'da da da dum'), (r'\bcue\(s\)', 'cues'), (r'\(1784, 1856\)', '(1784 to 1856)')]  # 2022년 6월 고3 26·34·39번
+PRON.update({'Antigone': 'æntˈɪɡəni', 'Sophocles': 'sˈɑːfəkliːz', 'barometric': 'bˌæɹəmˈɛtɹɪk', 'Cleveland-Marshall': 'klˈiːvlənd mˈɑːɹʃəl', 'credible to estimate': 'kɹˈɛdəbəl tʊ ˈɛstᵻmˌeɪt'})  # 2019 9월 고3(2019-09-g3)
 BLOCK = '/* ==== SAUDIO:START ==== */\n{}\n/* ==== SAUDIO:END ==== */'
 
 TEXTFIX[:0] = [(r'\$75,000', 'seventy-five thousand dollars'), (r'\$200 cash', 'two hundred dollars cash'), (r'a \$100 bill', 'a one hundred dollar bill'), (r'\$1 off one jar', 'one dollar off one jar'), (r'a \$34 million increase', 'a thirty-four million dollar increase')]  # 2018 11월 고2

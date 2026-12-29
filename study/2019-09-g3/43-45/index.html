@@ -1,0 +1,1002 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>[코코스학원] 2019 9월 고3 43~45번 · 깜짝 여행</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root{
+  --paper:#F5F6FA; --card:#FFFFFF; --ink:#1B2033; --muted:#5B6278; --line:#DDE0EA;
+  --accent:#0A7FBF; --accent-soft:#E2F3FC; --accent-ink:#065A88;
+  --ex:#A84A24; --ex-soft:#FBEDE6; --ex-ink:#7A3316;
+  --mark:#FFE766; --mark-ink:#1B2033;
+  --ok:#1F7A4D; --ok-soft:#E3F3EA; --bad:#B3261E; --bad-soft:#FBE7E5;
+  --serif-ko:"Gowun Batang","Nanum Myeongjo","AppleMyungjo",serif;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --serif-en:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+    --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+    --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+    --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+    --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#11131A; --card:#1A1D27; --ink:#E7E9F1; --muted:#A1A7BA; --line:#2E3242;
+  --accent:#4FBFF3; --accent-soft:#10293A; --accent-ink:#BCE5FA;
+  --ex:#F0A07E; --ex-soft:#35231C; --ex-ink:#F7C7B2;
+  --mark:rgba(255,214,64,.30); --mark-ink:#FFF4C9;
+  --ok:#6FCF9B; --ok-soft:#18301F; --bad:#F2918A; --bad-soft:#3A1D1B;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:880px;margin:0 auto;padding-inline:20px;padding-block:32px 64px;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--serif-ko);font-weight:700;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.25}
+h2{font-size:24px;line-height:1.3}
+header{display:flex;flex-direction:column;gap:10px}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:500}
+.en-title{font-family:var(--serif-en);font-style:italic;color:var(--muted);font-size:17px;margin:0}
+.gist{margin:6px 0 0;max-width:62ch}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 14px;font-size:14px}
+.btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,32px)}
+.sents{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sent{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:0 10px;padding:12px 10px;border-radius:0;transition:background-color .25s}
+.sent + .sent{border-top:1px dashed var(--line)}
+.sent.hl{background:var(--mark);color:var(--mark-ink)}
+.sn{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:5px}
+.sent.hl .sn{color:inherit}
+.se{font-family:var(--serif-en);font-size:18px;line-height:1.75;margin:0}
+.kbtn{margin-top:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;color:var(--accent)}
+.kbtn:hover{border-color:var(--accent)}
+.ko{display:none;margin:8px 0 2px;font-size:15px;line-height:1.7;color:var(--accent-ink);background:var(--accent-soft);padding:8px 12px;border-radius:8px}
+.sent.open .ko{display:block}
+.sent.open .kbtn{color:var(--muted)}
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 6px}
+.lbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);background:var(--accent);color:var(--card);border-radius:999px;padding:7px 16px 7px 12px;font-size:14px;font-weight:700}
+.lbtn svg,.lstop svg,.lbar button svg{width:15px;height:15px}
+.lbtn.on{background:var(--card);color:var(--accent)}
+.lstop{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0}
+.lstop[hidden]{display:none}
+.listen .seg button{padding:6px 12px}
+.listen .btn{border-radius:999px;font-size:13px;padding:6px 12px}
+.lhint{margin:0 0 14px;font-size:13px;color:var(--muted)}
+.sacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sacts .kbtn{margin-top:0}
+.sbtn{display:inline-flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 12px 2px 9px;font-size:13px;color:var(--accent)}
+.sbtn svg{width:14px;height:14px}
+.sbtn:hover{border-color:var(--accent)}
+.sbtn.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.sent.now{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.sent.now.hl{background:var(--mark)}
+.cue{display:none;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.cue i{flex:1;max-width:180px;height:5px;border-radius:999px;background:var(--line);overflow:hidden}
+.cue b{display:block;height:100%;width:100%;background:var(--accent)}
+.sent.wait .cue{display:flex}
+.lbar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-radius:999px;background:var(--ink);color:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:13px;font-weight:700;white-space:nowrap}
+.lbar[hidden]{display:none}
+.lbar button{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;border:0;background:rgba(255,255,255,.14);color:inherit;padding:0}
+.lbar .go{background:none;width:auto;padding:0 6px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gloss{margin:18px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 16px}
+.gloss i{font-family:var(--serif-en)}
+.map{position:relative;display:grid;grid-template-columns:1fr 1.05fr 1fr;grid-template-areas:"l c r" "l k r";gap:28px 44px;align-items:center}
+.map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map svg path{fill:none;stroke:var(--line);stroke-width:1.5;transition:stroke .2s}
+.map svg path.on{stroke:var(--accent)}
+.col{display:flex;flex-direction:column;gap:18px;position:relative;z-index:1}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.node{position:relative;z-index:1;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;transition:border-color .2s,background-color .2s}
+.node .t{font-weight:700;font-size:15px}
+.node .s{font-size:13.5px;color:var(--muted)}
+.node .k{font-family:var(--serif-en);font-style:italic;font-size:13.5px;color:var(--muted)}
+.node.concept{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.node.concept .t{color:var(--accent-ink)}
+.node.example{border-color:color-mix(in srgb,var(--ex) 35%,var(--line))}
+.node.example .t{color:var(--ex-ink)}
+.node.concept.active{background:var(--accent-soft);border-color:var(--accent)}
+.node.example.active{background:var(--ex-soft);border-color:var(--ex)}
+.node.core{grid-area:c;align-items:center;text-align:center;background:var(--ink);border-color:var(--ink);color:var(--paper);padding:18px 16px}
+.node.core .t{font-family:var(--serif-ko);font-size:21px;color:var(--paper)}
+.node.core .k{color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.core.active{outline:3px solid var(--mark);outline-offset:2px}
+.node.conclusion{grid-area:k;align-self:start}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.legend span.e::before{border-color:var(--ex);background:var(--ex-soft)}
+.note{margin-top:14px;min-height:3.4em;font-size:14.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+@media (max-width:760px){
+  .map{grid-template-columns:1fr;grid-template-areas:"c" "l" "r" "k";gap:14px}
+  .map svg.links{display:none}
+  .col{gap:10px;padding-left:14px;border-left:2px solid var(--line);border-radius:0}
+  .node.conclusion{margin-left:16px}
+}
+.score{font-family:var(--serif-ko);font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.score b{color:var(--ink);font-size:20px}
+.qs{display:flex;flex-direction:column;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:12px}
+.q .num{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.q .type{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.q .type.var{border-color:var(--ex);background:var(--ex-soft);color:var(--ex-ink)}
+.q .prompt{font-weight:500;margin:0}
+.q .quote{font-family:var(--serif-en);font-size:16px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0;line-height:1.75}
+.q .quote u{text-decoration-thickness:2px;text-underline-offset:3px}
+.q .quote .box{display:block;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:10px;background:var(--card)}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;line-height:1.55;transition:border-color .15s,background-color .15s}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt .n{flex:none;width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.opt.en-o{font-family:var(--serif-en);font-size:16px}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.right .n,.opt.wrong .n{color:inherit;font-weight:700}
+.fb{font-size:14.5px;border-radius:8px;padding:10px 14px;background:var(--paper)}
+.fb b.ok{color:var(--ok)} .fb b.no{color:var(--bad)}
+.hint{align-self:flex-start;background:none;border:0;padding:0;font-size:13.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.hint-text{font-size:14px;color:var(--muted);margin:0}
+div.done{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;background:var(--accent-soft);color:var(--accent-ink);border-radius:12px;padding:16px 20px;font-weight:500}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin-top:4px}
+.jump a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.jump a:hover{border-bottom-color:var(--accent)}
+.vocab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vrow{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:2px 8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.say{display:inline-flex;text-decoration:none;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--accent);padding:0;flex:none}
+.say:hover{border-color:var(--accent);background:var(--accent-soft)}
+.say svg{width:15px;height:15px}
+.say.on{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.vrow .w{font-family:var(--serif-en);font-size:17px;font-weight:600}
+.vrow .mp{display:inline-block;font-size:12px;line-height:1.5;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px}
+.vrow .m{grid-column:1 / -1;font-size:14.5px;color:var(--muted);transition:filter .2s,opacity .2s;background:none;border:0;padding:0;text-align:left;cursor:default}
+.vocab.hide-m .vrow .m{cursor:pointer}
+.vocab.hide-m .vrow:not(.open) .mt{filter:blur(6px);opacity:.55}
+.vrow .mt{transition:filter .2s,opacity .2s}
+@media (max-width:640px){.vocab{grid-template-columns:1fr}}
+.wq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.wq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:5px 12px;font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--card)}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .25s}
+.wq-q{font-size:26px;font-weight:600;line-height:1.35;margin:4px 0 2px}
+.wq-q.en{font-family:var(--serif-en)}
+.wq-q .say{vertical-align:middle;margin-left:8px;width:32px;height:32px}
+.wq-q small{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--muted);margin-top:2px}
+.wq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.wq-opts{grid-template-columns:1fr}}
+.wq-opts .opt.en-o{font-size:16.5px}
+.wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px;font-size:14.5px}
+.wq-foot b.ok{color:var(--ok)} .wq-foot b.no{color:var(--bad)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;text-decoration:none;color:var(--muted);font-size:13px;margin-bottom:4px}
+.logo{display:inline-block;background:url(data:image/png;base64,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) no-repeat left center/contain}
+.brand .logo{width:120px;height:27px}
+.promo{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:16px;padding:28px clamp(18px,4vw,36px);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.promo::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:#FEE101;opacity:.35}
+.promo > *{position:relative;z-index:1}
+.promo .logo{width:180px;height:40px}
+.promo .tag{margin:0;font-size:14px;font-weight:700;color:var(--accent-ink);letter-spacing:.02em}
+.promo h2{font-size:22px}
+.promo p{margin:0;max-width:60ch}
+.promo .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .ctas a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:15px;font-weight:500;padding:10px 18px;border-radius:10px;border:1px solid var(--accent)}
+.promo .ctas a.primary{background:var(--accent);color:var(--card)}
+.promo .ctas a.ghost{background:var(--card);color:var(--accent-ink)}
+.promo .ctas a:hover{filter:brightness(1.05)}
+.promo .share{font-size:13.5px;color:var(--muted)}
+/* brand-ctas */.promo .ctas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.promo .ctas a{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;min-height:66px;padding:10px 6px;line-height:1.35}.promo .ctas a b{font-size:15px;font-weight:700;white-space:nowrap}.promo .ctas a small{font-size:12.5px;font-weight:400;opacity:.85;white-space:nowrap}.promo .share{font-size:13.5px;color:var(--muted)}@media (max-width:720px){.promo .ctas{grid-template-columns:repeat(2,minmax(0,1fr))}.promo .ctas a.primary{grid-column:1 / -1}}
+.done a{color:inherit;font-weight:700}
+.acad-info{margin:4px 0 0;padding-top:12px;border-top:1px dashed color-mix(in srgb,var(--accent) 35%,transparent);display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;color:var(--muted)}
+.acad-info dt{font-weight:500;color:var(--accent-ink)}
+.acad-info dd{margin:0;font-variant-numeric:tabular-nums}
+footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:4px}
+footer p{margin:0}
+footer .copy{color:var(--ink);font-weight:500}
+.ord{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:14px}
+.ord-ko{font-family:var(--serif-ko);font-size:19px;line-height:1.6;margin:2px 0 0}
+.ord-ko small{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.tray,.bank{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tray{min-height:64px;border:1.5px dashed var(--line);border-radius:10px;padding:10px;transition:border-color .2s,background-color .2s}
+.tray.ok{border-style:solid;border-color:var(--ok);background:var(--ok-soft)}
+.tray-empty{font-size:14px;color:var(--muted);align-self:center}
+.tray-end{font-family:var(--serif-en);font-size:17px;color:var(--muted);align-self:center;margin-left:-3px;padding:0 2px}
+.tok{font-family:var(--serif-en);font-size:16.5px;line-height:1.35;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px;text-align:left;transition:border-color .15s,background-color .15s,opacity .15s}
+.tok:hover:not(:disabled){border-color:var(--accent)}
+.tray .tok{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));color:var(--accent-ink)}
+.tray .tok.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tray.shown{border-style:solid;border-color:var(--accent)}
+.tray.ok .tok{background:var(--card);border-color:var(--ok);color:var(--ok)}
+.tok:disabled{cursor:default}
+.tray .tok:not(:disabled)::after{content:"✕";font-family:var(--sans);font-size:11px;margin-left:7px;opacity:.55;vertical-align:1px}
+.bank .tok.used{opacity:.22;border-style:dashed}
+.tray .tok{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tray .tok.lift{opacity:.3;border-style:dashed}
+.tray.sorting{border-color:var(--accent)}
+.tok.ghost{position:fixed;left:0;top:0;z-index:50;margin:0;pointer-events:none;background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.ord-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ord-acts .l,.ord-acts .r{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.45;cursor:default}
+.ord-msg{font-size:14.5px;min-height:1.6em;margin:0}
+.ord-msg b.ok{color:var(--ok)} .ord-msg b.no{color:var(--bad)}
+.ord-full{font-family:var(--serif-en);font-size:17px;background:var(--paper);border-radius:8px;padding:10px 14px;margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots button{width:26px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:12px;padding:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.dots button.cur{border-color:var(--accent);color:var(--accent);font-weight:700}
+.dots button.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.brief{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3.5vw,28px);display:flex;flex-direction:column;gap:20px}
+.b-lab{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--accent-ink);margin:0 0 8px}
+.b-one{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+.b-one p{margin:0;font-family:var(--serif-ko);font-size:18px;line-height:1.7;color:var(--ink)}
+.b-flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.b-step{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:16px}
+.b-step:last-child{padding-bottom:0}
+.b-step::before{content:"";position:absolute;left:2.8em;top:34px;bottom:2px;border-left:2px solid var(--line)}
+.b-step:last-child::before{display:none}
+.b-go{align-self:start;justify-self:stretch;position:relative;z-index:1;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:999px;padding:4px 6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.b-go:hover{border-color:var(--accent)}
+.b-step .t{font-weight:700;font-size:15.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:3px}
+.b-step .d{margin:3px 0 0;font-size:15px;color:var(--muted);line-height:1.7}
+.b-turn{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--ex-soft);color:var(--ex-ink);border:1px solid var(--ex)}
+.b-step.turn .b-go{background:var(--ex-soft);color:var(--ex-ink);border-color:color-mix(in srgb,var(--ex) 45%,transparent)}
+.b-keys{display:flex;flex-wrap:wrap;gap:8px}
+.b-keys span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.b-keys i{font-family:var(--serif-en);font-weight:600;margin-right:6px}
+.b-tips{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.b-tips li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;font-size:14.5px;line-height:1.7}
+.b-tips b.n{font-size:13px;color:var(--accent-ink);padding-top:1px}
+.b-tips i{font-family:var(--serif-en)}
+.b-ask{display:flex;flex-direction:column;gap:8px}
+.b-ask details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:15px}
+.b-ask summary{cursor:pointer;font-weight:500;list-style:none;display:flex;gap:8px;align-items:baseline}
+.b-ask summary::-webkit-details-marker{display:none}
+.b-ask summary .bq{flex:1 1 0;min-width:0}
+.b-ask summary::after{content:"생각해 보고 눌러 확인";margin-left:auto;flex:none;font-size:12.5px;color:var(--accent);font-weight:400}
+.b-ask details[open] summary::after{content:"접기"}
+.b-ask details p{margin:8px 0 0;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14.5px}
+@media (max-width:520px){.b-step{grid-template-columns:5.2em minmax(0,1fr);gap:0 10px}.b-step::before{left:2.6em}.b-ask summary{flex-wrap:wrap}.b-ask summary::after{margin-left:2.2em;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="brand" href="../../../" title="코코스학원 홈페이지로"><span class="logo" role="img" aria-label="코코스학원"></span><span>코코스학원 온라인 학습지 · 학습과 컨설팅을 하나로</span></a>
+    <div class="src" id="chips"></div>
+    <h1 id="h1"></h1>
+    <p class="en-title" id="en-title"></p>
+    <p class="gist" id="gist"></p>
+    <nav class="jump" aria-label="바로가기"><a href="#brief">먼저 읽기</a><a href="#passage">지문</a><a href="#words">단어 정리</a><a href="#wordquiz">단어 퀴즈</a><a href="#mindmap">마인드맵</a><a href="#quiz">확인 퀴즈</a><a href="#order">문장 배열</a><a href="#academy">코코스학원</a></nav>
+  </header>
+
+  <section id="brief" aria-labelledby="h-brief">
+    <div class="sec-head"><div><h2 id="h-brief">먼저 읽어 보세요</h2><p>지문을 읽기 전에 1분만 훑어보세요. 글의 뼈대를 알고 읽으면 훨씬 잘 읽혀요. 문장 번호를 누르면 지문에서 그 문장들이 표시돼요.</p></div></div>
+    <div class="brief">
+      <div class="b-one"><span class="b-lab">한 줄로 말하면</span><p id="b-one"></p></div>
+      <div><span class="b-lab">글의 흐름</span><ol class="b-flow" id="b-flow"></ol></div>
+      <div><span class="b-lab">핵심어</span><div class="b-keys" id="b-keys"></div></div>
+      <div><span class="b-lab">읽다가 막히기 쉬운 곳</span><ul class="b-tips" id="b-tips"></ul></div>
+      <div><span class="b-lab">지문을 다 읽은 뒤에 스스로 답해 보기</span><div class="b-ask" id="b-ask"></div></div>
+    </div>
+  </section>
+
+  <section id="passage" aria-labelledby="h-passage">
+    <div class="sec-head">
+      <div><h2 id="h-passage">지문</h2><p>문장을 먼저 스스로 해석해 보고, ‘해석 보기’를 눌러 확인하세요. ‘듣기’를 누르면 문장을 읽어 줘요.</p></div>
+      <button class="btn" id="ko-toggle" aria-pressed="false">해석 모두 보기</button>
+    </div>
+    <div class="listen" id="listen"><button type="button" class="lbtn" id="l-all"></button><button type="button" class="lstop" id="l-stop" aria-label="듣기 멈추기" hidden></button><span class="seg" role="group" aria-label="듣기 속도"><button type="button" data-rate="0.8" aria-pressed="false">0.8배</button><button type="button" data-rate="1" aria-pressed="true">1배</button></span><button type="button" class="btn" id="l-sh" aria-pressed="false">따라 말하기</button></div><p class="lhint" id="l-hint">‘따라 말하기’를 켜면 문장이 끝날 때마다 잠시 멈춰요. 그동안 들은 문장을 소리 내어 따라 말해 보세요.</p>
+    <div class="passage" id="passage-box"><ol class="sents" id="en"></ol><p class="gloss" id="gloss"></p></div>
+  </section>
+
+  <section id="words" aria-labelledby="h-words">
+    <div class="sec-head">
+      <div><h2 id="h-words">단어 정리</h2><p>스피커를 누르면 발음이 나와요. 뜻을 가리고 외운 뒤, 가려진 뜻을 눌러 하나씩 확인해 보세요.</p></div>
+      <button class="btn" id="hide-m" aria-pressed="false">뜻 가리기</button>
+    </div>
+    <div class="vocab" id="vocab"></div>
+  </section>
+
+  <section id="wordquiz" aria-labelledby="h-wq">
+    <div class="sec-head">
+      <div><h2 id="h-wq">단어 퀴즈</h2><p>단어 정리에서 무작위로 10개가 나와요. 풀 때마다 순서와 보기가 바뀌어요.</p></div>
+    </div>
+    <div class="wq" id="wq"></div>
+  </section>
+
+  <section id="mindmap" aria-labelledby="h-map">
+    <div class="sec-head"><div><h2 id="h-map">마인드맵</h2><p id="map-sub"></p></div></div>
+    <div class="map" id="map"><svg class="links" id="links" aria-hidden="true"></svg></div>
+    <div class="legend"><span>개념·결론</span><span class="e">예시·근거</span></div>
+    <div class="note" id="note" aria-live="polite">상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.</div>
+  </section>
+
+  <section id="quiz" aria-labelledby="h-quiz">
+    <div class="sec-head">
+      <div><h2 id="h-quiz">확인 퀴즈</h2><p>한 번 고르면 바로 채점돼요.</p></div>
+      <div class="score" id="score"></div>
+    </div>
+    <div class="qs" id="qs"></div>
+  </section>
+
+  <section id="order" aria-labelledby="h-order">
+    <div class="sec-head">
+      <div><h2 id="h-order">문장 배열</h2><p>해석을 보고 어구를 순서대로 눌러 영어 문장을 완성하세요. 올린 어구는 길게 눌러 끌면 자리를 옮길 수 있고, ✕를 누르거나 ‘한 칸 되돌리기’로 뺄 수 있어요.</p></div>
+    </div>
+    <div class="ord" id="ord"></div>
+  </section>
+
+  <section id="academy" class="promo" aria-labelledby="h-academy">
+    <span class="logo" role="img" aria-label="코코스학원"></span>
+    <p class="tag">학습과 컨설팅을 하나로</p>
+    <h2 id="h-academy">이 온라인 학습지는 코코스학원이 만들었어요</h2>
+    <p>시험 범위 지문마다 해석·단어·마인드맵·변형 문제까지 담은 온라인 학습지를 만들고 있어요. 더 많은 자료는 자료실에서, 수업 소식은 블로그와 인스타그램에서, 학원 소개와 설명회 소식은 홈페이지에서 볼 수 있어요.</p>
+    <div class="ctas">
+      <a class="primary" href="../../../library/"><b>자료실</b><small>다른 학습지 보기</small></a>
+      <a class="ghost" id="go-blog" href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener"><b>블로그</b><small>수업 소식 보기</small></a>
+      <a class="ghost" id="go-insta" href="https://www.instagram.com/cocos_sujin/" target="_blank" rel="noopener"><b>인스타그램</b><small>학원 일상 보기</small></a>
+      <a class="ghost" href="../../../"><b>홈페이지</b><small>학원 소개·설명회</small></a>
+      <a class="ghost" id="go-place" href="https://map.naver.com/p/entry/place/38464695" target="_blank" rel="noopener"><b>네이버 플레이스</b><small>상담·위치 보기</small></a>
+    </div>
+    <p class="share">도움이 됐다면 친구에게도 이 온라인 학습지 링크를 공유해 주세요!</p>
+    <dl class="acad-info" aria-label="학원 정보">
+      <dt>학원명</dt><dd>코코스학원</dd>
+      <dt>등록번호</dt><dd>제4760호</dd>
+      <dt>교습과목</dt><dd>중·고등 영어, 고등 국어</dd>
+      <dt>교습비</dt><dd>중등부 300,000원 · 고등부 360,000원 · 고등 국어 280,000원</dd>
+      <dt>추가 경비</dt><dd>없음</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p class="copy">© <span id="yr">2026</span> 코코스학원. 이 온라인 학습지의 문제·해설·단어 정리·마인드맵은 코코스학원이 만들었어요.</p>
+    <p>링크는 누구에게나 자유롭게 공유해도 좋아요. 다만 내용을 복제·수정해 다른 곳에 올리거나 상업적으로 이용하는 것은 금지해요.</p>
+    <p id="footer"></p>
+  </footer>
+</div>
+
+<script>
+/* ==== DATA:START ==== */
+var DATA = {
+  chips: ['2019 9월 모의평가 · 고3', '43~45번 · 장문'],
+  h1: '깜짝 여행: 딸은 왜 엄마를 파리로 데려갔을까?',
+  enTitle: 'Paris in Secret: A Daughter’s Gifts for Her Mother',
+  gist: 'Carol은 평생 자신을 위해 희생한 엄마 Nancy의 60번째 생신에 파리 여행을 비밀리에 준비했다. 저녁 식사와 꽃다발까지 이어진 깜짝 선물로 엄마에게 감사를 전한다.',
+  footer: '지문 출처: 2020학년도 대학수학능력시험 9월 모의평가(2019년 9월 시행) 영어 43~45번',
+  brief: {
+    one: '딸 Carol이 <b>평생 딸을 위해 산 엄마</b>에게 파리 여행을 선물한 이야기예요. 저녁 식사와 꽃다발까지, <b>깜짝 선물마다 고마운 마음</b>이 담겨 있어요.',
+    flow: [{ s: [1, 2, 3, 4, 5, 6, 7], t: '에펠탑의 해 질 녘', d: 'Nancy는 꿈꾸던 파리에 와서 딸에게 고마워해. 이 여행은 Carol이 엄마의 60번째 생신을 위해 몰래 준비한 선물이야.' }, { s: [8, 9, 10], t: '또 하나의 비밀', d: '하늘이 어두워지자 Carol은 예약해 둔 프랑스 식당으로 엄마를 데려가려고 서둘러.' }, { s: [11, 12, 13, 14, 15], turn: '그러나', t: '꼬여 버린 저녁', d: '택시는 안 잡히고 길은 막혀서 예약 시간에 늦어. 요금도 평소보다 훨씬 많이 나왔어.' }, { s: [16, 17, 18, 19, 20], turn: '하지만', t: '행복한 반전', d: '식당도 직원도 음식도 정말 좋았어. Nancy는 이 저녁을 결코 잊지 못할 거라고 말해.' }, { s: [21, 22, 23, 24, 25, 26, 27], t: '꽃다발과 감사 인사', d: '종업원이 Carol이 미리 부탁한 장미 꽃다발을 건네. Carol은 엄마가 해 준 모든 것에 고맙다고 말해.' }],
+    keys: [['sacrifice', '바치다, 희생하다'], ['surprise', '깜짝 선물'], ['deserve', '받을 자격이 있다']],
+    tips: [['7번', '줄표 뒤의 <i>a woman who had sacrificed all her life</i>는 앞의 <i>her mother</i>가 어떤 사람인지 풀어 줘요.'], ['13번', '<i>got caught in</i>은 ‘~에 갇혔다’예요. <i>get</i> 뒤에 과거분사가 와서 수동의 뜻이 돼요.'], ['15번', '<i>charge</i>는 ‘청구하다’예요. <i>they were charged</i>이니 두 사람이 돈을 내라는 요구를 받은 거예요.'], ['20번', '<i>thanking Carol for another surprise gift</i>는 분사구문이에요. 말하면서 고마움을 전한 거예요.']],
+    ask: [['Carol이 파리 여행을 준비한 까닭은 무엇일까?', '평생을 하나뿐인 딸에게 바친 엄마의 60번째 생신을 축하하는 깜짝 선물이었어요. (7번)'], ['식당에서 받은 꽃다발은 누가 준비한 것일까?', 'Carol이 전날 식당에 전화해 축하 행사를 부탁해 둔 거예요. (24번)']]
+  },
+  sentences: [
+    { en: 'Nancy and her daughter, Carol, were at the Eiffel Tower, as the sun was setting over Paris.', ko: '해가 파리 너머로 지고 있을 때, Nancy와 그녀의 딸 Carol은 에펠탑에 있었다.' },
+    { en: 'The sunset that they saw was beyond description.', ko: '그들이 본 일몰은 이루 형언할 수 없었다.' },
+    { en: '“Thank you, Carol.', ko: '“고맙다, Carol.' },
+    { en: 'I can’t believe I am in Paris with you.', ko: '내가 너와 함께 파리에 있다는 것을 믿을 수가 없구나.' },
+    { en: 'It has been my lifelong dream to visit this beautiful city.”', ko: '이 아름다운 도시를 방문하는 것이 내 일생의 꿈이었단다.”' },
+    { en: 'Nancy thanked her daughter for this special trip that she had prepared in secret.', ko: 'Nancy는 자신의 딸이 비밀리에 준비한 이 특별한 여행에 대해 그녀에게 고마움을 표했다.' },
+    { en: 'Their trip to France was Carol’s surprise gift for the sixtieth birthday of her mother — a woman who had sacrificed all her life for her only daughter.', ko: '그들의 프랑스 여행은 하나밖에 없는 딸을 위해 그녀의 일생을 바친 여인인, 엄마의 60번째 생신을 위한 Carol의 깜짝 선물이었다.' },
+    { en: 'As the sky grew dark, Carol hurried because she had prepared another secret surprise for Nancy.', ko: '하늘이 어두워져 가자, Carol은 Nancy를 위해 또 하나의 비밀 깜짝 선물을 준비해 두었기에 서둘렀다.' },
+    { en: '“Mom, let’s go enjoy our dinner before it gets too late.', ko: '“엄마, 너무 늦기 전에 저녁 먹으러 가요.' },
+    { en: 'I reserved a table at a French restaurant for you.”', ko: '제가 엄마를 위해 한 프랑스 식당에 자리를 예약했어요.”' },
+    { en: 'Their pleasant evening, however, was unexpectedly interrupted as they waited to get a taxi.', ko: '그러나, 그들의 즐거운 저녁은 그들이 택시를 기다리던 중 예기치 못하게 방해받았다.' },
+    { en: 'It took them a really long time to catch one.', ko: '그들이 택시를 잡는 데는 정말이지 오랜 시간이 걸렸다.' },
+    { en: 'Even after they finally got in, the taxi got caught in heavy traffic.', ko: '심지어 그들이 마침내 택시를 탄 이후에도, 그 택시는 심한 교통 체증에 갇혔다.' },
+    { en: 'They were late for their reservation.', ko: '그들은 예약 시간에 늦었다.' },
+    { en: 'When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic.', ko: '그들이 마침내 식당에 도착했을 때, 설상가상으로, 그들은 심한 교통 체증 때문에 평상시 요금보다 세 배나 많은 금액을 청구받았다.' },
+    { en: 'Yet a happy turn of events was waiting for them.', ko: '하지만 행복한 반전이 그들을 기다리고 있었다.' },
+    { en: 'The restaurant was fantastic and all the staff were very polite and kind.', ko: '식당은 환상적이었으며, 모든 직원이 매우 정중하고 친절했다.' },
+    { en: 'The French cuisine was delicious.', ko: '프랑스 요리는 맛있었다.' },
+    { en: '“This is the best food I have ever had!', ko: '“이것은 지금껏 내가 먹어 본 것 중 최고의 음식이야!' },
+    { en: 'I will never forget this dinner with you,” said Nancy, thanking Carol for another surprise gift.', ko: '너와 함께 한 이 저녁식사를 결코 잊을 수 없을 거야.”라고 말하며, Nancy는 또 하나의 깜짝 선물에 대해 Carol에게 고마움을 표했다.' },
+    { en: 'While they were enjoying dessert, a server approached them and asked, “Excuse me, who is Nancy Holloway between the two of you?”', ko: '그들이 디저트를 즐기고 있을 때, 한 종업원이 그들에게 다가와 물었다. “실례합니다만, 두 분 중 어느 분이 Nancy Holloway이신가요?”' },
+    { en: '“I am,” answered Nancy with a curious look.', ko: '“저예요.”라고 Nancy가 호기심 어린 표정으로 답했다.' },
+    { en: 'Then he gave a lovely bouquet of roses to Nancy, saying, “This gift is from your daughter.', ko: '그러자 그는 사랑스러운 장미 꽃다발을 Nancy에게 주며, “이 선물은 손님의 따님이 손님께 드리는 겁니다.' },
+    { en: 'She called yesterday and asked us to prepare this celebration for you.”', ko: '따님이 어제 전화해 저희에게 손님을 위해 이 축하 행사를 준비하도록 부탁했습니다.”' },
+    { en: 'Surprised, she looked at her smiling daughter.', ko: '깜짝 놀라, 그녀는 미소 짓는 자신의 딸을 바라보았다.' },
+    { en: 'Carol winked and said, “You deserve this and more, Mom.', ko: 'Carol은 윙크를 하고는 말했다. “엄마, 엄마는 이 이상의 것을 받으실 자격이 있어요.' },
+    { en: 'Thank you for everything you have ever done for me.”', ko: '지금껏 저를 위해 해 주신 모든 것에 감사드려요.”' }
+  ],
+  gloss: [['beyond description', '이루 형언할 수 없는'], ['to make matters worse', '설상가상으로'], ['a turn of events', '상황의 반전']],
+  vocab: [
+    { w: 'beyond description', p: '숙', m: '이루 형언할 수 없는' },
+    { w: 'lifelong', p: '형', m: '일생의' },
+    { w: 'in secret', p: '숙', m: '비밀리에' },
+    { w: 'sacrifice', p: '동', m: '바치다, 희생하다' },
+    { w: 'hurry', p: '동', m: '서두르다' },
+    { w: 'reserve', p: '동', m: '예약하다' },
+    { w: 'pleasant', p: '형', m: '즐거운' },
+    { w: 'unexpectedly', p: '부', m: '예기치 못하게' },
+    { w: 'interrupt', p: '동', m: '방해하다' },
+    { w: 'get caught in', p: '숙', m: '~에 갇히다' },
+    { w: 'reservation', p: '명', m: '예약' },
+    { w: 'to make matters worse', p: '숙', m: '설상가상으로' },
+    { w: 'charge', p: '동', m: '청구하다' },
+    { w: 'fare', p: '명', m: '요금' },
+    { w: 'due to', p: '숙', m: '~ 때문에' },
+    { w: 'turn of events', p: '숙', m: '상황의 반전' },
+    { w: 'staff', p: '명', m: '직원' },
+    { w: 'polite', p: '형', m: '정중한' },
+    { w: 'cuisine', p: '명', m: '요리' },
+    { w: 'approach', p: '동', m: '다가오다' },
+    { w: 'curious', p: '형', m: '호기심 어린' },
+    { w: 'bouquet', p: '명', m: '꽃다발' },
+    { w: 'celebration', p: '명', m: '축하 행사' },
+    { w: 'wink', p: '동', m: '윙크하다' },
+    { w: 'deserve', p: '동', m: '받을 자격이 있다' }
+  ],
+  map: {
+    sub: '글의 구조: 파리의 일몰 → 저녁 먹으러 가는 길의 고생 → 즐거운 식사 → 꽃다발과 감사',
+    core: { t: '엄마를 위한 깜짝 여행', k: 'Carol’s surprise gift', s: [6, 7], note: '<b>엄마를 위한 깜짝 여행</b> — 프랑스 여행은 평생을 딸에게 바친 엄마의 <i>sixtieth birthday</i>를 위해 Carol이 비밀리에 준비한 선물이었어요.' },
+    left: [{ t: '에펠탑의 일몰', sub: '일생의 꿈을 이룬 엄마', k: 'my lifelong dream', s: [1, 2, 3, 4, 5], note: '<b>에펠탑의 일몰</b> — 일몰은 <i>beyond description</i>했고, Nancy는 파리에 오는 것이 <i>my lifelong dream</i>이었다고 말해요.' }, { t: '가는 길의 고생', sub: '택시·교통 체증·요금', k: 'unexpectedly interrupted', s: [8, 9, 10, 11, 12, 13, 14, 15], note: '<b>가는 길의 고생</b> — 택시는 잘 안 잡히고 길은 막혔어요. <i>to make matters worse</i>, 요금까지 많이 나왔어요.' }],
+    right: [{ t: '행복한 반전', sub: '훌륭한 식당과 음식', k: 'a happy turn of events', s: [16, 17, 18, 19, 20], note: '<b>행복한 반전</b> — 식당은 환상적이었고 Nancy는 <i>the best food I have ever had</i>라고 말했어요.' }, { t: '마지막 깜짝 선물', sub: '장미 꽃다발', k: 'a lovely bouquet of roses', s: [21, 22, 23, 24, 25], note: '<b>마지막 깜짝 선물</b> — 종업원이 <i>a lovely bouquet of roses</i>를 건네며 딸이 부탁한 축하 행사라고 알려 줘요.' }],
+    end: { t: '결말', sub: '엄마에게 전한 감사', k: 'You deserve this and more', s: [26, 27], note: '<b>결말</b> — Carol은 <i>Thank you for everything you have ever done for me.</i>라며 엄마의 희생에 감사해요.' }
+  },
+  quiz: [
+    { type: '주제', p: '윗글의 주제로 가장 적절한 것은?', en: true, o: ['a mother’s plan to surprise her daughter on a trip abroad', 'the difficulty of getting around a foreign city without a guide', 'a family’s long search for the best restaurant in Paris', 'a daughter’s surprise trip and gifts to thank her devoted mother', 'an unexpected friendship between a traveler and a kind server'], a: 3, h: '깜짝 선물을 준비한 사람과 받은 사람을 나누어 보세요.', e: '여행은 <i>Carol’s surprise gift for the sixtieth birthday of her mother</i>이고, 저녁 식사와 꽃다발까지 이어진 선물 끝에 Carol이 감사를 전해요. ①은 준비한 사람과 받은 사람이 바뀌었고, ②는 중간에 겪은 일 하나일 뿐이에요.' },
+    { type: '요지', p: '윗글의 중심 내용으로 가장 적절한 것은?', o: ['엄마가 딸의 생일을 축하하려고 오랫동안 꿈꾸던 파리 여행을 준비해 함께 떠났다.', '딸이 평생 자신을 위해 희생한 엄마에게 특별한 여행과 선물로 감사를 전했다.', '모녀는 여행에서 겪은 불편 때문에 다투었지만 식당 직원의 도움으로 화해했다.', '엄마는 예약 시간에 늦어 크게 실망했지만 딸에게 그 마음을 끝까지 숨겼다.', '딸은 파리를 여행하면서 엄마가 자신을 위해 무엇을 포기했는지 처음 알게 되었다.'], a: 1, e: '엄마는 <i>a woman who had sacrificed all her life for her only daughter</i>이고, 딸은 여행과 저녁 식사, 꽃다발을 준비한 뒤 <i>Thank you for everything you have ever done for me.</i>라고 말해요. ③의 다툼이나 ④의 숨긴 실망은 글에 나오지 않아요.' },
+    { type: '내용 이해', p: '윗글에서 Nancy가 식당에서 깜짝 놀란 까닭으로 가장 적절한 것은?', o: ['자신이 딸보다 먼저 음식을 주문하게 되어서', '딸이 저녁 식사 비용을 이미 다 냈다는 것을 알게 되어서', '딸이 미리 부탁해 둔 축하 선물을 받게 되어서', '예약 시간에 늦었는데도 좋은 자리가 남아 있어서', '옆자리의 손님들이 자신의 생일을 함께 축하해 주어서'], a: 2, e: '장미 꽃다발을 건네며 <i>This gift is from your daughter.</i>라고 한 말, 그리고 딸이 전날 축하 행사를 부탁했다는 말을 듣고 <i>Surprised, she looked at her smiling daughter.</i>라고 이어져요. ②의 식사 비용이나 ⑤의 다른 손님들은 글에 나오지 않아요.' },
+    { type: '내용 불일치', p: '윗글의 내용과 일치하지 않는 것은?', o: ['프랑스 여행은 Carol의 60번째 생일을 기념하는 선물이었다.', 'Nancy는 하나뿐인 딸을 위해 자신의 일생을 바쳤다.', 'Carol은 엄마를 위해 프랑스 식당에 자리를 예약했다.', '두 사람은 평상시보다 훨씬 많은 택시 요금을 청구받았다.', 'Nancy는 저녁 식사가 지금껏 먹어 본 것 중 최고라고 말했다.'], a: 0, e: '여행은 <i>the sixtieth birthday of her mother</i>, 곧 엄마 Nancy의 60번째 생신을 위한 선물이었어요. Carol의 생일이라고 한 ①이 글과 달라요.' },
+    { type: '요약문 완성', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true, q: 'Carol took her mother to Paris and prepared one <u>  (A)  </u> after another, wishing to <u>  (B)  </u> her for a lifetime of sacrifice.', o: ['surprise — blame', 'lesson — thank', 'surprise — thank', 'lesson — forgive', 'excuse — blame'], a: 2, e: '(A) 여행, 저녁 식사, 꽃다발이 모두 깜짝 선물이었으니 <b>surprise</b>. (B) <i>Thank you for everything you have ever done for me.</i>라고 했으니 <b>thank</b>예요. ④의 forgive(용서하다)는 희생한 엄마에게 어울리지 않아요. 요약문: Carol은 엄마를 파리로 모셔 가 (A)깜짝 선물을 잇달아 준비했는데, 평생의 희생에 대해 엄마에게 (B)감사하고 싶어서였다.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'Nancy thanked her daughter for this special trip that she had prepared in secret. Their trip to France was Carol’s surprise gift for the sixtieth birthday of her mother — a woman who had ______________.<br>(중략)<br>Carol winked and said, “You deserve this and more, Mom. Thank you for everything you have ever done for me.”', o: ['wanted her daughter to see the world alone', 'sacrificed all her life for her only daughter', 'taught her daughter how to speak French', 'kept every one of her dreams to herself', 'never cared about birthdays or presents'], a: 1, h: '마지막에 Carol이 엄마에게 무엇을 고마워하는지 살펴보세요.', e: 'Carol은 마지막에 <i>Thank you for everything you have ever done for me.</i>라고 말해요. 엄마가 어떤 사람이었는지 설명하는 자리이니, 하나뿐인 딸을 위해 일생을 바쳤다는 ②가 알맞아요. ④는 파리에 오는 꿈을 떠올리게 하지만, 딸이 감사하는 까닭이 되지 않아요.' },
+    { type: '빈칸', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'They were late for their reservation. When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic. Yet ______________. The restaurant was fantastic and all the staff were very polite and kind. The French cuisine was delicious.', o: ['they were charged once more for the ride', 'their table had already been given away', 'the evening was going to get even worse', 'a happy turn of events was waiting for them', 'nobody at the restaurant would speak to them'], a: 3, e: '<i>Yet</i> 앞에는 예약에 늦고 요금까지 많이 낸 나쁜 일이, 뒤에는 환상적인 식당과 친절한 직원, 맛있는 음식이 나와요. 흐름이 좋은 쪽으로 바뀌니 ‘행복한 반전’을 말하는 ④예요. ①~③은 나쁜 일이 이어지는 내용이라 <i>Yet</i>과 어울리지 않아요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'As the sky grew dark, Carol hurried because she had prepared another secret surprise for Nancy. “Mom, let’s go enjoy our dinner before it gets too late. I reserved a table at a French restaurant for you.” Their pleasant evening, however, ______________ as they waited to get a taxi. It took them a really long time to catch one. Even after they finally got in, the taxi got caught in heavy traffic. They were late for their reservation. When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic.', o: ['ran into trouble they had not seen coming', 'became the finest part of their whole trip', 'ended with a sudden return to the hotel', 'went just the way Carol had planned it', 'was cut short by a call from the restaurant'], a: 0, e: '원문은 <i>was unexpectedly interrupted</i>예요. ①이 ‘미처 내다보지 못한 문제에 부딪혔다’로 바꿔 썼어요. 뒤에 택시를 잡기 어려웠고 길이 막혔다는 일이 이어져요. ④는 <i>however</i>와 뒤에 나오는 일들에 어긋나고, ⑤의 전화는 글에 없어요.' },
+    { type: '순서', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">As the sky grew dark, Carol hurried because she had prepared another secret surprise for Nancy. “Mom, let’s go enjoy our dinner before it gets too late. I reserved a table at a French restaurant for you.”</span>(A) Yet a happy turn of events was waiting for them. The restaurant was fantastic and all the staff were very polite and kind. The French cuisine was delicious.<br><br>(B) Even after they finally got in, the taxi got caught in heavy traffic. They were late for their reservation. When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic.<br><br>(C) Their pleasant evening, however, was unexpectedly interrupted as they waited to get a taxi. It took them a really long time to catch one.', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 4, e: '(C)의 <i>however</i>가 저녁을 먹으러 가자는 주어진 글의 분위기를 뒤집고 택시를 기다리는 장면으로 이어져요. (B)의 <i>Even after they finally got in</i>은 (C)에서 어렵게 잡은 택시에 탄 뒤이고, (A)의 <i>Yet</i>은 (B)의 나쁜 일을 행복한 반전으로 바꿔요. 그래서 (C) — (B) — (A)예요.' },
+    { type: '문장 삽입 · 변형', p: '글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?', q: '<span class="box">Stuck on the road like this, they were late for their reservation.</span>As the sky grew dark, Carol hurried because she had prepared another secret surprise for Nancy. “Mom, let’s go enjoy our dinner before it gets too late. I reserved a table at a French restaurant for you.” ( ① ) Their pleasant evening, however, was unexpectedly interrupted as they waited to get a taxi. ( ② ) It took them a really long time to catch one. ( ③ ) Even after they finally got in, the taxi got caught in heavy traffic. ( ④ ) When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic. ( ⑤ )', o: ['①', '②', '③', '④', '⑤'], a: 3, h: '주어진 문장에서 두 사람이 지금 어디에 있는지 생각해 보세요.', e: 'Stuck on the road like this는 택시가 교통 체증에 갇힌 <i>the taxi got caught in heavy traffic</i>을 받아요. ③에서는 택시를 겨우 잡았을 뿐 아직 길에 갇히지 않았고, ⑤에서는 이미 식당에 도착했어요. 원문을 조금 바꾼 지문으로, 원문은 앞의 말 없이 <i>They were late for their reservation.</i>이에요.' },
+    { type: '어휘 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?', en: true, q: 'Nancy thanked her daughter for this special trip that she had prepared in (A) [ secret / public ]. Their trip to France was Carol’s surprise gift for the sixtieth birthday of her mother — a woman who had (B) [ sacrificed / saved ] all her life for her only daughter. As the sky grew dark, Carol hurried because she had prepared another secret surprise for Nancy. “Mom, let’s go enjoy our dinner before it gets too late. I reserved a table at a French restaurant for you.” Their pleasant evening, however, was unexpectedly (C) [ interrupted / improved ] as they waited to get a taxi. It took them a really long time to catch one.', o: ['public — sacrificed — interrupted', 'secret — saved — interrupted', 'secret — sacrificed — interrupted', 'secret — sacrificed — improved', 'public — saved — improved'], a: 2, e: '(A) 여행은 깜짝 선물이었으니 <b>secret</b>, 곧 비밀리에 준비했어요. (B) 특별한 선물을 받을 만한 엄마이니 하나뿐인 딸을 위해 일생을 <b>sacrificed</b>(바쳤다). (C) <i>however</i> 뒤이고 택시를 잡는 데 오래 걸렸으니 즐거운 저녁이 <b>interrupted</b>(방해받았다)예요.' },
+    { type: '어휘 · 밑줄', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Even after they finally got in, the taxi got caught in ①<u>heavy</u> traffic. They were ②<u>late</u> for their reservation. When at last they arrived at the restaurant, to make matters ③<u>worse</u>, they were charged three times more than the usual fare due to the heavy traffic. Yet a happy turn of events was waiting for them. The restaurant was fantastic and all the staff were very ④<u>polite</u> and kind. The French cuisine was delicious. “This is the best food I have ever had! I will never ⑤<u>remember</u> this dinner with you,” said Nancy, thanking Carol for another surprise gift.', o: ['①', '②', '③', '④', '⑤'], a: 4, h: '<i>Yet</i>을 기준으로 앞뒤의 분위기를 나누어 보세요.', e: '⑤ remember(기억하다) → <b>forget</b>(잊다). 지금껏 먹어 본 최고의 음식이라며 고마워하고 있으니, 이 저녁을 결코 <b>잊지</b> 않겠다고 해야 해요. ③은 예약에 늦은 데다 요금까지 많이 나왔으니 맞아요.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'While they were enjoying dessert, a server approached them and asked, “Excuse me, who is Nancy Holloway between the two of you?” “I am,” answered Nancy with an ①<u>inquisitive</u> look. Then he gave a lovely bouquet of roses to Nancy, saying, “This gift is from your daughter. She called yesterday and asked us to ②<u>cancel</u> this celebration for you.” ③<u>Astonished</u>, she looked at her ④<u>beaming</u> daughter. Carol winked and said, “You ⑤<u>have earned</u> this and more, Mom. Thank you for everything you have ever done for me.”', o: ['①', '②', '③', '④', '⑤'], a: 1, e: '② cancel(취소하다) → <b>prepare</b>(준비하다). 종업원이 딸의 선물이라며 꽃다발을 건네고 있으니, Carol은 전날 전화해 축하 행사를 <b>준비해</b> 달라고 부탁한 거예요. 나머지는 원문의 curious, Surprised, smiling, deserve를 바꿔 쓴 말이에요.' },
+    { type: '어법 · (A)(B)(C)', p: '(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?', en: true, q: 'Nancy and her daughter, Carol, were at the Eiffel Tower, as the sun was setting over Paris. The sunset (A) [ that / what ] they saw was beyond description. “Thank you, Carol. I can’t believe I am in Paris with you. It has been my lifelong dream (B) [ to visit / visits ] this beautiful city.” Nancy thanked her daughter for this special trip that she had prepared in secret. Their trip to France was Carol’s surprise gift for the sixtieth birthday of her mother — a woman who had sacrificed all her life for her only daughter. As the sky grew dark, Carol hurried (C) [ because / because of ] she had prepared another secret surprise for Nancy.', o: ['that — to visit — because', 'what — to visit — because', 'that — visits — because', 'that — to visit — because of', 'what — visits — because of'], a: 0, h: '네모 뒤에 절이 오는지, 그 절에 빠진 성분이 있는지 확인해 보세요.', e: '(A) 선행사 <i>The sunset</i>을 꾸미고 뒤의 <i>saw</i>에 목적어가 빠져 있으니 관계대명사 <b>that</b>. (B) <i>It</i>이 가리키는 진주어 자리이니 <b>to visit</b>. (C) 뒤에 주어 <i>she</i>와 동사 <i>had prepared</i>가 있는 절이 오니 접속사 <b>because</b>예요.' },
+    { type: '어법 · 밑줄', p: '밑줄 친 부분 중, 어법상 틀린 것은?', q: 'As the sky grew ①<u>dark</u>, Carol hurried because she had prepared another secret surprise for Nancy. “Mom, let’s go enjoy our dinner before it gets too late. I reserved a table at a French restaurant for you.” Their pleasant evening, however, was unexpectedly ②<u>interrupted</u> as they waited ③<u>to get</u> a taxi. It took them a really long time to catch one. Even after they finally got in, the taxi got ④<u>caught</u> in heavy traffic. They were late for their reservation. When at last they arrived at the restaurant, to make matters worse, they ⑤<u>charged</u> three times more than the usual fare due to the heavy traffic.', o: ['①', '②', '③', '④', '⑤'], a: 4, h: '동사마다 주어가 그 일을 하는지 당하는지 따져 보세요.', e: '⑤ charged → <b>were charged</b>. 두 사람은 택시 요금을 청구한 쪽이 아니라 ‘청구받은’ 쪽이니 수동태예요. ①은 <i>grew</i>의 보어인 형용사, ②는 저녁이 ‘방해받은’ 것이니 수동태의 과거분사, ③은 <i>waited</i>와 함께 ‘~하려고 기다렸다’를 이루는 to부정사, ④는 <i>got</i>과 함께 ‘갇혔다’는 뜻을 이루는 과거분사예요.' }
+  ],
+  order: [
+    { s: 1, keep: true, c: ['Nancy and her daughter, Carol,', 'were at the Eiffel Tower,', 'as the sun', 'was setting', 'over Paris.'] },
+    { s: 2, c: ['The sunset', 'that they saw', 'was', 'beyond description.'] },
+    { s: 4, en: '“I can’t believe I am in Paris with you.”', ko: '“내가 너와 함께 파리에 있다는 것을 믿을 수가 없구나.”', c: ['“I can’t', 'believe', 'I am', 'in Paris', 'with you.”'] },
+    { s: 5, en: '“It has been my lifelong dream to visit this beautiful city.”', ko: '“이 아름다운 도시를 방문하는 것이 내 일생의 꿈이었단다.”', c: ['“It has been', 'my lifelong dream', 'to visit', 'this beautiful city.”'] },
+    { s: 6, keep: true, c: ['Nancy thanked her daughter', 'for this special trip', 'that she had prepared', 'in secret.'] },
+    { s: 7, c: ['Their trip to France', 'was Carol’s surprise gift', 'for the sixtieth birthday of her mother', '— a woman', 'who had sacrificed', 'all her life', 'for her only daughter.'] },
+    { s: 8, c: ['As the sky grew dark,', 'Carol hurried', 'because she had prepared', 'another secret surprise', 'for Nancy.'] },
+    { s: 9, en: '“Mom, let’s go enjoy our dinner before it gets too late.”', ko: '“엄마, 너무 늦기 전에 저녁 먹으러 가요.”', c: ['“Mom,', 'let’s go enjoy', 'our dinner', 'before it gets', 'too late.”'] },
+    { s: 10, en: '“I reserved a table at a French restaurant for you.”', ko: '“제가 엄마를 위해 한 프랑스 식당에 자리를 예약했어요.”', c: ['“I reserved', 'a table', 'at a French restaurant', 'for you.”'] },
+    { s: 11, c: ['Their pleasant evening, however,', 'was unexpectedly interrupted', 'as they waited', 'to get', 'a taxi.'] },
+    { s: 12, c: ['It took them', 'a really long time', 'to catch', 'one.'] },
+    { s: 13, c: ['Even after', 'they finally got in,', 'the taxi', 'got caught', 'in heavy traffic.'] },
+    { s: 14, c: ['They were', 'late', 'for', 'their reservation.'] },
+    { s: 15, c: ['When at last', 'they arrived at the restaurant,', 'to make matters worse,', 'they were charged', 'three times more', 'than the usual fare', 'due to the heavy traffic.'] },
+    { s: 16, c: ['Yet', 'a happy turn of events', 'was waiting', 'for them.'] },
+    { s: 17, c: ['The restaurant', 'was fantastic', 'and all the staff', 'were very polite and kind.'] },
+    { s: 18, c: ['The French', 'cuisine', 'was', 'delicious.'] },
+    { s: 19, en: '“This is the best food I have ever had!”', ko: '“이것은 지금껏 내가 먹어 본 것 중 최고의 음식이야!”', c: ['“This is', 'the best food', 'I have', 'ever had!”'] },
+    { s: 20, en: '“I will never forget this dinner with you,” said Nancy, thanking Carol for another surprise gift.', ko: '“너와 함께 한 이 저녁식사를 결코 잊을 수 없을 거야.”라고 말하며, Nancy는 또 하나의 깜짝 선물에 대해 Carol에게 고마움을 표했다.', c: ['“I will never forget', 'this dinner with you,”', 'said Nancy,', 'thanking Carol', 'for another surprise gift.'] },
+    { s: 21, c: ['While they were enjoying dessert,', 'a server approached them', 'and asked,', '“Excuse me,', 'who is Nancy Holloway', 'between the two of you?”'] },
+    { s: 22, c: ['“I am,”', 'answered Nancy', 'with', 'a curious look.'] },
+    { s: 23, en: 'Then he gave a lovely bouquet of roses to Nancy, saying, “This gift is from your daughter.”', ko: '그러자 그는 사랑스러운 장미 꽃다발을 Nancy에게 주며, “이 선물은 손님의 따님이 손님께 드리는 겁니다.”라고 말했다.', c: ['Then he gave', 'a lovely bouquet of roses', 'to Nancy,', 'saying,', '“This gift is', 'from your daughter.”'] },
+    { s: 24, en: '“She called yesterday and asked us to prepare this celebration for you.”', ko: '“따님이 어제 전화해 저희에게 손님을 위해 이 축하 행사를 준비하도록 부탁했습니다.”', c: ['“She called yesterday', 'and asked us', 'to prepare', 'this celebration', 'for you.”'] },
+    { s: 25, c: ['Surprised,', 'she looked', 'at her', 'smiling daughter.'] },
+    { s: 26, keep: true, en: 'Carol winked and said, “You deserve this and more, Mom.”', ko: 'Carol은 윙크를 하고는 말했다. “엄마, 엄마는 이 이상의 것을 받으실 자격이 있어요.”', c: ['Carol winked', 'and said,', '“You deserve', 'this and more,', 'Mom.”'] },
+    { s: 27, en: '“Thank you for everything you have ever done for me.”', ko: '“지금껏 저를 위해 해 주신 모든 것에 감사드려요.”', c: ['“Thank you', 'for everything', 'you have', 'ever done', 'for me.”'] }
+  ],
+  challenge: [
+    { type: '제목 · 고난도', p: '윗글의 제목으로 가장 적절한 것은?', en: true, o: ['A Lifetime of Care Repaid, One Surprise at a Time', 'Lost in Paris: An Evening Ruined by Bad Luck', 'The Secret Dream a Mother Hid from Her Daughter', 'A Mother’s Gift for Her Daughter’s Big Day', 'The Restaurant That Never Forgets a Birthday'], a: 0, e: '평생을 바친 엄마의 사랑에 깜짝 선물을 하나씩 더해 보답한다는 ①이 알맞아요. ②는 택시와 교통 체증만 보면 그럴듯하지만 <i>a happy turn of events</i>를 놓쳤어요. ④는 준비한 사람과 받은 사람이 바뀌었고, ⑤의 축하 행사는 식당이 아니라 Carol이 부탁해 둔 것이에요.' },
+    { type: '빈칸 · 변형', p: '빈칸에 들어갈 말로 가장 적절한 것은?', en: true, q: 'While they were enjoying dessert, a server approached them and asked, “Excuse me, who is Nancy Holloway between the two of you?” “I am,” answered Nancy with a curious look. Then he gave a lovely bouquet of roses to Nancy, saying, “This gift is from your daughter. She called yesterday and asked us to prepare this celebration for you.” Surprised, she looked at her smiling daughter. Carol winked and said, “______________, Mom. Thank you for everything you have ever done for me.”', o: ['You should have told me about your dream', 'You still owe me a surprise as big as this one', 'Even this is less than what you are worthy of', 'You prepared this celebration better than anyone', 'You deserve a better dinner than the one we had'], a: 2, h: '빈칸 바로 뒤에 어떤 말이 이어지는지 보세요.', e: '원문은 <i>You deserve this and more</i>예요. ③이 ‘이것조차 엄마가 받을 만한 것에는 못 미친다’로 바꿔 썼어요. ⑤는 <i>deserve</i>를 썼지만 저녁 식사는 Nancy가 최고라고 말할 만큼 훌륭했어요. ④는 축하 행사를 준비한 사람이 Carol이라는 내용과 반대예요.' },
+    { type: '요약문 · 변형', p: '윗글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?', en: true, q: 'In Paris, Carol repaid her mother’s years of <u>  (A)  </u> with treats prepared behind the scenes, and a few <u>  (B)  </u> on the way to dinner could not spoil the day.', h: '식당에 도착하기 전까지 어떤 일들이 있었는지 떠올려 보세요.', o: ['curiosity — surprises', 'devotion — setbacks', 'devotion — celebrations', 'travel — reservations', 'silence — setbacks'], a: 1, e: '(A) 딸을 위해 일생을 바친 엄마이니 <b>devotion</b>(헌신). (B) 택시가 잡히지 않고 길이 막히고 요금이 많이 나온 일이니 <b>setbacks</b>(차질)예요. ③의 celebrations는 저녁을 망칠 만한 일이 아니고, ①의 surprises도 글에 나온 낱말이지만 식당에 가는 길이 아니라 Carol이 준비한 선물에 해당해요. 요약문: 파리에서 Carol은 남몰래 준비한 선물들로 엄마의 오랜 (A)헌신에 보답했고, 저녁 식사를 하러 가는 길에 생긴 몇 가지 (B)차질도 그날을 망치지 못했다.' },
+    { type: '어휘 · 변형', p: '밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?', q: 'Their ①<u>enjoyable</u> evening, however, was unexpectedly interrupted as they waited to get a taxi. It took them a really long time to catch one. Even after they finally got in, the taxi got caught in heavy traffic. They were late for their reservation. When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the ②<u>normal</u> fare due to the heavy traffic. Yet a ③<u>delightful</u> turn of events was waiting for them. The restaurant was ④<u>wonderful</u> and all the staff were very polite and kind. The French cuisine was delicious. “This is the best food I have ever had! I will never forget this dinner with you,” said Nancy, ⑤<u>blaming</u> Carol for another surprise gift.', o: ['①', '②', '③', '④', '⑤'], a: 4, e: '⑤ blaming(탓하는) → <b>thanking</b>(고마워하는). 최고의 음식이고 이 저녁을 결코 잊지 못할 거라고 말하고 있으니, 또 하나의 깜짝 선물에 대해 Carol에게 <b>고마워하는</b> 것이에요. 나머지는 원문의 pleasant, usual, happy, fantastic을 바꿔 쓴 말이에요.' },
+    { type: '어법 · 개수', p: '밑줄 친 ⓐ~ⓔ 중 어법상 틀린 것의 개수는?', q: 'Yet a happy turn of events was waiting for them. The restaurant was fantastic and all the staff were very polite and kind. The French cuisine was ⓐ<u>deliciously</u>. “This is the best food I have ever had! I will never forget this dinner with you,” said Nancy, ⓑ<u>thanked</u> Carol for another surprise gift. ⓒ<u>While</u> they were enjoying dessert, a server approached them and asked, “Excuse me, who is Nancy Holloway between the two of you?” “I am,” answered Nancy with a curious look. Then he gave a lovely bouquet of roses to Nancy, saying, “This gift is from your daughter. She called yesterday and asked us ⓓ<u>to prepare</u> this celebration for you.” ⓔ<u>Surprising</u>, she looked at her smiling daughter. Carol winked and said, “You deserve this and more, Mom. Thank you for everything you have ever done for me.”', o: ['1개', '2개', '3개', '4개', '5개'], a: 2, e: '틀린 것은 ⓐ, ⓑ, ⓔ 세 개예요. ⓐ deliciously → <b>delicious</b>: <i>was</i>의 보어 자리이니 형용사예요. ⓑ thanked → <b>thanking</b>: 동사 <i>said</i>가 이미 있고 접속사가 없으니 분사구문이어야 해요. ⓔ Surprising → <b>Surprised</b>: 그녀가 ‘놀라게 된’ 것이니 과거분사예요. ⓒ는 뒤에 주어와 동사가 오는 접속사, ⓓ는 <i>asked us</i> 뒤의 목적격 보어인 to부정사로 맞아요.' },
+    { type: '무관한 문장 · 변형', p: '다음 글에서 전체 흐름과 관계 없는 문장은?', q: 'Their pleasant evening, however, was unexpectedly interrupted as they waited to get a taxi. ① It took them a really long time to catch one. ② Even after they finally got in, the taxi got caught in heavy traffic. ③ They were late for their reservation. ④ When at last they arrived at the restaurant, to make matters worse, they were charged three times more than the usual fare due to the heavy traffic. ⑤ The fare for a taxi ride usually depends on how far the passengers travel and how long the ride takes. Yet a happy turn of events was waiting for them. The restaurant was fantastic and all the staff were very polite and kind.', o: ['①', '②', '③', '④', '⑤'], a: 4, e: '식당에 가는 길에 겪은 나쁜 일이 이어지다가 <i>Yet</i>에서 좋은 쪽으로 바뀌는 흐름이에요. ⑤는 ④의 <i>fare</i>를 이어받는 듯하지만, 두 사람에게 일어난 일이 아니라 <b>택시 요금이 정해지는 일반적인 방식</b>을 설명해요. ⑤를 빼면 요금까지 많이 낸 ④가 <i>Yet a happy turn of events</i>로 바로 이어져요.' },
+    { type: '순서 · 변형', p: '주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?', q: '<span class="box">While they were enjoying dessert, a server approached them and asked, “Excuse me, who is Nancy Holloway between the two of you?”</span>(A) Surprised to learn of the phone call, she looked at her daughter, who was smiling.<br><br>(B) Meeting her mother’s eyes, Carol winked and said, “You deserve this and more, Mom. Thank you for everything you have ever done for me.”<br><br>(C) “I am,” answered Nancy with a curious look. Then he gave a lovely bouquet of roses to her, saying, “This gift is from your daughter. She called yesterday and asked us to prepare this celebration for you.”', o: ['(A) — (C) — (B)', '(B) — (A) — (C)', '(B) — (C) — (A)', '(C) — (A) — (B)', '(C) — (B) — (A)'], a: 3, e: '(C)의 <i>I am</i>은 누가 Nancy인지 묻는 주어진 글에 대한 답이에요. (A)의 the phone call은 (C)의 <i>She called yesterday</i>를 받고, (B)의 Meeting her mother’s eyes는 (A)에서 Nancy가 딸을 바라본 다음이에요. 그래서 (C) — (A) — (B)예요. 원문을 조금 바꾼 지문으로, 원문의 (A)는 <i>Surprised, she looked at her smiling daughter.</i>이고 (B)는 <i>Carol winked and said</i>로 시작해요.' },
+    { type: '함축 의미 · 변형', p: '밑줄 친 부분이 의미하는 바로 가장 적절한 것은?', en: true, q: 'Nancy and her daughter, Carol, were at the Eiffel Tower, as the sun was setting over Paris. The sunset that they saw <u>left the dictionary empty-handed</u>. “Thank you, Carol. I can’t believe I am in Paris with you. It has been my lifelong dream to visit this beautiful city.”', o: ['It was so beautiful that no words could do it justice.', 'It passed so quickly that they could hardly notice it.', 'It looked nothing like what the travel books had said.', 'It could not be seen well because of the dark sky.', 'It made them wish they had studied French harder.'], a: 0, h: '사전에서 찾으려는 것이 무엇일지 생각해 보세요.', e: '원문의 <i>beyond description</i>을 ‘사전이 내놓을 말이 없게 했다’고 빗대어 바꿔 쓴 표현이에요. 말로 다 표현할 수 없을 만큼 아름다웠다는 ①이에요. ③과 ⑤는 dictionary에서 책이나 외국어를 떠올린 것이고, ②와 ④는 글에 나오지 않는 내용이에요.' },
+    { type: '내용 일치 · 개수', p: '윗글의 내용과 일치하는 것의 개수는?', q: '(a) Nancy는 여행을 떠나기 오래전부터 딸의 계획을 자세히 알고 있었다.<br>(b) 택시에 올라탄 뒤로는 식당까지 막힘없이 갈 수 있었다.<br>(c) Nancy에게 파리는 평생 가 보고 싶어 하던 도시였다.<br>(d) 축하 행사는 식당 직원들이 Nancy의 사연을 듣고 스스로 마련한 것이다.<br>(e) 종업원은 두 사람 중 누가 Nancy인지 물으며 다가왔다.', o: ['1개', '2개', '3개', '4개', '5개'], a: 1, e: '일치하는 것은 (c), (e) 두 개예요. (a)는 <i>prepared in secret</i>, 곧 비밀리에 준비했다는 말과 반대예요. (b)는 택시가 <i>heavy traffic</i>에 갇혔다는 말과, (d)는 Carol이 <i>asked us to prepare this celebration</i>했다는 말과 달라요.' },
+    { type: '추론 · 고난도', p: '윗글을 바르게 이해한 사람은?', o: ['도윤: 예약에 늦어서 미안했던 Carol이 식당에 도착해 급히 축하 행사를 부탁했구나.', '하은: Nancy는 식당에 들어설 때부터 종업원이 자기를 찾아올 줄 알고 있었겠네.', '민준: 요금을 많이 낸 일이 마음에 걸려 Nancy는 이날 저녁을 나쁘게 기억하겠구나.', '지우: Carol이 깜짝 선물을 거듭 준비한 데에는 엄마에게 보답하려는 마음이 있었겠네.', '서연: 여행을 비밀로 한 걸 보면 Carol은 엄마가 파리를 싫어할까 봐 걱정했겠구나.'], a: 3, e: '엄마는 <i>all her life for her only daughter</i>를 살아온 사람이고 Carol은 <i>Thank you for everything you have ever done for me.</i>라고 말하니, 거듭된 선물에 보답하려는 마음이 담겼다고 볼 수 있어요. 그래서 ④예요. ①은 전날 전화했다는 <i>She called yesterday</i>와, ②는 <i>a curious look</i>과 맞지 않아요. ③은 결코 잊지 못할 저녁이라며 고마워한 말과 반대예요.' }
+  ]
+};
+/* ==== DATA:END ==== */
+/* ==== AUDIO:START ==== */
+var AUDIO = {
+  "beyond description": "/assets/say/beyond-description.mp3",
+  "lifelong": "/assets/say/lifelong.mp3",
+  "in secret": "/assets/say/in-secret.mp3",
+  "sacrifice": "/assets/say/sacrifice.mp3",
+  "hurry": "/assets/say/hurry.mp3",
+  "reserve": "/assets/say/reserve.mp3",
+  "pleasant": "/assets/say/pleasant.mp3",
+  "unexpectedly": "/assets/say/unexpectedly.mp3",
+  "interrupt": "/assets/say/interrupt.mp3",
+  "get caught in": "/assets/say/get-caught-in.mp3",
+  "reservation": "/assets/say/reservation.mp3",
+  "to make matters worse": "/assets/say/to-make-matters-worse.mp3",
+  "charge": "/assets/say/charge.mp3",
+  "fare": "/assets/say/fare.mp3",
+  "due to": "/assets/say/due-to.mp3",
+  "turn of events": "/assets/say/turn-of-events.mp3",
+  "staff": "/assets/say/staff.mp3",
+  "polite": "/assets/say/polite.mp3",
+  "cuisine": "/assets/say/cuisine.mp3",
+  "approach": "/assets/say/approach.mp3",
+  "curious": "/assets/say/curious.mp3",
+  "bouquet": "/assets/say/bouquet.mp3",
+  "celebration": "/assets/say/celebration.mp3",
+  "wink": "/assets/say/wink.mp3",
+  "deserve": "/assets/say/deserve.mp3"
+};
+/* ==== AUDIO:END ==== */
+/* ==== SAUDIO:START ==== */
+var SAUDIO = [
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s1.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s2.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s3.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s4.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s5.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s6.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s7.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s8.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s9.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s10.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s11.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s12.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s13.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s14.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s15.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s16.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s17.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s18.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s19.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s20.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s21.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s22.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s23.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s24.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s25.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s26.mp3",
+  "https://leslie-creator479.github.io/cocos-audio/study/2019-09-g3/43-45/s27.mp3"
+];
+/* ==== SAUDIO:END ==== */
+
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var NUMS=['①','②','③','④','⑤'];
+  document.title=document.title||DATA.h1;
+  $('yr').textContent=new Date().getFullYear();
+  $('chips').innerHTML=DATA.chips.map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+  $('h1').textContent=DATA.h1; $('en-title').textContent=DATA.enTitle; $('gist').textContent=DATA.gist; $('footer').textContent=DATA.footer;
+
+  /* ---- 먼저 읽어 보세요 ---- */
+  (function(){
+    var B=DATA.brief, sec=$('brief'); if(!B||!sec){ if(sec) sec.hidden=true; return; }
+    function rng(a){ return a.length>1&&a[a.length-1]-a[0]===a.length-1 ? a[0]+'~'+a[a.length-1]+'번' : a.join('·')+'번'; }
+    $('b-one').innerHTML=B.one;
+    $('b-flow').innerHTML=B.flow.map(function(f){return '<li class="b-step'+(f.turn?' turn':'')+'"><button type="button" class="b-go" data-s="'+f.s.join(',')+'" aria-label="지문 '+rng(f.s)+' 문장 보기">'+rng(f.s)+'</button><div><div class="t">'+(f.turn?'<span class="b-turn">'+f.turn+'</span>':'')+f.t+'</div><p class="d">'+f.d+'</p></div></li>'}).join('');
+    $('b-keys').innerHTML=B.keys.map(function(k){return '<span><i>'+k[0]+'</i>'+k[1]+'</span>'}).join('');
+    $('b-tips').innerHTML=B.tips.map(function(t){return '<li><b class="n">'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join('');
+    $('b-ask').innerHTML=B.ask.map(function(q,i){return '<details><summary><b>Q'+(i+1)+'.</b><span class="bq">'+q[0]+'</span></summary><p>'+q[1]+'</p></details>'}).join('');
+    $('b-flow').addEventListener('click',function(e){
+      var b=e.target.closest('.b-go'); if(!b) return;
+      var ids=b.getAttribute('data-s').split(',');
+      document.querySelectorAll('.node.active').forEach(function(n){n.classList.remove('active')});
+      document.querySelectorAll('#links path.on').forEach(function(p){p.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.toggle('hl',ids.indexOf(s.getAttribute('data-s'))>-1)});
+      var first=document.querySelector('.sent[data-s="'+ids[0]+'"]');
+      if(first){ try{ first.scrollIntoView({behavior:'smooth',block:'center'}); }catch(err){ first.scrollIntoView(); } }
+    });
+  })();
+  $('en').innerHTML=DATA.sentences.map(function(s,i){return '<li class="sent" data-s="'+(i+1)+'"><span class="sn">'+(i+1)+'</span><div><p class="se">'+s.en+'</p><button type="button" class="kbtn" aria-expanded="false">해석 보기</button><p class="ko">'+s.ko+'</p></div></li>'}).join('');
+  $('gloss').innerHTML=DATA.gloss.map(function(g){return '<span><i>'+g[0]+'</i> '+g[1]+'</span>'}).join('');
+  var koBtn=$('ko-toggle'), sentEls=[].slice.call($('en').querySelectorAll('.sent'));
+  function setOpen(li,on){ li.classList.toggle('open',on); var b=li.querySelector('.kbtn'); b.setAttribute('aria-expanded',String(on)); b.textContent=on?'해석 숨기기':'해석 보기'; }
+  function syncAll(){ var all=sentEls.every(function(li){return li.classList.contains('open')}); koBtn.setAttribute('aria-pressed',String(all)); koBtn.textContent=all?'해석 모두 가리기':'해석 모두 보기'; }
+  $('en').addEventListener('click',function(e){ var b=e.target.closest('.kbtn'); if(!b) return; var li=b.closest('.sent'); setOpen(li,!li.classList.contains('open')); syncAll(); });
+  koBtn.addEventListener('click',function(){ var on=koBtn.getAttribute('aria-pressed')!=='true'; sentEls.forEach(function(li){setOpen(li,on)}); syncAll(); });
+
+  var synth=('speechSynthesis' in window)?window.speechSynthesis:null, voice=null;
+  function pickVoice(){ try{ var vs=synth.getVoices(); voice=vs.filter(function(v){return /^en[-_]US/i.test(v.lang)})[0]||vs.filter(function(v){return /^en/i.test(v.lang)})[0]||null; }catch(e){} }
+  if(synth){ pickVoice(); try{ synth.addEventListener('voiceschanged',pickVoice); }catch(e){} }
+  var TTS=!!synth&&typeof SpeechSynthesisUtterance!=='undefined';
+  function speak(t,btn){ if(!synth) return; try{ synth.cancel(); var u=new SpeechSynthesisUtterance(t.replace(/[~()]/g,' ')); u.lang='en-US'; if(voice) u.voice=voice; u.rate=0.85;
+    if(btn){ btn.classList.add('on'); u.onend=u.onerror=function(){btn.classList.remove('on')}; } synth.speak(u); }catch(e){} }
+  var SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var player=null, playing=null;
+  function stopAll(){ if(player){ try{ player.pause(); }catch(e){} } if(playing){ playing.classList.remove('on'); playing=null; } if(synth){ try{ synth.cancel(); }catch(e){} } }
+  function play(w,btn){
+    stopAll();
+    if(!AUDIO[w]){ speak(w,btn); return; }
+    try{
+      if(!player) player=new Audio();
+      player.src=AUDIO[w]; playing=btn; btn.classList.add('on');
+      player.onended=player.onerror=function(){ btn.classList.remove('on'); if(playing===btn) playing=null; };
+      var p=player.play(); if(p&&p.catch) p.catch(function(){ btn.classList.remove('on'); if(TTS) speak(w,btn); });
+    }catch(e){ btn.classList.remove('on'); if(TTS) speak(w,btn); }
+  }
+  function sayBtn(w){ var q=w.replace(/"/g,'&quot;');
+    if(AUDIO[w]||TTS) return '<button type="button" class="say" data-say="'+q+'" aria-label="'+q+' 발음 듣기">'+SPK+'</button>';
+    return '<a class="say" href="https://en.dict.naver.com/#/search?query='+encodeURIComponent(w)+'" target="_blank" rel="noopener" aria-label="'+q+' 발음 듣기 (네이버 사전)">'+SPK+'</a>'; }
+  document.addEventListener('click',function(e){ var b=e.target.closest('button.say'); if(!b) return; e.preventDefault(); play(b.getAttribute('data-say'),b); });
+
+  /* ---- 문장 듣기 · 따라 말하기 ---- */
+  (function(){
+    var bar=$('listen'), hint=$('l-hint');
+    if(typeof SAUDIO==='undefined'||!SAUDIO.length||!bar){ if(bar){ bar.hidden=true; hint.hidden=true; } return; }
+    var I_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+    var I_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1"/><rect x="14" y="4.5" width="4" height="15" rx="1"/></svg>';
+    var I_STOP='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2"/></svg>';
+    var N=Math.min(SAUDIO.length,sentEls.length), sp=new Audio(), rate=1, shadow=false;
+    var mode=null, idx=-1, paused=false, waitT=null, pendNext=false, oneBtn=null, barSeen=true;
+    sp.preload='auto';
+    sentEls.forEach(function(li,i){
+      if(i>=N) return;
+      var kb=li.querySelector('.kbtn'), box=document.createElement('div'); box.className='sacts';
+      kb.parentNode.insertBefore(box,kb);
+      box.innerHTML='<button type="button" class="sbtn" data-i="'+i+'" aria-label="'+(i+1)+'번 문장 듣기">'+SPK+'<span>듣기</span></button>';
+      box.appendChild(kb);
+      var cue=document.createElement('div'); cue.className='cue'; cue.setAttribute('aria-live','polite');
+      cue.innerHTML='<span>따라 말해 보세요</span><i><b></b></i>';
+      box.parentNode.insertBefore(cue,box.nextSibling);
+    });
+    var allBtn=$('l-all'), stopBtn=$('l-stop'), shBtn=$('l-sh');
+    stopBtn.innerHTML=I_STOP;
+    var lbar=document.createElement('div'); lbar.className='lbar'; lbar.hidden=true;
+    lbar.innerHTML='<button type="button" class="go" aria-label="지문으로 가기"></button><button type="button" class="pp"></button><button type="button" class="st" aria-label="듣기 멈추기">'+I_STOP+'</button>';
+    document.body.appendChild(lbar);
+    var lGo=lbar.querySelector('.go'), lPP=lbar.querySelector('.pp');
+    function setRate(){ try{ sp.defaultPlaybackRate=rate; sp.playbackRate=rate; if('preservesPitch' in sp) sp.preservesPitch=true; else if('webkitPreservesPitch' in sp) sp.webkitPreservesPitch=true; }catch(e){} }
+    ['loadedmetadata','play','playing'].forEach(function(ev){ sp.addEventListener(ev,setRate); });
+    function ui(){
+      var all=mode==='all';
+      allBtn.innerHTML=(all&&!paused?I_PAUSE:I_PLAY)+'<span>'+(all?(paused?'이어 듣기':'일시정지'):'지문 전체 듣기')+'</span>';
+      allBtn.classList.toggle('on',all);
+      stopBtn.hidden=!all;
+      lGo.textContent='지문 듣기 '+(idx+1)+' / '+N;
+      lPP.innerHTML=paused?I_PLAY:I_PAUSE; lPP.setAttribute('aria-label',paused?'이어 듣기':'일시정지');
+      lbar.hidden=!(all&&!barSeen);
+    }
+    function clearMarks(){ sentEls.forEach(function(li){ li.classList.remove('now','wait'); }); if(oneBtn){ oneBtn.classList.remove('on'); oneBtn=null; } }
+    function stopSent(){ if(waitT){ clearTimeout(waitT); waitT=null; } pendNext=false; try{ sp.pause(); }catch(e){} mode=null; idx=-1; paused=false; clearMarks(); ui(); }
+    function load(i){
+      try{
+        sp.src=SAUDIO[i]; setRate();
+        var p=sp.play(); setRate();
+        if(p&&p.catch) p.catch(function(err){ if(err&&err.name==='AbortError') return; stopSent(); });
+      }catch(e){ stopSent(); }
+    }
+    function inView(el){ var r=el.getBoundingClientRect(); return r.bottom>0&&r.top<window.innerHeight; }
+    function follow(prev,li){
+      var r=li.getBoundingClientRect();
+      if(prev&&!inView(prev)) return;
+      if(r.top<70||r.bottom>window.innerHeight-90){ try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } }
+    }
+    function go(i){
+      var prev=idx>=0?sentEls[idx]:null;
+      clearMarks();
+      if(i>=N){ stopSent(); return; }
+      idx=i; paused=false; pendNext=false;
+      sentEls[i].classList.add('now'); follow(prev,sentEls[i]);
+      load(i); ui();
+    }
+    function playAll(){ stopAll(); stopSent(); mode='all'; go(0); }
+    function pause(){
+      paused=true;
+      if(waitT){ clearTimeout(waitT); waitT=null; pendNext=true; sentEls[idx].classList.remove('wait'); }
+      else { try{ sp.pause(); }catch(e){} }
+      ui();
+    }
+    function resume(){
+      stopAll(); paused=false;
+      if(pendNext){ pendNext=false; go(idx+1); return; }
+      var p=sp.play(); if(p&&p.catch) p.catch(function(){ stopSent(); });
+      ui();
+    }
+    function playOne(i,btn){
+      var same=mode==='one'&&idx===i;
+      stopAll(); stopSent();
+      if(same) return;
+      mode='one'; idx=i; oneBtn=btn; btn.classList.add('on'); sentEls[i].classList.add('now');
+      load(i); ui();
+    }
+    sp.addEventListener('ended',function(){
+      if(mode==='one'){ stopSent(); return; }
+      if(mode!=='all') return;
+      var li=sentEls[idx];
+      if(shadow){
+        var ms=Math.round(((sp.duration&&isFinite(sp.duration))?sp.duration:4)/rate*1000+1200);
+        li.classList.add('wait');
+        var b=li.querySelector('.cue b'); b.style.transition='none'; b.style.width='100%'; void b.offsetWidth;
+        b.style.transition='width '+ms+'ms linear'; b.style.width='0%';
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },ms);
+      } else {
+        waitT=setTimeout(function(){ waitT=null; go(idx+1); },450);
+      }
+    });
+    sp.addEventListener('error',function(){ if(mode) stopSent(); });
+    allBtn.addEventListener('click',function(){ if(mode!=='all') playAll(); else if(paused) resume(); else pause(); });
+    stopBtn.addEventListener('click',stopSent);
+    lbar.querySelector('.st').addEventListener('click',stopSent);
+    lPP.addEventListener('click',function(){ if(paused) resume(); else pause(); });
+    lGo.addEventListener('click',function(){ var li=sentEls[idx]||bar; try{ li.scrollIntoView({behavior:'smooth',block:'center'}); }catch(e){ li.scrollIntoView(); } });
+    [].forEach.call(bar.querySelectorAll('[data-rate]'),function(b){
+      b.addEventListener('click',function(){
+        rate=+b.getAttribute('data-rate');
+        [].forEach.call(bar.querySelectorAll('[data-rate]'),function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+        setRate();
+      });
+    });
+    shBtn.addEventListener('click',function(){
+      shadow=!shadow; shBtn.setAttribute('aria-pressed',String(shadow));
+      if(!shadow&&waitT&&idx>=0){ clearTimeout(waitT); waitT=null; go(idx+1); }
+    });
+    $('en').addEventListener('click',function(e){ var b=e.target.closest('.sbtn'); if(!b) return; playOne(+b.getAttribute('data-i'),b); });
+    document.addEventListener('click',function(e){ if(mode&&e.target.closest('button.say')) stopSent(); },true);
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ barSeen=es[0].isIntersecting; ui(); }).observe(bar);
+    } else { barSeen=false; }
+    ui();
+  })();
+
+  var V=DATA.vocab, vbox=$('vocab'), hideBtn=$('hide-m');
+  vbox.innerHTML=V.map(function(v,i){return '<div class="vrow" id="v'+i+'"><span class="w">'+v.w+'</span>'+sayBtn(v.w)+'<button type="button" class="m"><span class="mp">'+v.p+'</span><span class="mt">'+v.m+'</span></button></div>'}).join('');
+  hideBtn.addEventListener('click',function(){
+    var on=hideBtn.getAttribute('aria-pressed')!=='true';
+    hideBtn.setAttribute('aria-pressed',String(on)); hideBtn.textContent=on?'뜻 보이기':'뜻 가리기';
+    vbox.classList.toggle('hide-m',on);
+    [].forEach.call(vbox.querySelectorAll('.vrow'),function(r){r.classList.remove('open')});
+  });
+  vbox.addEventListener('click',function(e){var m=e.target.closest('.m'); if(m&&vbox.classList.contains('hide-m')) m.closest('.vrow').classList.toggle('open');});
+
+  var wq=$('wq'), WN=Math.min(10,V.length), wmode='en', wset=[], wi=0, wscore=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function wstart(){ wset=shuffle(V).slice(0,WN); wi=0; wscore=0; wdraw(); }
+  function choicesFor(v){
+    var same=V.filter(function(x){return x!==v&&x.p===v.p}), rest=V.filter(function(x){return x!==v&&x.p!==v.p});
+    var pool=shuffle(same).concat(shuffle(rest)).slice(0,3);
+    return shuffle(pool.concat([v]));
+  }
+  function wdraw(){
+    var head='<div class="wq-top"><span>'+(wi<WN?(wi+1)+' / '+WN:'완료')+' · 맞힌 개수 '+wscore+'</span><span class="seg" role="group" aria-label="퀴즈 방향"><button type="button" id="wm-en" aria-pressed="'+(wmode==='en')+'">영어 → 뜻</button><button type="button" id="wm-ko" aria-pressed="'+(wmode==='ko')+'">뜻 → 영어</button></span></div><div class="bar"><i style="width:'+(wi/WN*100)+'%"></i></div>';
+    if(wi>=WN){
+      var msg=wscore===WN?'모두 맞혔어요!':wscore>=WN*0.7?'잘했어요. 틀린 단어만 한 번 더 보세요.':'단어 정리를 한 번 더 보고 다시 도전해요.';
+      wq.innerHTML=head+'<p class="wq-q">'+WN+'개 중 '+wscore+'개 정답<small>'+msg+'</small></p><div class="wq-foot"><span></span><button class="btn primary" id="wq-again" type="button">새 문제로 다시 풀기</button></div>';
+      $('wq-again').addEventListener('click',wstart); bindMode(); return;
+    }
+    var v=wset[wi], ch=choicesFor(v), en=wmode==='en';
+    var q=en?'<p class="wq-q en">'+v.w+sayBtn(v.w)+'<small>'+v.p+' · 알맞은 뜻을 고르세요</small></p>':'<p class="wq-q">'+v.m+'<small>'+v.p+' · 알맞은 영어 단어를 고르세요</small></p>';
+    var o='<div class="wq-opts">'+ch.map(function(c,j){return '<button class="opt'+(en?'':' en-o')+'" type="button" id="wo'+j+'" data-k="'+V.indexOf(c)+'"><span class="n">'+['①','②','③','④'][j]+'</span><span>'+(en?c.m:c.w)+'</span></button>'}).join('')+'</div>';
+    wq.innerHTML=head+q+o+'<div class="wq-foot" id="wq-foot"></div>';
+    bindMode();
+    var btns=[].slice.call(wq.querySelectorAll('.wq-opts .opt'));
+    btns.forEach(function(b){b.addEventListener('click',function(){
+      var ok=V[+b.getAttribute('data-k')]===v;
+      btns.forEach(function(x){x.disabled=true; if(V[+x.getAttribute('data-k')]===v) x.classList.add('right');});
+      if(!ok) b.classList.add('wrong'); else wscore++;
+      $('wq-foot').innerHTML=(ok?'<span><b class="ok">정답!</b> ':'<span><b class="no">아쉬워요.</b> ')+'<i style="font-family:var(--serif-en)">'+v.w+'</i> '+sayBtn(v.w)+' = '+v.m+'</span><button class="btn primary" id="wq-next" type="button">'+(wi+1<WN?'다음':'결과 보기')+'</button>';
+      $('wq-next').addEventListener('click',function(){wi++;wdraw();});
+      $('wq-next').focus();
+    });});
+  }
+  function bindMode(){
+    $('wm-en').addEventListener('click',function(){if(wmode!=='en'){wmode='en';wstart();}});
+    $('wm-ko').addEventListener('click',function(){if(wmode!=='ko'){wmode='ko';wstart();}});
+  }
+  wstart();
+
+  var map=$('map'), svg=$('links'), note=$('note'), M=DATA.map;
+  $('map-sub').textContent=M.sub;
+  function nodeHTML(n,cls){
+    return '<button class="node '+cls+'" data-s="'+n.s.join(',')+'"><span class="t">'+n.t+'</span>'+(n.sub?'<span class="s">'+n.sub+'</span>':'')+(n.k?'<span class="k">'+n.k+'</span>':'')+'</button>';
+  }
+  var noteOf=[];
+  var html='<div class="col l">'+M.left.map(function(n){noteOf.push(n.note);return nodeHTML(n,'concept')}).join('')+'</div>';
+  noteOf.push(M.core.note); html+=nodeHTML(M.core,'core');
+  html+='<div class="col r">'+M.right.map(function(n){noteOf.push(n.note);return nodeHTML(n,'example')}).join('')+'</div>';
+  noteOf.push(M.end.note); html+=nodeHTML(M.end,'concept conclusion');
+  map.insertAdjacentHTML('beforeend',html);
+  var core=map.querySelector('.node.core');
+  var nodes=[].slice.call(map.querySelectorAll('.node'));
+  var paths=[];
+  function drawLinks(){
+    svg.innerHTML=''; paths=[];
+    if(window.innerWidth<=760) return;
+    var m=map.getBoundingClientRect(), c=core.getBoundingClientRect();
+    var cx=c.left-m.left, cy=c.top-m.top, cw=c.width, ch=c.height;
+    nodes.forEach(function(n){
+      if(n===core) return;
+      var r=n.getBoundingClientRect(), d, nx=r.left-m.left, ny=r.top-m.top, nw=r.width, nh=r.height;
+      if(n.classList.contains('conclusion')){ d='M'+(cx+cw/2)+' '+(cy+ch)+' L'+(cx+cw/2)+' '+ny; }
+      else { var left=nx+nw<cx, x1=left?cx:cx+cw, y1=cy+ch/2, x2=left?nx+nw:nx, y2=ny+nh/2, mx=(x1+x2)/2;
+        d='M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2; }
+      var p=document.createElementNS('http://www.w3.org/2000/svg','path');
+      p.setAttribute('d',d); svg.appendChild(p); paths.push({node:n,path:p});
+      if(n.classList.contains('active')) p.classList.add('on');
+    });
+  }
+  window.addEventListener('resize',drawLinks);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(drawLinks);
+  drawLinks();
+  var idle='상자를 눌러 보세요. 설명이 여기 나오고, 지문에서 해당 문장이 표시돼요.';
+  nodes.forEach(function(n,i){
+    n.addEventListener('click',function(){
+      var was=n.classList.contains('active');
+      nodes.forEach(function(x){x.classList.remove('active')});
+      paths.forEach(function(p){p.path.classList.remove('on')});
+      document.querySelectorAll('.sent').forEach(function(s){s.classList.remove('hl')});
+      if(was){note.textContent=idle;return;}
+      n.classList.add('active');
+      paths.forEach(function(p){if(p.node===n)p.path.classList.add('on')});
+      n.getAttribute('data-s').split(',').forEach(function(id){var s=document.querySelector('.sent[data-s="'+id+'"]'); if(s) s.classList.add('hl');});
+      note.innerHTML=noteOf[i];
+    });
+  });
+
+  var Q=DATA.quiz, qs=$('qs'), scoreEl=$('score'), answered=0, correct=0;
+  function updateScore(){scoreEl.innerHTML='<b>'+correct+'</b> / '+Q.length;}
+  function render(){
+    qs.innerHTML=''; answered=0; correct=0; updateScore();
+    Q.forEach(function(q,i){
+      var box=document.createElement('div'); box.className='q';
+      var h='<div class="num">문항 '+(i+1)+'<span class="type'+(q.type.indexOf('변형')>-1?' var':'')+'">'+q.type+'</span></div><p class="prompt">'+q.p+'</p>';
+      if(q.q) h+='<p class="quote">'+q.q+'</p>';
+      h+='<div class="opts" role="group" aria-label="문항 '+(i+1)+' 선택지">';
+      q.o.forEach(function(t,j){ var n=NUMS[j]; var same=(t===n);
+        h+='<button class="opt'+(q.en?' en-o':'')+'" id="q'+i+'o'+j+'" data-j="'+j+'"><span class="n">'+n+'</span>'+(same?'':'<span>'+t+'</span>')+'</button>'; });
+      h+='</div>';
+      if(q.h) h+='<button class="hint" id="q'+i+'h">힌트 보기</button>';
+      box.innerHTML=h; qs.appendChild(box);
+      if(q.h){ var hb=box.querySelector('.hint'); hb.addEventListener('click',function(){var p=document.createElement('p');p.className='hint-text';p.innerHTML='힌트: '+q.h;hb.replaceWith(p);}); }
+      var opts=[].slice.call(box.querySelectorAll('.opt'));
+      opts.forEach(function(b){
+        b.addEventListener('click',function(){
+          var j=+b.getAttribute('data-j'), ok=j===q.a;
+          opts.forEach(function(x){x.disabled=true});
+          opts[q.a].classList.add('right'); if(!ok) b.classList.add('wrong');
+          var hh=box.querySelector('.hint'); if(hh) hh.remove();
+          var fb=document.createElement('div'); fb.className='fb';
+          fb.innerHTML=(ok?'<b class="ok">정답이에요!</b> ':'<b class="no">아쉬워요. 정답은 '+NUMS[q.a]+'</b> ')+q.e;
+          box.appendChild(fb); answered++; if(ok) correct++; updateScore();
+          if(answered===Q.length) finish();
+        });
+      });
+    });
+  }
+  function finish(){
+    var d=document.createElement('div'); d.className='done';
+    var r=correct/Q.length;
+    var msg=r===1?'모두 맞혔어요. 이 지문은 완벽하게 이해했어요!':r>=0.7?'잘했어요. 틀린 문항의 해설을 한 번 더 읽어 보세요.':'마인드맵으로 글 구조를 다시 보고 한 번 더 풀어 봐요.';
+    d.innerHTML='<span>'+Q.length+'문항 중 '+correct+'문항 정답 · '+msg+'<br><a href="https://blog.naver.com/cocosedu" target="_blank" rel="noopener">코코스학원 블로그에서 다른 지문도 공부해 보세요 →</a></span><button class="btn" id="retry">다시 풀기</button>';
+    qs.appendChild(d);
+    $('retry').addEventListener('click',function(){render();$('quiz').scrollIntoView({behavior:'smooth'});});
+  }
+  render();
+})();
+(function(){
+  var O=DATA.order, S=DATA.sentences, box=document.getElementById('ord');
+  if(!O||!O.length||!box) return;
+  var oi=0, mode='chunk', solved={}, cur=null;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function tokens(it){ return mode==='chunk'?it.c.slice():it.c.join(' ').split(/\s+/); }
+  function lc(t,it){ if(it.keep||/^I\b/.test(t)) return t; return t.charAt(0).toLowerCase()+t.slice(1); }
+  function setup(){
+    var it=O[oi], tk=tokens(it);
+    var ids=tk.map(function(_,i){return i}), bank=ids;
+    if(ids.length>1){ var n=0; do{ bank=shuffle(ids); n++; }while(bank.join()===ids.join()&&n<20); }
+    cur={it:it, tk:tk, slots:bank, bank:bank.slice(), tray:[], bad:{}, tries:0, done:false, shown:false};
+    draw();
+  }
+  var END=/[.?!]+[\u201D\u2019"')]*$/;
+  function tail(){ var m=cur.tk[cur.tk.length-1].match(END); return m?m[0]:''; }
+  function label(i){ var t=i===0?lc(cur.tk[0],cur.it):cur.tk[i]; if(i===cur.tk.length-1&&cur.tk.length>1){ var r=t.replace(END,''); if(r) t=r; } return t; }
+  function draw(){
+    var it=cur.it, s=it.en?{en:it.en,ko:it.ko}:S[it.s-1], total=O.length, nOk=Object.keys(solved).length;
+    var dots=O.map(function(o,k){return '<button type="button" data-go="'+k+'" class="'+(k===oi?'cur ':'')+(solved[k]?'done':'')+'" aria-label="'+(k+1)+'번째 문장'+(solved[k]?' (완성)':'')+'">'+(k+1)+'</button>'}).join('');
+    var h='<div class="wq-top"><span>'+(oi+1)+' / '+total+' · 완성 '+nOk+'문장</span><span class="seg" role="group" aria-label="배열 단위"><button type="button" id="om-chunk" aria-pressed="'+(mode==='chunk')+'">어구 배열</button><button type="button" id="om-word" aria-pressed="'+(mode==='word')+'">단어 배열 (어려움)</button></span></div>';
+    h+='<div class="dots">'+dots+'</div>';
+    h+='<p class="ord-ko"><small>지문 '+it.s+'번 문장</small>'+s.ko+'</p>';
+    h+='<div class="tray'+(cur.done?(cur.shown?' shown':' ok'):'')+'" id="ord-tray" aria-label="내가 만든 문장">'+(cur.tray.length?cur.tray.map(function(i,p){return '<button type="button" class="tok'+(cur.bad[p]?' bad':'')+'" data-t="'+i+'"'+(cur.done?' disabled':' aria-label="'+esc(label(i))+' 빼기"')+'>'+esc(label(i))+'</button>'}).join(''):'<span class="tray-empty">아래 어구를 순서대로 눌러 보세요.</span>')+(cur.tray.length&&tail()&&cur.tk.length>1?'<span class="tray-end" aria-hidden="true">'+esc(tail())+'</span>':'')+'</div>';
+    h+=cur.done?'':'<div class="bank" id="ord-bank">'+cur.slots.map(function(i){var used=cur.bank.indexOf(i)<0;return '<button type="button" class="tok'+(used?' used':'')+'" data-b="'+i+'"'+(used?' disabled aria-hidden="true" tabindex="-1"':'')+'>'+esc(label(i))+'</button>'}).join('')+'</div>';
+    var msg='';
+    if(cur.done) msg=cur.shown?'<b class="no">정답을 확인했어요.</b> 다음에 다시 도전해 보세요.':'<b class="ok">정답!</b> '+(cur.tries?'고쳐서 완성했어요.':'한 번에 맞혔어요.');
+    else if(cur.tries&&Object.keys(cur.bad).length) msg='<b class="no">아쉬워요.</b> 빨간 어구부터 순서가 달라요. 길게 눌러 끌어서 옮기거나, 눌러서 빼고 다시 배열해 보세요.';
+    h+='<p class="ord-msg" aria-live="polite">'+msg+'</p>';
+    if(cur.done) h+='<p class="ord-full">'+s.en+'</p>';
+    h+='<div class="ord-acts"><div class="l"><button type="button" class="btn" id="ord-prev"'+(oi===0?' disabled':'')+'>← 이전</button><button type="button" class="btn" id="ord-reset">'+(cur.done?'다시 풀기':'처음부터')+'</button>'+(cur.done?'':'<button type="button" class="btn" id="ord-undo"'+(cur.tray.length?'':' disabled')+'>↩ 한 칸 되돌리기</button><button type="button" class="btn" id="ord-show">정답 보기</button>')+'</div><div class="r">'+(cur.done?'':'<button type="button" class="btn primary" id="ord-check"'+(cur.bank.length?' disabled':'')+'>정답 확인</button>')+(oi<total-1?'<button type="button" class="btn'+(cur.done?' primary':'')+'" id="ord-next">다음 문장 →</button>':'')+'</div></div>';
+    if(oi===total-1&&cur.done) h+='<div class="done"><span>'+total+'문장 중 '+Object.keys(solved).length+'문장 완성 · '+(Object.keys(solved).length===total?'모든 문장을 완성했어요!':'못 푼 문장은 위 번호를 눌러 다시 도전해 보세요.')+'</span></div>';
+    box.innerHTML=h;
+  }
+  box.addEventListener('click',function(e){
+    if(suppress){ suppress=false; return; }
+    var b=e.target.closest('button'); if(!b||b.disabled) return;
+    if(b.hasAttribute('data-b')){ var i=+b.getAttribute('data-b'); cur.bank.splice(cur.bank.indexOf(i),1); cur.tray.push(i); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-t')){ var t=+b.getAttribute('data-t'); cur.tray.splice(cur.tray.indexOf(t),1); cur.bank.push(t); cur.bad={}; draw(); return; }
+    if(b.hasAttribute('data-go')){ oi=+b.getAttribute('data-go'); setup(); return; }
+    switch(b.id){
+      case 'om-chunk': if(mode!=='chunk'){mode='chunk';setup();} break;
+      case 'om-word': if(mode!=='word'){mode='word';setup();} break;
+      case 'ord-prev': if(oi>0){oi--;setup();} break;
+      case 'ord-next': if(oi<O.length-1){oi++;setup();} break;
+      case 'ord-reset': setup(); break;
+      case 'ord-undo': if(cur.tray.length){ cur.bank.push(cur.tray.pop()); cur.bad={}; draw(); } break;
+      case 'ord-show':
+        cur.tray=cur.tk.map(function(_,i){return i}); cur.bank=[]; cur.bad={}; cur.done=true; cur.shown=true; draw(); break;
+      case 'ord-check':
+        var bad={}, wrong=false;
+        cur.tray.forEach(function(i,p){ if(wrong||cur.tk[i]!==cur.tk[p]){ wrong=true; bad[p]=true; } });
+        if(wrong) cur.tries++;
+        if(!wrong){ cur.done=true; solved[oi]=true; }
+        cur.bad=bad; draw();
+        var f=document.getElementById(wrong?'ord-tray':'ord-next'); if(f&&!wrong) f.focus();
+        break;
+    }
+  });
+  var drag=null, suppress=false;
+  function trayToks(){ return [].slice.call(box.querySelectorAll('#ord-tray .tok')); }
+  function dStart(el,x,y,touch){
+    if(!cur||cur.done) return;
+    drag={el:el,x:x,y:y,on:false,touch:touch};
+    if(touch) drag.timer=setTimeout(dOn,350);
+  }
+  function dOn(){
+    if(!drag||drag.on) return;
+    var el=drag.el, r=el.getBoundingClientRect(), g=el.cloneNode(true);
+    g.className='tok ghost'; g.removeAttribute('data-t'); g.removeAttribute('aria-label'); g.setAttribute('aria-hidden','true');
+    g.style.width=r.width+'px'; document.body.appendChild(g);
+    drag.on=true; drag.g=g; drag.dx=drag.x-r.left; drag.dy=drag.y-r.top;
+    el.classList.add('lift'); el.parentNode.classList.add('sorting');
+    dMove(drag.x,drag.y);
+    if(drag.touch&&navigator.vibrate){ try{ navigator.vibrate(12); }catch(e){} }
+  }
+  function dMove(x,y){
+    drag.g.style.transform='translate('+(x-drag.dx)+'px,'+(y-drag.dy)+'px) scale(1.06)';
+    var el=drag.el, tray=el.parentNode, others=trayToks().filter(function(t){return t!==el}), before=null;
+    for(var i=0;i<others.length;i++){ var r=others[i].getBoundingClientRect();
+      if(y<r.top||(y<=r.bottom&&x<r.left+r.width/2)){ before=others[i]; break; } }
+    if(before){ if(el.nextSibling!==before) tray.insertBefore(el,before); }
+    else { var tl=tray.querySelector('.tray-end'); if(tl){ if(el.nextSibling!==tl) tray.insertBefore(el,tl); } else if(tray.lastElementChild!==el) tray.appendChild(el); }
+  }
+  function dEnd(){
+    if(!drag) return false;
+    var d=drag; drag=null; clearTimeout(d.timer);
+    if(!d.on) return false;
+    d.g.remove(); if(!d.touch){ suppress=true; setTimeout(function(){ suppress=false; },300); }
+    var order=trayToks().map(function(t){return +t.getAttribute('data-t')});
+    if(order.join()!==cur.tray.join()){ cur.tray=order; cur.bad={}; }
+    draw(); return true;
+  }
+  box.addEventListener('touchstart',function(e){
+    var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled||e.touches.length>1) return;
+    dStart(t,e.touches[0].clientX,e.touches[0].clientY,true);
+  },{passive:true});
+  box.addEventListener('touchmove',function(e){
+    if(!drag) return; var p=e.touches[0];
+    if(!drag.on){ if(Math.abs(p.clientX-drag.x)>8||Math.abs(p.clientY-drag.y)>8){ clearTimeout(drag.timer); drag=null; } return; }
+    e.preventDefault(); dMove(p.clientX,p.clientY);
+  },{passive:false});
+  box.addEventListener('touchend',function(e){ if(dEnd()&&e.cancelable) e.preventDefault(); });
+  box.addEventListener('touchcancel',function(){ dEnd(); });
+  box.addEventListener('contextmenu',function(e){ if(e.target.closest('#ord-tray .tok')) e.preventDefault(); });
+  box.addEventListener('mousedown',function(e){
+    if(e.button!==0) return; var t=e.target.closest('#ord-tray .tok'); if(!t||t.disabled) return;
+    dStart(t,e.clientX,e.clientY,false);
+  });
+  document.addEventListener('mousemove',function(e){
+    if(!drag||drag.touch) return;
+    if(!drag.on){ if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<6) return; dOn(); }
+    e.preventDefault(); dMove(e.clientX,e.clientY);
+  });
+  document.addEventListener('mouseup',function(){ if(drag&&!drag.touch) dEnd(); });
+  setup();
+})();
+</script>
+
+<script src="../../../assets/print-sheet.js"></script>
+<!-- naver-analytics -->
+<script src="https://wcs.pstatic.net/wcslog.js"></script>
+<script>if(!wcs_add) var wcs_add = {};wcs_add["wa"] = "1c961abfe2e9f50";if(window.wcs) {wcs_do();}</script>
+<!-- /naver-analytics -->
+</body></html>

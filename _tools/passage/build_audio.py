@@ -40,6 +40,8 @@ WPRON.update({'attribute': 'ɐtɹˈɪbjuːt', 'relate A to B': 'ɹᵻlˈeɪt ˈe
 WPRON.update({'separate out': 'sˈɛpɚɹˌeɪt ˈaʊt', 'clear A of B': 'klˈɪɹ ˈeɪ ʌv bˈiː'})  # 2019 10월 고3(2019-10-g3)
 WPRON.update({'improvisatory': 'ɪmpɹˈɑːvɪzətˌɔːɹi'})  # 2020학년도 수능(suneung-2019-11)
 
+WPRON.update({'imprint': 'ˈɪmpɹɪnt', 'barometric pressure': 'bˌæɹəmˈɛtɹɪk pɹˈɛʃɚ', 'not so much A as B': 'nˌɑːt sˌoʊ mˈʌtʃ ˈeɪ æz bˈiː', 'estimate': 'ˈɛstᵻmˌeɪt'})  # 2020학년도 9월 모의평가(2019-09-g3)
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:
