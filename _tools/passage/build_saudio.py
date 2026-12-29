@@ -267,6 +267,8 @@ PRON.update({'read the letter thoroughly': 'ɹˈɛd ðə lˈɛɾɚ θˈʌɹoʊli
 
 PRON.update({'even use it': 'ˈiːvən jˈuːz ɪt', 'scientists attribute': 'sˈaɪəntɪsts ɐtɹˈɪbjuːt', 'chessboard permits': 'tʃˈɛsbɔːɹd pɚmˈɪts'})  # 2019 7월 고3(2019-07-g3)
 TEXTFIX[:0] = [(r'\b1980-81 season', 'nineteen eighty to eighty-one season'), (r'\b76ers\b', 'Seventy Sixers')]  # 2019 7월 고3 40번
+PRON.update({'Brno': 'bˈɜːnoʊ', 'weight but uses': 'wˈeɪt bˌʌt jˈuːzᵻz', 'increase the probability': 'ɪnkɹˈiːs ðə pɹˌɑːbəbˈɪlᵻɾi', 'no abstracts': 'nˈoʊ ˈæbstɹækts', 'fynbos': 'fˈeɪnbɑːs', 'comfortably live with': 'kˈʌmftəbli lˈɪv wɪð', 'colorem': 'kəlˈɔːɹəm', 'celare': 'keɪlˈɑːɹeɪ', 'Grace read it': 'ɡɹˈeɪs ɹˈɛd ɪt'})  # 2019 10월 고3(2019-10-g3)
+TEXTFIX[:0] = [(r'\bonly 1/50 of', 'only one fiftieth of'), (r'\bup to 1/5 of', 'up to one fifth of'), (r'\baround 3/4 of', 'around three quarters of'), (r'\betc\. unproblematic', 'et cetera unproblematic'), (r'\b8 × 10-inch', 'eight by ten inch'), (r'\bOctober 8th\b', 'October eighth'), (r"'(colorem|celare)'", r'\1')]  # 2019 10월 고3(2019-10-g3)
 
 if __name__ == '__main__':
     main(sys.argv[1:])
