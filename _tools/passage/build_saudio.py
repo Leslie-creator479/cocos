@@ -254,5 +254,9 @@ TEXTFIX[:0] = [(r"\bnineteen eighties and '90s|\b1980s and '90s", 'nineteen eigh
 PRON.update({'bureaucratized': 'bjʊɹˈɑːkɹɐtˌaɪzd', 'prepare and present their': 'pɹɪpˈɛɹ ænd pɹɪzˈɛnt ðɛɹ', 'Jakobson': 'jˈɑːkəbsən', 'Louise': 'luːˈiːz', "Louise's": 'luːˈiːzᵻz'})  # 2020 10월 고3(2020-10-g3)
 TEXTFIX[:0] = [(r'\betc\.,', 'et cetera,'), (r'\b1/1000 of a second', 'one one-thousandth of a second'), (r'\b50-80 children ages 5-8 years', '50 to 80 children ages 5 to 8 years'), (r"\bartist/performer's", "artist or performer's"), (r"'adopting out-of-sync identities'", 'adopting out-of-sync identities')]  # 2020 10월 고3 18·33·35·41-42번
 
+# 2021학년도 9월 모의평가(2020-09-g3)
+PRON.update({'Brunel': 'bɹuːnˈɛl', "Brunel's": 'bɹuːnˈɛlz', 'Reiner': 'ɹˈaɪnɚ', "Reiner's": 'ɹˈaɪnɚz', 'alumni': 'ɐlˈʌmnaɪ', 'archival': 'ɑːɹkˈaɪvəl', 'who live there': 'hˌuː lˈɪv ðˈɛɹ', 'rebound effect': 'ɹˈiːbaʊnd ɪfˈɛkt', 'is compounded': 'ɪz kəmpˈaʊndᵻd'})
+TEXTFIX[:0] = [(r'\(1769(?:—|–|-|, )\s*1849\)', '(seventeen sixty-nine to eighteen forty-nine)'), (r'\b25 March 1843', 'the twenty-fifth of March, eighteen forty-three'), (r'\bB\.C\.E\.,', 'B C E,'), (r'share\[d\]', 'shared'), (r'\bthe 2020 Caroline', 'the twenty twenty Caroline'), (r'\bMr\. Anderson', 'Mister Anderson')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
