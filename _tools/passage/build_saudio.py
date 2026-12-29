@@ -265,5 +265,8 @@ TEXTFIX[:0] = [(r'\bUruk-period\b', 'Uruk period')]  # 2021학년도 수능 31�
 
 PRON.update({'read the letter thoroughly': 'ɹˈɛd ðə lˈɛɾɚ θˈʌɹoʊli', 'nature present great': 'nˈeɪtʃɚ pɹɪzˈɛnt ɡɹˈeɪt', 'negatively impacts health and increases': 'nˈɛɡətˌɪvli ɪmpˈækts hˈɛlθ ænd ɪnkɹˈiːsᵻz', 'mentally replay': 'mˈɛntəli ɹiːplˈeɪ', 'Thibodeau': 'tˈɪbədˌoʊ', 'Cosmides': 'kɑːzmˈiːdiːz'})  # 2020 6월 고3 모의평가(2020-06-g3)
 
+PRON.update({'even use it': 'ˈiːvən jˈuːz ɪt', 'scientists attribute': 'sˈaɪəntɪsts ɐtɹˈɪbjuːt', 'chessboard permits': 'tʃˈɛsbɔːɹd pɚmˈɪts'})  # 2019 7월 고3(2019-07-g3)
+TEXTFIX[:0] = [(r'\b1980-81 season', 'nineteen eighty to eighty-one season'), (r'\b76ers\b', 'Seventy Sixers')]  # 2019 7월 고3 40번
+
 if __name__ == '__main__':
     main(sys.argv[1:])
