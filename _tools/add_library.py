@@ -31,7 +31,7 @@ s = open(LIB, encoding='utf8').read()
 k = s.index('var D = ') + len('var D = ')
 D, end = json.JSONDecoder().raw_decode(s[k:])
 m = re.match(r'(\d{4})년 (\d+)월 고(\d)', title)
-sn = re.search(r'(\d{4})년 11월 시행', title)  # 수능 카드: "2026학년도 수능 (2025년 11월 시행)"
+sn = re.search(r'(\d{4})년 \d+월 시행', title)  # 수능 카드: "2026학년도 수능 (2025년 11월 시행)"
 y = m.group(1) if m else sn.group(1) if sn else '2026'
 g = m.group(3) if m else '3' if sn else ('1' if '1학년' in title else '2' if '2학년' in title else '')
 D.setdefault(tab, [])

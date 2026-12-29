@@ -257,6 +257,8 @@ TEXTFIX[:0] = [(r'\betc\.,', 'et cetera,'), (r'\b1/1000 of a second', 'one one-t
 # 2021학년도 9월 모의평가(2020-09-g3)
 PRON.update({'Brunel': 'bɹuːnˈɛl', "Brunel's": 'bɹuːnˈɛlz', 'Reiner': 'ɹˈaɪnɚ', "Reiner's": 'ɹˈaɪnɚz', 'alumni': 'ɐlˈʌmnaɪ', 'archival': 'ɑːɹkˈaɪvəl', 'who live there': 'hˌuː lˈɪv ðˈɛɹ', 'rebound effect': 'ɹˈiːbaʊnd ɪfˈɛkt', 'is compounded': 'ɪz kəmpˈaʊndᵻd'})
 TEXTFIX[:0] = [(r'\(1769(?:—|–|-|, )\s*1849\)', '(seventeen sixty-nine to eighteen forty-nine)'), (r'\b25 March 1843', 'the twenty-fifth of March, eighteen forty-three'), (r'\bB\.C\.E\.,', 'B C E,'), (r'share\[d\]', 'shared'), (r'\bthe 2020 Caroline', 'the twenty twenty Caroline'), (r'\bMr\. Anderson', 'Mister Anderson')]
+PRON.update({'Hyneman': 'hˈaɪnəmən', 'malleable': 'mˈæliəbəl', 'decrease population': 'dᵻkɹˈiːs pˌɑːpjʊlˈeɪʃən', "Clausewitz's": 'klˈaʊzəvˌɪtsᵻz', 'Clausewitz': 'klˈaʊzəvˌɪts', 'Strathern': 'stɹəθˈɜːn', 'cuneiform': 'kjˈuːnɪfˌɔːɹm'})  # 2021학년도 수능(suneung-2020-12)
+TEXTFIX[:0] = [(r'\bUruk-period\b', 'Uruk period')]  # 2021학년도 수능 31번
 
 if __name__ == '__main__':
     main(sys.argv[1:])
