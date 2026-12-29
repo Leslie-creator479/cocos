@@ -260,5 +260,7 @@ TEXTFIX[:0] = [(r'\(1769(?:—|–|-|, )\s*1849\)', '(seventeen sixty-nine to ei
 PRON.update({'Hyneman': 'hˈaɪnəmən', 'malleable': 'mˈæliəbəl', 'decrease population': 'dᵻkɹˈiːs pˌɑːpjʊlˈeɪʃən', "Clausewitz's": 'klˈaʊzəvˌɪtsᵻz', 'Clausewitz': 'klˈaʊzəvˌɪts', 'Strathern': 'stɹəθˈɜːn', 'cuneiform': 'kjˈuːnɪfˌɔːɹm'})  # 2021학년도 수능(suneung-2020-12)
 TEXTFIX[:0] = [(r'\bUruk-period\b', 'Uruk period')]  # 2021학년도 수능 31번
 
+PRON.update({'read the letter thoroughly': 'ɹˈɛd ðə lˈɛɾɚ θˈʌɹoʊli', 'nature present great': 'nˈeɪtʃɚ pɹɪzˈɛnt ɡɹˈeɪt', 'negatively impacts health and increases': 'nˈɛɡətˌɪvli ɪmpˈækts hˈɛlθ ænd ɪnkɹˈiːsᵻz', 'mentally replay': 'mˈɛntəli ɹiːplˈeɪ', 'Thibodeau': 'tˈɪbədˌoʊ', 'Cosmides': 'kɑːzmˈiːdiːz'})  # 2020 6월 고3 모의평가(2020-06-g3)
+
 if __name__ == '__main__':
     main(sys.argv[1:])
