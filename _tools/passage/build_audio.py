@@ -34,6 +34,7 @@ WPRON.update({'rebound': 'ɹˈiːbaʊnd', 'alumni': 'ɐlˈʌmnaɪ', 'archival': 
 WPRON.update({'repercussion': 'ɹˌiːpɚkˈʌʃən'})  # 2021학년도 수능(suneung-2020-12)
 WPRON.update({'retrace': 'ɹiːtɹˈeɪs', 'fragmentary': 'fɹˈæɡməntˌɛɹi', 'security personnel': 'sᵻkjˈʊɹᵻɾi pˌɜːsənˈɛl', 'curvilinear': 'kˌɜːvəlˈɪniɚ'})  # 2020 6월 고3 모의평가(2020-06-g3)
 
+WPRON.update({'appendectomy': 'ˌæpəndˈɛktəmi', 'demonstrable': 'dᵻmˈɑːnstɹəbəl'})  # 2019 3월 고3(2019-03-g3)
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:

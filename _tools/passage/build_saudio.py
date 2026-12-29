@@ -200,6 +200,9 @@ TEXTFIX[:0] = [(r'\(1898, 1986\)', '(eighteen ninety-eight to nineteen eighty-si
 PRON.update({'Scientists use paradigms': 'sˈaɪəntɪsts jˈuːz pˈæɹədˌaɪmz', 'and increase production costs': 'ænd ɪnkɹˈiːs pɹədˈʌkʃən kˈɔsts', 'Piero': 'pjˈɛɹoʊ', 'Francesca': 'fɹæntʃˈɛskə', 'Urbino': 'ʊɹbˈiːnoʊ', 'Fermignano': 'fˌɛɹmɪnjˈɑːnoʊ', 'Elinor': 'ˈɛlɪnɔːɹ', 'subsuming': 'səbsˈuːmɪŋ', 'taekwondo': 'tˌaɪkwˈɑːndoʊ'})  # 2022학년도 수능(suneung-2021-11)
 TEXTFIX[:0] = [(r"^Scientists 'use' ", 'Scientists use '), (r'\bPope Julius II\'s', "Pope Julius the Second's"), (r'\bApril 11, 1514', 'April eleventh, 1514'), (r'\bSt\. Peter\b', 'Saint Peter'), (r"'causal/mechanical'", "'causal, mechanical'")]  # 2022학년도 수능 23·26·40번
 
+PRON.update({'extract jammed': 'ɪkstɹˈækt dʒˈæmd', 'trainees': 'tɹeɪnˈiːz', 'A F Jones': 'ˈeɪ ˈɛf dʒˈoʊnz', 'appendectomy': 'ˌæpəndˈɛktəmi', 'routinely frequent': 'ɹuːtˈiːnli fɹiːkwˈɛnt', 'demonstrable': 'dᵻmˈɑːnstɹəbəl'})  # 2019 3월 고3(2019-03-g3)
+TEXTFIX[:0] = [(r'\bMay 10, 2019\b', 'May tenth, twenty nineteen'), (r'\ba US \$100 loan', 'a one hundred U S dollar loan')]  # 2019 3월 고3 18·25번
+
 def main(paths):
     import soundfile as sf
     from kokoro_onnx import Kokoro
