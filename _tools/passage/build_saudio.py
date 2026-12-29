@@ -270,5 +270,9 @@ TEXTFIX[:0] = [(r'\b1980-81 season', 'nineteen eighty to eighty-one season'), (r
 PRON.update({'Brno': 'bˈɜːnoʊ', 'weight but uses': 'wˈeɪt bˌʌt jˈuːzᵻz', 'increase the probability': 'ɪnkɹˈiːs ðə pɹˌɑːbəbˈɪlᵻɾi', 'no abstracts': 'nˈoʊ ˈæbstɹækts', 'fynbos': 'fˈeɪnbɑːs', 'comfortably live with': 'kˈʌmftəbli lˈɪv wɪð', 'colorem': 'kəlˈɔːɹəm', 'celare': 'keɪlˈɑːɹeɪ', 'Grace read it': 'ɡɹˈeɪs ɹˈɛd ɪt'})  # 2019 10월 고3(2019-10-g3)
 TEXTFIX[:0] = [(r'\bonly 1/50 of', 'only one fiftieth of'), (r'\bup to 1/5 of', 'up to one fifth of'), (r'\baround 3/4 of', 'around three quarters of'), (r'\betc\. unproblematic', 'et cetera unproblematic'), (r'\b8 × 10-inch', 'eight by ten inch'), (r'\bOctober 8th\b', 'October eighth'), (r"'(colorem|celare)'", r'\1')]  # 2019 10월 고3(2019-10-g3)
 
+# 2019 4월 고3(2019-04-g3)
+PRON.update({'during which you read': 'dˈʊɹɹɪŋ wˌɪtʃ juː ɹˈɛd', 'Vegetarians use': 'vˌɛdʒɪtˈɛɹiənz jˈuːz', 'brain size increases': 'bɹˈeɪn sˈaɪz ɪŋkɹˈiːsᵻz', 'Engstler-Schooler': 'ˈɛŋstlɚ skˈuːlɚ', 'produced refuse': 'pɹədˈuːst ɹˈɛfjuːs', 'Turgenev': 'tʊɹɡˈeɪnjɛf'})
+TEXTFIX[:0] = [(r'\be\.g\.,', 'for example,'), (r'\bSt\. Petersburg', 'Saint Petersburg'), (r'\bD\.C\.,', 'D C,'), (r'\bmid-1850s', 'mid eighteen fifties'), (r'\b1\.5kg', '1.5 kilograms')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
