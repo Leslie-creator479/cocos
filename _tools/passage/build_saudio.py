@@ -278,6 +278,9 @@ TEXTFIX[:0] = [(r'\be\.g\.,', 'for example,'), (r'\bSt\. Petersburg', 'Saint Pet
 # 2020학년도 수능(suneung-2019-11)
 PRON.update({'Vuenna': 'vuːˈɛnə', 'Alsace': 'ælsˈæs', 'improvisatory': 'ɪmpɹˈɑːvɪzətˌɔːɹi', 'anthropomorphism': 'ˌænθɹəpəmˈɔːɹfɪzəm', 'totemism': 'tˈoʊɾəmˌɪzəm', 'Claude Lévi-Strauss': 'klˈoʊd lˈeɪvi stɹˈaʊs', 'Jean Piaget': 'ʒˈɑːn pjɑːʒˈeɪ', 'Eduard': 'ˈɛdwɑːɹd', 'Hanslick': 'hˈɑːnslɪk', 'shakuhachi': 'ʃˌɑːkuːhˈɑːtʃi', 'sanjo': 'sˈɑːndʒoʊ', 'biodiversity-invasibility': 'bˌaɪoʊdaɪvˈɜːsᵻɾi ɪnvˌeɪzəbˈɪlᵻɾi', 'diversity and invasibility': 'daɪvˈɜːsᵻɾi ænd ɪnvˌeɪzəbˈɪlᵻɾi', 'its advocates': 'ɪts ˈædvəkəts', 'estimate the time': 'ˈɛstᵻmˌeɪt ðə tˈaɪm', 'than present': 'ðɐn pɹɪzˈɛnt', 'to present-day': 'tə pɹˈɛzəntdˈeɪ', 'evolved elaborate': 'ɪvˈɑːlvd ᵻlˈæbɚɹət', 'solely uses': 'sˈoʊlli jˈuːzᵻz'})
 TEXTFIX[:0] = [(r"'(anthropomorphism|totemism|more|versus|through|shakuhachi|sanjo)'", r'\1'), (r'\bmid-1950s', 'mid nineteen fifties')]  # 2020학년도 수능 23·29·33·34·37번
+# 2020학년도 6월 모의평가(2019-06-g3)
+PRON.update({'McLuhan': 'məklˈuːən', 'Baldassare': 'bˌɑːldəsˈɑːɹeɪ', 'Castiglione': 'kˌæstiːljˈoʊneɪ', 'Galateo': 'ɡˌæləteɪˈoʊ', 'Monsignor': 'mɑːnsˈiːnjɚ', 'Balinese': 'bˌɑːlɪnˈiːz', 'Kermode': 'kɚmˈoʊdi', 'many thinkers use it': 'mˈɛni θˈɪŋkɚz jˈuːz ɪt', "Plato's": 'plˈeɪɾoʊz'})
+TEXTFIX[:0] = [(r'\b714-3127-1004', 'seven one four, three one two seven, one zero zero four'), (r'\bJuly 20 to August 3, 2019', 'July twentieth to August third, twenty nineteen')]
 
 if __name__ == '__main__':
     main(sys.argv[1:])
