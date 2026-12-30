@@ -80,6 +80,16 @@
       "title": "the thing what은 왜 틀릴까?",
       "published": "2026-12-23",
       "status": "done"
+    },
+    {
+      "slug": "grammar-m1-03",
+      "grade": "중1",
+      "round": 3,
+      "grammar": "3인칭 단수 현재형",
+      "passage": "study/reading-m1-03/1/",
+      "title": "everyone은 ‘모두’인데 왜 eats일까?",
+      "published": "2026-12-30",
+      "status": "done"
     }
   ]
 }

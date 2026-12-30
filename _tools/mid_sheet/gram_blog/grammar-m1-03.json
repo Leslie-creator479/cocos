@@ -1,0 +1,61 @@
+{
+  "slug": "grammar-m1-03",
+  "grammar": "3인칭 단수 현재형",
+  "title": "중1 영어 문법 무료 학습지 3회 | 3인칭 단수 현재형 | everyone은 모두인데 왜 eats일까 | 코코스학원",
+  "tags": "중1영어문법 3인칭단수 3인칭단수현재형 동사s붙이기 everyone단수 doesnt동사원형 중학영어문법 영어서술형 중1영어 영어문법학습지 무료학습지 코코스학원",
+  "hook": [
+    "‘자정에 모두가 포도를 먹어요’를 Everyone eat grapes at midnight.이라고 쓰면 서술형에서 감점이에요. ‘모두’니까 여럿인 것 같은데, 왜 eats로 써야 할까요?",
+    "이번 편은 새해를 앞두고 나간 코코스 중등 독해 중1 3회(새해 특집 · 세계의 새해 맞이) 1번, ‘스페인 사람들은 왜 자정에 포도 12알을 먹을까?’ 지문 속 문장으로 3인칭 단수 현재형을 정리했어요. -s와 -es·-ies 철자, everyone·each처럼 단수로 보는 말, 주어가 길 때, doesn’t·Does 뒤의 동사원형까지 학교 시험에 자주 나오는 함정을 한 번에 잡아 두세요."
+  ],
+  "cover_q": "‘모두가 먹어요’는<br><i>Everyone eat</i>일까?",
+  "cover_wrong": "Everyone eat one grape.",
+  "cover_right": "Everyone eats one grape.",
+  "cover_sub": "새해 포도 지문 속 문장으로 배우는 3인칭 단수 · 서술형 대비",
+  "uses_title": "3인칭 단수 현재형, 이것만은 꼭",
+  "compare_title": "-s를 붙일까, 말까?",
+  "reading": {
+    "t": "독해 3회 1번 · 스페인 사람들은 왜 자정에 포도 12알을 먹을까?",
+    "u": "study/reading-m1-03/1/"
+  },
+  "reading_line": "이번 편 예문은 코코스 중등 독해 중1 3회 1번 스페인 자정 포도 지문에서 가져왔어요. 한 사람마다 받는 포도(Each person gets ~), 시계가 열두 시를 치면 모두가 먹는 포도(everyone eats ~), 제시간에 다 먹은 사람의 바람(A person who finishes … hopes ~)처럼 한 지문에 3인칭 단수 현재형이 여러 모습으로 나와요. 직접 찾아보세요.",
+  "uses_pick": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "uses_lab": [
+    "② -es · -ies · has",
+    "③ 단수로 보는 말",
+    "④ 주어가 길 때",
+    "⑤ doesn’t + 원형"
+  ],
+  "uses_form": "3인칭 단수 주어 + 동사-s(-es)",
+  "uses_sub": [
+    "watches · studies · plays · has",
+    "뜻이 ‘모두·각각’이어도 단수",
+    "중심 명사에 맞춰요",
+    "doesn’t likes ×"
+  ],
+  "ox_img": [
+    "When the clock strikes twelve, everyone eats one grape.",
+    "Everyone eat twelve grapes at midnight.",
+    "My friend Lucia practices every year.",
+    "My brother doesn’t likes grapes.",
+    "A person who finishes all twelve hope for a lucky year."
+  ],
+  "check_img": [
+    "한 사람·한 개·everyone이면 -s (Everyone eat ×)",
+    "I·you·여럿이면 원형 (The bells rings ×)",
+    "철자: watches, goes, studies, has / plays",
+    "doesn’t·Does 뒤는 원형 (doesn’t likes ×)",
+    "주어가 길면 중심 명사에 맞추기",
+    "첫 글자 대문자, 끝 마침표, 철자"
+  ],
+  "uses_ex": [
+    "My brother watches TV and studies after dinner.",
+    "When the clock strikes twelve, everyone eats one grape.",
+    "A person who finishes all twelve hopes for a lucky year.",
+    "What does a family in Spain eat?"
+  ]
+}
