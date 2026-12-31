@@ -148,6 +148,9 @@ def clean(t):
 PRON.update({'strongly object': 'stɹˈɔŋli əbdʒˈɛkt', 'they both use': 'ðeɪ bˈoʊθ jˈuːz', 'clothing decrease': 'klˈoʊðɪŋ dᵻkɹˈiːs', 'Birds use many': 'bˈɜːdz jˈuːz mˈɛni', 'molecules increases': 'mˈɑːlɪkjˌuːlz ɪnkɹˈiːsᵻz', 'cuneiform': 'kjˈuːnɪfˌɔːɹm', 'ideographic': 'ˌɪdioʊɡɹˈæfɪk', 'fungi': 'fˈʌŋɡaɪ', 'Jonathan Berger': 'dʒˈɑːnəθən bˈɜːɡɚ', 'MP3s': 'ˌɛmpˈiː θɹˈiːz', 'elaiosome': 'ᵻlˈaɪəsˌoʊm', 'updrafts': 'ˈʌpdɹˌæfts', 'pastiche': 'pæstˈiːʃ', 'Rosmira fedele': 'ɹɑːzmˈɪɹə fədˈeɪleɪ', 'Vivaldi': 'vɪvˈɑːldi', 'Battista Pergolesi': 'bətˈiːstə pˌɜːɡəlˈeɪsi', 'Adolph Hasse': 'ˈeɪdɑːlf hˈɑːsə'})  # 2021 4월 고3(2021-04-g3)
 TEXTFIX[:0] = [(r'\bcolumns, read from', 'columns, red from'), (r'a \$27\.50 product', 'a twenty-seven dollar and fifty cent product'), (r'\bPh\.D\.', 'P H D')]  # 2021 4월 고3
 
+PRON.update({'Farish': 'fˈæɹɪʃ', 'Pulitzer': 'pˈʊlɪtsɚ', 'compresses': 'kˈɑːmpɹɛsᵻz', 'as size increases': 'æz sˈaɪz ɪnkɹˈiːsᵻz', 'alternate sources': 'ˈɔːltɚnət sˈɔːɹsᵻz'})  # 2018 10월 고3(2018-10-g3)
+TEXTFIX[:0] = [(r'\bAugust 12, 1994', 'August twelfth, 1994'), (r'\ba \.400 batting', 'a four hundred batting'), (r'\bGriffey, Jr\.,', 'Griffey Junior,')]  # 2018 10월 고3 29번
+
 def sentences(src):
     data = re.search(r'DATA:START ==== \*/([\s\S]*?)/\* ==== DATA:END', src).group(1)
     part = data.split('sentences:', 1)[1].split('\n  ],', 1)[0]
