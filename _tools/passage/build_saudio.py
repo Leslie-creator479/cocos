@@ -156,6 +156,9 @@ def sentences(src):
         out.append(m.group(1).replace("\\'", "'"))
     return out
 
+PRON.update({'saola': 'sˈaʊlə', 'Bickerton': 'bˈɪkɚtən', 'Djursholm': 'jˈʊɹʃhoʊlm', 'critics sometimes use': 'kɹˈɪɾɪks sˈʌmtaɪmz jˈuːz', 'Vogelstein': 'vˈoʊɡəlstˌaɪn', "Vogelstein's": 'vˈoʊɡəlstˌaɪnz', 'Zhong': 'dʒˈʊŋ'})  # 2018 7월 고3(2018-07-g3)
+TEXTFIX[:0] = [(r'\bMr\. Fisher', 'Mister Fisher'), (r'\$5 million accounts than \$100 million', 'five million dollar accounts than one hundred million dollar'), (r'"W_ _H"', '"W, blank, blank, H,"'), (r'"S_ _P"', '"S, blank, blank, P,"')]  # 2018 7월 고3 18·20·40번
+
 PRON.update({'biographers use': 'baɪˈɑːɡɹəfɚz jˈuːz', 'Historians use': 'hɪstˈɔːɹiənz jˈuːz', 'Males construct': 'mˈeɪlz kənstɹˈʌkt', 'Endler': 'ˈɛndlɚ', 'biota': 'baɪˈoʊɾə', 'alternatives, a and b': 'ɔːltˈɜːnətˌɪvz, ˈeɪ ænd bˈiː', 'prefers a and': 'pɹɪfˈɜːz ˈeɪ ænd'})  # 2026학년도 9월 모의평가(2025-09-g3)
 TEXTFIX[:0] = [(r'classroom 502', 'classroom five oh two'), (r'classroom 103', 'classroom one oh three'), (r'\b2:1 or 1:2', 'two to one or one to two'), (r'from 3:00 to 3:30', "from three o'clock to three thirty")]  # 2026학년도 9월 모의평가 18·21·41-42번
 
