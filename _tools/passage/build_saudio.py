@@ -137,6 +137,8 @@ TEXTFIX[:0] = [(r'watsonorchestra@wco\.org', 'watson orchestra, at, w c o dot or
 
 PRON.update({'skills separate good': 'skˈɪlz sˈɛpɚɹˌeɪt ɡˈʊd', 'Maeterlinck': 'mˈeɪɾɚlˌɪŋk', 'La Princesse Maleine': 'lɑː pɹænsˈɛs mɑːlˈɛn', 'The Princess Maleine': 'ðə pɹˈɪnsɛs mɑːlˈɛn', "L'Oiseau bleu": 'lwɑːzˈoʊ blˈʌ', 'in Nice, France': 'ɪn nˈiːs, fɹˈæns', 'adversaries': 'ˈædvɚsˌɛɹiz', 'also use them as': 'ˈɔːlsoʊ jˈuːz ðˌɛm æz', 'industry uses colors': 'ˈɪndʌstɹi jˈuːzᵻz kˈʌlɚz', 'Faced with': 'fˈeɪst wɪð', 'subsidiary': 'səbsˈɪdiˌɛɹi'})  # 2018 4월 고3(2018-04-g3)
 TEXTFIX[:0] = [(r"pratfall effect,' which", 'pratfall effect, which'), (r'\bAugust 29, 1862', 'August twenty-ninth, 1862'), (r'\bMay 6, 1949', 'May sixth, 1949')]  # 2018 4월 고3 25·35번
+PRON.update({'Baudouin': 'bˈoʊdwæn', 'Serge': 'sˈɛɹʒ', 'Moscovici': 'mˌɑːskəvˈiːtʃi', 'Enrico Fermi': 'ɛnɹˈiːkoʊ fˈɛɹmi', 'convey affect': 'kənvˈeɪ ˈæfɛkt', 'Homo sapiens': 'hˈoʊmoʊ sˈeɪpiənz', 'mercilessly exploit': 'mˈɜːsiləsli ɛksplˈɔɪt', 'discount distant': 'dɪskˈaʊnt dˈɪstənt'})  # 2019학년도 수능(suneung-2018-11)
+TEXTFIX[:0] = [(r'\bMr\. Reese', 'Mister Reese'), (r'\bi\.e\. the', 'that is, the'), (r'\be\.g\. Christianity', 'for example, Christianity'), (r'consumption/return', 'consumption or return'), (r'6−2', 'six minus two')]  # 2019학년도 수능 18·32·34·40번
 
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)

@@ -43,6 +43,7 @@ WPRON.update({'improvisatory': 'ɪmpɹˈɑːvɪzətˌɔːɹi'})  # 2020학년도
 WPRON.update({'imprint': 'ˈɪmpɹɪnt', 'barometric pressure': 'bˌæɹəmˈɛtɹɪk pɹˈɛʃɚ', 'not so much A as B': 'nˌɑːt sˌoʊ mˈʌtʃ ˈeɪ æz bˈiː', 'estimate': 'ˈɛstᵻmˌeɪt'})  # 2020학년도 9월 모의평가(2019-09-g3)
 
 WPRON.update({'extract': 'ɛkstɹˈækt', 'innovative': 'ˈɪnəvˌeɪɾɪv'})  # 2020학년도 6월 모의평가(2019-06-g3)
+WPRON.update({'reactivity': 'ɹˌiːæktˈɪvᵻɾi', 'upfront': 'ˌʌpfɹˈʌnt', 'live on': 'lˈɪv ˈɔn', 'monumentality': 'mˌɑːnjəmɛntˈælᵻɾi', 'open-mouthed': 'ˈoʊpən mˈaʊðd'})  # 2019학년도 수능(suneung-2018-11)
 
 WPRON.update({'excerpt': 'ˈɛksɜːpt', 'moderate': 'mˈɑːdɚɹˌeɪt', 'insult': 'ɪnsˈʌlt'})  # 2019학년도 6월 모의평가(2018-06-g3)
 
