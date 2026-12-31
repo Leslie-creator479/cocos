@@ -135,6 +135,9 @@ TEXTFIX[:0] = [(r'\s*─\s*', ', '), (r'^Mt\. ', 'Mount '), (r'\binter- or intra
 PRON.update({'Pleistocene': 'plˈaɪstəsˌiːn', 'Zhutwasi': 'ʒuːtwˈɑːsi', 'Apgar': 'ˈæpɡɑːɹ', 'Makaha': 'mˈɑːkəhˌɑː', 'Kalahari': 'kˌæləhˈɑːɹi', 'par excellence': 'pˌɑːɹ ˌɛksəlˈɑːns'})  # 2020 3월 고3(2020-03-g3)
 TEXTFIX[:0] = [(r'watsonorchestra@wco\.org', 'watson orchestra, at, w c o dot org'), (r'\bhe/she\b', 'he or she'), (r'Ju/’hoansi|Ju/\'hoansi', 'Zhutwasi')]  # 2020 3월 고3
 
+PRON.update({'skills separate good': 'skˈɪlz sˈɛpɚɹˌeɪt ɡˈʊd', 'Maeterlinck': 'mˈeɪɾɚlˌɪŋk', 'La Princesse Maleine': 'lɑː pɹænsˈɛs mɑːlˈɛn', 'The Princess Maleine': 'ðə pɹˈɪnsɛs mɑːlˈɛn', "L'Oiseau bleu": 'lwɑːzˈoʊ blˈʌ', 'in Nice, France': 'ɪn nˈiːs, fɹˈæns', 'adversaries': 'ˈædvɚsˌɛɹiz', 'also use them as': 'ˈɔːlsoʊ jˈuːz ðˌɛm æz', 'industry uses colors': 'ˈɪndʌstɹi jˈuːzᵻz kˈʌlɚz', 'Faced with': 'fˈeɪst wɪð', 'subsidiary': 'səbsˈɪdiˌɛɹi'})  # 2018 4월 고3(2018-04-g3)
+TEXTFIX[:0] = [(r"pratfall effect,' which", 'pratfall effect, which'), (r'\bAugust 29, 1862', 'August twenty-ninth, 1862'), (r'\bMay 6, 1949', 'May sixth, 1949')]  # 2018 4월 고3 25·35번
+
 def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = html.unescape(t)

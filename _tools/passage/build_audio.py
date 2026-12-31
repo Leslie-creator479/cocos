@@ -46,6 +46,7 @@ WPRON.update({'extract': 'ɛkstɹˈækt', 'innovative': 'ˈɪnəvˌeɪɾɪv'})  
 
 WPRON.update({'excerpt': 'ˈɛksɜːpt', 'moderate': 'mˈɑːdɚɹˌeɪt', 'insult': 'ɪnsˈʌlt'})  # 2019학년도 6월 모의평가(2018-06-g3)
 
+WPRON.update({'subsidiary': 'səbsˈɪdiˌɛɹi', 'Paleolithic': 'pˌeɪliəlˈɪθɪk'})  # 2018 4월 고3(2018-04-g3)
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:
