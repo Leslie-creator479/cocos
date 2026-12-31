@@ -293,5 +293,8 @@ TEXTFIX[:0] = [(r'\bDr\. Davis', 'Doctor Davis'), (r'\bwww\.edall\.edu', 'W W W 
 PRON.update({'construct the concealed': 'kənstɹˈʌkt ðə kənsˈiːld', 'Georg Lukács': 'ɡˈeɪɔːɹɡ lˈuːkɑːtʃ', 'Bizet': 'biːzˈeɪ', 'operatic excerpts': 'ˌɑːpɚɹˈæɾɪk ˈɛksɜːpts', 'Verdi': 'vˈɛɹdi', 'Wagner': 'vˈɑːɡnɚ'})
 TEXTFIX[:0] = [(r'\bJ\. S\. Bach', 'J S Bach'), (r'\ball this might have on', 'all this mite have on')]
 
+PRON.update({'Mihaly': 'mˈiːhaɪ', 'Csikszentmihalyi': 'tʃˈiːksɛntmiːhˌaɪ', "Csikszentmihalyi's": 'tʃˈiːksɛntmiːhˌaɪz', 'Ghiberti': 'ɡiːbˈɛɹɾi', 'orbitofrontal': 'ˌɔːɹbɪɾoʊfɹˈʌntəl', 'surrounding temperature increases': 'sɚɹˈaʊndɪŋ tˈɛmpɹɪtʃɚɹ ɪnkɹˈiːsᵻz', 'in the hive decreases': 'ɪnðə hˈaɪv dᵻkɹˈiːsᵻz', 'which decreases the amount': 'wˌɪtʃ dᵻkɹˈiːsᵻz ðɪ ɐmˈaʊnt', 'animals decrease their': 'ˈænɪməlz dᵻkɹˈiːs ðɛɹ', 'heat and increase': 'hˈiːt ænd ɪnkɹˈiːs', 'sub-Saharan': 'sˌʌbsəhˈæɹən', 'Yutang': 'jˈuːtˈɑːŋ', 'Vaterland': 'fˈɑːtɚlˌɑːnt', 'Pfannkuchen': 'fˈɑːnkuːkən', 'Stollen': 'ʃtˈɔːlən', 'systematically recall': 'sˌɪstəmˈæɾɪkli ɹᵻkˈɔːl'})  # 2018 9월 고3(2018-09-g3)
+TEXTFIX[:0] = [(r'from \$1\.65 to \$150 a bottle', 'from one dollar and sixty-five cents to one hundred and fifty dollars a bottle'), (r'\b2009, 2010\b', '2009 to 2010')]  # 2018 9월 고3 22·38번
+
 if __name__ == '__main__':
     main(sys.argv[1:])
