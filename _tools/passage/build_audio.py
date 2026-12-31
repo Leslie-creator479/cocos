@@ -44,6 +44,8 @@ WPRON.update({'imprint': 'ˈɪmpɹɪnt', 'barometric pressure': 'bˌæɹəmˈɛt
 
 WPRON.update({'extract': 'ɛkstɹˈækt', 'innovative': 'ˈɪnəvˌeɪɾɪv'})  # 2020학년도 6월 모의평가(2019-06-g3)
 
+WPRON.update({'excerpt': 'ˈɛksɜːpt', 'moderate': 'mˈɑːdɚɹˌeɪt', 'insult': 'ɪnsˈʌlt'})  # 2019학년도 6월 모의평가(2018-06-g3)
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:

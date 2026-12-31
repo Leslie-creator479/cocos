@@ -286,5 +286,9 @@ TEXTFIX[:0] = [(r'\b714-3127-1004', 'seven one four, three one two seven, one ze
 PRON.update({'skin green and increase their': 'skˈɪn ɡɹˈiːn ænd ɪnkɹˈiːs ðɛɹ'})
 TEXTFIX[:0] = [(r'\bDr\. Davis', 'Doctor Davis'), (r'\bwww\.edall\.edu', 'W W W dot Ed All dot E D U'), (r'\(WHO\)', '(W H O)'), (r'\$1 million a year', 'one million dollars a year'), (r'\$15 million a year', 'fifteen million dollars a year'), (r'\b5,000 m,', '5000 meters,')]
 
+# 2019학년도 6월 모의평가(2018-06-g3)
+PRON.update({'construct the concealed': 'kənstɹˈʌkt ðə kənsˈiːld', 'Georg Lukács': 'ɡˈeɪɔːɹɡ lˈuːkɑːtʃ', 'Bizet': 'biːzˈeɪ', 'operatic excerpts': 'ˌɑːpɚɹˈæɾɪk ˈɛksɜːpts', 'Verdi': 'vˈɛɹdi', 'Wagner': 'vˈɑːɡnɚ'})
+TEXTFIX[:0] = [(r'\bJ\. S\. Bach', 'J S Bach'), (r'\ball this might have on', 'all this mite have on')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
