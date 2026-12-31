@@ -282,5 +282,9 @@ TEXTFIX[:0] = [(r"'(anthropomorphism|totemism|more|versus|through|shakuhachi|san
 PRON.update({'McLuhan': 'məklˈuːən', 'Baldassare': 'bˌɑːldəsˈɑːɹeɪ', 'Castiglione': 'kˌæstiːljˈoʊneɪ', 'Galateo': 'ɡˌæləteɪˈoʊ', 'Monsignor': 'mɑːnsˈiːnjɚ', 'Balinese': 'bˌɑːlɪnˈiːz', 'Kermode': 'kɚmˈoʊdi', 'many thinkers use it': 'mˈɛni θˈɪŋkɚz jˈuːz ɪt', "Plato's": 'plˈeɪɾoʊz'})
 TEXTFIX[:0] = [(r'\b714-3127-1004', 'seven one four, three one two seven, one zero zero four'), (r'\bJuly 20 to August 3, 2019', 'July twentieth to August third, twenty nineteen')]
 
+# 2018 3월 고3(2018-03-g3)
+PRON.update({'skin green and increase their': 'skˈɪn ɡɹˈiːn ænd ɪnkɹˈiːs ðɛɹ'})
+TEXTFIX[:0] = [(r'\bDr\. Davis', 'Doctor Davis'), (r'\bwww\.edall\.edu', 'W W W dot Ed All dot E D U'), (r'\(WHO\)', '(W H O)'), (r'\$1 million a year', 'one million dollars a year'), (r'\$15 million a year', 'fifteen million dollars a year'), (r'\b5,000 m,', '5000 meters,')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
