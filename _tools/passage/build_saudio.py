@@ -318,5 +318,9 @@ TEXTFIX[:0] = [(r'\bin AD 1500\b', 'in A D fifteen hundred'), (r'\b221 BC\b', 't
 PRON.update({'Ohmae': 'ˈoʊmaɪ', 'Inglis': 'ˈɪŋɡəlz', 'Salovey': 'sˈæləvˌeɪ', 'Kaldi': 'kˈɑːldi', 'Kazakhstan': 'kˌæzækstˈæn', 'goatherd': 'ɡˈoʊthˌɜːd', 'Angela read her': 'ˈændʒələ ɹˈɛd hɜː', 'she read a bit': 'ʃiː ɹˈɛd ɐ bˈɪt', 'money and increase sales': 'mˈʌni ænd ɪnkɹˈiːs sˈeɪlz'})
 TEXTFIX[:0] = [(r'\b900 BC, 300 AD, and 800 AD', 'nine hundred B C, three hundred A D, and eight hundred A D'), (r'\b17 × 24', 'seventeen times twenty-four'), (r'Stonehenge, etc\.', 'Stonehenge, et cetera.')]  # 2017 11월 고1 22·39·43-45번
 
+# 2017 3월 고2(2017-03-g2)
+PRON.update({'underestimate their': 'ˌʌndɚɹˈɛstᵻmˌeɪt ðɛɹ', 'satisfaction increases': 'sˌæɾɪsfˈækʃən ɪnkɹˈiːsᵻz', 'Taglia': 'tˈɑːljə', 'Muniz': 'muːnˈiːz', 'that live close': 'ðæt lˈɪv klˈoʊs'})
+TEXTFIX[:0] = [(r'\bPope Paul VI,', 'Pope Paul the Sixth,')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
