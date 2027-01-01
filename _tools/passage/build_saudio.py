@@ -325,5 +325,9 @@ TEXTFIX[:0] = [(r'\bPope Paul VI,', 'Pope Paul the Sixth,')]
 # 2017 6월 고2(2017-06-g2) 19·21·27·37·43-45번
 PRON.update({'that increase memorization': 'ðæt ɪnkɹˈiːs mˌɛmɚɹᵻzˈeɪʃən', 'GHGEs': 'dʒˌiːˌeɪtʃdʒˌiːˈiːz', 'minilivestock': 'mˌɪnilˈaɪvstɑːk', 'use minimal land': 'jˈuːz mˈɪnɪməl lˈænd', 'Xia': 'ʃiˈɑː', 'Gui': 'ɡwˈeɪ', 'Ningzong': 'nˈɪŋzˈɔːŋ', 'Lizong': 'lˈiːzˈɔːŋ', 'Ma Yuan': 'mˈɑː juˈɑːn', 'Ma-Xia': 'mˈɑː ʃiˈɑː', 'Azim': 'ɑːzˈiːm', 'Wantagh': 'wˈɑːntɔː'})
 
+# 2017 9월 고2(2017-09-g2)
+PRON.update({'your schedule permits': 'jʊɹ skˈɛdʒuːl pɚmˈɪts', 'Alexander read the letter': 'ˌælɪɡzˈændɚ ɹˈɛd ðə lˈɛɾɚ', 'Hawaiian language uses': 'həwˈaɪən lˈæŋɡwɪdʒ jˈuːzᵻz', 'bus drivers use': 'bˈʌs dɹˈaɪvɚz jˈuːz', 'regularly use your': 'ɹˈɛɡjʊlɚli jˈuːz jʊɹ', 'a sound or use sign': 'ɐ sˈaʊnd ɔːɹ jˈuːz sˈaɪn', 'Ole Bull': 'ˈoʊlə bˈʊl', 'Bergen': 'bˈɜːɡən', "Bergen's": 'bˈɜːɡənz', 'Jinghpaw': 'dʒˈɪŋpɔː', 'AVs': 'ˌeɪvˈiːz', 'door-close': 'dˈɔːɹklˈoʊz', 'Dürer': 'dˈʊɹɚ', 'Nnng': 'ˈʌnːŋ'})
+TEXTFIX[:0] = [(r'\b714-456-7932\b', 'seven one four, four five six, seven nine three two'), (r'radiation, etc\.', 'radiation, et cetera.'), (r'a \$25 gift card', 'a twenty-five dollar gift card'), (r'value was \$0', 'value was zero dollars'), (r'\bNnnnnnnggg\b', 'Nnng'), (r'\bof U\.S\. residents', 'of U S residents')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
