@@ -314,5 +314,9 @@ PRON.update({'pause and use it': 'pˈɔːz ænd jˈuːz ɪt', 'underestimate the
 PRON.update({'reawaken': 'ɹˌiːəwˈeɪkən', 'Nauru': 'nɑːˈuːɹuː', 'Nauruan': 'nɑːˈuːɹuːən', 'they often conflict': 'ðeɪ ˈɔfən kənflˈɪkt', 'in A D fifteen': 'ɪn ˌeɪdˈiː fˈɪftiːn'})
 TEXTFIX[:0] = [(r'\bin AD 1500\b', 'in A D fifteen hundred'), (r'\b221 BC\b', 'two twenty-one B C')]
 
+# 2017 11월 고1(2017-11-g1)
+PRON.update({'Ohmae': 'ˈoʊmaɪ', 'Inglis': 'ˈɪŋɡəlz', 'Salovey': 'sˈæləvˌeɪ', 'Kaldi': 'kˈɑːldi', 'Kazakhstan': 'kˌæzækstˈæn', 'goatherd': 'ɡˈoʊthˌɜːd', 'Angela read her': 'ˈændʒələ ɹˈɛd hɜː', 'she read a bit': 'ʃiː ɹˈɛd ɐ bˈɪt', 'money and increase sales': 'mˈʌni ænd ɪnkɹˈiːs sˈeɪlz'})
+TEXTFIX[:0] = [(r'\b900 BC, 300 AD, and 800 AD', 'nine hundred B C, three hundred A D, and eight hundred A D'), (r'\b17 × 24', 'seventeen times twenty-four'), (r'Stonehenge, etc\.', 'Stonehenge, et cetera.')]  # 2017 11월 고1 22·39·43-45번
+
 if __name__ == '__main__':
     main(sys.argv[1:])

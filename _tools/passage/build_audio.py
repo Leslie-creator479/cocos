@@ -52,6 +52,8 @@ WPRON.update({'compresses': 'kˈɑːmpɹɛsᵻz', 'conduct oneself': 'kəndˈʌk
 
 WPRON.update({'decrease': 'dᵻkɹˈiːs'})  # 2017 9월 고1(2017-09-g1), 동사
 
+WPRON.update({'converse': 'kənvˈɜːs', 'transfer': 'tɹænsfˈɜː', 'Kazakhstan': 'kˌæzækstˈæn', 'goatherd': 'ɡˈoʊthˌɜːd'})  # 2017 11월 고1(2017-11-g1)
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:
