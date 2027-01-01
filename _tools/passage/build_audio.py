@@ -50,6 +50,8 @@ WPRON.update({'excerpt': 'ˈɛksɜːpt', 'moderate': 'mˈɑːdɚɹˌeɪt', 'insu
 WPRON.update({'subsidiary': 'səbsˈɪdiˌɛɹi', 'Paleolithic': 'pˌeɪliəlˈɪθɪk'})  # 2018 4월 고3(2018-04-g3)
 WPRON.update({'compresses': 'kˈɑːmpɹɛsᵻz', 'conduct oneself': 'kəndˈʌkt wʌnsˈɛlf', 'keep A from doing': 'kˈiːp ˈeɪ fɹʌm dˈuːɪŋ', 'prevent A from doing': 'pɹɪvˈɛnt ˈeɪ fɹʌm dˈuːɪŋ', 'associate A with B': 'ɐsˈoʊʃieɪt ˈeɪ wɪð bˈiː', 'deprive A of B': 'dᵻpɹˈaɪv ˈeɪ ʌv bˈiː'})  # 2018 10월 고3(2018-10-g3)
 
+WPRON.update({'decrease': 'dᵻkɹˈiːs'})  # 2017 9월 고1(2017-09-g1), 동사
+
 def ensure_models():
     os.makedirs(MODEL_DIR, exist_ok=True)
     for f in FILES:

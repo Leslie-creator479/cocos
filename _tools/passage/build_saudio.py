@@ -307,6 +307,8 @@ TEXTFIX[:0] = [(r'from \$1\.65 to \$150 a bottle', 'from one dollar and sixty-fi
 # 2017 3월 고1(2017-03-g1)
 PRON.update({'Faced with the': 'fˈeɪst wɪð ðə', 'Vogel': 'vˈoʊɡəl', "Vogel's": 'vˈoʊɡəlz', 'can really use': 'kæn ɹˈiəli jˈuːz'})
 TEXTFIX[:0] = [(r'\bMrs\. Coling', 'Missus Coling'), (r'\bthe ages of 30-36', 'the ages of thirty to thirty-six'), (r'\b20-25 cm long', 'twenty to twenty-five centimeters long'), (r'\b45 cm\b', 'forty-five centimeters'), (r'\b1\.5 kg\b', 'one point five kilograms'), (r'\bFred Wagner', 'Fred Waggner'), (r'\bIn the U\.S\. and', 'In the U S and')]
+# 2017 9월 고1(2017-09-g1)
+PRON.update({'pause and use it': 'pˈɔːz ænd jˈuːz ɪt', 'underestimate the old': 'ˌʌndɚɹˈɛstᵻmˌeɪt ðɪ ˈoʊld', 'overestimate the new': 'ˌoʊvɚɹˈɛstᵻmˌeɪt ðə nˈuː', 'Use a plastic pen': 'jˈuːz ɐ plˈæstɪk pˈɛn', 'estimate the steepness': 'ˈɛstᵻmˌeɪt ðə stˈiːpnəs', 'Kenge': 'kˈɛŋɡə', 'Thales': 'θˈeɪliːz', 'Miletus': 'maɪlˈiːɾəs'})
 
 if __name__ == '__main__':
     main(sys.argv[1:])
