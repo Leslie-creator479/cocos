@@ -310,5 +310,9 @@ TEXTFIX[:0] = [(r'\bMrs\. Coling', 'Missus Coling'), (r'\bthe ages of 30-36', 't
 # 2017 9월 고1(2017-09-g1)
 PRON.update({'pause and use it': 'pˈɔːz ænd jˈuːz ɪt', 'underestimate the old': 'ˌʌndɚɹˈɛstᵻmˌeɪt ðɪ ˈoʊld', 'overestimate the new': 'ˌoʊvɚɹˈɛstᵻmˌeɪt ðə nˈuː', 'Use a plastic pen': 'jˈuːz ɐ plˈæstɪk pˈɛn', 'estimate the steepness': 'ˈɛstᵻmˌeɪt ðə stˈiːpnəs', 'Kenge': 'kˈɛŋɡə', 'Thales': 'θˈeɪliːz', 'Miletus': 'maɪlˈiːɾəs'})
 
+# 2017 6월 고1(2017-06-g1) 25·37·41-42번
+PRON.update({'reawaken': 'ɹˌiːəwˈeɪkən', 'Nauru': 'nɑːˈuːɹuː', 'Nauruan': 'nɑːˈuːɹuːən', 'they often conflict': 'ðeɪ ˈɔfən kənflˈɪkt', 'in A D fifteen': 'ɪn ˌeɪdˈiː fˈɪftiːn'})
+TEXTFIX[:0] = [(r'\bin AD 1500\b', 'in A D fifteen hundred'), (r'\b221 BC\b', 'two twenty-one B C')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
