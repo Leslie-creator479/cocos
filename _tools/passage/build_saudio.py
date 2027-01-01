@@ -329,5 +329,9 @@ PRON.update({'that increase memorization': 'ðæt ɪnkɹˈiːs mˌɛmɚɹᵻzˈe
 PRON.update({'your schedule permits': 'jʊɹ skˈɛdʒuːl pɚmˈɪts', 'Alexander read the letter': 'ˌælɪɡzˈændɚ ɹˈɛd ðə lˈɛɾɚ', 'Hawaiian language uses': 'həwˈaɪən lˈæŋɡwɪdʒ jˈuːzᵻz', 'bus drivers use': 'bˈʌs dɹˈaɪvɚz jˈuːz', 'regularly use your': 'ɹˈɛɡjʊlɚli jˈuːz jʊɹ', 'a sound or use sign': 'ɐ sˈaʊnd ɔːɹ jˈuːz sˈaɪn', 'Ole Bull': 'ˈoʊlə bˈʊl', 'Bergen': 'bˈɜːɡən', "Bergen's": 'bˈɜːɡənz', 'Jinghpaw': 'dʒˈɪŋpɔː', 'AVs': 'ˌeɪvˈiːz', 'door-close': 'dˈɔːɹklˈoʊz', 'Dürer': 'dˈʊɹɚ', 'Nnng': 'ˈʌnːŋ'})
 TEXTFIX[:0] = [(r'\b714-456-7932\b', 'seven one four, four five six, seven nine three two'), (r'radiation, etc\.', 'radiation, et cetera.'), (r'a \$25 gift card', 'a twenty-five dollar gift card'), (r'value was \$0', 'value was zero dollars'), (r'\bNnnnnnnggg\b', 'Nnng'), (r'\bof U\.S\. residents', 'of U S residents')]
 
+# 2017 11월 고2(2017-11-g2) 18·25·28·31~33·36~38·41-42번
+PRON.update({'Buchaechum': 'bˈuːtʃˌɛtʃuːm', 'for them increases': 'fɔːɹ ðˌɛm ɪnkɹˈiːsᵻz', 'use their own style': 'jˈuːz ðɛɹ ˈoʊn stˈaɪl', 'present themselves': 'pɹɪzˈɛnt ðɛmsˈɛlvz', 'Ilissos': 'ɪlˈɪsɑːs', 'that replayed': 'ðæt ɹᵻplˈeɪd', 'at three A M': 'æt θɹˈiː ˈeɪ ˈɛm'})
+TEXTFIX[:0] = [(r'\bDr\. R\. V\. Jones', 'Doctor R V Jones'), (r'\b4,?000 B\.C\. in', 'four thousand B C in'), (r'\b3 a\.m\.', 'three A M'), (r'\bhear/feel\b', 'hear or feel'), (r'\b20/80\b', 'twenty eighty')]
+
 if __name__ == '__main__':
     main(sys.argv[1:])
