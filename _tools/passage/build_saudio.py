@@ -322,5 +322,8 @@ TEXTFIX[:0] = [(r'\b900 BC, 300 AD, and 800 AD', 'nine hundred B C, three hundre
 PRON.update({'underestimate their': 'ˌʌndɚɹˈɛstᵻmˌeɪt ðɛɹ', 'satisfaction increases': 'sˌæɾɪsfˈækʃən ɪnkɹˈiːsᵻz', 'Taglia': 'tˈɑːljə', 'Muniz': 'muːnˈiːz', 'that live close': 'ðæt lˈɪv klˈoʊs'})
 TEXTFIX[:0] = [(r'\bPope Paul VI,', 'Pope Paul the Sixth,')]
 
+# 2017 6월 고2(2017-06-g2) 19·21·27·37·43-45번
+PRON.update({'that increase memorization': 'ðæt ɪnkɹˈiːs mˌɛmɚɹᵻzˈeɪʃən', 'GHGEs': 'dʒˌiːˌeɪtʃdʒˌiːˈiːz', 'minilivestock': 'mˌɪnilˈaɪvstɑːk', 'use minimal land': 'jˈuːz mˈɪnɪməl lˈænd', 'Xia': 'ʃiˈɑː', 'Gui': 'ɡwˈeɪ', 'Ningzong': 'nˈɪŋzˈɔːŋ', 'Lizong': 'lˈiːzˈɔːŋ', 'Ma Yuan': 'mˈɑː juˈɑːn', 'Ma-Xia': 'mˈɑː ʃiˈɑː', 'Azim': 'ɑːzˈiːm', 'Wantagh': 'wˈɑːntɔː'})
+
 if __name__ == '__main__':
     main(sys.argv[1:])
